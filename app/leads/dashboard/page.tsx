@@ -15,9 +15,10 @@ export default function Dashboard() {
         <Image
           src="/images/logo/logo.png"
           alt="BizBuzz"
-          width={120}
-          height={36}
-          className="h-8 w-auto"
+          width={128}
+        height={34}
+        style={{ width: 128, height: 34 }}
+        className="shrink-0"
         />
         <Link href="/leads" className="text-sm text-muted hover:text-paper">
           Sign out

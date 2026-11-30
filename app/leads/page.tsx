@@ -7,9 +7,10 @@ export default function LeadsLogin() {
       <Image
         src="/images/logo/logo.png"
         alt="BizBuzz"
-        width={160}
-        height={48}
-        className="mb-10 h-10 w-auto"
+        width={165}
+        height={44}
+        style={{ width: 165, height: 44 }}
+        className="mb-10 shrink-0"
         priority
       />
       <p className="text-label uppercase tracking-[0.14em] text-accent-soft">

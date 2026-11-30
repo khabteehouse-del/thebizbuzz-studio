@@ -1,4 +1,5 @@
 import type { CSSProperties } from "react";
+import Image from "next/image";
 import { areas, brand, faqs, reviews, services, sizes, steps, trust } from "./data";
 import { Bubble, Btn, Float, Stars, Suds } from "./ui";
 import { Bucket, ChatPhone, Duster, HouseSparkle, Mop, PriceTag, SprayBottle } from "./props";
@@ -226,6 +227,18 @@ export function Reviews() {
             Homes we&apos;ve <span className="hl">made sparkle.</span>
           </h2>
         </div>
+        <figure className="sc-ba" data-reveal>
+          <Image
+            src="/images/socal-sparkle/before-after.jpg"
+            alt="The same living room and kitchen before and after a SoCal Sparkle clean"
+            width={3344}
+            height={1882}
+            sizes="(max-width: 1240px) 100vw, 1240px"
+          />
+          <span className="t b">Before</span>
+          <span className="t a">After</span>
+          <figcaption>Same home. One visit.</figcaption>
+        </figure>
         <div className="sc-quotes">
           {reviews.map((r, i) => (
             <figure

@@ -20,7 +20,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-01",
     readTime: "4 min read",
     tags: ["AI", "Generative AI", "Prompt Engineering", "AI Receptionist"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/ai-search-terms-december-2026.jpg",
     body: [
       "If you want to know which AI topics matter to real people, look at what they type into Google. Several 2026 keyword studies point the same way: broad terms such as artificial intelligence and generative AI keep growing, and buyers are moving toward practical searches about tools that do a job for them.",
       "Lilach Bullock's 2026 AI search demand report groups AI searches into broad head terms, curiosity terms and agentic terms (people looking for AI that runs a task). It reports artificial intelligence at about 246,000 monthly searches, up 347%, and generative AI at about 60,500, up 61%. The agentic group grew by roughly 41%, and the phrase ai agents for business, still small at about 720 searches a month, was up 210%. These are one analyst's figures from keyword tools, so treat them as direction, not exact counts.",

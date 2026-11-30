@@ -13,6 +13,32 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "what-people-search-about-ai-december-2026",
+    title: "Artificial Intelligence, Generative AI, Prompt Engineering: What People Are Searching For Now",
+    description:
+      "Search data from Ahrefs, Lilach Bullock and Adobe shows which AI terms are growing fastest, from artificial intelligence and generative AI to prompt engineering and AI receptionists.",
+    date: "2026-12-01",
+    readTime: "4 min read",
+    tags: ["AI", "Generative AI", "Prompt Engineering", "AI Receptionist"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    body: [
+      "If you want to know which AI topics matter to real people, look at what they type into Google. Several 2026 keyword studies point the same way: broad terms such as artificial intelligence and generative AI keep growing, and buyers are moving toward practical searches about tools that do a job for them.",
+      "Lilach Bullock's 2026 AI search demand report groups AI searches into broad head terms, curiosity terms and agentic terms (people looking for AI that runs a task). It reports artificial intelligence at about 246,000 monthly searches, up 347%, and generative AI at about 60,500, up 61%. The agentic group grew by roughly 41%, and the phrase ai agents for business, still small at about 720 searches a month, was up 210%. These are one analyst's figures from keyword tools, so treat them as direction, not exact counts.",
+      "Prompt engineering is a steady theme. Adobe's analysis of AI prompt searches found that prompts for ChatGPT was the most searched prompting query worldwide, with more than 70,000 searches, and that people in the U.S., India and Germany searched most. A tech-terms roundup from TechStartups says phrases such as AI agents, RAG, context engineering and vibe coding were barely in mainstream use a year earlier and now dominate pitches and developer talk. Prompt engineering itself means writing clear, specific instructions so an AI system gives a useful answer.",
+      "A newer cluster is about being found by AI tools. Ahrefs reports that searches for generative engine optimization (GEO) rose 84% year over year to about 7,200 a month in the US. In plain terms, businesses now want to appear in AI answers as well as in normal search results.",
+      "For local businesses, the practical term is AI receptionist. Zoom cites research suggesting the average small business misses around 62% of incoming calls during business hours, and vendors such as RingCentral position AI receptionists as a way to answer calls and texts, book appointments and capture leads around the clock. Vendor claims vary, so test any tool on your own call volume before you commit.",
+      "What this means for businesses: write pages and posts that answer one clear question in plain words, such as what generative AI is, how to write better prompts, or whether an AI receptionist suits a clinic or salon. Use the terms people already search, keep claims specific and sourced, and make sure your Google Business Profile and website say the same thing. That is the same approach we use on our own blog.",
+    ],
+    sources: [
+      { label: "Lilach Bullock: AI search demand report 2026", url: "https://www.lilachbullock.com/ai-search-demand-2026/" },
+      { label: "Ahrefs: 8 AI Marketing Trends I've Seen Firsthand in 2026", url: "https://ahrefs.com/blog/ai-marketing-trends/" },
+      { label: "Adobe Express: Generative AI search trends", url: "https://adobe.com/express/learn/blog/generative-ai-search-trends" },
+      { label: "TechStartups: 25 Most Popular AI Terms Everyone Should Know in 2026", url: "https://techstartups.com/2026/05/14/25-most-popular-ai-terms-everyone-should-know-in-2026/" },
+      { label: "Zoom: Why small retail businesses are missing calls", url: "https://www.zoom.com/en/blog/retail-small-business-ai-receptionist?cms_guid=false" },
+      { label: "RingCentral: AI receptionist for small business", url: "https://www.ringcentral.com/us/en/blog/ai-receptionist-for-small-business/" },
+    ],
+  },
+  {
     slug: "pakistan-services-exports-q1-fy27-november-2026",
     title: "Pakistan's Services Exports Rise 22.6% to $2.72B in Q1 FY27",
     description:

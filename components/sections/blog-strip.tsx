@@ -10,9 +10,12 @@ import { ScholarArt } from "@/components/shared/scholar-art";
   new post shows up here with no edit to the homepage.
 */
 export function BlogStrip() {
-  const latest = [...blogPosts]
-    .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
-    .slice(0, 3);
+  const sorted = [...blogPosts].sort(
+    (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()
+  );
+  const today = new Date().toISOString().slice(0, 10);
+  const featured = sorted.find((p) => p.featuredUntil && p.featuredUntil >= today);
+  const latest = sorted.filter((p) => p.slug !== featured?.slug).slice(0, 3);
 
   return (
     <section id="blog" className="blog-cyan py-12 md:py-16">
@@ -30,7 +33,49 @@ export function BlogStrip() {
           <ScholarArt className="scholar-art h-auto w-48 shrink-0 sm:w-56 md:w-80" />
         </div>
 
-        <div className="mt-6 grid gap-3 md:grid-cols-3 md:gap-4">
+        <div
+          className={
+            featured
+              ? "mt-6 grid gap-4 md:grid-cols-[1fr_1.15fr] md:items-stretch md:gap-6"
+              : "mt-6"
+          }
+        >
+        {featured && (
+          <Link
+            href={`/blog/${featured.slug}`}
+            className="featured-border group relative order-first overflow-hidden rounded-xl border border-accent/40 blog-card transition-colors duration-500 hover:border-accent/70 md:order-last"
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24" className="featured-star right-4 top-4 h-6 w-6" fill="currentColor">
+              <path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" />
+            </svg>
+            <svg aria-hidden="true" viewBox="0 0 24 24" className="featured-star s2 bottom-5 left-5 h-4 w-4" fill="currentColor">
+              <path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" />
+            </svg>
+            {featured.image && (
+              <div className="relative aspect-[16/9] overflow-hidden">
+                <Image
+                  src={featured.image}
+                  alt=""
+                  fill
+                  sizes="(min-width: 768px) 50vw, 100vw"
+                  className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                />
+              </div>
+            )}
+            <div className="p-5 md:p-6">
+              <span className="inline-flex rounded-sm border border-accent bg-accent/10 px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.18em] text-accent-soft">
+                Featured
+              </span>
+              <h3 className="mt-3 font-display text-lg font-medium leading-snug tracking-[-0.02em] text-paper transition-colors duration-300 group-hover:text-accent-soft md:text-xl">
+                {featured.title}
+              </h3>
+              <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-paper/60">
+                {featured.description}
+              </p>
+            </div>
+          </Link>
+        )}
+        <div className={featured ? "grid content-start gap-3" : "grid gap-3 md:grid-cols-3 md:gap-4"}>
           {latest.map((post) => (
             <Link
               key={post.slug}
@@ -62,6 +107,7 @@ export function BlogStrip() {
               </div>
             </Link>
           ))}
+        </div>
         </div>
       </div>
     </section>

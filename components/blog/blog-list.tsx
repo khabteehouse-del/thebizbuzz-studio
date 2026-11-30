@@ -45,7 +45,13 @@ export function BlogList({
   return (
     <>
       {featured && (
-        <article className="group relative mt-14 overflow-hidden rounded-xl border border-accent/40 blog-card transition-colors duration-500 hover:border-accent/70 md:grid md:grid-cols-[1.15fr_1fr]">
+        <article className="featured-border group relative mt-14 overflow-hidden rounded-xl border border-accent/40 blog-card transition-colors duration-500 hover:border-accent/70 md:grid md:grid-cols-[1.15fr_1fr]">
+          <svg aria-hidden="true" viewBox="0 0 24 24" className="featured-star right-4 top-4 h-6 w-6" fill="currentColor">
+            <path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" />
+          </svg>
+          <svg aria-hidden="true" viewBox="0 0 24 24" className="featured-star s2 bottom-5 left-5 h-4 w-4" fill="currentColor">
+            <path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" />
+          </svg>
           {featured.image && (
             <div className="relative aspect-[16/9] md:aspect-auto md:min-h-[22rem]">
               <Image

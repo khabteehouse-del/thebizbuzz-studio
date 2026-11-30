@@ -428,3 +428,12 @@
 .sc-ba .t.a { right: 10px; }
 .sc-ba figcaption { position: static; transform: none; left: auto; bottom: auto; width: 100%; padding: 14px 18px; border-radius: 0; text-align: center; white-space: normal; background: var(--ink); color: #fff; }
 @media (min-width: 760px) { .sc-ba .t { top: 18px; padding: 9px 16px; font-size: 12px; } .sc-ba .t.b { left: 18px; } .sc-ba .t.a { right: 18px; } }
+
+/* Before / After tags straddle the top edge at the centre, half in and half out */
+.sc-ba { overflow: visible; margin-top: 22px; }
+.sc-ba img { border-radius: clamp(20px, 3vw, 34px) clamp(20px, 3vw, 34px) 0 0; }
+.sc-ba figcaption { border-radius: 0 0 clamp(20px, 3vw, 34px) clamp(20px, 3vw, 34px); }
+.sc-ba .t, .sc-ba .t.b, .sc-ba .t.a { top: 0; right: auto; padding: 9px 16px; font-size: 11px; box-shadow: 0 10px 22px -10px rgba(11, 47, 61, 0.55), 0 0 0 3px #fff; z-index: 3; }
+.sc-ba .t.b { left: calc(50% - 5px); transform: translate(-100%, -50%); }
+.sc-ba .t.a { left: calc(50% + 5px); transform: translate(0, -50%); }
+@media (min-width: 760px) { .sc-ba .t, .sc-ba .t.b, .sc-ba .t.a { top: 0; padding: 11px 22px; font-size: 13px; } }

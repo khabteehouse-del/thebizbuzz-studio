@@ -5,7 +5,7 @@ import type { ReactNode } from "react";
 
 /*
   Wraps the BizBuzz site shell (nav, footer, cursor, grain, smooth scroll
-  and the page wrapper). Client demo pages under /demo carry their own
+  and the page wrapper). Client demo pages under /demo (and the private /socal-sparkle page) carry their own
   design, so none of the BizBuzz chrome should appear on them.
 */
 export function SiteChrome({
@@ -21,7 +21,7 @@ export function SiteChrome({
 }) {
   const pathname = usePathname();
 
-  if (pathname?.startsWith("/demo")) {
+  if (pathname?.startsWith("/demo") || pathname?.startsWith("/socal-sparkle")) {
     return <>{children}</>;
   }
 

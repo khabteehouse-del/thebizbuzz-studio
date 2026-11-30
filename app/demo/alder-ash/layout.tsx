@@ -1,12 +1,12 @@
 import type { Metadata, Viewport } from "next";
-import { Instrument_Serif, Geist } from "next/font/google";
+import { Bodoni_Moda, Geist } from "next/font/google";
 import "@/components/alder-ash/aa.css";
 
-const serif = Instrument_Serif({
+const serif = Bodoni_Moda({
   subsets: ["latin"],
   variable: "--aa-serif",
   display: "swap",
-  weight: "400",
+  weight: ["400", "500"],
   style: ["normal", "italic"],
 });
 

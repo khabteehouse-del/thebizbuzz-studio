@@ -123,7 +123,7 @@ export function Shell({ children }: { children: ReactNode }) {
       {children}
 
       <div className={`aa-bar${bar ? " show" : ""}`}>
-        <Btn label="Reserve a table" href="#reserve" />
+        <Btn label="Reserve" href="#reserve" />
         <Btn label="Call" href={brand.phoneHref} variant="ghost" />
       </div>
     </div>

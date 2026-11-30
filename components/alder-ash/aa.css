@@ -56,13 +56,13 @@ background:var(--bg);color:var(--ivory);font-family:var(--aa-sans),system-ui,san
 .aa-progress{position:fixed;top:0;left:0;right:0;height:2px;background:var(--champ);transform-origin:0 50%;z-index:80}
 .aa-head{position:fixed;top:14px;left:50%;width:min(1120px,calc(100% - 24px));z-index:60;transform:translateX(-50%);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .aa-head.hide{transform:translate(-50%,-160%)}
-.aa-head .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 8px 8px 26px;border-radius:999px;background:rgba(9,16,13,.55);backdrop-filter:blur(20px) saturate(1.3);-webkit-backdrop-filter:blur(20px) saturate(1.3);border:1px solid rgba(242,239,230,.14)}
+.aa-head .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 8px 8px 26px;border-radius:999px;background:rgba(8,15,12,.94);backdrop-filter:blur(24px) saturate(1.3);-webkit-backdrop-filter:blur(24px) saturate(1.3);border:1px solid rgba(242,239,230,.14);box-shadow:0 12px 40px -12px rgba(0,0,0,.7)}
 .aa-logo{font-family:var(--aa-serif),serif;font-size:1.25rem;letter-spacing:.01em;white-space:nowrap}
 .aa-nav{display:none;gap:30px;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase}
 .aa-nav a{opacity:.72;transition:opacity .3s,color .3s}
 .aa-nav a:hover{opacity:1;color:var(--champ)}
 @media(min-width:960px){.aa-nav{display:flex}}
-.aa-bar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;display:flex;gap:8px;padding:8px;border-radius:999px;background:rgba(9,16,13,.7);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid var(--line);transform:translateY(160%);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.aa-bar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;display:flex;gap:8px;padding:8px;border-radius:999px;background:rgba(8,15,12,.94);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid var(--line);box-shadow:0 12px 40px -12px rgba(0,0,0,.7);transform:translateY(160%);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .aa-bar.show{transform:none}
 .aa-bar .aa-btn{--h:48px;flex:1;justify-content:space-between;padding-left:20px;font-size:.68rem}
 .aa-bar .aa-btn .chip{width:34px;height:34px}

@@ -5,6 +5,7 @@ import type { ReactNode } from "react";
 import Lenis from "lenis";
 import { motion, useScroll, useSpring } from "motion/react";
 import { brand } from "./data";
+import { Btn } from "./ui";
 
 export function Shell({ children }: { children: ReactNode }) {
   const root = useRef<HTMLDivElement>(null);
@@ -67,6 +68,16 @@ export function Shell({ children }: { children: ReactNode }) {
     };
     document.addEventListener("click", onAnchor);
 
+    /* Soft light that follows the pointer inside cards (no button movement). */
+    const onMove = (ev: PointerEvent) => {
+      const c = (ev.target as HTMLElement).closest<HTMLElement>(".aa-card");
+      if (!c) return;
+      const r = c.getBoundingClientRect();
+      c.style.setProperty("--mx", `${ev.clientX - r.left}px`);
+      c.style.setProperty("--my", `${ev.clientY - r.top}px`);
+    };
+    el.addEventListener("pointermove", onMove, { passive: true });
+
     let last = window.scrollY;
     const onScroll = () => {
       const y = window.scrollY;
@@ -82,6 +93,7 @@ export function Shell({ children }: { children: ReactNode }) {
       window.clearTimeout(timer);
       cancelAnimationFrame(frame);
       document.removeEventListener("click", onAnchor);
+      el.removeEventListener("pointermove", onMove);
       window.removeEventListener("scroll", onScroll);
       lenis?.destroy();
     };
@@ -89,6 +101,7 @@ export function Shell({ children }: { children: ReactNode }) {
 
   return (
     <div ref={root} className="aa" id="top">
+      <div className="aa-grain" aria-hidden />
       <motion.div className="aa-progress" style={{ scaleX: progress }} />
 
       <header className={`aa-head${hide ? " hide" : ""}`}>
@@ -103,15 +116,15 @@ export function Shell({ children }: { children: ReactNode }) {
             <a href="#space">The room</a>
             <a href="#visit">Visit</a>
           </nav>
-          <a href="#reserve" className="aa-btn sm">Reserve</a>
+          <Btn label="Reserve" href="#reserve" size="sm" />
         </div>
       </header>
 
       {children}
 
       <div className={`aa-bar${bar ? " show" : ""}`}>
-        <a href="#reserve" className="aa-btn">Reserve a table</a>
-        <a href={brand.phoneHref} className="aa-btn ghost">Call</a>
+        <Btn label="Reserve a table" href="#reserve" />
+        <Btn label="Call" href={brand.phoneHref} variant="ghost" />
       </div>
     </div>
   );

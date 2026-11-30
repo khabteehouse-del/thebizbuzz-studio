@@ -1,0 +1,41 @@
+/*
+  Demo designs: sites we built as concept pieces to show what a finished
+  BizBuzz site looks like in a given trade. Every name, price and contact
+  detail inside them is fictional. They are not client work.
+
+  To add a demo: build it under app/demo/<slug>, put one cover image in
+  public/images/demos/, and add an entry here. It then appears in the
+  Demos tab of the Work section on the home page and on /work.
+*/
+export type Demo = {
+  id: string;
+  name: string;
+  category: string;
+  blurb: string;
+  image: string;
+  href: string;
+  tags: string[];
+};
+
+export const demos: Demo[] = [
+  {
+    id: "alder-ash",
+    name: "Alder & Ash",
+    category: "Restaurant, modern continental",
+    blurb:
+      "A high-ticket restaurant site: live menu with dish photos, chef's table, private dining and reservations.",
+    image: "/images/demos/alder-ash.jpg",
+    href: "/demo/alder-ash",
+    tags: ["Single page", "Menu explorer", "Reservations", "Smooth scroll"],
+  },
+  {
+    id: "pretty-skin",
+    name: "Pretty Skin Aesthetics",
+    category: "Aesthetics and skin clinic",
+    blurb:
+      "A soft, premium clinic site: treatments, a before and after journey, and one-tap booking on phones.",
+    image: "/images/pretty-jin/hero-desktop.webp",
+    href: "/demo/pretty-skin",
+    tags: ["Single page", "Treatment menu", "Phone booking bar", "Smooth scroll"],
+  },
+];

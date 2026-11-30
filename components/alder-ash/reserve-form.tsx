@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { Btn } from "./ui";
 
 export function ReserveForm() {
   const [done, setDone] = useState(false);
@@ -10,7 +11,7 @@ export function ReserveForm() {
       <div className="aa-done">
         <h3>Thank you.</h3>
         <p>This is a demo form, so nothing was sent. On the live site this goes to the host stand and a confirmation follows within the hour.</p>
-        <button className="aa-btn ghost" onClick={() => setDone(false)}>Back to the form</button>
+        <button className="aa-link" onClick={() => setDone(false)}>Back to the form</button>
       </div>
     );
   }
@@ -50,7 +51,7 @@ export function ReserveForm() {
         </select>
       </label>
       <label className="wide">Notes or allergies<textarea name="notes" rows={3} /></label>
-      <button className="aa-btn wide" type="submit">Request a table</button>
+      <div className="wide"><Btn label="Request a table" type="submit" /></div>
     </form>
   );
 }

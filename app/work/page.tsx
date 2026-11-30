@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { projects } from "@/data/projects";
-import { WorkTiles } from "@/components/sections/work-tiles";
+import { demos } from "@/data/demos";
+import { WorkSwitch } from "@/components/sections/work-switch";
 import { Button } from "@/components/shared/button";
 import { ShipArt } from "@/components/shared/ship-art";
 import { BreadcrumbSchema } from "@/components/shared/breadcrumb-schema";
@@ -32,7 +33,7 @@ export default function WorkPage() {
         </div>
 
         <div className="mt-14 md:mt-20">
-          <WorkTiles items={projects} />
+          <WorkSwitch items={projects} demos={demos} />
         </div>
 
         <div className="mt-16 flex justify-center">

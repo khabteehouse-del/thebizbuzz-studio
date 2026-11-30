@@ -360,6 +360,8 @@ export function Foot() {
           <a href="https://www.thebizbuzz.studio" target="_blank" rel="noopener noreferrer">
             BizBuzz
           </a>
+          {" · "}
+          <a href="/work#demos">More demos</a>
         </span>
       </div>
     </footer>

@@ -25,7 +25,7 @@ export default function AlderAshDemo() {
       <section id="menu" className="aa-sec aa-menu">
         <div className="aa-wrap">
           <p className="aa-eyebrow" data-reveal>The menu</p>
-          <h2 className="aa-h2" data-reveal>Written for the season.</h2>
+          <h2 className="aa-h2" data-reveal>Written for the <em>season.</em></h2>
           <MenuTabs />
         </div>
       </section>

@@ -1,20 +1,19 @@
 import type { Metadata, Viewport } from "next";
-import { Fraunces, Manrope } from "next/font/google";
+import { Instrument_Serif, Geist } from "next/font/google";
 import "@/components/alder-ash/aa.css";
 
-const serif = Fraunces({
+const serif = Instrument_Serif({
   subsets: ["latin"],
   variable: "--aa-serif",
   display: "swap",
-  weight: ["300", "400", "500"],
+  weight: "400",
   style: ["normal", "italic"],
 });
 
-const sans = Manrope({
+const sans = Geist({
   subsets: ["latin"],
   variable: "--aa-sans",
   display: "swap",
-  weight: ["300", "400", "500", "600"],
 });
 
 export const metadata: Metadata = {
@@ -25,7 +24,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#151412",
+  themeColor: "#070d0b",
 };
 
 export default function AlderAshLayout({

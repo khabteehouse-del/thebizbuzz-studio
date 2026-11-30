@@ -16,7 +16,23 @@ export const brand = {
 
 export const img = (n: string) => `/images/alder-ash/${n}.jpg`;
 
-export const fallback = "linear-gradient(135deg,#2b2723 0%,#181614 100%)";
+export const fallback = "linear-gradient(135deg,#14221d 0%,#0a1210 100%)";
+
+const catPic: Record<string, string> = { starters: "starter", mains: "main", desserts: "dessert", bar: "drinks" };
+const itemPic: Record<string, string> = {
+  "Beef tartare": "ingredients",
+  "Heirloom beetroot": "ingredients",
+  "Sea bass": "ingredients",
+  "Rack of lamb": "kitchen",
+  "Duck breast": "chef",
+  "Butter-poached lobster": "starter",
+  "Dry-aged ribeye, 300 g": "main",
+  "Chocolate fondant": "dessert",
+  "Wine by the glass": "drinks",
+};
+export const picFor = (cat: string, name: string) => itemPic[name] ?? catPic[cat] ?? "hero";
+
+export const press = ["City Dining Guide", "The Weekend Table", "Gourmet Review", "Table & Fork"];
 
 export const pillars = [
   { k: "Fire", t: "Cooked over live embers.", d: "Alder wood and open flame in a kitchen you can see. Char where it flatters, tenderness where it matters." },

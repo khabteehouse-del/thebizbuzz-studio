@@ -19,7 +19,7 @@ background:var(--bg);color:var(--ivory);font-family:var(--aa-sans),system-ui,san
 .glass{background:rgba(12,22,18,.5);backdrop-filter:blur(18px) saturate(1.2);-webkit-backdrop-filter:blur(18px) saturate(1.2);border:1px solid rgba(242,239,230,.16)}
 
 /* buttons */
-.aa-btn{--h:56px;position:relative;display:inline-flex;align-items:center;gap:16px;height:var(--h);padding:0 8px 0 28px;border-radius:999px;background:var(--ivory);color:#08110e;border:0;font:500 .78rem/1 var(--aa-sans),sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;overflow:hidden;isolation:isolate;white-space:nowrap}
+.aa .aa-btn{--h:56px;position:relative;display:inline-flex;align-items:center;gap:16px;height:var(--h);padding:0 8px 0 28px;border-radius:999px;background:var(--ivory);color:#08110e;border:0;font:500 .78rem/1 var(--aa-sans),sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;overflow:hidden;isolation:isolate;white-space:nowrap}
 .aa-btn::before{content:"";position:absolute;inset:0;background:var(--champ);border-radius:inherit;transform:translateY(102%);transition:transform .6s cubic-bezier(.7,0,.2,1);z-index:-1}
 .aa-btn:hover::before,.aa-btn:focus-visible::before{transform:none}
 .aa-btn .lbl{display:block;overflow:hidden;height:1.2em;line-height:1.2em}
@@ -31,9 +31,9 @@ background:var(--bg);color:var(--ivory);font-family:var(--aa-sans),system-ui,san
 .aa-btn:hover .chip svg:first-child,.aa-btn:focus-visible .chip svg:first-child{transform:translateX(220%)}
 .aa-btn:hover .chip svg:nth-child(2),.aa-btn:focus-visible .chip svg:nth-child(2){transform:none}
 .aa-btn:hover .chip{background:#08110e}
-.aa-btn.ghost{background:rgba(242,239,230,.07);color:var(--ivory);box-shadow:inset 0 0 0 1px rgba(242,239,230,.22);backdrop-filter:blur(10px)}
+.aa .aa-btn.ghost{background:rgba(242,239,230,.07);color:var(--ivory);box-shadow:inset 0 0 0 1px rgba(242,239,230,.22);backdrop-filter:blur(10px)}
 .aa-btn.ghost::before{background:var(--ivory)}
-.aa-btn.ghost:hover,.aa-btn.ghost:focus-visible{color:#08110e}
+.aa .aa-btn.ghost:hover,.aa .aa-btn.ghost:focus-visible{color:#08110e}
 .aa-btn.ghost .chip{background:rgba(242,239,230,.14)}
 .aa-btn.ghost:hover .chip{background:#08110e;color:var(--ivory)}
 .aa-btn.sm{--h:46px;padding-left:22px;font-size:.7rem}

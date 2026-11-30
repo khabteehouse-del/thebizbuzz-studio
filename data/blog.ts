@@ -6,6 +6,8 @@ export type BlogPost = {
   readTime: string;
   tags: string[];
   image?: string;
+  /* Show as the large featured tile on /blog until this date (YYYY-MM-DD, inclusive). */
+  featuredUntil?: string;
   body: string[];
   /* Where the facts came from. Shown as a Sources line under the post. */
   sources?: { label: string; url: string }[];
@@ -18,6 +20,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Search data from Ahrefs, Lilach Bullock and Adobe shows which AI terms are growing fastest, from artificial intelligence and generative AI to prompt engineering and AI receptionists.",
     date: "2026-12-01",
+    featuredUntil: "2026-12-08",
     readTime: "4 min read",
     tags: ["AI", "Generative AI", "Prompt Engineering", "AI Receptionist"],
     image: "/images/blog/ai-search-terms-december-2026.jpg",

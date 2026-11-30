@@ -15,6 +15,9 @@ import { Faq } from "@/components/sections/faq";
 import { Cta } from "@/components/sections/cta";
 import { faq } from "@/data/content";
 
+/* Re-check hourly so the featured blog tile expires on time without a redeploy. */
+export const revalidate = 3600;
+
 export const metadata = {
   title: { absolute: site.seoTitle },
   alternates: { canonical: "/" },

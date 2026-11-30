@@ -14,10 +14,17 @@ export const metadata: Metadata = {
   },
 };
 
+/* Re-check hourly so a featured tile expires on time without a redeploy. */
+export const revalidate = 3600;
+
 export default function BlogPage() {
   const sorted = [...blogPosts].sort(
     (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()
   );
+
+  const today = new Date().toISOString().slice(0, 10);
+  const featured = sorted.find((p) => p.featuredUntil && p.featuredUntil >= today);
+  const rest = featured ? sorted.filter((p) => p.slug !== featured.slug) : sorted;
 
   return (
     <section className="blog-cyan py-20 md:py-36">
@@ -36,7 +43,7 @@ export default function BlogPage() {
           <ScholarArt className="scholar-art mx-auto h-auto w-64 shrink-0 sm:w-80 md:mx-0 md:w-[26rem]" />
         </div>
 
-        <BlogList posts={sorted} />
+        <BlogList posts={rest} featured={featured} />
       </div>
     </section>
   );

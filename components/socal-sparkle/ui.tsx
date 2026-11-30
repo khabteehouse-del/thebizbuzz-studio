@@ -72,26 +72,28 @@ export function Stars() {
   );
 }
 
-/* Suds divider: deterministic circles so server and client markup match. */
-export function Suds({ flip = false, tone = "white" }: { flip?: boolean; tone?: "white" | "mist" | "teal" }) {
-  let seed = 7;
+/* Cloud divider: round, undistorted scallops with a very thin light-blue outline.
+   Outline circles are drawn first, then the fills on top, so only the outer edge shows. */
+export function Suds({ flip = false, tone = "white" }: { flip?: boolean; tone?: "white" | "mist" | "teal" | "aqua" }) {
+  let seed = 11;
   const rnd = () => {
     seed = (seed * 16807) % 2147483647;
     return seed / 2147483647;
   };
-  const dots = Array.from({ length: 46 }, (_, i) => {
-    const x = (i / 46) * 1440 + rnd() * 30;
-    const r = 12 + rnd() * 34;
-    const y = 90 - rnd() * 30 - r * 0.2;
-    return { x: Math.round(x), y: Math.round(y), r: Math.round(r) };
+  const dots = Array.from({ length: 34 }, (_, i) => {
+    const r = 22 + rnd() * 20;
+    return { x: Math.round((i / 34) * 1480 - 20 + rnd() * 16), y: Math.round(78 - rnd() * 14), r: Math.round(r) };
   });
   return (
     <div className={`sc-suds ${tone}${flip ? " flip" : ""}`} aria-hidden>
-      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
-        <rect x="0" y="92" width="1440" height="40" />
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="xMidYMax slice">
         {dots.map((d, i) => (
-          <circle key={i} cx={d.x} cy={d.y} r={d.r} />
+          <circle key={`o${i}`} className="o" cx={d.x} cy={d.y} r={d.r} />
         ))}
+        {dots.map((d, i) => (
+          <circle key={`f${i}`} className="f" cx={d.x} cy={d.y} r={d.r} />
+        ))}
+        <rect className="f" x="0" y="80" width="1440" height="44" />
       </svg>
     </div>
   );

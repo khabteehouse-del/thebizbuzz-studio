@@ -115,7 +115,7 @@ export function Services() {
 export function Estimate() {
   return (
     <section className="sc-sec sc-estsec" id="estimate">
-      <Suds tone="white" flip />
+      <Suds tone="aqua" flip />
       <Float speed={0.14} dur={9} className="e-bucket" style={pos({ left: "2%", top: "18%" })}><Bucket id="eb" /></Float>
       <Float speed={0.2} dur={7} className="e-mop" style={pos({ right: "1.5%", top: "12%" })}><Mop id="em" /></Float>
       <Float speed={0.3} dur={6} style={pos({ right: "12%", top: "6%" })}><Bubble size={54} /></Float>

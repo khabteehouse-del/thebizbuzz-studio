@@ -404,3 +404,12 @@
 .sc-card .tag { align-self: flex-start; }
 .sc-card .ribbon { top: 0; right: 24px; padding: 10px 16px 11px; border-radius: 0 0 14px 14px; font-size: 11px; }
 .sc-quotes .sc-card { padding-top: 30px; }
+
+/* Cloud divider colours: fill matches the section above, hairline outline in light aqua */
+.sc-suds .f { stroke: none; }
+.sc-suds .o { fill: none; stroke: #55dde0; stroke-width: 1.4px; vector-effect: non-scaling-stroke; opacity: 0.95; }
+.sc-suds.white .f { fill: #fff; }
+.sc-suds.mist .f { fill: var(--mist); }
+.sc-suds.teal .f { fill: var(--teal); }
+.sc-suds.aqua .f { fill: #b9f0f2; }
+.sc-suds svg { height: clamp(56px, 8vw, 110px); }

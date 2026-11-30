@@ -223,7 +223,6 @@
 .sc-steps .num { display: block; font: 800 96px/0.9 var(--sc-display), sans-serif; letter-spacing: -0.05em; color: transparent; -webkit-text-stroke: 2px var(--teal2); opacity: 0.55; }
 .sc-steps h3 { margin-top: 18px; font-size: 28px; font-weight: 800; }
 .sc-steps p { margin-top: 10px; font-size: 16px; line-height: 1.55; color: rgba(11, 47, 61, 0.72); }
-.sc-steps li::after { content: ""; position: absolute; right: -40px; bottom: -40px; width: 130px; height: 130px; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #fff 0 8%, rgba(85, 221, 224, 0.5) 40%, transparent 70%); }
 
 /* Stats */
 .sc-stats { background: var(--ink); color: #fff; padding: clamp(56px, 7vw, 96px) 0; }
@@ -378,3 +377,20 @@
 .sc-foot .ft { color: var(--aqua); }
 .sc-bub { box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.9), inset -6px -8px 18px rgba(40, 190, 214, 0.35), inset 6px 6px 14px rgba(255, 255, 255, 0.6), 0 14px 30px -12px rgba(10, 152, 162, 0.45); }
 @media (max-width: 760px) { .sc-hero { background: linear-gradient(180deg, #fff 0%, #d9f5f3 55%, var(--aqua) 100%); } }
+
+/* Step clipart (replaces the old decorative circles) */
+.sc-steps li .art { position: absolute; right: 16px; top: 14px; width: clamp(96px, 30%, 140px); pointer-events: none; }
+.sc-steps li .art svg { display: block; animation: sc-bob 6.5s ease-in-out infinite; filter: drop-shadow(0 14px 14px rgba(11, 47, 61, 0.18)); }
+.sc-steps li:nth-child(2) .art svg { animation-delay: -2s; }
+.sc-steps li:nth-child(3) .art svg { animation-delay: -4s; }
+
+/* Header fits small phones */
+.sc-logo { white-space: nowrap; }
+.sc-head .sc-btn { flex: none; }
+@media (max-width: 520px) {
+  .sc-head .bar { padding: 6px 6px 6px 16px; gap: 8px; }
+  .sc-logo { font-size: 16px; gap: 8px; }
+  .sc-logo .mark { width: 22px; height: 22px; }
+  .sc-head .sc-btn.sm { padding: 3px 3px 3px 16px; font-size: 13px; gap: 10px; }
+  .sc-head .sc-btn.sm .chip { width: 32px; height: 32px; }
+}

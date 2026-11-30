@@ -1,7 +1,7 @@
 import type { CSSProperties } from "react";
 import { areas, brand, faqs, reviews, services, sizes, steps, trust } from "./data";
 import { Bubble, Btn, Float, Stars, Suds } from "./ui";
-import { Bucket, Duster, Mop, SprayBottle, Sponge } from "./props";
+import { Bucket, ChatPhone, Duster, HouseSparkle, Mop, PriceTag, SprayBottle } from "./props";
 import { Estimator } from "./estimator";
 import { PickBtn } from "./pick";
 import { Count } from "./counter";
@@ -182,6 +182,7 @@ export function How() {
         <ol className="sc-steps">
           {steps.map((s, i) => (
             <li key={s.n} data-reveal style={{ ["--d" as string]: `${i * 90}ms` } as CSSProperties}>
+              <span className="art" aria-hidden>{[<ChatPhone id="s1" key="a" />, <PriceTag id="s2" key="b" />, <HouseSparkle id="s3" key="c" />][i]}</span>
               <span className="num">{s.n}</span>
               <h3>{s.t}</h3>
               <p>{s.d}</p>

@@ -155,3 +155,100 @@ export function Duster({ id = "du" }: { id?: string }) {
     </svg>
   );
 }
+
+export function ChatPhone({ id = "cp" }: { id?: string }) {
+  return (
+    <svg viewBox="0 0 160 170" width="100%" role="img" aria-label="Text message">
+      <defs>
+        <linearGradient id={`${id}-b`} x1="0" x2="1" y1="0" y2="1">
+          <stop offset="0" stopColor="#1fc4cf" />
+          <stop offset="1" stopColor="#087f80" />
+        </linearGradient>
+        <linearGradient id={`${id}-s`} x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0" stopColor="#ffffff" />
+          <stop offset="1" stopColor="#c9f3f3" />
+        </linearGradient>
+      </defs>
+      <ellipse cx="78" cy="160" rx="46" ry="6" fill="#0b2f3d" opacity=".14" />
+      <g transform="rotate(-8 78 90)">
+        <rect x="38" y="14" width="76" height="140" rx="16" fill={`url(#${id}-b)`} />
+        <rect x="44" y="22" width="64" height="124" rx="11" fill={`url(#${id}-s)`} />
+        <rect x="66" y="26" width="20" height="4" rx="2" fill="#087f80" opacity=".35" />
+        <rect x="50" y="42" width="38" height="16" rx="8" fill="#55dde0" />
+        <rect x="62" y="64" width="40" height="16" rx="8" fill="#087f80" />
+        <rect x="50" y="86" width="30" height="14" rx="7" fill="#55dde0" />
+        <path d="M46 24c-4 30-4 80 0 118" stroke="#fff" strokeWidth="4" strokeLinecap="round" opacity=".5" fill="none" />
+      </g>
+      <g>
+        <path d="M96 20h46a12 12 0 0 1 12 12v18a12 12 0 0 1-12 12h-22l-14 12v-12h-10a12 12 0 0 1-12-12V32a12 12 0 0 1 12-12z" fill="#fff" stroke="#55dde0" strokeWidth="3" />
+        <circle cx="104" cy="41" r="4.5" fill="#087f80" />
+        <circle cx="119" cy="41" r="4.5" fill="#55dde0" />
+        <circle cx="134" cy="41" r="4.5" fill="#e2b04a" />
+      </g>
+    </svg>
+  );
+}
+
+export function PriceTag({ id = "pt" }: { id?: string }) {
+  return (
+    <svg viewBox="0 0 160 170" width="100%" role="img" aria-label="Price tag">
+      <defs>
+        <linearGradient id={`${id}-t`} x1="0" x2="1" y1="0" y2="1">
+          <stop offset="0" stopColor="#ffffff" />
+          <stop offset="1" stopColor="#bdeff1" />
+        </linearGradient>
+        <linearGradient id={`${id}-c`} x1="0" x2="1" y1="0" y2="1">
+          <stop offset="0" stopColor="#f6d27a" />
+          <stop offset="1" stopColor="#d49a2c" />
+        </linearGradient>
+      </defs>
+      <ellipse cx="80" cy="160" rx="48" ry="6" fill="#0b2f3d" opacity=".14" />
+      <circle cx="112" cy="112" r="34" fill={`url(#${id}-c)`} />
+      <circle cx="112" cy="112" r="26" fill="none" stroke="#fff" strokeWidth="3" opacity=".7" />
+      <text x="112" y="124" textAnchor="middle" fontSize="34" fontWeight="800" fill="#7a5410" fontFamily="system-ui, sans-serif">$</text>
+      <g transform="rotate(-14 66 70)">
+        <path d="M22 34h58a10 10 0 0 1 7 3l38 38a10 10 0 0 1 0 14l-34 34a10 10 0 0 1-14 0L18 82a10 10 0 0 1-3-7V41a7 7 0 0 1 7-7z" fill={`url(#${id}-t)`} stroke="#55dde0" strokeWidth="3" />
+        <circle cx="38" cy="54" r="7" fill="#087f80" />
+        <path d="M38 54C30 34 20 24 8 22" stroke="#087f80" strokeWidth="3" fill="none" strokeLinecap="round" />
+        <rect x="56" y="62" width="34" height="8" rx="4" fill="#55dde0" />
+        <rect x="56" y="78" width="22" height="8" rx="4" fill="#087f80" opacity=".8" />
+      </g>
+    </svg>
+  );
+}
+
+export function HouseSparkle({ id = "hs2" }: { id?: string }) {
+  const star = (x: number, y: number, r: number, c: string) => (
+    <path
+      key={`${x}-${y}`}
+      d={`M${x} ${y - r}Q${x + r * 0.12} ${y - r * 0.12} ${x + r} ${y}Q${x + r * 0.12} ${y + r * 0.12} ${x} ${y + r}Q${x - r * 0.12} ${y + r * 0.12} ${x - r} ${y}Q${x - r * 0.12} ${y - r * 0.12} ${x} ${y - r}z`}
+      fill={c}
+    />
+  );
+  return (
+    <svg viewBox="0 0 160 170" width="100%" role="img" aria-label="Sparkling clean home">
+      <defs>
+        <linearGradient id={`${id}-r`} x1="0" x2="1">
+          <stop offset="0" stopColor="#1fc4cf" />
+          <stop offset="1" stopColor="#087f80" />
+        </linearGradient>
+        <linearGradient id={`${id}-w`} x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0" stopColor="#ffffff" />
+          <stop offset="1" stopColor="#d3f4f4" />
+        </linearGradient>
+      </defs>
+      <ellipse cx="80" cy="158" rx="56" ry="6" fill="#0b2f3d" opacity=".14" />
+      <rect x="32" y="74" width="96" height="78" rx="8" fill={`url(#${id}-w)`} />
+      <path d="M22 80L80 28l58 52z" fill={`url(#${id}-r)`} />
+      <path d="M36 78L80 40" stroke="#fff" strokeWidth="4" strokeLinecap="round" opacity=".5" />
+      <rect x="68" y="104" width="24" height="48" rx="6" fill="#55dde0" />
+      <circle cx="87" cy="130" r="2.5" fill="#087f80" />
+      <rect x="40" y="96" width="20" height="20" rx="4" fill="#bdeff1" stroke="#55dde0" strokeWidth="2.5" />
+      <rect x="100" y="96" width="20" height="20" rx="4" fill="#bdeff1" stroke="#55dde0" strokeWidth="2.5" />
+      {star(132, 36, 16, "#e2b04a")}
+      {star(26, 52, 11, "#55dde0")}
+      {star(142, 92, 9, "#ffffff")}
+      {star(110, 22, 7, "#55dde0")}
+    </svg>
+  );
+}

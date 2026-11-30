@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, Eye, Play } from "lucide-react";
@@ -580,7 +580,47 @@ function Tile({
 const studioRemainder = studioServices.length % 3;
 const halfCount = studioRemainder === 0 ? 0 : studioRemainder === 1 ? 4 : 2;
 
+/* Phones: each track is one swipe row. Large screens: a tab picks one track, so the page is not twice as long. */
+const scrollerClass =
+  "mt-6 -mx-6 flex snap-x snap-mandatory gap-4 overflow-x-auto px-6 pb-4 scroll-px-6 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:mx-0 md:grid md:grid-cols-2 md:snap-none md:overflow-visible md:px-0 md:pb-0 lg:grid-cols-6";
+const slotClass = "w-[82%] shrink-0 snap-center sm:w-[60%] md:contents";
+
 export function Services() {
+  const [track, setTrack] = useState<"studio" | "local">("studio");
+
+  /* Links like /#local-services must open the right tab, then scroll to it. */
+  useEffect(() => {
+    const open = () => {
+      const hash = window.location.hash;
+      if (hash !== "#studio-services" && hash !== "#local-services") return;
+      setTrack(hash === "#local-services" ? "local" : "studio");
+      window.setTimeout(() => {
+        document.querySelector(hash)?.scrollIntoView({ behavior: "smooth" });
+      }, 60);
+    };
+    open();
+    window.addEventListener("hashchange", open);
+    return () => window.removeEventListener("hashchange", open);
+  }, []);
+
+  const tab = (id: "studio" | "local", label: string, count: number) => {
+    const on = track === id;
+    return (
+      <button
+        type="button"
+        onClick={() => setTrack(id)}
+        aria-pressed={on}
+        className={`rounded-sm border px-5 py-3 text-sm transition-colors duration-200 ${
+          on
+            ? "border-accent bg-accent/10 text-paper"
+            : "border-line text-paper/60 hover:border-paper/30 hover:text-paper"
+        }`}
+      >
+        {label} <span className="text-paper/40">{count}</span>
+      </button>
+    );
+  };
+
   return (
     <section
       id="services"
@@ -608,8 +648,17 @@ export function Services() {
           </Reveal>
         </div>
 
+        {/* Track tabs: large screens only */}
+        <div className="mt-14 hidden gap-3 lg:flex" role="group" aria-label="Choose a service track">
+          {tab("studio", "For growing brands", studioServices.length)}
+          {tab("local", "For local businesses", localServices.length)}
+        </div>
+
         {/* Studio track */}
-        <div id="studio-services" className="mt-20 scroll-mt-28">
+        <div
+          id="studio-services"
+          className={`mt-14 scroll-mt-28 lg:mt-8 ${track === "studio" ? "" : "lg:hidden"}`}
+        >
           <Reveal>
             <div className="flex flex-wrap items-baseline gap-x-5 gap-y-2 border-b border-line pb-5">
               <h3 className="font-display text-2xl font-medium tracking-[-0.02em] text-paper md:text-3xl">
@@ -621,20 +670,25 @@ export function Services() {
             </div>
           </Reveal>
 
-          <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-6">
+          <div className={scrollerClass}>
             {studioServices.map((service, index) => (
-              <Tile
-                key={service.id}
-                service={service}
-                index={index}
-                half={index >= studioServices.length - halfCount}
-              />
+              <div key={service.id} className={slotClass}>
+                <Tile
+                  service={service}
+                  index={index}
+                  half={index >= studioServices.length - halfCount}
+                />
+              </div>
             ))}
           </div>
+          <p className="mt-1 text-center text-xs text-paper/40 md:hidden">Swipe to see all {studioServices.length}</p>
         </div>
 
         {/* Local track */}
-        <div id="local-services" className="mt-24 scroll-mt-28">
+        <div
+          id="local-services"
+          className={`mt-14 scroll-mt-28 lg:mt-8 ${track === "local" ? "" : "lg:hidden"}`}
+        >
           <Reveal>
             <div className="flex flex-wrap items-baseline gap-x-5 gap-y-2 border-b border-line pb-5">
               <h3 className="font-display text-2xl font-medium tracking-[-0.02em] text-paper md:text-3xl">
@@ -646,15 +700,14 @@ export function Services() {
             </div>
           </Reveal>
 
-          <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-6">
+          <div className={scrollerClass}>
             {localServices.map((service, index) => (
-              <Tile
-                key={service.id}
-                service={service}
-                index={index}
-              />
+              <div key={service.id} className={slotClass}>
+                <Tile service={service} index={index} />
+              </div>
             ))}
           </div>
+          <p className="mt-1 text-center text-xs text-paper/40 md:hidden">Swipe to see all {localServices.length}</p>
         </div>
       </div>
     </section>

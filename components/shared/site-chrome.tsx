@@ -21,7 +21,7 @@ export function SiteChrome({
 }) {
   const pathname = usePathname();
 
-  if (pathname?.startsWith("/demo") || pathname?.startsWith("/socal-sparkle")) {
+  if (pathname?.startsWith("/demo") || pathname?.startsWith("/socal-sparkle") || pathname?.startsWith("/leads")) {
     return <>{children}</>;
   }
 

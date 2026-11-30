@@ -42,12 +42,6 @@ export function Hero() {
         </div>
       </div>
 
-      <Float speed={0.16} dur={8} className="h-spray" style={pos({ right: "9%", bottom: "9%" })}>
-        <SprayBottle id="hs" />
-      </Float>
-      <Float speed={0.1} dur={9} delay={1} className="h-sponge" style={pos({ right: "30%", bottom: "6%" })}>
-        <Sponge id="hsp" />
-      </Float>
       <Float speed={0.22} dur={6} style={pos({ right: "6%", top: "22%" })}><Bubble size={92} /></Float>
       <Float speed={0.3} dur={7} delay={1.2} style={pos({ right: "22%", top: "16%" })}><Bubble size={46} /></Float>
       <Float speed={0.12} dur={8} delay={.4} style={pos({ right: "36%", top: "30%" })}><Bubble size={28} /></Float>

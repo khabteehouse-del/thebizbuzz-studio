@@ -437,3 +437,7 @@
 .sc-ba .t.b { left: calc(50% - 5px); transform: translate(-100%, -50%); }
 .sc-ba .t.a { left: calc(50% + 5px); transform: translate(0, -50%); }
 @media (min-width: 760px) { .sc-ba .t, .sc-ba .t.b, .sc-ba .t.a { top: 0; padding: 11px 22px; font-size: 13px; } }
+
+/* Tags centred over each half of the joined image, straddling the top edge */
+.sc-ba .t.b { left: 25%; transform: translate(-50%, -50%); }
+.sc-ba .t.a { left: 75%; transform: translate(-50%, -50%); }

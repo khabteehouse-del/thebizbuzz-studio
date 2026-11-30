@@ -313,3 +313,12 @@ background:var(--bg);color:var(--ivory);font-family:var(--aa-sans),system-ui,san
 .aa-reviews figcaption i{width:26px;height:1px;background:var(--champ)}
 
 @media(prefers-reduced-motion:reduce){.aa-embers,.glyph,.glyph .hand,.glyph .hand2,.aa-floats .fl{animation:none!important}}
+
+/* back to BizBuzz */
+.aa-left{display:flex;align-items:center;gap:14px;min-width:0}
+.aa .aa-back{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 14px 0 11px;border-radius:999px;border:1px solid var(--line);background:rgba(242,239,230,.05);font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500;color:var(--ivory);transition:background .4s,color .4s,border-color .4s;white-space:nowrap}
+.aa .aa-back svg{width:14px;height:14px;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.aa .aa-back:hover{background:var(--ivory);color:#08110e;border-color:var(--ivory)}
+.aa .aa-back:hover svg{transform:translateX(-3px)}
+.aa-backrow{display:flex;justify-content:center;margin:22px 0 4px}
+@media(max-width:620px){.aa .aa-back{width:36px;padding:0;justify-content:center}.aa .aa-back span{display:none}.aa-left{gap:10px}}

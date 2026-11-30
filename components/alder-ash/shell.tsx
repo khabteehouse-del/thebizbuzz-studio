@@ -106,9 +106,15 @@ export function Shell({ children }: { children: ReactNode }) {
 
       <header className={`aa-head${hide ? " hide" : ""}`}>
         <div className="bar">
-          <a href="#top" className="aa-logo" aria-label={`${brand.name}, home`}>
-            {brand.name}
-          </a>
+          <div className="aa-left">
+            <a href="/work#demos" className="aa-back" aria-label="Back to BizBuzz demos">
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden><path d="M13 8H3M7 4L3 8l4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
+              <span>BizBuzz</span>
+            </a>
+            <a href="#top" className="aa-logo" aria-label={`${brand.name}, home`}>
+              {brand.name}
+            </a>
+          </div>
           <nav className="aa-nav" aria-label="Sections">
             <a href="#menu">Menu</a>
             <a href="#special">Chef&apos;s special</a>

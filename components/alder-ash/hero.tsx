@@ -6,6 +6,13 @@ import { motion, useScroll, useTransform } from "motion/react";
 import { brand, img, fallback, press } from "./data";
 import { Btn } from "./ui";
 
+const embers = Array.from({ length: 18 }, (_, i) => ({
+  x: (i * 53) % 100,
+  s: 2 + ((i * 7) % 4),
+  t: 7 + ((i * 5) % 9),
+  dl: -((i * 3) % 11),
+}));
+
 const d = (v: string) => ({ ["--d" as string]: v }) as CSSProperties;
 
 export function Hero() {
@@ -18,12 +25,22 @@ export function Hero() {
       <div className="aa-hero-frame">
         <motion.div
           className="aa-hero-bg"
-          style={{ y, backgroundImage: `url(${img("hero")}), ${fallback}` }}
+          style={{ y, backgroundImage: `url(${img("kitchen")}), ${fallback}` }}
           aria-hidden
         />
         <div className="aa-hero-shade" aria-hidden />
         <div className="aa-glow g1" aria-hidden />
         <div className="aa-glow g2" aria-hidden />
+        <div className="aa-embers" aria-hidden>
+          {embers.map((e, i) => (
+            <i key={i} style={{ left: `${e.x}%`, width: e.s, height: e.s, animationDuration: `${e.t}s`, animationDelay: `${e.dl}s` }} />
+          ))}
+        </div>
+        <div className="aa-floats" aria-hidden>
+          <div className="fl a" style={{ backgroundImage: `url(${img("main")}), ${fallback}` }} />
+          <div className="fl b" style={{ backgroundImage: `url(${img("chef")}), ${fallback}` }} />
+          <div className="fl c" style={{ backgroundImage: `url(${img("drinks")}), ${fallback}` }} />
+        </div>
 
         <div className="aa-hero-in">
           <div className="aa-hero-copy">

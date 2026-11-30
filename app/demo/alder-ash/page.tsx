@@ -4,6 +4,7 @@ import {
   Marquee,
   Statement,
   Pillars,
+  Numbers,
   Signatures,
   Special,
   Chef,
@@ -21,6 +22,7 @@ export default function AlderAshDemo() {
       <Marquee />
       <Statement />
       <Pillars />
+      <Numbers />
       <Signatures />
       <section id="menu" className="aa-sec aa-menu">
         <div className="aa-wrap">

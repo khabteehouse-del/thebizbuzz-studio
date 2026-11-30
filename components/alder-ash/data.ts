@@ -35,9 +35,9 @@ export const picFor = (cat: string, name: string) => itemPic[name] ?? catPic[cat
 export const press = ["City Dining Guide", "The Weekend Table", "Gourmet Review", "Table & Fork"];
 
 export const pillars = [
-  { k: "Fire", t: "Cooked over live embers.", d: "Alder wood and open flame in a kitchen you can see. Char where it flatters, tenderness where it matters." },
-  { k: "Butter", t: "Classical, never heavy.", d: "Cultured butter, reduced stocks and sauces made to order. Old technique, lighter hand." },
-  { k: "Time", t: "Nothing is hurried.", d: "Beef dry aged for 45 days. Stocks simmered for 18 hours. A table that is yours for the evening." },
+  { k: "Fire", pic: "main", t: "Cooked over live embers.", d: "Alder wood and open flame in a kitchen you can see. Char where it flatters, tenderness where it matters." },
+  { k: "Butter", pic: "starter", t: "Classical, never heavy.", d: "Cultured butter, reduced stocks and sauces made to order. Old technique, lighter hand." },
+  { k: "Time", pic: "drinks", t: "Nothing is hurried.", d: "Beef dry aged for 45 days. Stocks simmered for 18 hours. A table that is yours for the evening." },
 ];
 
 export const signatures = [
@@ -165,3 +165,10 @@ export const goodToKnow = [
 ];
 
 export const marquee = ["Fire", "Butter", "Time", "Continental, considered", "Dry aged in house", "Cooked over alder", "Est. 2019"];
+
+export const numbers = [
+  { n: 45, u: "days", t: "Dry ageing, in house" },
+  { n: 18, u: "hours", t: "For every stock" },
+  { n: 400, u: "labels", t: "In the cellar" },
+  { n: 70, u: "covers", t: "One room, one pace" },
+];

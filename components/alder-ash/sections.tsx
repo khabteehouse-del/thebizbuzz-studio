@@ -1,13 +1,40 @@
 import type { CSSProperties } from "react";
 import {
-  brand, img, fallback, marquee, pillars, signatures, special, chef, space, reviews, hours, goodToKnow,
+  brand, img, fallback, marquee, numbers, pillars, signatures, special, chef, space, reviews, hours, goodToKnow,
 } from "./data";
 import { ReserveForm } from "./reserve-form";
 import { LitText } from "./lit-text";
 import { Btn } from "./ui";
+import { Counter } from "./counter";
 
 const d = (ms: number) => ({ ["--d" as string]: `${ms}ms` }) as CSSProperties;
 const bg = (n: string): CSSProperties => ({ backgroundImage: `url(${img(n)}), ${fallback}` });
+
+
+const ic = {
+  room: "M3 11a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5H3v-5z M5 16v3 M19 16v3 M6 9V7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v2",
+  door: "M6 20V4h12v16 M4 20h16 M14 12h.01",
+  flame: "M12 3c1 3 4 4 4 8a4 4 0 0 1-8 0c0-2 1-3 2-4 0 2 1 2 2 2 0-2-1-3 0-6z",
+  wine: "M8 3h8l-1 7a3 3 0 0 1-6 0L8 3z M12 13v7 M9 20h6",
+  shirt: "M9 4l-6 4 2 4 2-1v9h10v-9l2 1 2-4-6-4a3 3 0 0 1-6 0z",
+  leaf: "M5 19c0-9 5-14 14-14 0 9-5 14-14 14z M5 19l8-8",
+  star: "M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z",
+  gift: "M4 10h16v10H4z M3 7h18v3H3z M12 7v13 M12 7c-2 0-4-1-4-3s3-2 4 3c1-5 4-5 4-3s-2 3-4 3",
+};
+const Icon = ({ d }: { d: string }) => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d={d} /></svg>
+);
+const spaceIcons = [ic.room, ic.door, ic.flame, ic.wine];
+const knowIcons = [ic.shirt, ic.leaf, ic.star, ic.gift];
+
+const Glyph = ({ k }: { k: string }) =>
+  k === "Fire" ? (
+    <svg viewBox="0 0 24 24" className="glyph flame" aria-hidden><path d="M12 2c1.2 3.6 5 5 5 10a5 5 0 0 1-10 0c0-2.2 1.2-3.7 2.4-5 .2 2 1 3 2.4 3 0-3-1.6-4.6.2-8z" /></svg>
+  ) : k === "Butter" ? (
+    <svg viewBox="0 0 24 24" className="glyph drop" aria-hidden><path d="M12 2C9 7 6 10 6 14a6 6 0 0 0 12 0c0-4-3-7-6-12z" /></svg>
+  ) : (
+    <svg viewBox="0 0 24 24" className="glyph clock" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden><circle cx="12" cy="12" r="9" /><path className="hand" d="M12 12V6" /><path className="hand2" d="M12 12l4 2" /></svg>
+  );
 
 export function Marquee() {
   const row = [...marquee, ...marquee];
@@ -41,12 +68,33 @@ export function Pillars() {
     <section className="aa-sec aa-pillars">
       <div className="aa-wrap grid">
         {pillars.map((p, i) => (
-          <article key={p.k} className="aa-card" data-reveal style={d(i * 110)}>
-            <span className="num">0{i + 1}</span>
-            <h3>{p.k}.</h3>
-            <h4>{p.t}</h4>
-            <p>{p.d}</p>
+          <article key={p.k} className="aa-card pil" data-reveal style={d(i * 110)}>
+            <div className="pimg">
+              <div className="pic" style={bg(p.pic)} role="img" aria-label={`${p.k}`} />
+              <span className="badge glass"><Glyph k={p.k} /></span>
+              <span className="num">0{i + 1}</span>
+            </div>
+            <div className="ptxt">
+              <h3>{p.k}.</h3>
+              <h4>{p.t}</h4>
+              <p>{p.d}</p>
+            </div>
           </article>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+export function Numbers() {
+  return (
+    <section className="aa-numbers">
+      <div className="aa-wrap grid">
+        {numbers.map((n, i) => (
+          <div key={n.t} data-reveal style={d(i * 90)}>
+            <p className="big"><Counter to={n.n} /><small>{n.u}</small></p>
+            <p className="cap">{n.t}</p>
+          </div>
         ))}
       </div>
     </section>
@@ -150,7 +198,8 @@ export function Space() {
         </div>
         <ul className="aa-spacelist">
           {space.map((s, i) => (
-            <li key={s.t} className="aa-card" data-reveal style={d(i * 70)}>
+            <li key={s.t} className="aa-card icard" data-reveal style={d(i * 70)}>
+              <span className="ico"><Icon d={spaceIcons[i]} /></span>
               <h3>{s.t}</h3>
               <p>{s.d}</p>
             </li>
@@ -167,9 +216,10 @@ export function Reviews() {
       <div className="aa-wrap grid">
         {reviews.map((r, i) => (
           <figure key={r.s} className="aa-card" data-reveal style={d(i * 100)}>
+            <span className="stars" aria-label="5 out of 5">{"★★★★★"}</span>
             <span className="qm" aria-hidden>&ldquo;</span>
             <blockquote>{r.q}</blockquote>
-            <figcaption>{r.s}</figcaption>
+            <figcaption><i />{r.s}</figcaption>
           </figure>
         ))}
       </div>
@@ -206,6 +256,7 @@ export function Visit() {
         <ul className="aa-know">
           {goodToKnow.map(([a, b], i) => (
             <li key={a} data-reveal style={d(i * 70)}>
+              <span className="ico"><Icon d={knowIcons[i]} /></span>
               <h4>{a}</h4>
               <p>{b}</p>
             </li>

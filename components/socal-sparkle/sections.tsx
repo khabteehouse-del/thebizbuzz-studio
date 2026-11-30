@@ -42,11 +42,11 @@ export function Hero() {
         </div>
       </div>
 
-      <Float speed={0.22} dur={6} style={pos({ right: "6%", top: "22%" })}><Bubble size={92} /></Float>
-      <Float speed={0.3} dur={7} delay={1.2} style={pos({ right: "22%", top: "16%" })}><Bubble size={46} /></Float>
-      <Float speed={0.12} dur={8} delay={.4} style={pos({ right: "36%", top: "30%" })}><Bubble size={28} /></Float>
-      <Float speed={0.26} dur={6.5} delay={2} style={pos({ right: "3%", top: "58%" })}><Bubble size={58} /></Float>
-      <Float speed={0.18} dur={7.5} delay={.8} style={pos({ left: "46%", bottom: "14%" })}><Bubble size={36} /></Float>
+      <Float speed={0.22} dur={6} className="soft" style={pos({ left: "2%", top: "24%" })}><Bubble size={84} /></Float>
+      <Float speed={0.3} dur={7} delay={1.2} className="soft" style={pos({ left: "33%", top: "14%" })}><Bubble size={44} /></Float>
+      <Float speed={0.12} dur={8} delay={.4} className="soft" style={pos({ left: "27%", bottom: "18%" })}><Bubble size={30} /></Float>
+      <Float speed={0.26} dur={6.5} delay={2} className="soft" style={pos({ left: "7%", bottom: "9%" })}><Bubble size={62} /></Float>
+      <Float speed={0.18} dur={7.5} delay={.8} className="soft" style={pos({ left: "40%", bottom: "30%" })}><Bubble size={22} /></Float>
     </section>
   );
 }

@@ -421,3 +421,10 @@
 .sc-ba .t.b { left: clamp(12px, 2vw, 22px); background: rgba(255, 255, 255, 0.95); color: var(--ink); }
 .sc-ba .t.a { right: clamp(12px, 2vw, 22px); background: var(--aqua); color: var(--ink); }
 .sc-ba figcaption { position: absolute; left: 50%; bottom: clamp(12px, 2vw, 22px); transform: translateX(-50%); padding: 11px 22px; border-radius: 999px; background: rgba(11, 47, 61, 0.9); color: #fff; font: 700 clamp(13px, 1.6vw, 17px)/1 var(--sc-display), sans-serif; white-space: nowrap; }
+
+/* Before/after: labels stay small in the corners, caption moves below the photo */
+.sc-ba .t { top: 10px; padding: 7px 12px; font-size: 11px; letter-spacing: 0.14em; }
+.sc-ba .t.b { left: 10px; }
+.sc-ba .t.a { right: 10px; }
+.sc-ba figcaption { position: static; transform: none; left: auto; bottom: auto; width: 100%; padding: 14px 18px; border-radius: 0; text-align: center; white-space: normal; background: var(--ink); color: #fff; }
+@media (min-width: 760px) { .sc-ba .t { top: 18px; padding: 9px 16px; font-size: 12px; } .sc-ba .t.b { left: 18px; } .sc-ba .t.a { right: 18px; } }

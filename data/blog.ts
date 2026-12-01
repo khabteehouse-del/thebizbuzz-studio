@@ -15,6 +15,30 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "google-says-geo-aeo-still-seo-december-2026",
+    title: "Google Says GEO and AEO Are \"Still SEO\": What It Means for Your Website",
+    description:
+      "Google's official guide to generative AI search says optimizing for AI answers is part of normal SEO, and that llms.txt, chunking and special markup are not needed.",
+    date: "2026-12-01",
+    readTime: "4 min read",
+    tags: ["GEO", "AEO", "AI", "SEO"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    body: [
+      "Many agencies now sell GEO (generative engine optimization) and AEO (answer engine optimization) as brand new services. Google has a clear answer on that. Its guide to optimizing for generative AI features in Search defines both terms and then says that optimizing for generative AI search is optimizing for the search experience, and \"thus still SEO.\"",
+      "Search Engine Journal reported on the guide on May 15, 2026, and the guide page shows a last updated date of July 10, 2026. Google explains that its AI features are rooted in its core Search ranking and quality systems, so the usual SEO best practices continue to apply. It also tells site owners to check any third-party AEO or GEO advice against its own guidance on evaluating SEO advice.",
+      "What Google says to do is familiar. Make sure pages can be crawled and indexed and can show with a snippet. Follow JavaScript SEO basics, give visitors a good page experience and reduce duplicate content. Write helpful, people-first content with a real expert or first-hand view, organize it with clear headings, and add good images and video. For product and local visibility in AI answers, Google points to Merchant Center feeds and Google Business Profiles.",
+      "Just as useful is what Google says you do not need. According to the guide and the Search Engine Journal report, llms.txt and other AI-specific files or markup are not used by Google Search. You do not need to chop content into small chunks, rewrite pages for AI systems, chase extra long-tail keyword variations, or add special schema.org markup for generative AI. Search Engine Journal notes this conflicts with some GEO resources that promote chunking and structured data. One caution: Google's rules apply to Google Search. Other AI tools, such as ChatGPT or Copilot, may behave differently, and Microsoft Advertising uses the terms AEO and GEO for different things, according to a Mean CEO roundup.",
+      "A second caution is that results in AI tools are less fixed than classic rankings. The LLMrefs guide, as cited by Mean CEO, says that asking the same question five times can give five different answers, so there is no single position number one in ChatGPT.",
+      "What this means for businesses: do not pay extra for a mystery GEO package before checking the basics. Fix indexing and page speed, keep your Google Business Profile accurate, and publish clear pages that answer real customer questions in plain words. If an agency promises results from llms.txt files or special AI markup, ask them to show evidence, because Google says it does not use them. Track your visibility in Search Console, and treat any work aimed at other AI tools as a bonus, not a replacement for good SEO.",
+    ],
+    sources: [
+      { label: "Google Search Central: Optimizing your website for generative AI features on Google Search", url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" },
+      { label: "Google Search Central Blog: A new resource for optimizing for generative AI in Google Search", url: "https://developers.google.com/search/blog/2026/05/a-new-resource-for-optimizing" },
+      { label: "Search Engine Journal: Google's New AI Search Guide Calls AEO And GEO 'Still SEO'", url: "https://www.searchenginejournal.com/googles-new-ai-search-guide-calls-aeo-and-geo-still-seo/" },
+      { label: "Mean CEO: Generative Engine Optimization News, November 2026", url: "https://blog.mean.ceo/generative-engine-optimization-news-november-2026/" },
+    ],
+  },
+  {
     slug: "what-people-search-about-ai-december-2026",
     title: "Artificial Intelligence, Generative AI, Prompt Engineering: What People Are Searching For Now",
     description:

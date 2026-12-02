@@ -120,7 +120,15 @@ export function SpecialistCard({ index }: { index: number }) {
 
           {/* Right: her picture, with the button right under her pointing hands */}
           <div className="flex flex-col items-center justify-end">
-            <div aria-hidden="true" className="relative w-full max-w-[15rem]">
+            <div aria-hidden="true" className="relative isolate w-full max-w-[15rem] overflow-hidden rounded-2xl border border-white/10">
+              <Image
+                src="/images/banners/banner-2.jpg"
+                alt=""
+                fill
+                sizes="15rem"
+                className="-z-20 object-cover"
+              />
+              <div className="absolute inset-0 -z-10 bg-gradient-to-t from-[#0b1224]/70 via-[#0b1224]/30 to-[#0b1224]/55" />
               <Image
                 src="/images/anchor/specialist-pointing-v4.png"
                 alt=""

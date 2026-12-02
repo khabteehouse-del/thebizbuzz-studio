@@ -42,9 +42,9 @@ export function Hero() {
         </div>
       </div>
 
-      <Float speed={0.2} dur={6} className="soft" style={pos({ left: "40%", top: "17%" })}><Butterfly size={64} /></Float>
+      <Float speed={0.2} dur={6} className="soft hide-s" style={pos({ left: "40%", top: "17%" })}><Butterfly size={64} /></Float>
       <Float speed={0.32} dur={7.5} delay={1.1} className="soft" style={pos({ left: "4%", bottom: "9%" })}><Butterfly size={46} hue="violet" /></Float>
-      <Float speed={0.14} dur={8} delay={0.5} className="soft" style={pos({ left: "30%", bottom: "13%" })}><WaxDrop size={34} /></Float>
+      <Float speed={0.14} dur={8} delay={0.5} className="soft hide-s" style={pos({ left: "30%", bottom: "13%" })}><WaxDrop size={34} /></Float>
       <Float speed={0.26} dur={6.5} delay={2} className="soft tilt-a" style={pos({ left: "44%", bottom: "26%" })}><WaxStrip size={130} /></Float>
     </section>
   );

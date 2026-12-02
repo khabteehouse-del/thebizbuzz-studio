@@ -20,7 +20,7 @@ export default function WorkPage() {
       <div className="work-tone" aria-hidden />
       <div className="shell relative z-10">
         <div className="flex flex-col gap-10 md:flex-row md:items-center md:justify-between md:gap-12">
-          <div>
+          <div className="hero-seq">
           <p className="section-label">Our work</p>
           <h1 className="mt-7 max-w-3xl font-display text-3xl font-medium leading-[1.08] tracking-[-0.035em] text-paper sm:text-4xl md:text-6xl">
             Everything we have built and shipped
@@ -30,7 +30,7 @@ export default function WorkPage() {
             detail, or tap it on a phone.
           </p>
           </div>
-          <ShipArt className="ship-art mx-auto h-auto w-64 shrink-0 sm:w-80 md:mx-0 md:w-[26rem]" />
+          <ShipArt className="rise rise-d3 ship-art mx-auto h-auto w-64 shrink-0 sm:w-80 md:mx-0 md:w-[26rem]" />
         </div>
 
         <div className="mt-14 md:mt-20">

@@ -50,7 +50,7 @@ export function AcademyHero() {
       </div>
 
       <div className="shell ac-hero-inner">
-        <div className="ac-hero-copy">
+        <div className="ac-hero-copy hero-seq">
           <p className="ac-chip">
             <CapIcon width={16} height={16} /> BizBuzz AI Academy
           </p>

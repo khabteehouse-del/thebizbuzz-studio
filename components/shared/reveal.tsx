@@ -34,14 +34,16 @@ export function Reveal({ children, delay = 0, className, from }: RevealProps) {
   const ref = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
   const [animate, setAnimate] = useState(false);
+  const [wide, setWide] = useState(true);
 
   useEffect(() => {
-    const finePointer = window.matchMedia("(min-width: 768px)").matches;
+    const wideScreen = window.matchMedia("(min-width: 768px)").matches;
+    setWide(wideScreen);
     const reduceMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)"
     ).matches;
 
-    if (!finePointer || reduceMotion) {
+    if (reduceMotion) {
       setVisible(true);
       return;
     }
@@ -85,12 +87,14 @@ export function Reveal({ children, delay = 0, className, from }: RevealProps) {
               opacity: visible ? 1 : 0,
               transform: visible
                 ? "translate(0, 0)"
-                : from === "left"
+                : wide && from === "left"
                   ? "translateX(-56px)"
-                  : from === "right"
+                  : wide && from === "right"
                     ? "translateX(56px)"
-                    : "translateY(24px)",
-              transition: `opacity 0.7s cubic-bezier(0.22,1,0.36,1) ${delay}s, transform 0.7s cubic-bezier(0.22,1,0.36,1) ${delay}s`,
+                    : wide
+                      ? "translateY(24px)"
+                      : "translateY(14px)",
+              transition: `opacity 0.8s cubic-bezier(0.22,1,0.36,1) ${delay}s, transform 0.8s cubic-bezier(0.22,1,0.36,1) ${delay}s`,
             }
           : undefined
       }

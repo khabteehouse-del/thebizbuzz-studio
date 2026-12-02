@@ -34,13 +34,13 @@ export function RiseIn({
     const node = scope.current;
     if (!node) return;
 
-    animate(node, { opacity: 0, y: 28 }, { duration: 0 });
+    animate(node, { opacity: 0, y: 24 }, { duration: 0 });
 
     let shown = false;
     const show = () => {
       if (shown) return;
       shown = true;
-      animate(node, { opacity: 1, y: 0 }, { duration: 1, ease: EASE, delay });
+      animate(node, { opacity: 1, y: 0 }, { duration: 0.8, ease: EASE, delay });
     };
 
     let observer: IntersectionObserver | null = null;

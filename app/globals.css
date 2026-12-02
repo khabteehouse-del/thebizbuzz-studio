@@ -2953,3 +2953,35 @@ html[data-tone="demos"] .work-tone {
   .work-tone { transition: none; }
   .tab-pane { animation: none; }
 }
+
+/* Shared entrance rulebook: one rise, one curve, one pace, on every page */
+@keyframes bb-rise {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes bb-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.page-in { animation: bb-fade 0.45s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.rise,
+.hero-seq > * {
+  animation: bb-rise 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: calc(var(--n, 0) * 90ms + 120ms);
+}
+.rise-d1 { --n: 1; } .rise-d2 { --n: 2; } .rise-d3 { --n: 3; } .rise-d4 { --n: 4; }
+.hero-seq > :nth-child(1) { --n: 0; }
+.hero-seq > :nth-child(2) { --n: 1; }
+.hero-seq > :nth-child(3) { --n: 2; }
+.hero-seq > :nth-child(4) { --n: 3; }
+.hero-seq > :nth-child(5) { --n: 4; }
+.hero-seq > :nth-child(6) { --n: 5; }
+@media (max-width: 767px) {
+  @keyframes bb-rise {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: none; }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-in, .rise, .hero-seq > * { animation: none; }
+}

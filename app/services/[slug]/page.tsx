@@ -88,27 +88,27 @@ export default async function ServicePageRoute({ params }: Props) {
           All services
         </Link>
 
-        <div className="mt-6">
+        <div className="mt-6 rise">
           <ServiceBannerFrame id={service.id}>
             <ServiceBanner service={service} page={page} />
           </ServiceBannerFrame>
           <ServiceNavRow id={service.id} />
         </div>
 
-        <p className="section-label mt-12" style={{ color: service.mark }}>
+        <p className="section-label rise rise-d1 mt-12" style={{ color: service.mark }}>
           {service.id === "mizar"
             ? "Our flagship app"
             : service.track === "local"
               ? "Local growth"
               : "Brand and AI"}
         </p>
-        <h1 className="mt-6 max-w-3xl font-display text-3xl font-medium leading-[1.08] tracking-[-0.035em] text-paper sm:text-4xl md:text-6xl">
+        <h1 className="rise rise-d2 mt-6 max-w-3xl font-display text-3xl font-medium leading-[1.08] tracking-[-0.035em] text-paper sm:text-4xl md:text-6xl">
           {service.title}
         </h1>
-        <p className="mt-6 max-w-2xl text-base leading-relaxed text-paper/75 md:text-lg">
+        <p className="rise rise-d3 mt-6 max-w-2xl text-base leading-relaxed text-paper/75 md:text-lg">
           {page.lead}
         </p>
-        <div className="mt-8 flex flex-wrap gap-4">
+        <div className="rise rise-d4 mt-8 flex flex-wrap gap-4">
           {service.link ? (
             <Button href={service.link.href} size="lg" external>
               {service.link.cta}

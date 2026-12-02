@@ -31,7 +31,7 @@ export default function BlogPage() {
       <BreadcrumbSchema items={[{ name: "Blog", path: "/blog" }]} />
       <div className="shell">
         <div className="flex flex-col gap-10 md:flex-row md:items-center md:justify-between md:gap-12">
-          <div>
+          <div className="hero-seq">
           <p className="section-label">Blog</p>
           <h1 className="mt-7 max-w-2xl font-display text-3xl font-medium leading-[1.08] tracking-[-0.03em] text-paper sm:text-4xl md:text-6xl">
             Technology stories from across the globe
@@ -40,7 +40,7 @@ export default function BlogPage() {
             The stories shaping technology, each one sourced, with what it means for your business.
           </p>
           </div>
-          <ScholarArt className="scholar-art mx-auto h-auto w-64 shrink-0 sm:w-80 md:mx-0 md:w-[26rem]" />
+          <ScholarArt className="rise rise-d3 scholar-art mx-auto h-auto w-64 shrink-0 sm:w-80 md:mx-0 md:w-[26rem]" />
         </div>
 
         <BlogList posts={rest} featured={featured} />

@@ -11,12 +11,14 @@ import Image from "next/image";
 */
 export function ToolsStrip() {
   return (
-    <section className="relative overflow-hidden border-y border-line bg-[#0d2a2b] py-20 md:py-28">
+    <section className="relative py-10 md:py-16">
+     <div className="shell">
+      <div className="relative overflow-hidden rounded-2xl border border-line bg-[#0d2a2b] py-12 md:py-16">
       {/* Picture: sits under the glows so they tint it, which keeps it
           blended with the band. Fades into the band colour at the edges. */}
       <div
         aria-hidden="true"
-        className="relative -mt-20 mb-10 h-64 w-full md:absolute md:inset-y-0 md:right-0 md:m-0 md:h-auto md:w-[60%]"
+        className="relative -mt-12 mb-8 h-56 w-full md:absolute md:inset-y-0 md:right-0 md:m-0 md:h-auto md:w-[60%]"
       >
         <Image
           src="/images/free-tool-hero.webp"
@@ -56,7 +58,7 @@ export function ToolsStrip() {
         }}
       />
 
-      <div className="shell relative z-10">
+      <div className="relative z-10 px-7 sm:px-10 md:px-14">
         <Reveal>
           <div className="flex flex-col items-start gap-8 md:max-w-[48%]">
             <div className="max-w-xl">
@@ -104,6 +106,8 @@ export function ToolsStrip() {
           </div>
         </Reveal>
       </div>
+      </div>
+     </div>
     </section>
   );
 }

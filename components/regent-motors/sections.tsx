@@ -131,11 +131,11 @@ export function Experience() {
         </div>
         <div className="rm-duo">
           <figure className="rm-reveal" data-reveal>
-            <div className="mask"><Image src="/images/regent-motors/p1-gentleman.jpg" alt="A gentleman in a navy three piece suit beside a red grand tourer" width={1233} height={1395} sizes="(max-width: 800px) 92vw, 44vw" /></div>
+            <div className="mask"><Image src="/images/regent-motors/p1-gentleman-hd.jpg" alt="A gentleman in a navy three piece suit beside a red grand tourer" width={2466} height={2790} quality={90} sizes="(max-width: 800px) 100vw, 1000px" /></div>
             <figcaption><b>The Gentleman</b><span>Bespoke spec, private test drives and a specialist who knows his taste.</span></figcaption>
           </figure>
           <figure className="rm-reveal off" data-reveal style={d(150)}>
-            <div className="mask"><Image src="/images/regent-motors/p2-diva.jpg" alt="A woman in an emerald evening gown stepping out of a white luxury sedan" width={1230} height={1395} loading="eager" sizes="(max-width: 800px) 92vw, 44vw" style={{ objectPosition: "60% 20%" }} /></div>
+            <div className="mask"><Image src="/images/regent-motors/p2-diva-hd.jpg" alt="A woman in an emerald evening gown stepping out of a white luxury sedan" width={2460} height={2790} quality={90} loading="eager" sizes="(max-width: 800px) 100vw, 1000px" style={{ objectPosition: "60% 20%" }} /></div>
             <figcaption><b>The Diva</b><span>Glamour, comfort and a handover that feels like a red carpet moment.</span></figcaption>
           </figure>
         </div>

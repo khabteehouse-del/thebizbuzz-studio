@@ -196,7 +196,7 @@
 /* Experience */
 .rm-duo { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(16px, 3vw, 36px); align-items: start; }
 .rm-reveal .mask { position: relative; border-radius: 28px; overflow: hidden; clip-path: inset(0 0 0 0 round 28px); box-shadow: 0 40px 90px -40px rgba(23, 163, 106, 0.6); }
-.rm-reveal.off { margin-top: clamp(30px, 6vw, 90px); }
+.rm-reveal.off { margin-top: 0; }
 .rm-reveal img { width: 100%; height: auto; display: block; aspect-ratio: 4 / 5; object-fit: cover; transition: transform 1.2s var(--ease); }
 .rm-reveal:hover img { transform: scale(1.05); }
 .rm-reveal figcaption { padding: 18px 4px 0; display: grid; gap: 6px; }

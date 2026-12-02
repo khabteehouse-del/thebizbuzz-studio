@@ -62,7 +62,7 @@ export function DemoTiles({ demos }: { demos: Demo[] }) {
         {demos.map((d, index) => (
           <GatherIn key={d.id} index={index} className="h-full">
             <a href={d.href} target="_blank" rel="noopener noreferrer" className="group flex h-full flex-col">
-              <header className="mb-3 flex-1 px-1 md:mb-4">
+              <header className="mb-3 px-1 md:mb-4 md:min-h-[6.75rem]">
                 <h3 className="font-display text-2xl font-medium tracking-[-0.03em] text-paper md:text-3xl">
                   <TileTitle text={d.name} lit={lit === index} delay={(index % 2) * 220} />
                 </h3>

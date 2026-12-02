@@ -17,7 +17,8 @@ export default function WorkPage() {
   return (
     <div className="blog-cyan relative min-h-dvh pb-24 pt-32 md:pb-32 md:pt-48">
       <BreadcrumbSchema items={[{ name: "Work", path: "/work" }]} />
-      <div className="shell">
+      <div className="work-tone" aria-hidden />
+      <div className="shell relative z-10">
         <div className="flex flex-col gap-10 md:flex-row md:items-center md:justify-between md:gap-12">
           <div>
           <p className="section-label">Our work</p>

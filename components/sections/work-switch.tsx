@@ -24,6 +24,15 @@ export function WorkSwitch({ items, demos }: { items: Project[]; demos: Demo[] }
     return () => window.removeEventListener("hashchange", sync);
   }, []);
 
+  /* The page tone follows the tab: Demos shifts the whole page to a warmer,
+     creative colour (see .work-tone in globals.css). Cleared on leave. */
+  useEffect(() => {
+    const root = document.documentElement;
+    if (tab === "demos") root.setAttribute("data-tone", "demos");
+    else root.removeAttribute("data-tone");
+    return () => root.removeAttribute("data-tone");
+  }, [tab]);
+
   const pill = (on: boolean) =>
     `rounded-full px-5 py-2.5 text-[0.75rem] font-medium uppercase tracking-[0.14em] transition-colors duration-300 ${
       on ? "bg-paper text-ink" : "text-paper/65 hover:text-paper"
@@ -44,11 +53,11 @@ export function WorkSwitch({ items, demos }: { items: Project[]; demos: Demo[] }
         </button>
       </div>
 
-      <div hidden={tab !== "work"}>
+      <div hidden={tab !== "work"} className="tab-pane">
         <WorkTiles items={items} />
       </div>
 
-      <div hidden={tab !== "demos"}>
+      <div hidden={tab !== "demos"} className="tab-pane">
         <p className="mx-auto mb-10 max-w-xl text-center text-sm leading-relaxed text-muted">
           Concept sites we built to show what your trade can look like online.
           Names and details are fictional. Open one, scroll it on your phone,

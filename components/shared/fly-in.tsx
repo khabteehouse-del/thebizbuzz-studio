@@ -107,27 +107,17 @@ export function GatherIn({
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const reduce = useReducedMotion();
-  /* Distance to start from, in pixels, measured from the unmoved grid and
-     kept in a ref so the scroll function always reads the latest value */
+  /* Same distance for every tile and both sides, so left and right tiles
+     take exactly the same scroll to land (it used to be measured from the
+     grid, which gave the right side a different distance and measured zero
+     for tiles that were hidden behind a tab). */
   const out = useRef(0);
 
   useEffect(() => {
     const measure = () => {
-      const node = ref.current;
-      const grid = node?.parentElement;
-      if (!node || !grid) return;
       const vw = window.innerWidth;
-      const rect = grid.getBoundingClientRect();
-      const left = index % 2 === 0;
-
-      if (vw >= 768) {
-        const gap = 24;
-        const colW = (rect.width - gap) / 2;
-        const slotLeft = rect.left + (left ? 0 : colW + gap);
-        out.current = left ? -(slotLeft + colW + 40) : vw - slotLeft + 40;
-      } else {
-        out.current = left ? -vw : vw;
-      }
+      const dist = vw >= 768 ? vw * 0.75 : vw;
+      out.current = index % 2 === 0 ? -dist : dist;
     };
     measure();
     window.addEventListener("resize", measure);

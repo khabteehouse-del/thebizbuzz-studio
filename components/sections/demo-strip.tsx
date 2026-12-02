@@ -33,7 +33,7 @@ export function DemoStrip() {
 
         <div className="mt-12 grid gap-x-6 gap-y-12 md:mt-16 md:grid-cols-3">
           {picks.map((d, i) => (
-            <GatherIn key={d.id} index={i + 3} className="h-full">
+            <GatherIn key={d.id} index={i === 0 ? 0 : 1} className="h-full">
               <a href={d.href} target="_blank" rel="noopener noreferrer" className="group flex h-full flex-col">
                 <div className="relative aspect-[16/11] overflow-hidden rounded-xl border border-line bg-paper/[0.03] transition-[border-color,box-shadow,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] [@media(hover:hover)]:group-hover:-translate-y-1 [@media(hover:hover)]:group-hover:border-paper/25 [@media(hover:hover)]:group-hover:shadow-[0_24px_60px_-24px_rgba(0,0,0,0.85)]">
                   <Image

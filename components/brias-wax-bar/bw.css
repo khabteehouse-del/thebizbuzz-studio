@@ -256,3 +256,12 @@
 @media (prefers-reduced-motion: reduce) {
   .bw-fl .in, .bw-bf .wl, .bw-bf .wr, .bw-marq .track { animation: none; }
 }
+
+
+/* Sticker sheet: badges pop on one by one, slightly crooked like real stickers */
+.bw-stickers{position:relative;z-index:3;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 14px;padding:30px 20px 10px}
+.bw-stickers .st{display:inline-block;padding:11px 20px;border-radius:14px;font:800 clamp(13px,1.6vw,16px)/1 var(--bw-display),sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#fff;rotate:var(--r);border:2px dashed rgba(255,255,255,.6);box-shadow:0 8px 22px -8px rgba(0,0,0,.6);transition:scale .3s}
+.bw-stickers .st:hover{scale:1.1}
+.bw-stickers .s0{background:var(--hot)}
+.bw-stickers .s1{background:var(--violet)}
+.bw-stickers .s2{background:var(--gold);color:#2a0b3d;border-color:rgba(42,11,61,.45)}

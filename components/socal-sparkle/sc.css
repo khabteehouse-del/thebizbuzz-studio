@@ -441,3 +441,12 @@
 /* Tags centred over each half of the joined image, straddling the top edge */
 .sc-ba .t.b { left: 25%; transform: translate(-50%, -50%); }
 .sc-ba .t.a { left: 75%; transform: translate(-50%, -50%); }
+
+
+/* Checklist: the trust marks tick themselves off, one after another, on repeat */
+.sc-checks.sc-checks{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 32px;margin:0;padding:22px 20px;list-style:none;background:#f4fcfc;border-block:1px solid rgba(8,127,128,.18);position:relative;z-index:3}
+.sc-checks li{display:inline-flex;align-items:center;gap:10px;font:700 clamp(14px,1.8vw,17px)/1 var(--sc-display),sans-serif;letter-spacing:.02em;color:var(--teal);white-space:nowrap}
+.sc-checks svg{width:24px;height:24px;fill:none;stroke:var(--teal);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sc-checks path{stroke-dasharray:20;stroke-dashoffset:20;animation:sc-tick 12s ease-in-out infinite;animation-delay:calc(var(--i) * .8s)}
+@keyframes sc-tick{0%{stroke-dashoffset:20}8%,82%{stroke-dashoffset:0}94%,100%{stroke-dashoffset:20}}
+@media(prefers-reduced-motion:reduce){.sc-checks path{animation:none;stroke-dashoffset:0}}

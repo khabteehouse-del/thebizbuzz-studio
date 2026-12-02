@@ -37,15 +37,12 @@ const Glyph = ({ k }: { k: string }) =>
   );
 
 export function Marquee() {
-  const row = [...marquee, ...marquee];
   return (
-    <div className="aa-marquee" aria-hidden>
-      <div className="track">
-        {[0, 1].map((k) =>
-          row.map((m, i) => (<span key={`${k}-${i}`}>{m}<i /></span>)),
-        )}
-      </div>
-    </div>
+    <ul className="aa-marks" aria-label="House marks">
+      {marquee.map((m, i) => (
+        <li key={m} style={{ "--i": i } as CSSProperties}>{m}</li>
+      ))}
+    </ul>
   );
 }
 

@@ -51,17 +51,11 @@ export function Hero() {
 }
 
 export function Marquee() {
-  const row = [...ticker, ...ticker];
   return (
-    <div className="bw-marq" aria-label="Treatments and services">
-      <div className="track">
-        {row.map((t, i) => (
-          <span key={i}>{t}<i /></span>
-        ))}
-        {row.map((t, i) => (
-          <span key={`b${i}`} aria-hidden>{t}<i /></span>
-        ))}
-      </div>
+    <div className="bw-stickers" aria-label="Treatments and services">
+      {ticker.map((t, i) => (
+        <span key={t} className={`st s${i % 3}`} data-reveal style={{ "--d": `${i * 70}ms`, "--r": `${[-4, 3, -2, 5, -5, 2, -3, 4, -1][i % 9]}deg` } as CSSProperties}>{t}</span>
+      ))}
     </div>
   );
 }

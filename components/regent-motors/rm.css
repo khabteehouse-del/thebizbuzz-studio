@@ -308,3 +308,15 @@
   .rm-hero-bg, .rm-marq .track, .rm-beams i { animation: none; }
   .rm .rm-btn .body, .rm .rm-btn .ln { transition: none; animation: none !important; }
 }
+
+
+/* Arrivals board: one line flips like a showroom display */
+.rm-board{position:relative;z-index:3;display:flex;align-items:center;justify-content:center;gap:clamp(12px,3vw,34px);padding:16px 20px;background:#05080a;border-block:1px solid rgba(255,255,255,.12)}
+.rm-board .lab{font:700 11px/1 var(--rm-sans),sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--red);white-space:nowrap}
+.rm-board .flip{display:block;perspective:700px;min-width:min(58vw,440px);text-align:center}
+.rm-board .flip b{display:block;padding:9px 16px;border-radius:6px;background:linear-gradient(#111a15 49%,#070b09 51%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1);font:800 clamp(16px,2.3vw,26px)/1.1 var(--rm-display),sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);animation:rm-flip .7s cubic-bezier(.2,.7,.2,1) both}
+.rm-board .ct{font:700 13px/1 var(--rm-display),sans-serif;letter-spacing:.1em;color:#fff;white-space:nowrap}
+.rm-board .ct i{font-style:normal;opacity:.5}
+@keyframes rm-flip{0%{transform:rotateX(-88deg);opacity:0}60%{transform:rotateX(10deg);opacity:1}100%{transform:none}}
+@media(max-width:560px){.rm-board .lab{display:none}}
+@media(prefers-reduced-motion:reduce){.rm-board .flip b{animation:none}}

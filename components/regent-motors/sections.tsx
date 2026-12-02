@@ -6,6 +6,7 @@ import { Count } from "@/components/socal-sparkle/counter";
 import { HScroll } from "./hscroll";
 import { Finance } from "./finance";
 import { Booking } from "./booking";
+import { ArrivalsBoard } from "./board";
 
 const d = (ms: number) => ({ "--d": `${ms}ms` }) as CSSProperties;
 
@@ -64,15 +65,7 @@ export function Hero() {
 }
 
 export function Marquee() {
-  const row = [...ticker, ...ticker];
-  return (
-    <div className="rm-marq" aria-label="Services">
-      <div className="track">
-        {row.map((t, i) => (<span key={i}>{t}<i /></span>))}
-        {row.map((t, i) => (<span key={`b${i}`} aria-hidden>{t}<i /></span>))}
-      </div>
-    </div>
-  );
+  return <ArrivalsBoard items={ticker} />;
 }
 
 export function Collection() {

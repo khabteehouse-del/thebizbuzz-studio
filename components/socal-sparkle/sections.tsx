@@ -53,18 +53,15 @@ export function Hero() {
 }
 
 export function Marquee() {
-  const row = [...trust, ...trust];
   return (
-    <div className="sc-marq" aria-label="Why clients trust SoCal Sparkle">
-      <div className="track">
-        {row.map((t, i) => (
-          <span key={i}>
-            {t}
-            <i aria-hidden />
-          </span>
-        ))}
-      </div>
-    </div>
+    <ul className="sc-checks" aria-label="Why clients trust SoCal Sparkle">
+      {trust.map((t, i) => (
+        <li key={t} style={{ "--i": i } as CSSProperties}>
+          <svg viewBox="0 0 24 24" aria-hidden><rect x="3" y="3" width="18" height="18" rx="5" /><path d="M7.5 12.5l3 3 6-7" /></svg>
+          {t}
+        </li>
+      ))}
+    </ul>
   );
 }
 

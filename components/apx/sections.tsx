@@ -119,7 +119,7 @@ export function Programs() {
         {programs.map((p, i) => (
           <article className="ax-card" key={p.id}>
             <div className="pic">
-              <Image src={p.img} alt={p.name} fill sizes="(min-width: 900px) 34vw, 82vw" className="img" style={{ objectPosition: p.pos }} />
+              <Image src={p.img} alt={p.name} fill loading="eager" sizes="(min-width: 900px) 34vw, 82vw" className="img" style={{ objectPosition: p.pos }} />
               <span className="num">0{i + 1}</span>
               <span className="tag">{p.tag}</span>
             </div>

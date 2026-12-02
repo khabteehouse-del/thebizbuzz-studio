@@ -32,7 +32,8 @@ export function HScroll({ children }: { children: ReactNode }) {
         t.style.transform = "";
         return;
       }
-      dist = Math.max(0, t.scrollWidth - window.innerWidth);
+      const vw = document.documentElement.clientWidth;
+      dist = Math.max(0, Math.ceil(t.getBoundingClientRect().width - vw) + 8);
       w.style.height = `${window.innerHeight + dist}px`;
       update();
     };
@@ -41,8 +42,13 @@ export function HScroll({ children }: { children: ReactNode }) {
     window.addEventListener("scroll", update, { passive: true });
     const ro = new ResizeObserver(measure);
     ro.observe(t);
+    window.addEventListener("load", measure);
+    document.fonts?.ready.then(measure);
+    const late = window.setTimeout(measure, 1200);
     return () => {
       window.removeEventListener("resize", measure);
+      window.removeEventListener("load", measure);
+      window.clearTimeout(late);
       window.removeEventListener("scroll", update);
       ro.disconnect();
     };

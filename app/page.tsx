@@ -88,16 +88,16 @@ export default function Home() {
       <Intro />
       <Services />
       <MizarFlagship />
+      <AcademyStrip />
       <ToolsStrip />
       <DemoStrip />
       <Work />
-      <AccentuateStrip />
-      <AcademyStrip />
       <BlogStrip />
       <Approach />
       <SpecialistStrip />
       <Faq />
       <Cta />
+      <AccentuateStrip />
     </>
   );
 }

@@ -80,20 +80,21 @@ function Card({
   );
 }
 
-export function Team() {
+export function Team({ page = false }: { page?: boolean }) {
+  const Heading = page ? "h1" : "h2";
   return (
     <section
       id="team"
-      className="relative overflow-hidden bg-ocean py-14 md:py-20"
+      className={`relative overflow-hidden bg-ocean ${page ? "min-h-dvh pb-24 pt-32 md:pb-32 md:pt-48" : "py-14 md:py-20"}`}
     >
       <Orbs tone="mixed" intensity={0.95} />
 
       <div className="shell relative z-10">
         <Reveal>
           <p className="section-label">Who we are</p>
-          <h2 className="mt-7 max-w-2xl font-display text-3xl font-medium leading-[1.08] tracking-[-0.03em] text-paper sm:text-4xl md:text-6xl">
+          <Heading className="mt-7 max-w-2xl font-display text-3xl font-medium leading-[1.08] tracking-[-0.03em] text-paper sm:text-4xl md:text-6xl">
             A small team, not a set of departments
-          </h2>
+          </Heading>
           <p className="mt-6 max-w-xl text-base leading-relaxed text-muted">
             A small team who each run their own side of the work, and the
             specialists we bring in for the parts that need them.

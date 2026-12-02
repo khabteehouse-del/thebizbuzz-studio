@@ -11,7 +11,6 @@ import { Work } from "@/components/sections/work";
 import { DemoStrip } from "@/components/sections/demo-strip";
 import { BlogStrip } from "@/components/sections/blog-strip";
 import { Approach } from "@/components/sections/approach";
-import { Team } from "@/components/sections/team";
 import { Faq } from "@/components/sections/faq";
 import { Cta } from "@/components/sections/cta";
 import { faq } from "@/data/content";
@@ -95,7 +94,6 @@ export default function Home() {
       <AcademyStrip />
       <BlogStrip />
       <Approach />
-      <Team />
       <Faq />
       <Cta />
     </>

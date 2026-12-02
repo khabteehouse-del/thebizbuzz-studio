@@ -50,7 +50,7 @@ export const navLinks: NavLink[] = [
   { label: "Approach", href: "/#approach" },
   { label: "Academy", href: "/academy", icon: "cap" },
   { label: "Blog", href: "/blog" },
-  { label: "Team", href: "/#team" },
+  { label: "Team", href: "/team" },
 ];
 
 export type SocialLink = {
@@ -88,7 +88,7 @@ export const footerGroups: { title: string; links: FooterLink[] }[] = [
   {
     title: "Company",
     links: [
-      { label: "Team", href: "/#team" },
+      { label: "Team", href: "/team" },
       { label: "AI Academy", href: "/academy" },
       { label: "Blog", href: "/blog" },
       { label: "Questions", href: "/#faq" },

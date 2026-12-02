@@ -1,7 +1,7 @@
 import type { CSSProperties, ReactNode } from "react";
 
-/* Car button: a side-profile silhouette. Body is clipped to a bonnet and cabin shape,
-   a headlight sits on top, speed lines trail behind and stay open at the far end. */
+/* Car button: a slab with a raked tail and a sloping bonnet nose,
+   a headlight on the nose, speed lines trail behind and stay open at the far end. */
 export function Btn({
   label,
   href,

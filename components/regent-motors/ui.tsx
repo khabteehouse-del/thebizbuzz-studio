@@ -1,12 +1,7 @@
 import type { CSSProperties, ReactNode } from "react";
 
-const Arrow = () => (
-  <svg viewBox="0 0 16 16" fill="none" aria-hidden>
-    <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
-  </svg>
-);
-
-/* Pill button: label rolls on hover, arrow chip swaps, colour fills from below. */
+/* Car button: a side-profile silhouette. Body is clipped to a bonnet and cabin shape,
+   wheels and a headlight sit on top, speed lines trail behind and stay open at the far end. */
 export function Btn({
   label,
   href,
@@ -23,8 +18,12 @@ export function Btn({
   const cls = `rm-btn ${variant}${size !== "md" ? ` ${size}` : ""}`;
   const inner: ReactNode = (
     <>
-      <span className="lbl"><span>{label}</span><span aria-hidden>{label}</span></span>
-      <span className="chip"><Arrow /><Arrow /></span>
+      <span className="body">{label}</span>
+      <i className="ln a" aria-hidden />
+      <i className="ln b" aria-hidden />
+      <i className="wh a" aria-hidden />
+      <i className="wh b" aria-hidden />
+      <i className="hl" aria-hidden />
     </>
   );
   return href ? (

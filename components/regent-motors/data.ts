@@ -5,8 +5,8 @@ export const CUR = "$";
 export const cars = [
   { id: "verde", name: "Verde GT Coupe", tag: "British racing green", img: "/images/regent-motors/car-verde.jpg", pos: "50% 55%", zero: "3.6s", power: "640 hp", top: "208 mph", price: 210000 },
   { id: "cobalt", name: "Cobalt Sport", tag: "Electric blue", img: "/images/regent-motors/p3-cobalt.jpg", pos: "50% 60%", zero: "3.9s", power: "580 hp", top: "199 mph", price: 145000 },
-  { id: "crimson", name: "Crimson Grand Tourer", tag: "Signal red", img: "/images/regent-motors/p1-gentleman.jpg", pos: "50% 80%", zero: "4.1s", power: "610 hp", top: "202 mph", price: 190000 },
-  { id: "alpine", name: "Alpine Executive Sedan", tag: "Arctic white", img: "/images/regent-motors/p2-diva.jpg", pos: "70% 50%", zero: "4.6s", power: "520 hp", top: "186 mph", price: 98000 },
+  { id: "crimson", name: "Crimson Grand Tourer", tag: "Signal red", img: "/images/regent-motors/p1-gentleman-hd.jpg", pos: "50% 80%", zero: "4.1s", power: "610 hp", top: "202 mph", price: 190000 },
+  { id: "alpine", name: "Alpine Executive Sedan", tag: "Arctic white", img: "/images/regent-motors/p2-diva-hd.jpg", pos: "70% 50%", zero: "4.6s", power: "520 hp", top: "186 mph", price: 98000 },
   { id: "midnight", name: "Midnight Saloon", tag: "Obsidian black", img: "/images/regent-motors/p8-rear.jpg", pos: "50% 60%", zero: "4.3s", power: "560 hp", top: "190 mph", price: 120000 },
 ];
 

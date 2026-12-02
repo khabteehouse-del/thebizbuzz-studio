@@ -58,4 +58,14 @@ export const demos: Demo[] = [
     href: "/regent-motors",
     tags: ["Single page", "Horizontal showcase", "Finance calculator", "Cinematic motion"],
   },
+  {
+    id: "brias-wax-bar",
+    name: "Bria's Wax Bar",
+    category: "Waxing studio and academy",
+    blurb:
+      "A bold, playful waxing site: a live price builder, treatment menu, how it works, academy and one-tap booking.",
+    image: "/images/brias-wax-bar/hero.jpg",
+    href: "/brias-wax-bar",
+    tags: ["Single page", "Price builder", "Treatment menu", "Phone booking bar"],
+  },
 ];

@@ -68,4 +68,14 @@ export const demos: Demo[] = [
     href: "/brias-wax-bar",
     tags: ["Single page", "Price builder", "Treatment menu", "Phone booking bar"],
   },
+  {
+    id: "apx",
+    name: "APX Athletic Club",
+    category: "Premium gym and fitness club",
+    blurb:
+      "A dark, high energy club site: a 44 day challenge timeline, sideways program scroller, expert services, membership picker and free trial booking.",
+    image: "/images/apx/hero.jpg",
+    href: "/apx",
+    tags: ["Single page", "44 day challenge", "Membership picker", "Full page motion"],
+  },
 ];

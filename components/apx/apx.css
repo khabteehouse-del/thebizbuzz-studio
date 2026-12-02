@@ -145,7 +145,8 @@
 }
 
 /* Marquee */
-.ax-marq { position: relative; z-index: 3; margin: -10px 0; overflow: hidden; background: var(--lime); color: #050505; transform: rotate(-1.4deg) scale(1.03); }
+.ax-marq { position: relative; z-index: 3; margin: -6px 0; padding: 22px 0; overflow: hidden; }
+.ax-marq .strip { width: 120%; margin-left: -10%; background: var(--lime); color: #050505; transform: rotate(-1.4deg); backface-visibility: hidden; outline: 1px solid transparent; }
 .ax-marq .track { display: flex; width: max-content; animation: ax-marq 30s linear infinite; }
 .ax-marq span { display: inline-flex; align-items: center; gap: 28px; padding: 14px 0 14px 28px; font: 400 26px/1 var(--ax-display), sans-serif; text-transform: uppercase; letter-spacing: 0.08em; white-space: nowrap; }
 .ax-marq i { width: 12px; height: 12px; background: #050505; transform: skewX(-20deg); }

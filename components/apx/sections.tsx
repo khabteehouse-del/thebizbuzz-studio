@@ -45,13 +45,15 @@ export function Marquee() {
   const row = [...ticker, ...ticker];
   return (
     <div className="ax-marq" aria-hidden>
-      <div className="track">
-        {row.map((t, i) => (
-          <span key={i}>
-            {t}
-            <i />
-          </span>
-        ))}
+      <div className="strip">
+        <div className="track">
+          {row.map((t, i) => (
+            <span key={i}>
+              {t}
+              <i />
+            </span>
+          ))}
+        </div>
       </div>
     </div>
   );

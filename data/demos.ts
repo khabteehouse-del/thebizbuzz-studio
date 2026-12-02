@@ -24,7 +24,7 @@ export const demos: Demo[] = [
     category: "Restaurant, modern continental",
     blurb:
       "A high-ticket restaurant site: live menu with dish photos, chef's table, private dining and reservations.",
-    image: "/images/demos/alder-ash.jpg",
+    image: "/images/demos/alder-ash-chef.jpg",
     href: "/demo/alder-ash",
     tags: ["Single page", "Menu explorer", "Reservations", "Smooth scroll"],
   },

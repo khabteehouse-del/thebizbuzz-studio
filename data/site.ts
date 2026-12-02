@@ -46,6 +46,7 @@ export type NavLink = {
 export const navLinks: NavLink[] = [
   { label: "Services", href: "/#tracks" },
   { label: "Work", href: "/#work" },
+  { label: "Demos", href: "/work#demos" },
   { label: "Approach", href: "/#approach" },
   { label: "Academy", href: "/academy", icon: "cap" },
   { label: "Blog", href: "/blog" },

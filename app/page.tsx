@@ -8,6 +8,7 @@ import { Tracks } from "@/components/sections/tracks";
 import { Services } from "@/components/sections/services";
 import { ToolsStrip } from "@/components/sections/tools-strip";
 import { Work } from "@/components/sections/work";
+import { DemoStrip } from "@/components/sections/demo-strip";
 import { BlogStrip } from "@/components/sections/blog-strip";
 import { Approach } from "@/components/sections/approach";
 import { Team } from "@/components/sections/team";
@@ -88,6 +89,7 @@ export default function Home() {
       <Services />
       <MizarFlagship />
       <ToolsStrip />
+      <DemoStrip />
       <Work />
       <AccentuateStrip />
       <AcademyStrip />

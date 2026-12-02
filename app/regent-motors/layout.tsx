@@ -1,8 +1,8 @@
 import type { Metadata, Viewport } from "next";
-import { Big_Shoulders_Display, Cormorant_Garamond, Outfit } from "next/font/google";
+import { Barlow_Condensed, Cormorant_Garamond, Outfit } from "next/font/google";
 import "@/components/regent-motors/rm.css";
 
-const display = Big_Shoulders_Display({
+const display = Barlow_Condensed({
   subsets: ["latin"],
   weight: ["700", "800", "900"],
   variable: "--rm-display",

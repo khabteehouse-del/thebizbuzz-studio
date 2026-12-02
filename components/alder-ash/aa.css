@@ -78,7 +78,7 @@ background:var(--bg);color:var(--ivory);font-family:var(--aa-sans),system-ui,san
 .aa-glow.g1{width:520px;height:520px;background:#1f6a52;left:-8%;bottom:-18%;animation:aa-drift 16s ease-in-out infinite alternate}
 .aa-glow.g2{width:420px;height:420px;background:#7a6a45;right:6%;top:-12%;opacity:.28;animation:aa-drift 20s ease-in-out infinite alternate-reverse}
 @keyframes aa-drift{to{transform:translate(60px,-40px) scale(1.15)}}
-.aa-hero-in{display:grid;gap:34px;padding:clamp(110px,16vw,170px) clamp(22px,4vw,56px) 24px;align-items:end}
+.aa-hero-in{position:relative;z-index:2;display:grid;gap:34px;padding:clamp(110px,16vw,170px) clamp(22px,4vw,56px) 24px;align-items:end}
 @media(min-width:1000px){.aa-hero-in{grid-template-columns:1.4fr .8fr}}
 .aa-hero h1{font-size:clamp(3.4rem,12vw,9.5rem);line-height:.98;letter-spacing:-.025em}
 .aa-hero-card{padding:26px;border-radius:30px;background:rgba(9,16,13,.5);backdrop-filter:blur(22px) saturate(1.3);-webkit-backdrop-filter:blur(22px) saturate(1.3);border:1px solid rgba(242,239,230,.16);display:grid;gap:12px}
@@ -261,7 +261,7 @@ background:var(--bg);color:var(--ivory);font-family:var(--aa-sans),system-ui,san
 @keyframes aa-ember{0%{transform:translate(0,0) scale(1);opacity:0}12%{opacity:.9}100%{transform:translate(40px,-85vh) scale(.3);opacity:0}}
 .aa-floats{display:none}
 @media(min-width:1000px){
-.aa-floats{display:block;position:absolute;right:5%;top:15%;width:420px;height:420px;z-index:1;pointer-events:none}
+.aa-floats{display:block;position:absolute;right:5%;top:11%;width:420px;height:420px;z-index:0;pointer-events:none}
 .aa-floats .fl{position:absolute;background-size:cover;background-position:center;border-radius:28px;border:1px solid rgba(242,239,230,.22);box-shadow:0 30px 60px -20px rgba(0,0,0,.7);filter:saturate(.85)}
 .aa-floats .a{width:200px;height:260px;right:0;top:0;transform:rotate(5deg);animation:aa-float 9s ease-in-out infinite}
 .aa-floats .b{width:180px;height:140px;right:190px;top:150px;transform:rotate(-6deg);animation:aa-float 11s ease-in-out -3s infinite}

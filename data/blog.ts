@@ -15,6 +15,28 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "anthropic-openai-ceos-call-for-ai-limits-december-2026",
+    title: "Anthropic and OpenAI CEOs Call for Limits on Advanced AI",
+    description:
+      "Anthropic is delaying its next model by at least six weeks, and both Anthropic and OpenAI leaders now want rules to keep advanced AI under human control.",
+    date: "2026-12-02",
+    readTime: "3 min read",
+    tags: ["AI", "AI Safety", "Anthropic", "OpenAI"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    body: [
+      "Two of the biggest AI companies asked for limits on their own industry this week. On Monday, November 30, Anthropic CEO Dario Amodei said the company has delayed a new AI model and wants the US government to have the power to temporarily halt development of advanced AI for safety reasons, according to Insurance Journal.",
+      "In an essay titled \"We Must Pace the Frontier, Part 2,\" Amodei proposed that developers run risk assessments, that outside evaluators work inside AI companies, and that the government can halt any model that becomes too powerful to contain. He also urged Congress to stop developers from using their newest models to train future versions for 60 to 90 days. He wrote that everything is moving faster and that AI is \"surpassing human capabilities in domain after domain.\"",
+      "The Neuron's daily digest adds detail on the delay. It says Anthropic has pushed back pretraining of its next frontier model by at least six weeks, from a planned November start to January, to spend more time protecting model weights and making sure its systems follow human intentions more reliably. Amodei called a six-week delay very substantial in a race where leading US companies are rarely more than a few months apart.",
+      "Hours later, OpenAI's Sam Altman and Greg Brockman published their own essay. They argued for limits on how capable superintelligence becomes compared with people, and wrote that even perfectly aligned AI could be beyond our control. The Neuron reports that OpenAI also proposed shared safety standards across developers.",
+      "Both companies also backed three export-control bills, according to Insurance Journal. They cover closer tracking of Nvidia chips sold abroad, tighter limits on the chipmaking equipment China can buy, and an 18-month ban on Nvidia Blackwell sales to China. The Neuron notes that some critics question whether Anthropic's lobbying matches its safety promises. Insurance Journal says Anthropic shares rose more than 10 percent in Monday trading, and that Democratic midterm wins have raised the odds of safety legislation.",
+      "What this means for businesses: nothing changes in your tools today, but the direction is clear. Rules on advanced AI are becoming more likely, and the newest models may arrive later than planned. Do not build your whole operation around one model or one vendor. Choose AI tools that let you switch providers, keep a person in charge of any AI that talks to customers or touches money, and write down which AI tools your team uses and what data they can see. Businesses that already do this will find it much easier if new rules arrive.",
+    ],
+    sources: [
+      { label: "Insurance Journal: Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems", url: "https://www.insurancejournal.com/news/national/2026/12/01/893999.htm" },
+      { label: "The Neuron: Everything That Happened in AI Today, Tuesday, December 1", url: "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/" },
+    ],
+  },
+  {
     slug: "google-says-geo-aeo-still-seo-december-2026",
     title: "Google Says GEO and AEO Are \"Still SEO\": What It Means for Your Website",
     description:

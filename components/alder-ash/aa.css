@@ -206,7 +206,7 @@ background:var(--bg);color:var(--ivory);font-family:var(--aa-sans),system-ui,san
 .aa-bento .c{border-radius:28px}
 .aa-bento .tag{position:absolute;left:16px;bottom:16px;padding:9px 18px;border-radius:999px;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;z-index:2}
 @media(min-width:960px){.aa-bento{grid-template-columns:1.5fr 1fr;grid-template-rows:1fr 1fr;height:640px}.aa-bento .a{grid-row:1/3;aspect-ratio:auto}.aa-bento .b,.aa-bento .c{aspect-ratio:auto}}
-.aa-spacelist{display:grid;gap:16px;margin-top:20px}
+.aa .aa-spacelist{display:grid;gap:16px;margin-top:20px}
 @media(min-width:760px){.aa-spacelist{grid-template-columns:repeat(4,1fr)}}
 .aa-spacelist li{padding:28px 26px;border-radius:28px}
 .aa-spacelist h3{font-size:1.25rem;margin-bottom:10px}

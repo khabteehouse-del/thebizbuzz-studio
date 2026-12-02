@@ -88,7 +88,7 @@ export function Collection() {
         {cars.map((c, i) => (
           <article key={c.id} className="rm-car rm-tilt">
             <div className="ph">
-              <Image src={c.img} alt={c.name} width={1230} height={1395} sizes="(max-width: 900px) 80vw, 34vw" style={{ objectPosition: c.pos }} />
+              <Image src={c.img} alt={c.name} width={1230} height={1395} loading="eager" sizes="(max-width: 900px) 80vw, 34vw" style={{ objectPosition: c.pos }} />
               <span className="no">0{i + 1}</span>
               <span className="tag">{c.tag}</span>
             </div>
@@ -135,7 +135,7 @@ export function Experience() {
             <figcaption><b>The Gentleman</b><span>Bespoke spec, private test drives and a specialist who knows his taste.</span></figcaption>
           </figure>
           <figure className="rm-reveal off" data-reveal style={d(150)}>
-            <div className="mask"><Image src="/images/regent-motors/p2-diva.jpg" alt="A woman in an emerald evening gown stepping out of a white luxury sedan" width={1230} height={1395} sizes="(max-width: 800px) 92vw, 44vw" style={{ objectPosition: "60% 20%" }} /></div>
+            <div className="mask"><Image src="/images/regent-motors/p2-diva.jpg" alt="A woman in an emerald evening gown stepping out of a white luxury sedan" width={1230} height={1395} loading="eager" sizes="(max-width: 800px) 92vw, 44vw" style={{ objectPosition: "60% 20%" }} /></div>
             <figcaption><b>The Diva</b><span>Glamour, comfort and a handover that feels like a red carpet moment.</span></figcaption>
           </figure>
         </div>

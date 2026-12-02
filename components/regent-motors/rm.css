@@ -157,23 +157,23 @@
 
 /* Collection: pinned horizontal strip */
 .rm-collection { position: relative; background: radial-gradient(70% 50% at 20% 0%, rgba(13, 74, 51, 0.4), transparent 70%), var(--bg); }
-.rm-hs-stick { position: sticky; top: 0; height: 100svh; overflow: hidden; display: flex; align-items: center; }
+.rm-hs-stick { position: sticky; top: 0; height: 100vh; height: 100dvh; overflow: hidden; display: flex; align-items: center; }
 .rm-hs-track { display: flex; align-items: center; gap: clamp(20px, 3vw, 40px); padding: 0 clamp(20px, 6vw, 90px); width: max-content; will-change: transform; }
 .rm-hs-intro { width: min(520px, 80vw); flex: none; }
 .rm-hs-intro .sub { max-width: 440px; }
 .rm-hs-intro .swipe { display: inline-flex; margin-top: 28px; padding: 9px 16px; border-radius: 999px; font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.3); }
 .rm-hs-end { width: min(480px, 80vw); flex: none; display: grid; gap: 22px; justify-items: start; padding-right: 8vw; }
-.rm-hs-prog { position: absolute; left: clamp(20px, 6vw, 90px); right: clamp(20px, 6vw, 90px); bottom: 32px; height: 2px; background: rgba(255, 255, 255, 0.14); }
+.rm-hs-prog { position: absolute; left: clamp(20px, 6vw, 90px); right: clamp(20px, 6vw, 90px); bottom: 18px; height: 2px; background: rgba(255, 255, 255, 0.14); }
 .rm-hs-prog span { display: block; height: 100%; background: linear-gradient(90deg, var(--blue), var(--red)); transform: scaleX(0); transform-origin: 0 50%; box-shadow: 0 0 12px var(--red); }
 .rm-car { position: relative; flex: none; width: min(380px, 78vw); border-radius: 26px; overflow: hidden; background: linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02)); box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.14), 0 40px 80px -40px rgba(23, 163, 106, 0.6); transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform 0.35s var(--ease), box-shadow 0.4s var(--ease); }
 .rm-car:hover { box-shadow: inset 0 0 0 1.5px rgba(225, 29, 46, 0.8), 0 40px 90px -30px rgba(225, 29, 46, 0.6); }
-.rm-car .ph { position: relative; aspect-ratio: 5 / 4; overflow: hidden; }
+.rm-car .ph { position: relative; height: clamp(150px, 36vh, 304px); overflow: hidden; }
 .rm-car .ph img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 1s var(--ease); }
 .rm-car:hover .ph img { transform: scale(1.07); }
 .rm-car .ph::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, rgba(5, 8, 10, 0.7)); }
 .rm-car .no { position: absolute; z-index: 2; left: 16px; top: 12px; font: 900 40px/1 var(--rm-display), sans-serif; color: rgba(255, 255, 255, 0.9); text-shadow: 0 0 20px rgba(0, 0, 0, 0.6); }
 .rm-car .tag { position: absolute; z-index: 2; right: 14px; top: 14px; padding: 7px 12px; border-radius: 999px; background: rgba(5, 8, 10, 0.7); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.3); font-size: 12px; font-weight: 600; letter-spacing: 0.06em; backdrop-filter: blur(8px); }
-.rm-car .body { padding: 20px 22px 22px; display: grid; gap: 14px; }
+.rm-car .body { padding: clamp(12px, 2vh, 20px) 22px clamp(14px, 2.2vh, 22px); display: grid; gap: clamp(8px, 1.5vh, 14px); }
 .rm-car h3 { font-size: 30px; text-transform: uppercase; line-height: 1; }
 .rm-car dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; padding: 12px 0; border-block: 1px solid var(--line); }
 .rm-car dt { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.55; margin-bottom: 4px; }

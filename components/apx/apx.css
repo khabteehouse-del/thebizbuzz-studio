@@ -135,10 +135,10 @@
 .ax-hero .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 26px; margin-top: 34px; }
 @media (max-width: 899px) {
   .ax .ax-hero { display: block; padding: 0 0 60px; min-height: 0; }
-  .ax-hero-media { position: relative; inset: auto; height: 118vw; }
+  .ax-hero-media { position: relative; inset: auto; height: 124vw; margin-top: 70px; }
   .ax-hero-media .img { object-position: 74% 30%; }
-  .ax-hero-media .fade { background: linear-gradient(180deg, rgba(6, 6, 6, 0.35) 0%, transparent 25%, transparent 55%, var(--bg) 100%); }
-  .ax-hero .in { margin-top: -16vw; }
+  .ax-hero-media .fade { background: linear-gradient(180deg, transparent 0%, transparent 82%, var(--bg) 100%); }
+  .ax-hero .in { margin-top: -5vw; }
   .ax .ax-h1 { font-size: clamp(50px, 15vw, 96px); }
   .ax .ax-ring { width: 112px; height: 112px; }
   .ax .ax-ring .core { width: 46px; height: 46px; }

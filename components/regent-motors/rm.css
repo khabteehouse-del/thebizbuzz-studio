@@ -50,12 +50,9 @@
 /* Buttons */
 /* Car button: side-profile silhouette (bonnet, cabin, nose), wheels, headlight beam and
    speed lines that are open at one end. Not a pill, no arrow chip. */
-.rm .rm-btn { --h: 56px; --wh: 16px; --fill: linear-gradient(100deg, var(--red), #8f0d19); --glass: rgba(0, 0, 0, 0.4); --lc: #ff4a5e; --glow: #ffd5d9; --shade: rgba(225, 29, 46, 0.5); position: relative; display: inline-block; padding: 0 26px 18px 32px; margin: 0; border: 0; background: none; color: #fff; text-decoration: none; cursor: pointer; font: 700 14px/1 var(--rm-display), var(--rm-sans), sans-serif; letter-spacing: 0.16em; text-transform: uppercase; white-space: nowrap; -webkit-tap-highlight-color: transparent; filter: drop-shadow(0 12px 14px var(--shade)); }
+.rm .rm-btn { --h: 56px; --fill: linear-gradient(100deg, var(--red), #8f0d19); --glass: rgba(0, 0, 0, 0.4); --lc: #ff4a5e; --glow: #ffd5d9; --shade: rgba(225, 29, 46, 0.5); position: relative; display: inline-block; padding: 0 26px 18px 32px; margin: 0; border: 0; background: none; color: #fff; text-decoration: none; cursor: pointer; font: 700 14px/1 var(--rm-display), var(--rm-sans), sans-serif; letter-spacing: 0.16em; text-transform: uppercase; white-space: nowrap; -webkit-tap-highlight-color: transparent; filter: drop-shadow(0 12px 14px var(--shade)); }
 .rm .rm-btn .body { position: relative; display: flex; align-items: flex-end; justify-content: center; height: var(--h); padding: 0 54px calc(var(--h) * 0.2) 40px; background: linear-gradient(180deg, var(--glass) 0 38.5%, transparent 38.5%), var(--fill); clip-path: polygon(0 100%, 0 46%, 12px 39%, 34px 39%, 54px 11%, calc(100% - 118px) 11%, calc(100% - 84px) 39%, calc(100% - 16px) 57%, 100% 71%, 100% 100%); transition: transform 0.55s var(--ease); }
 .rm .rm-btn .body::after { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, transparent 38%, rgba(255, 255, 255, 0.5) 50%, transparent 62%); transform: translateX(-120%); transition: transform 0.8s var(--ease); pointer-events: none; }
-.rm .rm-btn .wh { position: absolute; top: calc(var(--h) - var(--wh) * 0.55); width: var(--wh); height: var(--wh); border-radius: 50%; background: radial-gradient(circle, #05080a 0 22%, transparent 23%), repeating-conic-gradient(#dfe5e8 0 14deg, #1a2024 0 45deg); box-shadow: 0 0 0 2px #05080a; }
-.rm .rm-btn .wh.a { left: calc(32px + 32px); }
-.rm .rm-btn .wh.b { right: calc(26px + 62px); }
 .rm .rm-btn .ln { position: absolute; left: 0; height: 2px; border-radius: 2px; background: linear-gradient(90deg, transparent, var(--lc)); transform-origin: right center; transition: transform 0.6s var(--ease), opacity 0.4s; }
 .rm .rm-btn .ln.a { bottom: 6px; width: 92px; }
 .rm .rm-btn .ln.b { bottom: 0; width: 58px; opacity: 0.7; }
@@ -66,21 +63,15 @@
 .rm .rm-btn:hover .ln.a, .rm .rm-btn:focus-visible .ln.a { transform: scaleX(1.6); }
 .rm .rm-btn:hover .ln.b, .rm .rm-btn:focus-visible .ln.b { transform: scaleX(2.1); opacity: 1; }
 .rm .rm-btn:hover .hl::after, .rm .rm-btn:focus-visible .hl::after { opacity: 1; }
-.rm .rm-btn:hover .wh, .rm .rm-btn:focus-visible .wh { animation: rm-spin 0.5s linear infinite; }
 .rm .rm-btn:active .body { transform: translateX(7px) scale(0.99); }
 .rm .rm-btn:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
-@keyframes rm-spin { to { transform: rotate(360deg); } }
-.rm .rm-btn.sm { --h: 46px; --wh: 13px; padding: 0 22px 15px 24px; font-size: 12px; letter-spacing: 0.12em; }
+.rm .rm-btn.sm { --h: 46px; padding: 0 22px 15px 24px; font-size: 12px; letter-spacing: 0.12em; }
 .rm .rm-btn.sm .body { padding: 0 42px calc(var(--h) * 0.2) 30px; clip-path: polygon(0 100%, 0 46%, 9px 39%, 26px 39%, 42px 11%, calc(100% - 88px) 11%, calc(100% - 62px) 39%, calc(100% - 12px) 57%, 100% 71%, 100% 100%); }
-.rm .rm-btn.sm .wh.a { left: calc(24px + 24px); }
-.rm .rm-btn.sm .wh.b { right: calc(22px + 48px); }
 .rm .rm-btn.sm .hl { right: 24px; }
 .rm .rm-btn.sm .ln.a { width: 70px; }
 .rm .rm-btn.sm .ln.b { width: 44px; }
-.rm .rm-btn.lg { --h: 64px; --wh: 18px; padding: 0 28px 20px 36px; font-size: 15px; }
+.rm .rm-btn.lg { --h: 64px; padding: 0 28px 20px 36px; font-size: 15px; }
 .rm .rm-btn.lg .body { padding: 0 60px calc(var(--h) * 0.2) 46px; }
-.rm .rm-btn.lg .wh.a { left: calc(36px + 36px); }
-.rm .rm-btn.lg .wh.b { right: calc(28px + 70px); }
 .rm .rm-btn.lg .hl { right: 30px; }
 .rm .rm-btn.ghost { --fill: rgba(255, 255, 255, 0.13); --glass: rgba(255, 255, 255, 0.12); --lc: rgba(255, 255, 255, 0.9); --glow: #fff; filter: none; }
 .rm .rm-btn.ghost .body { backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
@@ -315,5 +306,5 @@
 @media (prefers-reduced-motion: reduce) {
   .rm-intro { display: none; }
   .rm-hero-bg, .rm-marq .track, .rm-beams i { animation: none; }
-  .rm .rm-btn .body, .rm .rm-btn .ln, .rm .rm-btn .wh { transition: none; animation: none !important; }
+  .rm .rm-btn .body, .rm .rm-btn .ln { transition: none; animation: none !important; }
 }

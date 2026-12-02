@@ -1,7 +1,7 @@
 import type { CSSProperties, ReactNode } from "react";
 
 /* Car button: a side-profile silhouette. Body is clipped to a bonnet and cabin shape,
-   wheels and a headlight sit on top, speed lines trail behind and stay open at the far end. */
+   a headlight sits on top, speed lines trail behind and stay open at the far end. */
 export function Btn({
   label,
   href,
@@ -21,8 +21,6 @@ export function Btn({
       <span className="body">{label}</span>
       <i className="ln a" aria-hidden />
       <i className="ln b" aria-hidden />
-      <i className="wh a" aria-hidden />
-      <i className="wh b" aria-hidden />
       <i className="hl" aria-hidden />
     </>
   );

@@ -38,4 +38,24 @@ export const demos: Demo[] = [
     href: "/demo/pretty-skin",
     tags: ["Single page", "Treatment menu", "Phone booking bar", "Smooth scroll"],
   },
+  {
+    id: "socal-sparkle",
+    name: "SoCal Sparkle Cleaning",
+    category: "Home cleaning, Los Angeles",
+    blurb:
+      "A bright, trustworthy cleaning site: a live price estimator, how it works, before and after proof and one-tap text and call.",
+    image: "/images/socal-sparkle/hero.jpg",
+    href: "/socal-sparkle",
+    tags: ["Single page", "Price estimator", "Before and after", "Phone booking bar"],
+  },
+  {
+    id: "regent-motors",
+    name: "Regent Motors",
+    category: "Luxury car dealership",
+    blurb:
+      "An ultra premium showroom site: a pinned horizontal car collection, finance calculator, test drive booking and cinematic transitions.",
+    image: "/images/regent-motors/hero.jpg",
+    href: "/regent-motors",
+    tags: ["Single page", "Horizontal showcase", "Finance calculator", "Cinematic motion"],
+  },
 ];

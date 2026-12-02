@@ -7,8 +7,8 @@ import type { ReactNode } from "react";
    The pin lasts longer than the strip is wide (SLOW), holds still at both ends
    (HOLD) so the first and last card are fully on screen, and the movement is
    eased so it glides instead of jumping. On phones it is a normal swipe row. */
-const SLOW = 1.9;
-const HOLD = 0.12;
+const SLOW = 1.4;
+const HOLD = 0.05;
 const EASE = 0.12;
 
 export function HScroll({ children }: { children: ReactNode }) {
@@ -52,7 +52,7 @@ export function HScroll({ children }: { children: ReactNode }) {
         return;
       }
       const vw = document.documentElement.clientWidth;
-      dist = Math.max(0, Math.ceil(t.getBoundingClientRect().width - vw) + 8);
+      dist = Math.max(0, Math.ceil(Math.max(t.scrollWidth, t.getBoundingClientRect().width) - vw) + 8);
       const travel = dist * SLOW;
       w.style.height = `${Math.round(window.innerHeight + travel / (1 - 2 * HOLD))}px`;
       update();

@@ -158,7 +158,7 @@
 /* Collection: pinned horizontal strip */
 .rm-collection { position: relative; background: radial-gradient(70% 50% at 20% 0%, rgba(13, 74, 51, 0.4), transparent 70%), var(--bg); }
 .rm-hs-stick { position: sticky; top: 0; height: 100vh; height: 100dvh; overflow: hidden; display: flex; align-items: center; }
-.rm-hs-track { display: flex; align-items: center; gap: clamp(20px, 3vw, 40px); padding: 0 clamp(20px, 6vw, 90px); width: max-content; will-change: transform; }
+.rm-hs-track { display: flex; flex-shrink: 0; align-items: center; gap: clamp(20px, 3vw, 40px); padding: 0 clamp(20px, 6vw, 90px); width: max-content; will-change: transform; }
 .rm-hs-intro { width: min(520px, 80vw); flex: none; }
 .rm-hs-intro .sub { max-width: 440px; }
 .rm-hs-intro .swipe { display: inline-flex; margin-top: 28px; padding: 9px 16px; border-radius: 999px; font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.3); }

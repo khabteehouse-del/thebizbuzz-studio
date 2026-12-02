@@ -3,6 +3,7 @@ import type { Member } from "@/data/team";
 import { partners, specialists } from "@/data/team";
 import { Reveal } from "@/components/shared/reveal";
 import { Orbs } from "@/components/shared/orbs";
+import { HeroBanner } from "@/components/shared/hero-banner";
 import dynamic from "next/dynamic";
 
 /* Below the fold and only needed once a visitor reaches this row. Still server-rendered. */
@@ -27,14 +28,14 @@ function Card({
 }) {
   return (
     <Reveal delay={index * 0.06}>
-      <div className="group flex items-center gap-4 sm:gap-5">
-        <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-xl border border-line bg-paper/[0.03] transition-colors duration-500 group-hover:border-paper/25 sm:h-28 sm:w-28">
+      <div className="group flex items-center gap-5 sm:gap-7">
+        <div className="team-photo relative h-40 w-32 shrink-0 overflow-hidden rounded-2xl border border-line bg-paper/[0.03] sm:h-56 sm:w-44">
           {member.image ? (
             <Image
               src={member.image}
               alt={member.name}
               fill
-              sizes="112px"
+              sizes="(min-width: 640px) 176px, 128px"
               className="object-cover"
             />
           ) : (
@@ -81,7 +82,6 @@ function Card({
 }
 
 export function Team({ page = false }: { page?: boolean }) {
-  const Heading = page ? "h1" : "h2";
   return (
     <section
       id="team"
@@ -90,16 +90,37 @@ export function Team({ page = false }: { page?: boolean }) {
       <Orbs tone="mixed" intensity={0.95} />
 
       <div className="shell relative z-10">
+        {page ? (
+          <HeroBanner
+            src="/images/hero/banner.webp"
+            mobileSrc="/images/hero/banner-mobile.webp"
+            alt="The BizBuzz founders in the control room"
+            position="60% 30%"
+            className="flex min-h-[30rem] items-end p-6 sm:p-10 md:min-h-[34rem] md:p-14"
+          >
+            <div className="hero-seq">
+              <p className="section-label">Who we are</p>
+              <h1 className="mt-6 max-w-2xl font-display text-3xl font-medium leading-[1.08] tracking-[-0.03em] text-paper sm:text-4xl md:text-6xl">
+                A small team, not a set of departments
+              </h1>
+              <p className="mt-5 max-w-xl text-base leading-relaxed text-paper/80">
+                A small team who each run their own side of the work, and the
+                specialists we bring in for the parts that need them.
+              </p>
+            </div>
+          </HeroBanner>
+        ) : (
         <Reveal>
           <p className="section-label">Who we are</p>
-          <Heading className="mt-7 max-w-2xl font-display text-3xl font-medium leading-[1.08] tracking-[-0.03em] text-paper sm:text-4xl md:text-6xl">
+          <h2 className="mt-7 max-w-2xl font-display text-3xl font-medium leading-[1.08] tracking-[-0.03em] text-paper sm:text-4xl md:text-6xl">
             A small team, not a set of departments
-          </Heading>
+          </h2>
           <p className="mt-6 max-w-xl text-base leading-relaxed text-muted">
             A small team who each run their own side of the work, and the
             specialists we bring in for the parts that need them.
           </p>
         </Reveal>
+        )}
 
         <div className="mt-10 grid gap-x-12 gap-y-7 md:mt-12 md:grid-cols-2">
           {partners.map((member, index) => (

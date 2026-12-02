@@ -3,6 +3,7 @@ import { projects } from "@/data/projects";
 import { demos } from "@/data/demos";
 import { WorkSwitch } from "@/components/sections/work-switch";
 import { Button } from "@/components/shared/button";
+import { HeroBanner } from "@/components/shared/hero-banner";
 import { ShipArt } from "@/components/shared/ship-art";
 import { BreadcrumbSchema } from "@/components/shared/breadcrumb-schema";
 
@@ -19,6 +20,12 @@ export default function WorkPage() {
       <BreadcrumbSchema items={[{ name: "Work", path: "/work" }]} />
       <div className="work-tone" aria-hidden />
       <div className="shell relative z-10">
+        <HeroBanner
+          src="/images/banners/banner-3.jpg"
+          position="50% 50%"
+          shade="full"
+          className="p-6 sm:p-10 md:p-14"
+        >
         <div className="flex flex-col gap-10 md:flex-row md:items-center md:justify-between md:gap-12">
           <div className="hero-seq">
           <p className="section-label">Our work</p>
@@ -32,6 +39,7 @@ export default function WorkPage() {
           </div>
           <ShipArt className="rise rise-d3 ship-art mx-auto h-auto w-64 shrink-0 sm:w-80 md:mx-0 md:w-[26rem]" />
         </div>
+        </HeroBanner>
 
         <div className="mt-14 md:mt-20">
           <WorkSwitch items={projects} demos={demos} />

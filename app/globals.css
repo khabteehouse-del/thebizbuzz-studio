@@ -2985,3 +2985,35 @@ html[data-tone="demos"] .work-tone {
 @media (prefers-reduced-motion: reduce) {
   .page-in, .rise, .hero-seq > * { animation: none; }
 }
+
+/* Page hero banner (components/shared/hero-banner.tsx) */
+.hb-zoom { animation: hb-zoom 22s ease-in-out infinite alternate; transform-origin: 60% 40%; }
+@keyframes hb-zoom { from { transform: scale(1); } to { transform: scale(1.09); } }
+.hb-shade-left { background: linear-gradient(90deg, rgba(6, 12, 26, 0.88) 0%, rgba(6, 12, 26, 0.55) 45%, rgba(6, 12, 26, 0.05) 80%), linear-gradient(0deg, rgba(6, 12, 26, 0.75) 0%, transparent 45%); }
+.hb-shade-full { background: linear-gradient(180deg, rgba(6, 12, 26, 0.55) 0%, rgba(6, 12, 26, 0.7) 100%); }
+.hb-sweep { background: linear-gradient(110deg, transparent 38%, rgba(140, 215, 255, 0.16) 50%, transparent 62%); background-size: 260% 100%; background-position: 130% 0; animation: hb-sweep 7s ease-in-out 1.2s infinite; mix-blend-mode: screen; pointer-events: none; }
+@keyframes hb-sweep { 0% { background-position: 130% 0; } 55%, 100% { background-position: -40% 0; } }
+.hb-specks i { position: absolute; width: 4px; height: 4px; border-radius: 50%; background: #8fdcff; box-shadow: 0 0 12px 3px rgba(110, 200, 255, 0.7); opacity: 0; animation: hb-speck 9s linear infinite; }
+.hb-specks i:nth-child(1) { left: 12%; bottom: 8%; animation-delay: 0s; }
+.hb-specks i:nth-child(2) { left: 28%; bottom: 4%; animation-delay: 1.6s; animation-duration: 11s; }
+.hb-specks i:nth-child(3) { left: 46%; bottom: 10%; animation-delay: 3.2s; }
+.hb-specks i:nth-child(4) { left: 63%; bottom: 5%; animation-delay: 4.8s; animation-duration: 12s; }
+.hb-specks i:nth-child(5) { left: 78%; bottom: 9%; animation-delay: 6.2s; }
+.hb-specks i:nth-child(6) { left: 91%; bottom: 3%; animation-delay: 7.6s; animation-duration: 10s; }
+@keyframes hb-speck { 0% { transform: translateY(0); opacity: 0; } 12% { opacity: 0.9; } 100% { transform: translateY(-340px); opacity: 0; } }
+
+/* Team photos: bigger, with a sheen sweep, glow and a corner bracket on hover */
+.team-photo { position: relative; isolation: isolate; transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.5s, border-color 0.5s; }
+.team-photo::after { content: ""; position: absolute; inset: 0; z-index: 2; background: linear-gradient(115deg, transparent 35%, rgba(255, 255, 255, 0.28) 50%, transparent 65%); transform: translateX(-120%); pointer-events: none; }
+.team-photo::before { content: ""; position: absolute; z-index: 3; right: 8px; top: 8px; width: 22px; height: 22px; border-top: 2px solid #4ea3ec; border-right: 2px solid #4ea3ec; opacity: 0; transform: translate(6px, -6px); transition: opacity 0.4s, transform 0.4s; pointer-events: none; }
+@media (hover: hover) {
+  .group:hover .team-photo { transform: translateY(-5px); box-shadow: 0 26px 50px -22px rgba(30, 127, 214, 0.75); border-color: rgba(78, 163, 236, 0.7); }
+  .group:hover .team-photo::after { transform: translateX(120%); transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1); }
+  .group:hover .team-photo::before { opacity: 1; transform: none; }
+  .group:hover .team-photo img { transform: scale(1.07); }
+}
+.team-photo img { transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1); }
+@media (prefers-reduced-motion: reduce) {
+  .hb-zoom, .hb-sweep, .hb-specks i { animation: none; }
+  .hb-specks { display: none; }
+}

@@ -15,6 +15,27 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "salesforce-openai-chatgptforce-ai-agents-december-2026",
+    title: "Salesforce and OpenAI Launch ChatGPTforce: AI Agents That Work Inside Your CRM",
+    description:
+      "Salesforce and OpenAI announced ChatGPTforce, which puts Salesforce into ChatGPT and adds always-on AI agents called dots for sales and marketing teams.",
+    date: "2026-12-03",
+    readTime: "3 min read",
+    tags: ["AI Agents", "Generative AI", "Salesforce", "OpenAI"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    body: [
+      "On December 2, 2026, Salesforce and OpenAI announced ChatGPTforce, an expanded partnership that brings Salesforce into ChatGPT. The press release says ChatGPT has more than 1.2 billion weekly users, and the goal is to let people work with their Salesforce customer data without leaving the chat.",
+      "The main piece is an upgraded Salesforce plugin for ChatGPT. It adds hands-free voice, so a user can update CRM records by speaking and ask follow-up questions. Sales teams can review pipeline risks, draft follow-ups, and build and revise quotes, then route them for approval. Marketing teams can describe a goal and have a targeted ad campaign built, then check its performance and get suggestions. A separate Tableau plugin lets users explore data and build charts from inside ChatGPT.",
+      "The other big idea is OpenAI's proactive agents, called dots. Salesforce describes them as personal agents that keep working after a conversation ends, for example by watching key accounts, updating meeting prep and flagging escalations. They ask for approval when needed, and they can be messaged or given work in Slack.",
+      "On the technical side, a new Salesforce MCP server connects the plugin to ChatGPT, and the MuleSoft MCP Bridge turns existing APIs into governed connections. Salesforce says IT teams control which systems agents can reach and which actions they can take. Salesforce also says its data tools let marketers send online and offline conversion signals, including purchases, to OpenAI's ads platform.",
+      "Most of this is available now. The Salesforce plugin, the Tableau plugin, the MuleSoft bridge and the advertiser features are listed as live. Voice in Slackbot is coming to eligible workspaces in early 2027. Access depends on plan and workspace, and no pricing was stated. The release also warns that some features are still in development. Salesforce CEO Marc Benioff called it \"a powerful new way for customers to get more from the Salesforce investments they've already made.\" The customer results in the release, such as saving over 13,000 hours a year, come from a customer, not from Salesforce.",
+      "What this means for businesses: AI agents are moving from demos into the tools sales and marketing teams already use. If your team uses a CRM, ask your vendor which AI agents and connections it supports, and what controls you get over their access. Start small, for example with meeting prep or follow-up drafts, and keep a person approving anything that goes to a customer or changes a quote. Make sure your customer data is clean first, because an agent is only as useful as the records it reads. Treat vendor claims about time saved as a starting point and measure your own results.",
+    ],
+    sources: [
+      { label: "Salesforce: Salesforce and OpenAI Introduce ChatGPTforce, Bringing the Power of the #1 AI CRM into ChatGPT", url: "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/" },
+    ],
+  },
+  {
     slug: "anthropic-openai-ceos-call-for-ai-limits-december-2026",
     title: "Anthropic and OpenAI CEOs Call for Limits on Advanced AI",
     description:

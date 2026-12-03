@@ -1,20 +1,12 @@
-import { Plus } from "lucide-react";
 import { faq } from "@/data/content";
 import { Reveal } from "@/components/shared/reveal";
+import { FaqChat } from "@/components/sections/faq-chat";
+import { site } from "@/data/site";
 import { Orbs } from "@/components/shared/orbs";
 
 /*
-  Native <details>/<summary> accordion: no React state, no animation
-  library. The open/close toggle itself is handled entirely by the
-  browser, which is why the earlier "stops responding after one click"
-  bug (actually the hero video sitting on top of this section, fixed in
-  hero.tsx) can't recur here regardless.
-
-  The smooth expand/collapse below is pure CSS driven off the native
-  [open] attribute via Tailwind's group-open: variant (grid-template-rows
-  0fr -> 1fr). No JavaScript runs the animation, so there's no
-  mount/unmount lifecycle to desync — same reliability guarantee, just
-  with a real transition instead of an instant snap.
+  Tap-only chat style FAQ (see faq-chat.tsx). The heading stays sticky on the
+  left on desktop, the question chips and the reply card sit on the right.
 */
 export function Faq() {
   return (
@@ -35,53 +27,7 @@ export function Faq() {
             </div>
           </Reveal>
 
-          <div className="border-t border-line">
-            {faq.map((item, index) => (
-              <details
-                key={item.id}
-                name="faq"
-                open={index === 0}
-                className="group border-b border-line"
-              >
-                <summary className="flex cursor-pointer list-none items-start justify-between gap-6 py-7 text-left transition-colors duration-300 marker:hidden [&::-webkit-details-marker]:hidden">
-                  <span className="flex items-center gap-3">
-                    {/* Breathing accent dot, only visible on the open item */}
-                    <span className="relative hidden h-1.5 w-1.5 shrink-0 rounded-full bg-accent-soft group-open:block">
-                      <span className="absolute inset-0 animate-ping rounded-full bg-accent-soft" />
-                    </span>
-                    <span className="font-display text-lg font-medium tracking-[-0.01em] text-paper/75 transition-colors duration-300 group-open:text-accent-soft md:text-xl">
-                      {item.question}
-                    </span>
-                  </span>
-                  <span className="mt-1 shrink-0 text-paper/40 transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-open:rotate-45 group-open:text-accent-soft">
-                    <Plus size={18} />
-                  </span>
-                </summary>
-
-                {/*
-                  grid-rows 0fr -> 1fr is the only reliable way to
-                  transition height when the target height is unknown
-                  ("auto"), without measuring it in JS. The inner
-                  overflow-hidden clips the content while collapsed.
-                */}
-                <div className="!grid grid-rows-[0fr] transition-[grid-template-rows] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-open:grid-rows-[1fr]">
-                  <div className="overflow-hidden">
-                    {/*
-                      Frosted tile behind the answer. Opacity/translate
-                      transition is deliberately a touch slower than the
-                      grid-rows one above, so the tile visibly settles in
-                      just after the space for it opens up.
-                    */}
-                    <div className="mb-8 origin-top -translate-y-1.5 rounded-[6px] border border-accent-soft/15 bg-accent-soft/[0.06] px-5 py-5 opacity-0 backdrop-blur-md transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-open:translate-y-0 group-open:opacity-100 md:px-6 md:py-6">
-                      <p className="max-w-xl pr-4 text-sm leading-relaxed text-muted md:text-base">
-                        {item.answer}
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </details>
-            ))}
-          </div>
+          <FaqChat items={faq} whatsappHref={site.whatsapp.href} />
         </div>
       </div>
     </section>

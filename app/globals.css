@@ -3017,3 +3017,10 @@ html[data-tone="demos"] .work-tone {
   .hb-zoom, .hb-sweep, .hb-specks i { animation: none; }
   .hb-specks { display: none; }
 }
+
+/* FAQ chat: question slides in, the reply follows a beat later */
+.faq-chat-in > div:first-child { animation: bb-fade 0.35s ease both; }
+.faq-chat-reply { animation: bb-rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.28s both; }
+@media (prefers-reduced-motion: reduce) {
+  .faq-chat-in > div:first-child, .faq-chat-reply { animation: none; }
+}

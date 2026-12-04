@@ -15,6 +15,29 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "aws-reinvent-2026-ai-agents-greenlight-context-ergo-december-2026",
+    title: "AWS re:Invent 2026: New Rules and Context for AI Agents, Plus the Ergo Model",
+    description:
+      "At re:Invent 2026, AWS launched AWS Context, previewed AWS Greenlight to enforce plain-English rules on AI agents, and introduced Ergo, a low-cost open-weight model.",
+    date: "2026-12-04",
+    readTime: "3 min read",
+    tags: ["AI Agents", "Generative AI", "AWS", "LLM"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    body: [
+      "Amazon Web Services used its re:Invent 2026 conference in Las Vegas this week to focus on one problem: how to make AI agents useful and safe inside a real business. AWS CEO Matt Garman led the keynote, and The Neuron reports that one of the biggest crowd reactions came when AWS talked about giving AI agents a map of how a business works.",
+      "That map is AWS Context, which is now generally available. It builds a graph of a company's data, business terms and rules so agents understand what things mean. Teams can review the graph and fix mistakes once, and the corrections are shared across agents. Answers trace back to their source, and agents inherit existing access permissions. AWS says building and storing the graph is free for supported services such as Aurora, DynamoDB, Athena and Redshift. According to The Neuron, 3M reported that accuracy on common questions doubled during the preview.",
+      "The second big launch is AWS Greenlight, now in preview. A company writes rules in plain English, such as requiring approval for refunds over $200, and Greenlight turns them into fixed rules that are checked outside the AI model. That matters because the agent cannot argue its way past the rule. Amazon's announcement puts it simply: \"Organizations define the rules their agents must follow using natural language.\" The Neuron notes one limit: the rules only cover actions that pass through the enforcement engine.",
+      "AWS also introduced Amazon Ergo, an open-weight model built for coding and multistep agent tasks. Amazon says it runs at more than 400 output tokens per second on Amazon Bedrock and is available in its Kiro coding tool. The Neuron's daily digest reports pricing of $1 per million input tokens and $3 per million output tokens, with an experimental turbo mode in limited preview.",
+      "On cost control, AWS showed Amazon Bedrock Gateway and smart routing, both in gated preview. Gateway lets companies set dollar limits per user, group or role, and stops requests once a limit is hit. Smart routing sends simple tasks to cheaper models and harder ones to stronger models. The Neuron says AWS reported 40 to 50 percent lower inference costs at similar quality in early tests. Amazon also said its AI Factories offering can now run Claude inside customers' own data centers through Bedrock, aimed at businesses with strict rules on where data lives.",
+      "What this means for businesses: the big cloud providers now treat AI agents as normal business software that needs rules, budgets and an audit trail. Before you let an agent act for you, write down in plain English what it may and may not do, such as refund limits or which records it can change, and make sure those rules are enforced by the system rather than just written in a prompt. Set a spending cap on AI usage, and route simple jobs to cheaper models. Most of these AWS tools are still in preview, so treat the cost and accuracy figures as early claims and test them on your own work first.",
+    ],
+    sources: [
+      { label: "The Neuron: AWS re:Invent 2026: AWS Context, Greenlight and Ergo", url: "https://www.theneuron.ai/news/aws-wants-ai-agents-to-have-rules-they-cant-talk-their-way-around/" },
+      { label: "About Amazon: AWS re:Invent 2026: AI innovations, AWS news and launches", url: "https://www.aboutamazon.com/md/news/aws/aws-re-invent-2026-ai-news-updates" },
+      { label: "The Neuron: Everything That Happened in AI Today, Thursday, December 3", url: "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/" },
+    ],
+  },
+  {
     slug: "salesforce-openai-chatgptforce-ai-agents-december-2026",
     title: "Salesforce and OpenAI Launch ChatGPTforce: AI Agents That Work Inside Your CRM",
     description:

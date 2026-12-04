@@ -14,7 +14,7 @@ export default function ApproachPage() {
   return (
     <div className="blog-cyan relative pt-32 md:pt-48">
       <BreadcrumbSchema items={[{ name: "How we work", path: "/approach" }]} />
-      <div className="shell relative z-10">
+      <div className="shell relative z-10 pb-14 md:pb-20">
         <PhotoBanner
           src="/images/banners/approach-banner.jpg"
           mobileSrc="/images/banners/approach-banner-mobile.jpg"

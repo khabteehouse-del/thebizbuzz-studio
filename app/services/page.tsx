@@ -14,7 +14,7 @@ export default function ServicesPage() {
   return (
     <div className="blog-cyan relative pt-32 md:pt-48">
       <BreadcrumbSchema items={[{ name: "Services", path: "/services" }]} />
-      <div className="shell relative z-10">
+      <div className="shell relative z-10 pb-14 md:pb-20">
         <PhotoBanner
           src="/images/banners/services-banner.jpg"
           mobileSrc="/images/banners/services-banner-mobile.jpg"

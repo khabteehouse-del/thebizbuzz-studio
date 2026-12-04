@@ -22,7 +22,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-04",
     readTime: "3 min read",
     tags: ["AI Agents", "Generative AI", "AWS", "LLM"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/aws-reinvent-2026-ai-agents-greenlight-context-ergo-december-2026.jpg",
     body: [
       "Amazon Web Services used its re:Invent 2026 conference in Las Vegas this week to focus on one problem: how to make AI agents useful and safe inside a real business. AWS CEO Matt Garman led the keynote, and The Neuron reports that one of the biggest crowd reactions came when AWS talked about giving AI agents a map of how a business works.",
       "That map is AWS Context, which is now generally available. It builds a graph of a company's data, business terms and rules so agents understand what things mean. Teams can review the graph and fix mistakes once, and the corrections are shared across agents. Answers trace back to their source, and agents inherit existing access permissions. AWS says building and storing the graph is free for supported services such as Aurora, DynamoDB, Athena and Redshift. According to The Neuron, 3M reported that accuracy on common questions doubled during the preview.",
@@ -45,7 +45,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-03",
     readTime: "3 min read",
     tags: ["AI Agents", "Generative AI", "Salesforce", "OpenAI"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/salesforce-openai-chatgptforce-ai-agents-december-2026.jpg",
     body: [
       "On December 2, 2026, Salesforce and OpenAI announced ChatGPTforce, an expanded partnership that brings Salesforce into ChatGPT. The press release says ChatGPT has more than 1.2 billion weekly users, and the goal is to let people work with their Salesforce customer data without leaving the chat.",
       "The main piece is an upgraded Salesforce plugin for ChatGPT. It adds hands-free voice, so a user can update CRM records by speaking and ask follow-up questions. Sales teams can review pipeline risks, draft follow-ups, and build and revise quotes, then route them for approval. Marketing teams can describe a goal and have a targeted ad campaign built, then check its performance and get suggestions. A separate Tableau plugin lets users explore data and build charts from inside ChatGPT.",
@@ -66,7 +66,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-02",
     readTime: "3 min read",
     tags: ["AI", "AI Safety", "Anthropic", "OpenAI"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/anthropic-openai-ceos-call-for-ai-limits-december-2026.jpg",
     body: [
       "Two of the biggest AI companies asked for limits on their own industry this week. On Monday, November 30, Anthropic CEO Dario Amodei said the company has delayed a new AI model and wants the US government to have the power to temporarily halt development of advanced AI for safety reasons, according to Insurance Journal.",
       "In an essay titled \"We Must Pace the Frontier, Part 2,\" Amodei proposed that developers run risk assessments, that outside evaluators work inside AI companies, and that the government can halt any model that becomes too powerful to contain. He also urged Congress to stop developers from using their newest models to train future versions for 60 to 90 days. He wrote that everything is moving faster and that AI is \"surpassing human capabilities in domain after domain.\"",
@@ -88,7 +88,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-01",
     readTime: "4 min read",
     tags: ["GEO", "AEO", "AI", "SEO"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/google-says-geo-aeo-still-seo-december-2026.jpg",
     body: [
       "Many agencies now sell GEO (generative engine optimization) and AEO (answer engine optimization) as brand new services. Google has a clear answer on that. Its guide to optimizing for generative AI features in Search defines both terms and then says that optimizing for generative AI search is optimizing for the search experience, and \"thus still SEO.\"",
       "Search Engine Journal reported on the guide on May 15, 2026, and the guide page shows a last updated date of July 10, 2026. Google explains that its AI features are rooted in its core Search ranking and quality systems, so the usual SEO best practices continue to apply. It also tells site owners to check any third-party AEO or GEO advice against its own guidance on evaluating SEO advice.",

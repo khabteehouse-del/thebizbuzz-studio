@@ -2,7 +2,6 @@ import Image from "next/image";
 import { Reveal } from "@/components/shared/reveal";
 import { LineReveal } from "@/components/shared/line-reveal";
 import { Button } from "@/components/shared/button";
-import { GatherIn } from "@/components/shared/fly-in";
 import { demos } from "@/data/demos";
 
 /*
@@ -33,7 +32,7 @@ export function DemoStrip() {
 
         <div className="mt-12 grid gap-x-6 gap-y-12 md:mt-16 md:grid-cols-3">
           {picks.map((d, i) => (
-            <GatherIn key={d.id} index={i === 0 ? 0 : 1} className="h-full">
+            <div key={d.id} className="h-full">
               <a href={d.href} target="_blank" rel="noopener noreferrer" className="group flex h-full flex-col">
                 <div className="relative aspect-[16/11] overflow-hidden rounded-xl border border-line bg-paper/[0.03] transition-[border-color,box-shadow,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] [@media(hover:hover)]:group-hover:-translate-y-1 [@media(hover:hover)]:group-hover:border-paper/25 [@media(hover:hover)]:group-hover:shadow-[0_24px_60px_-24px_rgba(0,0,0,0.85)]">
                   <Image
@@ -51,7 +50,7 @@ export function DemoStrip() {
                 <h3 className="mt-4 px-1 font-display text-2xl font-medium tracking-[-0.03em] text-paper">{d.name}</h3>
                 <p className="mt-1 px-1 text-sm text-paper/60">{d.category}</p>
               </a>
-            </GatherIn>
+            </div>
           ))}
         </div>
 

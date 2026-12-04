@@ -3,12 +3,10 @@
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import type { Demo } from "@/data/demos";
-import { GatherIn } from "@/components/shared/fly-in";
 import { TileTitle } from "@/components/shared/tile-title";
 
 /*
-  Demo tiles: same motion as the Delivered work tiles. Tiles fly in from the
-  screen edges as you scroll (GatherIn), names power on like an old tube TV and
+  Demo tiles: same motion as the Delivered work tiles. Tiles stay still (no fly-in), names power on like an old tube TV and
   glow one at a time down the list (TileTitle), and the picture lifts with a
   soft shadow on hover.
 */
@@ -60,7 +58,7 @@ export function DemoTiles({ demos }: { demos: Demo[] }) {
     <div className="-mx-3 px-3 [overflow-x:clip]">
       <div ref={gridRef} className="grid gap-x-6 gap-y-12 md:grid-cols-2 md:gap-y-16">
         {demos.map((d, index) => (
-          <GatherIn key={d.id} index={index} className="h-full">
+          <div key={d.id} className="h-full">
             <a href={d.href} target="_blank" rel="noopener noreferrer" className="group flex h-full flex-col">
               <header className="mb-3 px-1 md:mb-4 md:min-h-[6.75rem]">
                 <h3 className="font-display text-2xl font-medium tracking-[-0.03em] text-paper md:text-3xl">
@@ -91,7 +89,7 @@ export function DemoTiles({ demos }: { demos: Demo[] }) {
                 ))}
               </ul>
             </a>
-          </GatherIn>
+          </div>
         ))}
       </div>
     </div>

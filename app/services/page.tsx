@@ -16,6 +16,9 @@ export default function ServicesPage() {
       <BreadcrumbSchema items={[{ name: "Services", path: "/services" }]} />
       <div className="shell relative z-10">
         <PhotoBanner
+          src="/images/banners/services-banner.jpg"
+          mobileSrc="/images/banners/services-banner-mobile.jpg"
+          alt="A man and a woman presenting a ring of glowing service icons"
           label="Services"
           title="Everything we build for you"
           text="Local search, websites, design, social media and AI solutions. Point at a tile for the detail, or open it for the full page."

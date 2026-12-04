@@ -269,7 +269,7 @@ export function Foot() {
     <footer className="aa-foot">
       <div className="aa-wrap">
         <p className="aa-sub">{brand.line} {brand.handle} · {brand.address}</p>
-        <div className="aa-backrow"><Btn label="Back to BizBuzz demos" href="/work#demos" variant="ghost" size="sm" /></div>
+        <div className="aa-backrow"><Btn label="Back to BizBuzz demos" href="/demos" variant="ghost" size="sm" /></div>
         <p className="small dim">Demo concept by BizBuzz Studio. Name, menu, prices and contact details are fictional.</p>
       </div>
       <p className="mark" aria-hidden>{brand.name}</p>

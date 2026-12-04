@@ -40,7 +40,7 @@ export default function RegentMotorsLayout({
     <div className={`${display.variable} ${serif.variable} ${sans.variable}`}>
       {children}
       <a
-        href="/work#demos"
+        href="/demos"
         aria-label="Back to BizBuzz demos"
         className="fixed bottom-24 left-3 z-[90] inline-flex h-9 w-9 items-center justify-center gap-2 rounded-full border border-white/20 bg-black/75 text-[0.625rem] font-medium uppercase tracking-[0.18em] text-white/85 shadow-[0_8px_24px_-8px_rgba(0,0,0,0.7)] backdrop-blur-md transition-colors duration-300 hover:bg-white hover:text-black sm:w-auto sm:px-3.5 lg:bottom-5 lg:left-5"
       >

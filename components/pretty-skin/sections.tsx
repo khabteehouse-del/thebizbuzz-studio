@@ -361,7 +361,7 @@ export function Foot() {
             BizBuzz
           </a>
           {" · "}
-          <a href="/work#demos">More demos</a>
+          <a href="/demos">More demos</a>
         </span>
       </div>
     </footer>

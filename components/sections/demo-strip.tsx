@@ -57,7 +57,7 @@ export function DemoStrip() {
 
         <Reveal>
           <div className="mt-12 flex justify-center md:mt-16">
-            <Button href="/work#demos" size="lg">
+            <Button href="/demos" size="lg">
               See all {demos.length} demos
             </Button>
           </div>

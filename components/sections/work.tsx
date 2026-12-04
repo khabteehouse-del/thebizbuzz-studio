@@ -2,7 +2,6 @@ import { projects } from "@/data/projects";
 import { Reveal } from "@/components/shared/reveal";
 import { LineReveal } from "@/components/shared/line-reveal";
 import { Button } from "@/components/shared/button";
-import { demos } from "@/data/demos";
 import { WorkSwitch } from "@/components/sections/work-switch";
 
 /* The home page shows the lead four. Everything else lives on /work. */
@@ -20,13 +19,12 @@ export function Work() {
           <p className="mt-6 max-w-xl text-base leading-relaxed text-muted">
             Websites and AI tools, each with what it does and what it
             measured. Point at a tile for the detail, open the live ones and
-            judge the engineering before we speak. The Demo designs tab shows what
-            we can build for your trade.
+            judge the engineering before we speak.
           </p>
         </Reveal>
 
         <div className="mt-14 md:mt-20">
-          <WorkSwitch items={projects.slice(0, HOME_COUNT)} demos={demos} />
+          <WorkSwitch items={projects.slice(0, HOME_COUNT)} />
         </div>
 
         <Reveal>

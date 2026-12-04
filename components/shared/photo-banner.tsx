@@ -1,0 +1,75 @@
+import Image from "next/image";
+import type { ReactNode } from "react";
+
+/*
+  Page banner with a clean photo (no tint, sweep or specks) and a dark fade on
+  the left edge only, so the heading stays readable and the picture stays
+  vivid. Without a picture it shows a drawn navy-to-cyan banner, so a page can
+  go live before its photo is ready: add src and mobileSrc later.
+*/
+export function PhotoBanner({
+  label,
+  title,
+  text,
+  src,
+  mobileSrc,
+  alt = "",
+  position = "100% 50%",
+  priority = true,
+  children,
+}: {
+  label: string;
+  title: string;
+  text: string;
+  src?: string;
+  mobileSrc?: string;
+  alt?: string;
+  position?: string;
+  priority?: boolean;
+  children?: ReactNode;
+}) {
+  return (
+    <div className="relative isolate overflow-hidden rounded-3xl border border-line p-6 sm:p-10 md:flex md:min-h-[26rem] md:items-center md:p-14">
+      {src ? (
+        <>
+          <Image
+            src={mobileSrc ?? src}
+            alt={alt}
+            fill
+            priority={priority}
+            sizes="100vw"
+            className="-z-20 object-cover md:hidden"
+          />
+          <Image
+            src={src}
+            alt=""
+            fill
+            priority={priority}
+            sizes="(min-width: 1280px) 1240px, 100vw"
+            className="-z-20 hidden object-cover md:block"
+            style={{ objectPosition: position }}
+          />
+          <div
+            className="absolute inset-y-0 left-0 -z-10 hidden w-[42%] bg-gradient-to-r from-[#060c1a]/90 via-[#060c1a]/50 to-transparent md:block"
+            aria-hidden
+          />
+        </>
+      ) : (
+        <div
+          className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_85%_40%,rgba(31,195,255,0.28),transparent_60%),linear-gradient(135deg,#0a0e1a_0%,#0b2236_55%,#0e4a63_100%)]"
+          aria-hidden
+        />
+      )}
+      <div
+        className={`hero-seq relative md:max-w-[34%] ${src ? "max-md:rounded-2xl max-md:bg-[#060c1a]/65 max-md:p-4" : "md:max-w-xl"}`}
+      >
+        <p className="section-label">{label}</p>
+        <h1 className="mt-7 font-display text-3xl font-medium leading-[1.08] tracking-[-0.035em] text-paper sm:text-4xl md:text-5xl">
+          {title}
+        </h1>
+        <p className="mt-6 max-w-xl text-base leading-relaxed text-muted">{text}</p>
+        {children}
+      </div>
+    </div>
+  );
+}

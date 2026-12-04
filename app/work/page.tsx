@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { projects } from "@/data/projects";
-import { demos } from "@/data/demos";
 import { WorkSwitch } from "@/components/sections/work-switch";
 import { Button } from "@/components/shared/button";
 import Image from "next/image";
@@ -55,7 +54,7 @@ export default function WorkPage() {
         </div>
 
         <div className="mt-14 md:mt-20">
-          <WorkSwitch items={projects} demos={demos} />
+          <WorkSwitch items={projects} />
         </div>
 
         <div className="mt-16 flex justify-center">

@@ -44,10 +44,10 @@ export type NavLink = {
 };
 
 export const navLinks: NavLink[] = [
-  { label: "Services", href: "/#tracks" },
+  { label: "Services", href: "/services" },
   { label: "Work", href: "/work" },
-  { label: "Demos", href: "/work#demos" },
-  { label: "Approach", href: "/#approach" },
+  { label: "Demos", href: "/demos" },
+  { label: "Approach", href: "/approach" },
   { label: "Academy", href: "/academy", icon: "cap" },
   { label: "Blog", href: "/blog" },
   { label: "Team", href: "/team" },
@@ -82,7 +82,7 @@ export const footerGroups: { title: string; links: FooterLink[] }[] = [
     links: [
       { label: "Studio services", href: "/#studio-services" },
       { label: "Our work", href: "/work" },
-      { label: "How we work", href: "/#approach" },
+      { label: "How we work", href: "/approach" },
     ],
   },
   {

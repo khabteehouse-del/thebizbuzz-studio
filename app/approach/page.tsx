@@ -16,6 +16,9 @@ export default function ApproachPage() {
       <BreadcrumbSchema items={[{ name: "How we work", path: "/approach" }]} />
       <div className="shell relative z-10">
         <PhotoBanner
+          src="/images/banners/approach-banner.jpg"
+          mobileSrc="/images/banners/approach-banner-mobile.jpg"
+          alt="Three colleagues planning around a glowing model of a city"
           label="How we work"
           title="A process built to avoid surprises"
           text="The same steps on every engagement, in the same order."

@@ -21,7 +21,7 @@ export function SiteChrome({
 }) {
   const pathname = usePathname();
 
-  if (pathname?.startsWith("/demo") || pathname?.startsWith("/socal-sparkle") || pathname?.startsWith("/leads") || pathname?.startsWith("/brias-wax-bar") || pathname?.startsWith("/regent-motors") || pathname?.startsWith("/apx")) {
+  if (pathname?.startsWith("/demo/") || pathname?.startsWith("/socal-sparkle") || pathname?.startsWith("/leads") || pathname?.startsWith("/brias-wax-bar") || pathname?.startsWith("/regent-motors") || pathname?.startsWith("/apx")) {
     return <>{children}</>;
   }
 

@@ -18,7 +18,7 @@ export default function ServicesPage() {
         <PhotoBanner
           src="/images/banners/services-banner.jpg"
           mobileSrc="/images/banners/services-banner-mobile.jpg"
-          alt="A man and a woman presenting a ring of glowing service icons"
+          alt="Three confident professionals in a dark modern hall with glowing light ribbons"
           label="Services"
           title="Everything we build for you"
           text="Local search, websites, design, social media and AI solutions. Point at a tile for the detail, or open it for the full page."

@@ -1,9 +1,9 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, Eye, Play } from "lucide-react";
+import { ArrowUpRight, ChevronLeft, ChevronRight, Eye, Play } from "lucide-react";
 import type { Service } from "@/data/services";
 import { localServices, studioServices } from "@/data/services";
 import { Reveal } from "@/components/shared/reveal";
@@ -574,6 +574,62 @@ const scrollerClass =
   "mt-6 -mx-6 flex snap-x snap-mandatory gap-4 overflow-x-auto px-6 pb-4 scroll-px-6 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:mx-0 md:grid md:grid-cols-2 md:snap-none md:overflow-visible md:px-0 md:pb-0 lg:grid-cols-6";
 const slotClass = "w-[82%] shrink-0 snap-center sm:w-[60%] md:contents";
 
+/* Phone swipe row with soft glowing chevrons: right shows when more tiles wait, left once you have moved. Tap scrolls one tile. */
+function SwipeRow({ children }: { children: ReactNode }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const [edge, setEdge] = useState({ left: false, right: true });
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const update = () =>
+      setEdge({
+        left: el.scrollLeft > 12,
+        right: el.scrollLeft + el.clientWidth < el.scrollWidth - 12,
+      });
+    update();
+    el.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => {
+      el.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+    };
+  }, []);
+
+  const go = (dir: 1 | -1) => {
+    const el = ref.current;
+    if (el) el.scrollBy({ left: dir * el.clientWidth * 0.8, behavior: "smooth" });
+  };
+
+  const chev = "bb-chev absolute top-[calc(50%-1rem)] z-10 grid h-12 w-9 -translate-y-1/2 place-items-center text-cyan-200 transition-opacity duration-300 md:hidden";
+
+  return (
+    <div className="relative">
+      <div ref={ref} className={scrollerClass}>
+        {children}
+      </div>
+      <button
+        type="button"
+        aria-label="Previous services"
+        onClick={() => go(-1)}
+        tabIndex={edge.left ? 0 : -1}
+        className={`${chev} left-0 ${edge.left ? "" : "pointer-events-none !opacity-0"}`}
+      >
+        <ChevronLeft className="h-8 w-8" strokeWidth={1.6} />
+      </button>
+      <button
+        type="button"
+        aria-label="Next services"
+        onClick={() => go(1)}
+        tabIndex={edge.right ? 0 : -1}
+        className={`${chev} right-0 ${edge.right ? "" : "pointer-events-none !opacity-0"}`}
+      >
+        <ChevronRight className="h-8 w-8" strokeWidth={1.6} />
+      </button>
+    </div>
+  );
+}
+
 export function Services() {
   const [track, setTrack] = useState<"studio" | "local">("studio");
 
@@ -659,7 +715,7 @@ export function Services() {
             </div>
           </Reveal>
 
-          <div className={scrollerClass}>
+          <SwipeRow>
             {studioServices.map((service, index) => (
               <div key={service.id} className={slotClass}>
                 <Tile
@@ -669,7 +725,7 @@ export function Services() {
                 />
               </div>
             ))}
-          </div>
+          </SwipeRow>
           <p className="mt-1 text-center text-xs text-paper/40 md:hidden">Swipe to see all {studioServices.length}</p>
         </div>
 
@@ -689,13 +745,13 @@ export function Services() {
             </div>
           </Reveal>
 
-          <div className={scrollerClass}>
+          <SwipeRow>
             {localServices.map((service, index) => (
               <div key={service.id} className={slotClass}>
                 <Tile service={service} index={index} />
               </div>
             ))}
-          </div>
+          </SwipeRow>
           <p className="mt-1 text-center text-xs text-paper/40 md:hidden">Swipe to see all {localServices.length}</p>
         </div>
       </div>

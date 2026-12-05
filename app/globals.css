@@ -3067,3 +3067,13 @@ html[data-tone="demos"] .work-tone {
   .bb-stage { animation: none !important; }
   .bb-logo { opacity: 1 !important; animation: none !important; filter: none; }
 }
+
+/* Services swipe chevrons: dim, slow glow on and off. */
+.bb-chev { opacity: 0.4; filter: drop-shadow(0 0 4px rgba(34, 211, 238, 0.55)); animation: bb-chev-glow 2s ease-in-out infinite; }
+@keyframes bb-chev-glow {
+  0%, 100% { opacity: 0.3; filter: drop-shadow(0 0 2px rgba(34, 211, 238, 0.25)); }
+  50% { opacity: 0.9; filter: drop-shadow(0 0 9px rgba(34, 211, 238, 0.9)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bb-chev { animation: none !important; opacity: 0.45; }
+}

@@ -123,7 +123,7 @@
 /* Hero */
 .ax .ax-hero { min-height: 100svh; display: flex; align-items: center; overflow: hidden; padding: 120px 0 90px; }
 .ax-hero-media { position: absolute; inset: 0; }
-.ax-hero-media .img { object-position: 70% 28%; animation: ax-slow 20s ease-in-out infinite alternate; }
+.ax-hero-media .img { object-position: 70% 0%; transform-origin: 70% 0%; animation: ax-slow 20s ease-in-out infinite alternate; }
 .ax-hero-media .fade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(6, 6, 6, 0.94) 0%, rgba(6, 6, 6, 0.6) 36%, transparent 62%), linear-gradient(180deg, transparent 70%, var(--bg) 100%); }
 @keyframes ax-slow { to { transform: scale(1.06); } }
 .ax-hero .in { width: 100%; }
@@ -136,7 +136,7 @@
 @media (max-width: 899px) {
   .ax .ax-hero { display: block; padding: 0 0 60px; min-height: 0; }
   .ax-hero-media { position: relative; inset: auto; height: 124vw; margin-top: 70px; }
-  .ax-hero-media .img { object-position: 74% 30%; }
+  .ax-hero-media .img { object-position: 74% 0%; transform-origin: 74% 0%; }
   .ax-hero-media .fade { background: linear-gradient(180deg, transparent 0%, transparent 82%, var(--bg) 100%); }
   .ax-hero .in { margin-top: -5vw; }
   .ax .ax-h1 { font-size: clamp(50px, 15vw, 96px); }

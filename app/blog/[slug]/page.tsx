@@ -30,6 +30,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: post.description,
       type: "article",
       publishedTime: post.date,
+      modifiedTime: post.updated ?? post.date,
       url: `${site.url}/blog/${post.slug}`,
       images: post.image ? [`${site.url}${post.image}`] : undefined,
     },
@@ -47,6 +48,7 @@ export default async function BlogPostPage({ params }: Props) {
     headline: post.title,
     description: post.description,
     datePublished: post.date,
+    dateModified: post.updated ?? post.date,
     image: post.image ? `${site.url}${post.image}` : undefined,
     author: {
       "@type": "Organization",

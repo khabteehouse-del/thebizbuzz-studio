@@ -571,28 +571,55 @@ const halfCount = studioRemainder === 0 ? 0 : studioRemainder === 1 ? 4 : 2;
 
 /* Phones: each track is one swipe row. Large screens: a tab picks one track, so the page is not twice as long. */
 const scrollerClass =
-  "mt-6 -mx-6 flex snap-x snap-mandatory gap-4 overflow-x-auto px-6 pb-4 scroll-px-6 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:mx-0 md:grid md:grid-cols-2 md:snap-none md:overflow-visible md:px-0 md:pb-0 lg:grid-cols-6";
+  "relative flex snap-x snap-mandatory gap-4 overflow-x-auto px-6 pb-4 scroll-px-6 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-2 md:snap-none md:overflow-visible md:px-0 md:pb-0 lg:grid-cols-6";
 const slotClass = "w-[82%] shrink-0 snap-center sm:w-[60%] md:contents";
 
-/* Phone swipe row with soft glowing chevrons: right shows when more tiles wait, left once you have moved. Tap scrolls one tile. */
+/* Phone swipe row with soft glowing chevrons. They sit in the gap beside the tile you are on, centered top to bottom:
+   right shows when more tiles wait, left once you have moved. Tap scrolls one tile. */
 function SwipeRow({ children }: { children: ReactNode }) {
   const ref = useRef<HTMLDivElement>(null);
-  const [edge, setEdge] = useState({ left: false, right: true });
+  const [st, setSt] = useState({ left: false, right: true, xl: 0, xr: 0, y: 0 });
 
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
-    const update = () =>
-      setEdge({
+    const update = () => {
+      const slots = Array.from(el.children) as HTMLElement[];
+      if (!slots.length) return;
+      const half = el.clientWidth / 2;
+      let k = 0;
+      let best = Infinity;
+      slots.forEach((c, i) => {
+        const d = Math.abs(c.offsetLeft + c.offsetWidth / 2 - el.scrollLeft - half);
+        if (d < best) {
+          best = d;
+          k = i;
+        }
+      });
+      const c = slots[k];
+      /* Where the tile will rest after the snap, so the arrows do not slide while swiping. */
+      const rest = Math.min(
+        Math.max(c.offsetLeft + c.offsetWidth / 2 - half, 0),
+        Math.max(el.scrollWidth - el.clientWidth, 0),
+      );
+      setSt({
         left: el.scrollLeft > 12,
         right: el.scrollLeft + el.clientWidth < el.scrollWidth - 12,
+        xl: c.offsetLeft - 8 - rest,
+        xr: c.offsetLeft + c.offsetWidth + 8 - rest,
+        y: c.offsetTop + c.offsetHeight / 2,
       });
+    };
     update();
     el.addEventListener("scroll", update, { passive: true });
     window.addEventListener("resize", update);
+    const ro = new ResizeObserver(update);
+    ro.observe(el);
+    Array.from(el.children).forEach((c) => ro.observe(c));
     return () => {
       el.removeEventListener("scroll", update);
       window.removeEventListener("resize", update);
+      ro.disconnect();
     };
   }, []);
 
@@ -601,10 +628,11 @@ function SwipeRow({ children }: { children: ReactNode }) {
     if (el) el.scrollBy({ left: dir * el.clientWidth * 0.8, behavior: "smooth" });
   };
 
-  const chev = "bb-chev absolute top-[calc(50%-1rem)] z-10 grid h-12 w-9 -translate-y-1/2 place-items-center text-cyan-200 transition-opacity duration-300 md:hidden";
+  const chev =
+    "bb-chev absolute z-10 grid h-12 w-9 -translate-x-1/2 -translate-y-1/2 place-items-center text-cyan-200 transition-[opacity,left,top] duration-300 md:hidden";
 
   return (
-    <div className="relative">
+    <div className="relative -mx-6 mt-6 md:mx-0">
       <div ref={ref} className={scrollerClass}>
         {children}
       </div>
@@ -612,8 +640,9 @@ function SwipeRow({ children }: { children: ReactNode }) {
         type="button"
         aria-label="Previous services"
         onClick={() => go(-1)}
-        tabIndex={edge.left ? 0 : -1}
-        className={`${chev} left-0 ${edge.left ? "" : "pointer-events-none !opacity-0"}`}
+        tabIndex={st.left ? 0 : -1}
+        style={{ left: st.xl, top: st.y }}
+        className={`${chev} ${st.left ? "" : "pointer-events-none !opacity-0"}`}
       >
         <ChevronLeft className="h-8 w-8" strokeWidth={1.6} />
       </button>
@@ -621,8 +650,9 @@ function SwipeRow({ children }: { children: ReactNode }) {
         type="button"
         aria-label="Next services"
         onClick={() => go(1)}
-        tabIndex={edge.right ? 0 : -1}
-        className={`${chev} right-0 ${edge.right ? "" : "pointer-events-none !opacity-0"}`}
+        tabIndex={st.right ? 0 : -1}
+        style={{ left: st.xr, top: st.y }}
+        className={`${chev} ${st.right ? "" : "pointer-events-none !opacity-0"}`}
       >
         <ChevronRight className="h-8 w-8" strokeWidth={1.6} />
       </button>

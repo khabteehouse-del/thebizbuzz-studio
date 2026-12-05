@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Jost, Pinyon_Script } from "next/font/google";
+import { Cormorant_Garamond, Jost } from "next/font/google";
 import "@/components/lymph-sculpt/ls.css";
 
 const display = Cormorant_Garamond({
@@ -7,13 +7,6 @@ const display = Cormorant_Garamond({
   weight: ["300", "400", "500", "600"],
   style: ["normal", "italic"],
   variable: "--ls-display",
-  display: "swap",
-});
-
-const script = Pinyon_Script({
-  subsets: ["latin"],
-  weight: "400",
-  variable: "--ls-script",
   display: "swap",
 });
 
@@ -30,11 +23,11 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#fbf3ea",
+  themeColor: "#4d0b16",
 };
 
 export default function LymphaticSculptLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
-  return <div className={`${display.variable} ${script.variable} ${sans.variable}`}>{children}</div>;
+  return <div className={`${display.variable} ${sans.variable}`}>{children}</div>;
 }

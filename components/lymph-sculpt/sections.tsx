@@ -1,53 +1,52 @@
-import { Btn, Draw, Pic, Rv, Seal } from "./ui";
+import { Btn, Draw, Pic, Rv } from "./ui";
 import { BodyMap } from "./bodymap";
 import { BookForm } from "./book";
 import { brand, faqs, lessons, principles, sessions, sheet, steps } from "./data";
 
 export function Hero() {
   return (
-    <section className="ls-hero" data-bg="#fbf3ea">
-      <span className="ls-blob b1" aria-hidden />
-      <span className="ls-blob b2" aria-hidden />
-      <div className="ls-wrap ls-hero-top">
-        <div>
-          <p className="ls-kick">Brazilian lymphatic specialist and maderotherapy</p>
-          <h1>
-            <span className="w"><span>Drain.</span></span>{" "}
-            <span className="w s"><span><em className="scr">Sculpt</em></span></span>{" "}
-            <span className="w"><span>Glow.</span></span>
-          </h1>
+    <>
+      <section className="ls-hero" data-bg="#4d0b16">
+        <div className="ls-hero-img">
+          <Pic src="/images/lymph-sculpt/hero.jpg" alt="A woman relaxing during a candlelit lymphatic massage" pos="55% 40%" priority />
         </div>
-        <div className="ls-hero-side">
-          <p className="ls-lead">
-            Slow, skilled hands that move fluid, soften puffiness and shape your natural curves. In the studio, or
-            online from home.
-          </p>
-          <div className="ls-actions">
-            <Btn label="Book a session" href="#book" />
-            <Draw label="Explore the body map" href="#map" />
+        <div className="ls-hero-wash" aria-hidden />
+        <div className="ls-wrap ls-hero-copy">
+          <div>
+            <p className="ls-kick">Brazilian lymphatic drainage and maderotherapy</p>
+            <h1>
+              <span className="w"><span>Drain.</span></span>{" "}
+              <span className="w"><span>Sculpt.</span></span>{" "}
+              <span className="w"><span><em className="scr">Glow.</em></span></span>
+            </h1>
+          </div>
+          <div className="ls-hero-side">
+            <p className="ls-lead">
+              Slow, skilled hands that move fluid, soften puffiness and shape your natural curves. In the studio, or
+              online from home.
+            </p>
+            <div className="ls-actions">
+              <Btn label="Book a session" href="#book" />
+              <Draw label="Explore the body map" href="#map" />
+            </div>
           </div>
         </div>
+      </section>
+      <div className="ls-strip" data-bg="#4d0b16">
+        {sessions.map((x) => (
+          <a key={x.id} href="#sessions">
+            <small>{x.mins} min</small>
+            <span>{x.name}</span>
+          </a>
+        ))}
       </div>
-      <div className="ls-wrap">
-        <div className="ls-hero-frame">
-          <div className="ls-hero-img">
-            <Pic src="/images/lymph-sculpt/hero.jpg" alt="A woman relaxing during a candlelit lymphatic massage" pos="60% 50%" priority />
-          </div>
-          <Seal />
-          <ul className="ls-chips">
-            <li>Studio sessions</li>
-            <li>Live online classes</li>
-            <li>At-home tutorials</li>
-          </ul>
-        </div>
-      </div>
-    </section>
+    </>
   );
 }
 
 export function Method() {
   return (
-    <section id="method" className="ls-sec" data-bg="#f8e1d5">
+    <section id="method" className="ls-sec lite" data-bg="#f7dfe0">
       <div className="ls-wrap">
         <Rv>
           <p className="ls-kick">The method</p>
@@ -71,7 +70,7 @@ export function Method() {
 
 export function MapSection() {
   return (
-    <section id="map" className="ls-sec" data-bg="#e1ebd7">
+    <section id="map" className="ls-sec" data-bg="#5a0f1d">
       <div className="ls-wrap">
         <Rv>
           <p className="ls-kick">Body map</p>
@@ -87,7 +86,7 @@ export function MapSection() {
 
 export function Sessions() {
   return (
-    <section id="sessions" className="ls-sec" data-bg="#fbe7d0">
+    <section id="sessions" className="ls-sec" data-bg="#3f0912">
       <div className="ls-wrap">
         <Rv>
           <p className="ls-kick">Sessions</p>
@@ -128,7 +127,7 @@ export function Sessions() {
 
 export function Ritual() {
   return (
-    <section id="ritual" className="ls-sec" data-bg="#f6dccf">
+    <section id="ritual" className="ls-sec" data-bg="#4d0b16">
       <div className="ls-wrap">
         <Rv>
           <p className="ls-kick">Your visit</p>
@@ -155,7 +154,7 @@ export function Ritual() {
 
 export function Learn() {
   return (
-    <section id="learn" className="ls-sec" data-bg="#d6e9dd">
+    <section id="learn" className="ls-sec lite" data-bg="#f3d3d5">
       <div className="ls-wrap ls-learn">
         <Rv className="ls-learn-copy">
           <p className="ls-kick">Learn at home</p>
@@ -191,7 +190,7 @@ export function Learn() {
 
 export function Gallery() {
   return (
-    <section className="ls-sec tight" data-bg="#fbf0e2">
+    <section className="ls-sec tight" data-bg="#2e060d">
       <div className="ls-wrap">
         <Rv>
           <p className="ls-kick">The feeling</p>
@@ -215,7 +214,7 @@ export function Gallery() {
 
 export function Faq() {
   return (
-    <section id="faq" className="ls-sec" data-bg="#f8e1d5">
+    <section id="faq" className="ls-sec lite" data-bg="#f7dfe0">
       <div className="ls-wrap ls-faq">
         <Rv>
           <p className="ls-kick">Questions</p>
@@ -238,7 +237,7 @@ export function Faq() {
 
 export function Book() {
   return (
-    <section id="book" className="ls-sec last" data-bg="#f3c9b3">
+    <section id="book" className="ls-sec last" data-bg="#6a1220">
       <div className="ls-wrap ls-book">
         <Rv className="ls-book-copy">
           <p className="ls-kick">Book</p>

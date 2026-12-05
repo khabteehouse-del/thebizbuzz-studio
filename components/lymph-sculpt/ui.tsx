@@ -101,24 +101,3 @@ export function Rv({
     </div>
   );
 }
-
-/* Rotating seal of words that sits on the corner of the hero picture. */
-export function Seal() {
-  return (
-    <div className="ls-seal" aria-hidden>
-      <svg viewBox="0 0 200 200">
-        <defs>
-          <path id="lsRing" d="M100 100 m-74 0 a74 74 0 1 1 148 0 a74 74 0 1 1 -148 0" />
-        </defs>
-        <g className="spin">
-          <text>
-            <textPath href="#lsRing" startOffset="0">
-              Drainage · Maderotherapy · Sculpting ·
-            </textPath>
-          </text>
-        </g>
-        <path className="leaf" d="M100 74c13 16 20 27 20 39a20 20 0 0 1-40 0c0-12 7-23 20-39Z" />
-      </svg>
-    </div>
-  );
-}

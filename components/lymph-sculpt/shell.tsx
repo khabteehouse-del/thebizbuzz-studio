@@ -130,7 +130,7 @@ export function Shell({ children }: { children: ReactNode }) {
               <a key={n.href} href={n.href}>{n.label}</a>
             ))}
           </nav>
-          <Btn label="Book" href="#book" />
+          <Btn label="Book a session" href="#book" />
         </div>
       </header>
 

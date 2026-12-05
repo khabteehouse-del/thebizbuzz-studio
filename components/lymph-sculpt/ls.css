@@ -379,3 +379,16 @@
 }
 @keyframes ls-flow-run { to { stroke-dashoffset: -400; } }
 @media (prefers-reduced-motion: reduce) { .ls-flow path { animation: none; } }
+
+/* Booking links beckon: a slow gold glow so they read as live, clickable links */
+@keyframes ls-beckon { 0%, 100% { filter: drop-shadow(0 0 0 rgba(240, 215, 156, 0)); } 50% { filter: drop-shadow(0 0 10px rgba(240, 215, 156, 0.95)); } }
+@keyframes ls-beckon-lite { 0%, 100% { filter: drop-shadow(0 0 0 rgba(207, 159, 72, 0)); } 50% { filter: drop-shadow(0 0 9px rgba(207, 159, 72, 0.9)); } }
+@keyframes ls-beckon-line { 0%, 100% { transform: scaleX(0.3); box-shadow: 0 0 0 rgba(244, 172, 142, 0); } 50% { transform: scaleX(0.8); box-shadow: 0 0 10px rgba(244, 172, 142, 0.9); } }
+@keyframes ls-beckon-dock { 0%, 100% { box-shadow: 0 0 0 0 rgba(240, 215, 156, 0.55); } 60% { box-shadow: 0 0 0 12px rgba(240, 215, 156, 0); } }
+.ls .ls-btn .streak { animation: ls-beckon 3.2s ease-in-out infinite; }
+.ls .lite .ls-btn .streak, .ls-form .ls-btn .streak { animation-name: ls-beckon-lite; }
+.ls .ls-btn:hover .streak, .ls .ls-btn:focus-visible .streak { animation: none; }
+.ls .ls-draw::after { animation: ls-beckon-line 3s ease-in-out infinite; }
+.ls .ls-draw:hover::after, .ls .ls-draw:focus-visible::after { animation: none; }
+.ls .ls-dock.on { animation: ls-beckon-dock 2.6s ease-out infinite; }
+@media (prefers-reduced-motion: reduce) { .ls .ls-btn .streak, .ls .ls-draw::after, .ls .ls-dock.on { animation: none; } }

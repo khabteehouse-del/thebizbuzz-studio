@@ -27,9 +27,9 @@ export function BodyMap() {
               d="M84 548 C80 490 92 430 88 384 C92 340 108 304 114 274 M46 284 C54 236 64 196 76 134 M98 236 C102 196 100 150 108 108 L111 86"
             />
           </defs>
-          <ellipse cx="120" cy="40" rx="19" ry="24" fill="url(#lsBody)" stroke="#f3b08d" strokeOpacity="0.85" strokeWidth="1" />
-          <use href="#lsHalf" fill="url(#lsBody)" stroke="#f3b08d" strokeOpacity="0.85" strokeWidth="1" />
-          <use href="#lsHalf" fill="url(#lsBody)" stroke="#f3b08d" strokeOpacity="0.85" strokeWidth="1" transform="translate(240 0) scale(-1 1)" />
+          <ellipse cx="120" cy="40" rx="19" ry="24" fill="url(#lsBody)" stroke="#e6c98a" strokeOpacity="0.85" strokeWidth="1" />
+          <use href="#lsHalf" fill="url(#lsBody)" stroke="#e6c98a" strokeOpacity="0.85" strokeWidth="1" />
+          <use href="#lsHalf" fill="url(#lsBody)" stroke="#e6c98a" strokeOpacity="0.85" strokeWidth="1" transform="translate(240 0) scale(-1 1)" />
           <use href="#lsFlow" className="flow" fill="none" />
           <use href="#lsFlow" className="flow" fill="none" transform="translate(240 0) scale(-1 1)" />
         </svg>

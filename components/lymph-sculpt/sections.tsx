@@ -1,7 +1,15 @@
+import type { CSSProperties } from "react";
 import { Btn, Draw, Pic, Rv } from "./ui";
 import { BodyMap } from "./bodymap";
 import { BookForm } from "./book";
 import { brand, faqs, lessons, principles, sessions, sheet, steps } from "./data";
+
+/* Slow gold dust rising through the hero: left %, size, seconds, delay, sideways drift. */
+const dust: [number, number, number, number, number][] = [
+  [6, 5, 16, 0, 30], [14, 3, 20, 4, -24], [22, 6, 18, 9, 26], [31, 4, 22, 2, -30], [39, 3, 17, 11, 20],
+  [47, 5, 21, 6, -22], [55, 4, 19, 13, 34], [63, 6, 23, 1, -28], [70, 3, 16, 8, 24], [77, 5, 20, 15, -26],
+  [84, 4, 18, 5, 30], [91, 6, 22, 10, -20], [27, 3, 24, 17, 22], [58, 4, 25, 3, -34], [95, 3, 19, 12, 18],
+]
 
 export function Hero() {
   return (
@@ -9,8 +17,17 @@ export function Hero() {
       <section className="ls-hero" data-bg="#4d0b16">
         <div className="ls-hero-img">
           <Pic src="/images/lymph-sculpt/hero.jpg" alt="A woman relaxing during a candlelit lymphatic massage" pos="55% 40%" priority />
+          <span className="ls-glow g1" aria-hidden />
+          <span className="ls-glow g2" aria-hidden />
+          <span className="ls-glow g3" aria-hidden />
+          <span className="ls-glow g4" aria-hidden />
         </div>
         <div className="ls-hero-wash" aria-hidden />
+        <div className="ls-dust" aria-hidden>
+          {dust.map((d, i) => (
+            <i key={i} style={{ "--x": `${d[0]}%`, "--s": `${d[1]}px`, "--t": `${d[2]}s`, "--d": `${d[3]}s`, "--dx": `${d[4]}px` } as CSSProperties} />
+          ))}
+        </div>
         <div className="ls-wrap ls-hero-copy">
           <div>
             <p className="ls-kick">Brazilian lymphatic drainage and maderotherapy</p>

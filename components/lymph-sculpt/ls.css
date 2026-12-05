@@ -123,12 +123,35 @@
 @media (min-width: 900px) {
   .ls-hero { min-height: 100svh; display: block; }
   .ls-hero-img { position: absolute; inset: 0; aspect-ratio: auto; }
-  .ls-hero-wash { display: block; position: absolute; inset: 0; z-index: 1; background: linear-gradient(0deg, rgba(46, 6, 13, 0.94) 0, rgba(142, 27, 43, 0.6) 24%, rgba(142, 27, 43, 0.12) 50%, rgba(142, 27, 43, 0) 68%), linear-gradient(180deg, rgba(46, 6, 13, 0.62), transparent 24%); }
+  .ls-hero-wash { display: block; position: absolute; inset: 0; z-index: 1; background: linear-gradient(0deg, rgba(40, 5, 12, 0.94) 0, rgba(40, 5, 12, 0.5) 16%, rgba(40, 5, 12, 0) 38%), linear-gradient(90deg, rgba(40, 5, 12, 0.6) 0, rgba(40, 5, 12, 0.18) 34%, rgba(40, 5, 12, 0) 52%), linear-gradient(180deg, rgba(40, 5, 12, 0.6), transparent 20%); }
   .ls-hero-copy { position: absolute; left: 0; right: 0; bottom: 0; padding-top: 0; padding-bottom: clamp(36px, 5vw, 60px); grid-template-columns: 1fr auto; align-items: end; gap: 40px; }
-  .ls-hero h1 { font-size: min(7.8vw, 118px); }
+  .ls-hero h1 { font-size: min(8.6vw, 132px); }
   .ls-hero-side { max-width: 370px; padding-bottom: 8px; }
   .ls-hero-side .ls-actions { margin-top: 18px; }
 }
+
+
+/* Hero life: candle glow, rising gold dust, slow push-in, a sheen across the last word */
+.ls-hero-img .ls-pic { animation: ls-push 30s ease-in-out 5s infinite alternate; transform-origin: 40% 50%; }
+@keyframes ls-push { from { transform: scale(1); } to { transform: scale(1.07); } }
+.ls-glow { position: absolute; z-index: 1; width: clamp(70px, 9vw, 150px); aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 50%; background: radial-gradient(circle, rgba(255, 214, 140, 0.55), rgba(255, 190, 110, 0.18) 45%, transparent 70%); mix-blend-mode: screen; pointer-events: none; animation: ls-flick 4.6s ease-in-out infinite; }
+.ls-glow.g1 { left: 7%; top: 44%; }
+.ls-glow.g2 { left: 40.5%; top: 36.7%; animation-delay: -1.3s; }
+.ls-glow.g3 { left: 48.3%; top: 33%; animation-delay: -2.4s; }
+.ls-glow.g4 { left: 57%; top: 26%; animation-delay: -3.5s; }
+@media (min-width: 900px) { .ls-glow.g1 { left: 1.7%; } .ls-glow.g2 { left: 45%; } .ls-glow.g3 { left: 47.6%; } .ls-glow.g4 { left: 57.3%; } }
+@keyframes ls-flick { 0%, 100% { opacity: 0.35; transform: translate(-50%, -50%) scale(0.9); } 40% { opacity: 0.95; transform: translate(-50%, -50%) scale(1.12); } 70% { opacity: 0.6; transform: translate(-50%, -50%) scale(1); } }
+.ls-dust { display: none; }
+@media (min-width: 900px) {
+  .ls-dust { display: block; position: absolute; inset: 0; z-index: 1; pointer-events: none; overflow: hidden; }
+  .ls-dust i { position: absolute; bottom: -12px; left: var(--x); width: var(--s); height: var(--s); border-radius: 50%; background: radial-gradient(circle, #fff3cf, #e8c47c 45%, transparent 72%); opacity: 0; animation: ls-rise-dust var(--t) linear var(--d) infinite; }
+}
+@keyframes ls-rise-dust { 0% { transform: translate(0, 0); opacity: 0; } 12% { opacity: 0.85; } 85% { opacity: 0.5; } 100% { transform: translate(var(--dx), -105vh); opacity: 0; } }
+.ls-hero h1 em.scr { background: linear-gradient(110deg, #c8963f 0%, #f1d9a0 30%, #fff7de 50%, #f1d9a0 70%, #c8963f 100%); background-size: 240% 100%; -webkit-background-clip: text; background-clip: text; animation: ls-sheen 7s ease-in-out 3.4s infinite; }
+@keyframes ls-sheen { 0% { background-position: 100% 0; } 55%, 100% { background-position: 0% 0; } }
+.ls-hero-copy h1::after { content: ""; display: block; width: clamp(90px, 12vw, 170px); height: 1.5px; margin-top: 14px; background: linear-gradient(90deg, #f1d9a0, rgba(241, 217, 160, 0)); transform-origin: 0 50%; animation: ls-line 1.4s var(--ease) 3.1s both; }
+@keyframes ls-line { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@media (max-width: 899px) { .ls-hero-img .ls-pic { animation: none; } }
 
 /* Session cards under the hero: soft glass cards, swipeable on phones */
 .ls-strip { overflow: hidden; padding: 22px 0 26px; background: linear-gradient(180deg, #2e060d, #4d0b16); position: relative; z-index: 3; }
@@ -314,3 +337,9 @@
   .ls-seal .spin, .ls-dot::before, .ls-fig .flow, .ls-hero-img, .ls-hero-img .ls-pic img, .ls-hero h1 .w > span, .ls-hero-side, .ls-stage, .ls-index-more { animation: none; }
   .ls [data-par] { transform: none; }
 }
+
+/* Keep hero text readable over skin tones */
+.ls-hero .ls-kick { color: #f1d9a0; text-shadow: 0 1px 10px rgba(30, 4, 10, 0.9); }
+.ls-hero .ls-lead { color: #fff6ee; text-shadow: 0 1px 14px rgba(30, 4, 10, 0.95), 0 0 2px rgba(30, 4, 10, 0.6); }
+.ls-hero h1 { text-shadow: 0 4px 40px rgba(30, 4, 10, 0.5); }
+.ls-hero .ls-draw { text-shadow: 0 1px 12px rgba(30, 4, 10, 0.9); }

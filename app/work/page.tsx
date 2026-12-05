@@ -20,15 +20,15 @@ export default function WorkPage() {
       <div className="shell relative z-10">
         <div className="relative isolate overflow-hidden rounded-3xl border border-line p-6 sm:p-10 md:flex md:min-h-[26rem] md:items-center md:p-14">
           <Image
-            src="/images/banners/work-banner-mobile.jpg"
-            alt="Three confident BizBuzz team members in front of a glowing globe and city skyline"
+            src="/images/banners/work-banner-2-mobile.jpg"
+            alt="Three colleagues laughing together at a workbench in a dark loft studio"
             fill
             priority
             sizes="100vw"
             className="-z-20 object-cover md:hidden"
           />
           <Image
-            src="/images/banners/work-banner.jpg"
+            src="/images/banners/work-banner-2.jpg"
             alt=""
             fill
             priority

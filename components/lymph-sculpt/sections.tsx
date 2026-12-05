@@ -32,13 +32,19 @@ export function Hero() {
           </div>
         </div>
       </section>
-      <div className="ls-strip" data-bg="#4d0b16">
-        {sessions.map((x) => (
-          <a key={x.id} href="#sessions">
-            <small><b>{x.mins}</b>min</small>
-            <span>{x.name}</span>
-          </a>
-        ))}
+      <div className="ls-strip" data-bg="#4d0b16" aria-label="Sessions">
+        <div className="ls-track">
+          {[0, 1].map((k) => (
+            <div className="ls-half" key={k} aria-hidden={k === 1 ? true : undefined}>
+              {[...sessions, ...sessions].map((x, j) => (
+                <a key={`${x.id}-${j}`} href="#sessions" tabIndex={k === 1 || j >= sessions.length ? -1 : undefined} aria-hidden={j >= sessions.length ? true : undefined}>
+                  <small><b>{x.mins}</b>min</small>
+                  <span>{x.name}</span>
+                </a>
+              ))}
+            </div>
+          ))}
+        </div>
       </div>
     </>
   );

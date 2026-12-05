@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import Image from "next/image";
 import { motion, useScroll, useTransform } from "motion/react";
 import { Button } from "@/components/shared/button";
@@ -26,8 +26,16 @@ function choosePathway(pathway: "local" | "ai") {
   window.dispatchEvent(new CustomEvent("enquiry-pathway", { detail: pathway }));
 }
 
-/* The home opening screen starts lifting at about 1s. The hero waits for it, so the headline rises as the screen fades instead of finishing out of sight. */
-const OPEN = 0.95;
+/* The home opening film opens its doors at about 2.55s. The hero waits for it (only when the film plays), so the headline rises as the doors part instead of finishing out of sight. */
+const OPEN_FILM = 2.55;
+function filmDelay() {
+  if (typeof window === "undefined") return OPEN_FILM;
+  try {
+    return window.sessionStorage.getItem("bb-intro") ? 0 : OPEN_FILM;
+  } catch {
+    return OPEN_FILM;
+  }
+}
 
 export function Hero() {
   const ref = useRef<HTMLElement>(null);
@@ -53,6 +61,7 @@ export function Hero() {
     not run, the content stays hidden. That is exactly what happened on
     mobile. So on phones nothing animates in, it is simply there.
   */
+  const [OPEN] = useState(filmDelay);
   const intro = isDesktop && !reduceMotion;
 
   const { scrollYProgress } = useScroll({

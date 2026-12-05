@@ -141,6 +141,12 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
         />
+        {/* Repeat visit in this browser session: the home opening film is skipped, before first paint. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: 'try{if(sessionStorage.getItem("bb-intro"))document.documentElement.setAttribute("data-bb-seen","1")}catch(e){}',
+          }}
+        />
       </head>
       <body className="min-h-dvh bg-ink text-paper antialiased">
         {/* Google Tag Manager (noscript) */}

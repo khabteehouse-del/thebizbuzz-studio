@@ -7,7 +7,6 @@ import { ArrowUpRight, Eye, Play } from "lucide-react";
 import type { Service } from "@/data/services";
 import { localServices, studioServices } from "@/data/services";
 import { Reveal } from "@/components/shared/reveal";
-import { FlyIn } from "@/components/shared/fly-in";
 import { LineReveal } from "@/components/shared/line-reveal";
 import { Orbs } from "@/components/shared/orbs";
 import { MizarLogo } from "@/components/shared/mizar-logo";
@@ -26,13 +25,6 @@ import { PoweredStars } from "@/components/shared/review-card";
 import { ServicesDial } from "@/components/shared/services-dial";
 import { TileArt } from "@/components/shared/tile-art";
 import { servicePageSlug } from "@/data/service-pages";
-
-/* A stable number from the service id, so every tile keeps its own flight angle */
-function seedOf(id: string) {
-  let h = 7;
-  for (let i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) % 9973;
-  return h;
-}
 
 function Tile({
   service,
@@ -433,10 +425,7 @@ function Tile({
   );
 
   return (
-    <FlyIn
-      index={seedOf(service.id)}
-      className={half ? "lg:col-span-3" : "lg:col-span-2"}
-    >
+    <div className={half ? "lg:col-span-3" : "lg:col-span-2"}>
       {/* The wrapper is a hover group too, so a link laid over the tile
             (the Mizar strip) does not end the hover and flip the tile back. */}
       <div
@@ -572,7 +561,7 @@ function Tile({
           </div>
         )}
       </div>
-    </FlyIn>
+    </div>
   );
 }
 

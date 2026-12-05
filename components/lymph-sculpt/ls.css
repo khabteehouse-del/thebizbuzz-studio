@@ -284,6 +284,20 @@
 @media (min-width: 900px) { .ls-dock { display: none; } .ls-foot { padding-bottom: 40px; } }
 
 
+
+/* Resting figures behind the content */
+.ls-sec, .ls-hero { isolation: isolate; }
+.ls-bgfig { position: absolute; z-index: 0; pointer-events: none; width: clamp(260px, 34vw, 480px); height: auto; overflow: visible; }
+.ls-bgfig { color: var(--gold); opacity: 0.15; }
+.ls-bgfig path { fill: currentColor; }
+.ls .lite .ls-bgfig { color: #8e1b2b; opacity: 0.1; }
+.ls-bgfig.tr { top: clamp(60px, 8vw, 120px); right: clamp(8px, 4vw, 60px); }
+.ls-bgfig.tl { top: clamp(60px, 8vw, 120px); left: clamp(8px, 4vw, 60px); }
+.ls-bgfig.br { bottom: clamp(40px, 6vw, 90px); right: clamp(8px, 4vw, 60px); }
+.ls-bgfig.bl { bottom: clamp(40px, 6vw, 90px); left: clamp(8px, 4vw, 60px); }
+.ls-bgfig.flip { transform: scaleX(-1); }
+@media (max-width: 899px) { .ls-bgfig { width: 62vw; } .ls-bgfig.tr, .ls-bgfig.tl { top: 16px; } }
+
 /* Gold details: hairlines, small caps, numerals */
 .ls-kick { color: var(--gold); }
 .ls-logo svg { color: var(--gold2); }

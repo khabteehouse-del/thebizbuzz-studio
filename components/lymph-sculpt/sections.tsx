@@ -35,7 +35,7 @@ export function Hero() {
       <div className="ls-strip" data-bg="#4d0b16">
         {sessions.map((x) => (
           <a key={x.id} href="#sessions">
-            <small>{x.mins} min</small>
+            <small><b>{x.mins}</b>min</small>
             <span>{x.name}</span>
           </a>
         ))}

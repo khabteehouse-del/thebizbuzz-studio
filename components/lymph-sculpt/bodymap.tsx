@@ -49,30 +49,30 @@ export function BodyMap() {
         ))}
       </div>
 
-      <div className="ls-pane" key={p.id}>
+      <div className="ls-stage" key={p.id}>
         <div className="ls-pane-img">
           <Pic src={sheet(p.n)} alt={p.name} pos="50% 35%" />
         </div>
-        <div className="ls-pane-txt">
-          <p className="ls-kick">{p.method}</p>
-          <h3>{p.name}</h3>
-          <p className="ls-pane-line">{p.line}</p>
-          <p className="ls-feel"><b>It feels</b> {p.feel}</p>
-        </div>
-        <div className="ls-pager" aria-label="Choose an area">
-          {points.map((pt, k) => (
-            <button
-              key={pt.id}
-              type="button"
-              className={k === i ? "on" : ""}
-              onClick={() => setI(k)}
-              aria-label={pt.name}
-            >
-              {pt.n}
-            </button>
-          ))}
-        </div>
+        <span className="ls-bignum" aria-hidden>0{p.n}</span>
       </div>
+
+      <ol className="ls-index" aria-label="Choose an area">
+        {points.map((pt, k) => (
+          <li key={pt.id} className={k === i ? "on" : ""}>
+            <button type="button" onClick={() => setI(k)} aria-pressed={k === i}>
+              <i>0{pt.n}</i>
+              <span>{pt.name}</span>
+            </button>
+            {k === i && (
+              <div className="ls-index-more">
+                <p className="ls-kick">{pt.method}</p>
+                <p>{pt.line}</p>
+                <p className="ls-feel"><b>It feels</b> {pt.feel}</p>
+              </div>
+            )}
+          </li>
+        ))}
+      </ol>
     </div>
   );
 }

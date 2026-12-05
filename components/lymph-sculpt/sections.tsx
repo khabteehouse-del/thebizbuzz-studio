@@ -54,15 +54,20 @@ export function Method() {
             Your lymphatic system has no pump of its own. <em>It relies on movement,</em> and on skilled hands.
           </h2>
         </Rv>
-        <div className="ls-trio">
+        <ol className="ls-chap">
           {principles.map((p, i) => (
-            <Rv key={p.t} d={i * 120} className="ls-card-plain">
-              <span className="ls-num">0{i + 1}</span>
-              <h3>{p.t}</h3>
-              <p>{p.d}</p>
-            </Rv>
+            <li key={p.t} className={`ls-ch${i % 2 ? " flip" : ""}`}>
+              <Rv kind="bloom" className="ls-ch-img">
+                <Pic src={`/images/lymph-sculpt/p${[2, 5, 1][i]}.jpg`} alt="" />
+              </Rv>
+              <Rv d={140} className="ls-ch-txt">
+                <span className="ls-ch-n" aria-hidden>0{i + 1}</span>
+                <h3>{p.t}</h3>
+                <p>{p.d}</p>
+              </Rv>
+            </li>
           ))}
-        </div>
+        </ol>
       </div>
     </section>
   );

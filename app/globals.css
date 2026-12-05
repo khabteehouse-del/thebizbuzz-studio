@@ -3064,4 +3064,11 @@ html[data-tone="demos"] .work-tone {
 @keyframes bb-door-l { 0% { box-shadow: 6px 0 40px rgba(78, 163, 236, 0.7); } 70% { box-shadow: 6px 0 40px rgba(78, 163, 236, 0); } to { transform: translateX(-102%); box-shadow: 6px 0 40px rgba(78, 163, 236, 0); } }
 @keyframes bb-door-r { 0% { box-shadow: -6px 0 40px rgba(78, 163, 236, 0.7); } 70% { box-shadow: -6px 0 40px rgba(78, 163, 236, 0); } to { transform: translateX(102%); box-shadow: -6px 0 40px rgba(78, 163, 236, 0); } }
 @keyframes bb-gone { to { visibility: hidden; } }
-@media (prefers-reduced-motion: reduce) { .bb-open { display: none; } }
+/* Animations turned off: no movement at all, just the still logo on black for about a second, then a plain fade. */
+@keyframes bb-still { to { opacity: 0; visibility: hidden; } }
+@media (prefers-reduced-motion: reduce) {
+  .bb-open { background: #02040a; animation: bb-still 0.4s ease 1s forwards !important; animation-duration: 0.4s !important; }
+  .bb-door, .bb-streak, .bb-flash, .bb-flare, .bb-sweep { display: none; }
+  .bb-stage { animation: none !important; }
+  .bb-logo { opacity: 1 !important; animation: none !important; filter: none; }
+}

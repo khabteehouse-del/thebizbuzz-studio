@@ -9,7 +9,7 @@ import { filmPlayed, markFilmPlayed } from "@/lib/film";
     0.1s  light streaks rush in from every direction
     1.4s  they collapse into one flash
     1.5s  the logo forms out of the flash, a lens flare sweeps across
-    2.5s  the screen splits like doors and the page appears behind it
+    2.5s  everything fades away into the page, no hard edge
 
   All CSS (see .bb-open in globals.css), no animation library and no
   image beyond the 35 KB logo, so it never holds up the page: the page loads
@@ -49,8 +49,6 @@ export function OpeningScreen() {
 
   return (
     <div className="bb-open" aria-hidden="true">
-      <div className="bb-door bb-door-l" />
-      <div className="bb-door bb-door-r" />
       <div className="bb-stage">
         {STREAKS.map((s, i) => (
           <span

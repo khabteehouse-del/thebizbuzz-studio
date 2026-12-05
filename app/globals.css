@@ -3025,12 +3025,9 @@ html[data-tone="demos"] .work-tone {
   .faq-chat-in > div:first-child, .faq-chat-reply { animation: none; }
 }
 
-/* Home opening film (see opening-screen.tsx). Timeline: streaks 0.1-1.4s, flash 1.4s, logo 1.5s, doors open 2.55s, gone 3.4s. */
-.bb-open { position: fixed; inset: 0; z-index: 9999; overflow: hidden; pointer-events: none; animation: bb-gone 0.01s linear 3.4s forwards; }
-.bb-door { position: absolute; top: 0; bottom: 0; width: 50.2%; background: #02040a; will-change: transform; }
-.bb-door-l { left: 0; background: radial-gradient(ellipse 120% 90% at 100% 50%, #08101f 0%, #02040a 70%); box-shadow: 6px 0 40px rgba(78, 163, 236, 0); animation: bb-door-l 0.85s cubic-bezier(0.7, 0, 0.18, 1) 2.55s forwards; }
-.bb-door-r { right: 0; background: radial-gradient(ellipse 120% 90% at 0% 50%, #08101f 0%, #02040a 70%); animation: bb-door-r 0.85s cubic-bezier(0.7, 0, 0.18, 1) 2.55s forwards; }
-.bb-stage { position: absolute; inset: 0; display: grid; place-items: center; animation: bb-stage-out 0.35s ease-in 2.5s forwards; }
+/* Home opening film (see opening-screen.tsx). Timeline: streaks 0.1-1.4s, flash 1.4s, logo 1.5s, fade into the page 2.5-3.35s. */
+.bb-open { position: fixed; inset: 0; z-index: 9999; overflow: hidden; pointer-events: none; background: radial-gradient(ellipse at 50% 50%, #08101f 0%, #02040a 70%); animation: bb-fade 0.85s cubic-bezier(0.45, 0, 0.2, 1) 2.5s forwards; }
+.bb-stage { position: absolute; inset: 0; display: grid; place-items: center; animation: bb-stage-out 0.85s cubic-bezier(0.45, 0, 0.2, 1) 2.5s forwards; }
 .bb-streak { position: absolute; left: 50%; top: 50%; width: 0; height: 0; transform: rotate(var(--a)); }
 .bb-streak i {
   position: absolute; left: calc(var(--w) / -2); top: 0; width: var(--w); height: var(--l); border-radius: 999px;
@@ -3061,14 +3058,12 @@ html[data-tone="demos"] .work-tone {
 @keyframes bb-logo-in { 0% { opacity: 0; transform: scale(1.3); filter: blur(14px); } 100% { opacity: 1; transform: scale(1); filter: blur(0); } }
 @keyframes bb-sweep { from { background-position: 140% 0; } to { background-position: -40% 0; } }
 @keyframes bb-stage-out { to { opacity: 0; transform: scale(1.06); } }
-@keyframes bb-door-l { 0% { box-shadow: 6px 0 40px rgba(78, 163, 236, 0.7); } 70% { box-shadow: 6px 0 40px rgba(78, 163, 236, 0); } to { transform: translateX(-102%); box-shadow: 6px 0 40px rgba(78, 163, 236, 0); } }
-@keyframes bb-door-r { 0% { box-shadow: -6px 0 40px rgba(78, 163, 236, 0.7); } 70% { box-shadow: -6px 0 40px rgba(78, 163, 236, 0); } to { transform: translateX(102%); box-shadow: -6px 0 40px rgba(78, 163, 236, 0); } }
-@keyframes bb-gone { to { visibility: hidden; } }
+@keyframes bb-fade { to { opacity: 0; visibility: hidden; } }
 /* Animations turned off: no movement at all, just the still logo on black for about a second, then a plain fade. */
 @keyframes bb-still { to { opacity: 0; visibility: hidden; } }
 @media (prefers-reduced-motion: reduce) {
   .bb-open { background: #02040a; animation: bb-still 0.4s ease 1s forwards !important; animation-duration: 0.4s !important; }
-  .bb-door, .bb-streak, .bb-flash, .bb-flare, .bb-sweep { display: none; }
+  .bb-streak, .bb-flash, .bb-flare, .bb-sweep { display: none; }
   .bb-stage { animation: none !important; }
   .bb-logo { opacity: 1 !important; animation: none !important; filter: none; }
 }

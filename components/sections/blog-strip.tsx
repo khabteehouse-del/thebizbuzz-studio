@@ -15,7 +15,7 @@ export function BlogStrip() {
   );
   const today = new Date().toISOString().slice(0, 10);
   const featured = sorted.find((p) => p.featuredUntil && p.featuredUntil >= today);
-  const latest = sorted.filter((p) => p.slug !== featured?.slug).slice(0, 3);
+  const latest = sorted.filter((p) => p.slug !== featured?.slug).slice(0, 5);
 
   return (
     <section id="blog" className="blog-cyan py-12 md:py-16">
@@ -75,7 +75,7 @@ export function BlogStrip() {
             </div>
           </Link>
         )}
-        <div className={featured ? "grid content-start gap-3" : "grid gap-3 md:grid-cols-3 md:gap-4"}>
+        <div className={featured ? "grid content-between gap-3" : "grid gap-3 md:grid-cols-3 md:gap-4"}>
           {latest.map((post) => (
             <Link
               key={post.slug}

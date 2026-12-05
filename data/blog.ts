@@ -25,7 +25,7 @@ export const blogPosts: BlogPost[] = [
     updated: "2026-12-05",
     readTime: "3 min read",
     tags: ["AI Coding Agent", "Devin AI", "AI Agents", "Agentic AI", "AI Coding Tools", "Generative AI"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/cognition-devin-78b-valuation-ai-agents-december-2026.jpg",
     body: [
       "Cognition, the company behind Devin AI, said on December 3, 2026 that it raised more than $3 billion at a $78 billion valuation. Devin is an AI coding agent, a type of AI agent that writes, fixes and ships software with less hands-on work from human engineers. PYMNTS reports this is Cognition's third funding round this year: more than $1 billion at a $26 billion valuation in May, then over $2 billion at $48 billion in September. That is roughly $30 billion of added value in about three months, a sign of how fast agentic AI for software is growing.",
       "So what is Devin AI doing to earn that price? According to Unite.AI, the round was led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. Both reports say Cognition's annual revenue run-rate rose from about $900 million to more than $1.4 billion since September, and that the number of Devin code changes merged each day grew 95 percent. These figures come from Cognition itself and have not been independently checked.",

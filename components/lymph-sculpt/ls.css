@@ -158,9 +158,8 @@
 
 
 /* Body map */
-.ls-fig { position: relative; width: min(100%, 300px); aspect-ratio: 240 / 580; margin-inline: auto; }
-.ls-fig svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
-.ls-fig .flow { stroke: var(--peach); stroke-width: 1.6; stroke-dasharray: 2 9; stroke-linecap: round; animation: ls-dash 4s linear infinite; }
+.ls-fig { position: relative; width: min(100%, 210px); aspect-ratio: 196 / 650; margin-inline: auto; }
+.ls-body { position: absolute; inset: 0; width: 100%; height: 100%; display: block; filter: drop-shadow(0 0 14px rgba(240, 215, 156, 0.18)); }
 @keyframes ls-dash { to { stroke-dashoffset: -44; } }
 .ls-dot { position: absolute; transform: translate(-50%, -50%); width: 30px; height: 30px; border-radius: 50%; border: 0; padding: 0; cursor: pointer; background: #fff1ec; color: #5a0f1d; font: 600 12px var(--ls-sans), sans-serif; display: grid; place-items: center; transition: background 0.3s, color 0.3s; }
 .ls-dot::before { content: ""; position: absolute; inset: -1px; border-radius: 50%; border: 1.5px solid var(--peach); animation: ls-ping 2.8s ease-out infinite; }
@@ -302,7 +301,6 @@
 .ls-dot { background: #fff1ec; }
 .ls-dot::before { border-color: var(--gold2); }
 .ls-dot.on { background: var(--goldg); }
-.ls-fig .flow { stroke: var(--gold2); }
 .ls-step-n { color: var(--gold2); }
 .ls-step { border-color: rgba(214, 173, 99, 0.4); }
 .ls-step:nth-child(4) { background: linear-gradient(135deg, #f4dfae, #e8b89a); }

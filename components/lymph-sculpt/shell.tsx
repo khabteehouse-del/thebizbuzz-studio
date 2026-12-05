@@ -139,6 +139,9 @@ export function Shell({ children }: { children: ReactNode }) {
       <a href="#book" className={`ls-dock${dock ? " on" : ""}`} aria-hidden={!dock} tabIndex={dock ? 0 : -1}>
         <Streak />
         <span className="t">Book a session</span>
+        {[0, 1, 2, 3, 4, 5, 6, 7].map((n) => (
+          <i key={n} className={`sp sp${n}`} />
+        ))}
       </a>
     </div>
   );

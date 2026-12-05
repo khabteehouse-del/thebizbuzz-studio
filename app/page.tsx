@@ -14,6 +14,7 @@ import { Approach } from "@/components/sections/approach";
 import { SpecialistStrip } from "@/components/sections/specialist-strip";
 import { Faq } from "@/components/sections/faq";
 import { Cta } from "@/components/sections/cta";
+import { OpeningScreen } from "@/components/shared/opening-screen";
 import { faq } from "@/data/content";
 
 /* Re-check hourly so the featured blog tile expires on time without a redeploy. */
@@ -83,6 +84,7 @@ export default function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
       />
+      <OpeningScreen />
       <Hero />
       <Tracks />
       <Intro />

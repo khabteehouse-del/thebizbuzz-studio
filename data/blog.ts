@@ -15,6 +15,28 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "cognition-devin-78b-valuation-ai-agents-december-2026",
+    title: "Cognition Raises Over $3 Billion at a $78 Billion Valuation as AI Coding Agents Go Mainstream",
+    description:
+      "Cognition, maker of the AI software engineer Devin, raised more than $3 billion at a $78 billion valuation and says its revenue run-rate passed $1.4 billion.",
+    date: "2026-12-05",
+    readTime: "3 min read",
+    tags: ["AI Agents", "Generative AI", "AI Coding", "Funding"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    body: [
+      "Cognition, the company behind the AI coding agent Devin, said on December 3, 2026 that it raised more than $3 billion at a $78 billion valuation. PYMNTS reports this is the company's third funding round this year. In May it raised more than $1 billion at a $26 billion valuation, and in September it raised over $2 billion at $48 billion. That means its value grew by about $30 billion in roughly three months.",
+      "According to Unite.AI, the round was led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. Both reports say Cognition's annual revenue run-rate rose from about $900 million to more than $1.4 billion since the September round, and that the number of code changes written by Devin and merged each day grew 95 percent. These figures come from the company itself and have not been independently checked.",
+      "The money is going to two areas. The first is AI agents that work together as a team of coworkers. Unite.AI says Devin Bots is the company's fastest-growing product. A Bot looks after a whole area of a software product, for example keeping an Android app in step with its iPhone version or turning bug reports into shipped fixes. The second area is security. Cognition launched Devin Security, and Unite.AI reports that security scans grew fivefold in two months, with about 20 percent of Devin sessions now involving security work.",
+      "Large companies are already using it. Unite.AI lists NVIDIA, GE Aerospace, Mercedes-Benz, Goldman Sachs, NASA, the US Navy and Citi as customers, and says Citi told investors in October that 14,000 of its engineers use Devin as their main AI coding tool. Cognition's own blog post, quoted by PYMNTS, frames the opportunity this way: \"There is a massive market for intelligence, and our job is to bring it into the world's companies.\"",
+      "Cost is part of the story too. Unite.AI points to a September update in which Devin's running costs fell by 30 to 40 percent in its main modes, thanks to mixing different AI models, batching and running tasks in parallel, and reusing prompts through caching.",
+      "What this means for businesses: investors are betting that AI agents will do real, ongoing work, not just answer questions. You do not need to be a bank or a tech giant to learn from this. Pick one repeated task, such as fixing small website bugs, updating product listings or checking code for security issues, and test whether an AI agent can handle it with a person reviewing the result. Ask any vendor how its agent is supervised, what it can change on its own, and how costs are controlled. Treat headline growth numbers as company claims, and measure the time and money saved on your own work before you scale up.",
+    ],
+    sources: [
+      { label: "PYMNTS: Cognition Reaches $78 Billion Valuation in Third Funding Round This Year", url: "https://www.pymnts.com/news/investment-tracker/2026/cognition-reaches-78-billion-valuation-in-third-funding-round-this-year/" },
+      { label: "Unite.AI: Cognition Raises Over $3B at $78B Valuation to Scale AI Agents", url: "https://www.unite.ai/cognition-raises-over-3b-at-78b-valuation-to-scale-ai-agents/" },
+    ],
+  },
+  {
     slug: "aws-reinvent-2026-ai-agents-greenlight-context-ergo-december-2026",
     title: "AWS re:Invent 2026: New Rules and Context for AI Agents, Plus the Ergo Model",
     description:

@@ -17,7 +17,7 @@ export default function ApproachPage() {
       <div className="shell relative z-10 pb-14 md:pb-20">
         <PhotoBanner
           src="/images/banners/approach-banner.jpg"
-          alt="Three colleagues planning around a glowing model of a city"
+          alt="Four young professionals planning together in a bright loft studio around a transparent strategy display"
           label="How we work"
           title="A process built to avoid surprises"
           text="The same steps on every engagement, in the same order."

@@ -3027,7 +3027,6 @@ html[data-tone="demos"] .work-tone {
 
 /* Home opening film (see opening-screen.tsx). Timeline: streaks 0.1-1.4s, flash 1.4s, logo 1.5s, doors open 2.55s, gone 3.4s. */
 .bb-open { position: fixed; inset: 0; z-index: 9999; overflow: hidden; pointer-events: none; animation: bb-gone 0.01s linear 3.4s forwards; }
-html[data-bb-seen] .bb-open { display: none; }
 .bb-door { position: absolute; top: 0; bottom: 0; width: 50.2%; background: #02040a; will-change: transform; }
 .bb-door-l { left: 0; background: radial-gradient(ellipse 120% 90% at 100% 50%, #08101f 0%, #02040a 70%); box-shadow: 6px 0 40px rgba(78, 163, 236, 0); animation: bb-door-l 0.85s cubic-bezier(0.7, 0, 0.18, 1) 2.55s forwards; }
 .bb-door-r { right: 0; background: radial-gradient(ellipse 120% 90% at 0% 50%, #08101f 0%, #02040a 70%); animation: bb-door-r 0.85s cubic-bezier(0.7, 0, 0.18, 1) 2.55s forwards; }

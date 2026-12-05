@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import { filmPlayed } from "@/lib/film";
 import Image from "next/image";
 import { motion, useScroll, useTransform } from "motion/react";
 import { Button } from "@/components/shared/button";
@@ -30,11 +31,7 @@ function choosePathway(pathway: "local" | "ai") {
 const OPEN_FILM = 2.55;
 function filmDelay() {
   if (typeof window === "undefined") return OPEN_FILM;
-  try {
-    return window.sessionStorage.getItem("bb-intro") ? 0 : OPEN_FILM;
-  } catch {
-    return OPEN_FILM;
-  }
+  return filmPlayed() ? 0 : OPEN_FILM;
 }
 
 export function Hero() {

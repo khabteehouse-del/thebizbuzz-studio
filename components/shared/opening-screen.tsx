@@ -1,9 +1,10 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useState } from "react";
+import { filmPlayed, markFilmPlayed } from "@/lib/film";
 
 /*
-  Home opening film, about 3 seconds, once per browser session.
+  Home opening film, about 3 seconds, on every page load (a reload or a fresh visit).
 
     0.1s  light streaks rush in from every direction
     1.4s  they collapse into one flash
@@ -12,9 +13,8 @@ import { useEffect, useLayoutEffect, useState } from "react";
 
   All CSS (see .bb-open in globals.css), no animation library and no
   image beyond the 35 KB logo, so it never holds up the page: the page loads
-  underneath the whole time. A tiny script in the layout head hides it on a
-  repeat visit before first paint; this component covers soft navigation.
-  Skipped for visitors who asked for reduced motion. Hidden from screen
+  underneath the whole time. Clicking back to the home page inside the same
+  load does not replay it. Skipped for visitors who asked for reduced motion. Hidden from screen
   readers.
 */
 const STREAKS = Array.from({ length: 72 }, (_, i) => {
@@ -35,12 +35,8 @@ export function OpeningScreen() {
   const [skip, setSkip] = useState(false);
 
   useLayoutEffect(() => {
-    try {
-      if (sessionStorage.getItem("bb-intro")) setSkip(true);
-      else sessionStorage.setItem("bb-intro", "1");
-    } catch {
-      /* private mode: just play it */
-    }
+    if (filmPlayed()) setSkip(true);
+    else markFilmPlayed();
   }, []);
 
   /* When the film is over, take it out of the page completely so nothing of it can linger. */

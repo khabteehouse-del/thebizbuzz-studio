@@ -76,18 +76,6 @@ function Flow({ side }: { side: "l" | "r" }) {
       <svg viewBox="0 0 200 2200" preserveAspectRatio="none" fill="none">
         <path className="main" d="M150 0 C60 200 190 380 110 600 S40 1000 130 1200 S190 1700 90 2200" />
         <path className="main alt" d="M120 0 C30 220 160 420 80 640 S20 1040 100 1240 S160 1740 60 2200" />
-        <path d="M110 600 C80 560 60 560 34 520" />
-        <path d="M110 600 C140 640 160 640 182 690" />
-        <path d="M130 1200 C100 1150 80 1150 52 1100" />
-        <path d="M130 1200 C160 1250 176 1250 192 1310" />
-        <path d="M90 1960 C120 1900 150 1890 184 1850" />
-        <circle cx="110" cy="600" r="3.2" />
-        <circle cx="34" cy="520" r="2" />
-        <circle cx="182" cy="690" r="2" />
-        <circle cx="130" cy="1200" r="3.2" />
-        <circle cx="52" cy="1100" r="2" />
-        <circle cx="192" cy="1310" r="2" />
-        <circle cx="184" cy="1850" r="2" />
       </svg>
     </div>
   );

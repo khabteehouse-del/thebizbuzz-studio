@@ -2,6 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import type { ReactNode } from "react";
+import { OpeningScreen } from "@/components/shared/opening-screen";
 
 /*
   Wraps the BizBuzz site shell (nav, footer, cursor, grain, smooth scroll
@@ -27,6 +28,9 @@ export function SiteChrome({
 
   return (
     <>
+      {/* Outside .page-wrap on purpose: that wrapper has a transform, which would make this fixed screen
+          position itself against the whole page instead of the visitor's screen. */}
+      {pathname === "/" && <OpeningScreen />}
       <div
         className="page-wrap"
         style={{ willChange: "transform, opacity", transform: "translateZ(0)" }}

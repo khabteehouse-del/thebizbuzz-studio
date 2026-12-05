@@ -3025,11 +3025,11 @@ html[data-tone="demos"] .work-tone {
   .faq-chat-in > div:first-child, .faq-chat-reply { animation: none; }
 }
 
-/* Home opening screen: deep black, the logo eases in out of a soft blur, one slow light passes over it, a hairline draws beneath, then it lifts away. 1.3s in all. */
+/* Home opening screen: deep black, the logo eases in out of a soft blur, one slow light passes over it, a hairline draws beneath, then it lifts away. 1.85s in all, ending in a slow dissolve into the page. */
 .bb-open {
   position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center;
   background: radial-gradient(ellipse at 50% 50%, #060a13 0%, #02040a 65%, #010206 100%); pointer-events: none;
-  animation: bb-open-out 0.3s ease-in 1s forwards;
+  animation: bb-open-out 0.9s cubic-bezier(0.45, 0, 0.2, 1) 0.95s forwards;
 }
 .bb-open-glow {
   position: absolute; width: min(80vw, 640px); aspect-ratio: 1.6; border-radius: 999px;
@@ -3038,7 +3038,7 @@ html[data-tone="demos"] .work-tone {
 }
 .bb-open-logo {
   position: relative; width: min(74vw, 500px);
-  animation: bb-open-pop 0.7s cubic-bezier(0.16, 1, 0.3, 1) both, bb-open-lift 0.3s ease-in 1s forwards;
+  animation: bb-open-pop 0.7s cubic-bezier(0.16, 1, 0.3, 1) both, bb-open-lift 0.9s cubic-bezier(0.45, 0, 0.2, 1) 0.95s forwards;
 }
 .bb-open-logo img { display: block; width: 100%; height: auto; filter: drop-shadow(0 0 14px rgba(78, 163, 236, 0.28)); }
 .bb-open-sweep {
@@ -3058,6 +3058,6 @@ html[data-tone="demos"] .work-tone {
 @keyframes bb-open-sweep { from { background-position: 140% 0; } to { background-position: -40% 0; } }
 @keyframes bb-open-glow { 0% { opacity: 0; } 50% { opacity: 1; } 100% { opacity: 0.6; } }
 @keyframes bb-open-line { from { opacity: 0; transform: scaleX(0); } 40% { opacity: 1; } to { opacity: 0.6; transform: scaleX(1); } }
-@keyframes bb-open-lift { to { opacity: 0; transform: scale(1.04); filter: blur(6px); } }
+@keyframes bb-open-lift { to { opacity: 0; transform: scale(1.1); filter: blur(8px); } }
 @keyframes bb-open-out { to { opacity: 0; visibility: hidden; } }
 @media (prefers-reduced-motion: reduce) { .bb-open { display: none; } }

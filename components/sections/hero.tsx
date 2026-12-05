@@ -26,6 +26,9 @@ function choosePathway(pathway: "local" | "ai") {
   window.dispatchEvent(new CustomEvent("enquiry-pathway", { detail: pathway }));
 }
 
+/* The home opening screen starts lifting at about 1s. The hero waits for it, so the headline rises as the screen fades instead of finishing out of sight. */
+const OPEN = 0.95;
+
 export function Hero() {
   const ref = useRef<HTMLElement>(null);
   const isDesktop = useMediaQuery("(min-width: 768px)");
@@ -231,7 +234,7 @@ export function Hero() {
                     animate={{ y: 0 }}
                     transition={{
                       duration: 0.9,
-                      delay: 0.15 + index * 0.08,
+                      delay: OPEN + 0.15 + index * 0.08,
                       ease: [0.22, 1, 0.36, 1],
                     }}
                     className="inline-block"
@@ -266,7 +269,7 @@ export function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{
                 duration: 0.8,
-                delay: 0.55,
+                delay: OPEN + 0.55,
                 ease: [0.22, 1, 0.36, 1],
               }}
               className="mt-5 font-display text-lg font-medium tracking-[-0.015em] text-paper/90 [text-shadow:0_2px_8px_rgba(0,0,0,0.6)] md:mt-7 md:text-3xl"
@@ -279,7 +282,7 @@ export function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{
                 duration: 0.8,
-                delay: 0.65,
+                delay: OPEN + 0.65,
                 ease: [0.22, 1, 0.36, 1],
               }}
               className="mt-6 max-w-md text-justify text-sm leading-relaxed text-muted md:mt-8 md:text-left md:text-base"
@@ -298,7 +301,7 @@ export function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{
                 duration: 0.8,
-                delay: 0.78,
+                delay: OPEN + 0.78,
                 ease: [0.22, 1, 0.36, 1],
               }}
               className="relative mt-9 flex flex-wrap items-center gap-3 md:mt-11 md:gap-4"
@@ -342,7 +345,7 @@ export function Hero() {
           <motion.div
             initial={intro ? { opacity: 0 } : false}
             animate={{ opacity: 1 }}
-            transition={{ duration: 1, delay: 1.2 }}
+            transition={{ duration: 1, delay: OPEN + 1.2 }}
             className="flex flex-col items-center gap-3"
           >
             <span className="section-label before:hidden">Scroll</span>

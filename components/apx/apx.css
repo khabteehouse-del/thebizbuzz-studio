@@ -121,9 +121,9 @@
 .ax-chal::before, .ax-serv::before, .ax-plan-sec::before, .ax-final::before { content: ""; position: absolute; left: -6%; right: -6%; top: -44px; height: 88px; background: var(--bg2); transform: skewY(-2.2deg); box-shadow: 0 -2px 0 rgba(200, 255, 26, 0.4); z-index: 0; }
 
 /* Hero */
-.ax .ax-hero { min-height: 100svh; display: flex; align-items: center; overflow: hidden; padding: 120px 0 90px; }
+.ax .ax-hero { min-height: max(560px, min(56.25vw, calc(100svh - 120px))); display: flex; align-items: center; overflow: hidden; padding: 110px 0 40px; }
 .ax-hero-media { position: absolute; inset: 0; }
-.ax-hero-media .img { object-position: 70% 0%; transform-origin: 70% 0%; animation: ax-slow 20s ease-in-out infinite alternate; }
+.ax-hero-media .img { object-position: 70% 8%; transform-origin: 70% 8%; animation: ax-slow 20s ease-in-out infinite alternate; }
 .ax-hero-media .fade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(6, 6, 6, 0.94) 0%, rgba(6, 6, 6, 0.6) 36%, transparent 62%), linear-gradient(180deg, transparent 70%, var(--bg) 100%); }
 @keyframes ax-slow { to { transform: scale(1.06); } }
 .ax-hero .in { width: 100%; }

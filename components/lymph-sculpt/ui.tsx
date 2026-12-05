@@ -3,13 +3,16 @@
 import { useEffect, useRef, useState } from "react";
 import type { CSSProperties, ReactNode } from "react";
 
-/* One fine gold line that traces a woman resting on her stomach: head, shoulder, waist, hip, leg. */
+/* Two fine gold lines, open and free: the contour of a woman resting on her stomach with her feet lifted
+   (head, slope of the back, waist, rise of the hip, calves), and a small curve beneath for the chest. */
 export function Streak() {
-  const d = "M14 84 C6 84 4 62 10 42 C14 36 14 22 24 18 C34 14 42 22 46 30 C52 34 62 30 74 24 C92 16 118 24 140 34 C156 42 172 28 186 14 C198 4 214 4 226 16 C240 28 262 36 282 38 C292 39 298 84 284 84 Z";
+  const top = "M10 44 C12 32 20 20 32 20 C42 20 46 30 44 38 C48 44 58 40 70 34 C92 24 118 30 140 42 C152 48 160 46 170 36 C182 20 200 10 214 16 C226 22 232 40 242 50 C250 56 258 44 266 32 C270 26 276 16 284 6 C287 2 292 4 290 10";
+  const wash = top + " L290 84 L10 84 Z";
   return (
     <svg className="streak" viewBox="0 0 300 90" preserveAspectRatio="none" aria-hidden>
-      <path className="fill" d={d} />
-      <path className="line" d={d} vectorEffect="non-scaling-stroke" />
+      <path className="fill" d={wash} />
+      <path className="line" d={top} vectorEffect="non-scaling-stroke" />
+      <path className="line soft" d="M14 74 C24 84 44 84 58 73" vectorEffect="non-scaling-stroke" />
     </svg>
   );
 }

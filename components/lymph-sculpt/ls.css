@@ -151,7 +151,14 @@
 @keyframes ls-sheen { 0% { background-position: 100% 0; } 55%, 100% { background-position: 0% 0; } }
 .ls-hero-copy h1::after { content: ""; display: block; width: clamp(90px, 12vw, 170px); height: 1.5px; margin-top: 14px; background: linear-gradient(90deg, #f1d9a0, rgba(241, 217, 160, 0)); transform-origin: 0 50%; animation: ls-line 1.4s var(--ease) 3.1s both; }
 @keyframes ls-line { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-@media (max-width: 899px) { .ls-hero-img .ls-pic { animation: none; } }
+@media (max-width: 899px) {
+  .ls-hero-img { overflow: hidden; }
+  .ls-hero-img .ls-pic { animation-duration: 22s; }
+  .ls-dust { display: block; position: absolute; left: 0; right: 0; top: 0; height: 56.25vw; z-index: 2; pointer-events: none; overflow: hidden; }
+  .ls-dust i { position: absolute; bottom: -8px; left: var(--x); width: calc(var(--s) * 0.9); height: calc(var(--s) * 0.9); border-radius: 50%; background: radial-gradient(circle, #fff3cf, #e8c47c 45%, transparent 72%); opacity: 0; animation: ls-rise-dust-m var(--t) linear var(--d) infinite; }
+  .ls-glow { width: 90px; }
+}
+@keyframes ls-rise-dust-m { 0% { transform: translate(0, 0); opacity: 0; } 15% { opacity: 0.9; } 100% { transform: translate(var(--dx), -56vw); opacity: 0; } }
 
 /* Session cards under the hero: soft glass cards, swipeable on phones */
 .ls-strip { overflow: hidden; padding: 22px 0 26px; background: linear-gradient(180deg, #2e060d, #4d0b16); position: relative; z-index: 3; }

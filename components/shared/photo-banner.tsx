@@ -5,14 +5,13 @@ import type { ReactNode } from "react";
   Page banner with a clean photo (no tint, sweep or specks) and a dark fade on
   the left edge only, so the heading stays readable and the picture stays
   vivid. Without a picture it shows a drawn navy-to-cyan banner, so a page can
-  go live before its photo is ready: add src and mobileSrc later.
+  go live before its photo is ready: add src later.
 */
 export function PhotoBanner({
   label,
   title,
   text,
   src,
-  mobileSrc,
   alt = "",
   position = "100% 50%",
   priority = true,
@@ -22,24 +21,26 @@ export function PhotoBanner({
   title: string;
   text: string;
   src?: string;
-  mobileSrc?: string;
   alt?: string;
   position?: string;
   priority?: boolean;
   children?: ReactNode;
 }) {
   return (
-    <div className="relative isolate overflow-hidden rounded-3xl border border-line p-6 sm:p-10 md:flex md:min-h-[26rem] md:items-center md:p-14">
+    <div className="relative isolate overflow-hidden rounded-3xl border border-line md:flex md:min-h-[26rem] md:items-center md:p-14">
       {src ? (
         <>
-          <Image
-            src={mobileSrc ?? src}
-            alt={alt}
-            fill
-            priority={priority}
-            sizes="100vw"
-            className="-z-20 object-cover md:hidden"
-          />
+          {/* Phone: the whole wide picture (every person in it), text beneath */}
+          <div className="relative aspect-[3/1] w-full md:hidden">
+            <Image
+              src={src}
+              alt={alt}
+              fill
+              priority={priority}
+              sizes="100vw"
+              className="object-cover"
+            />
+          </div>
           <Image
             src={src}
             alt=""
@@ -61,7 +62,7 @@ export function PhotoBanner({
         />
       )}
       <div
-        className={`hero-seq relative md:max-w-[34%] ${src ? "max-md:rounded-2xl max-md:bg-[#060c1a]/65 max-md:p-4" : "md:max-w-xl"}`}
+        className={`hero-seq relative p-6 sm:p-10 md:p-0 ${src ? "md:max-w-[34%]" : "md:max-w-xl"}`}
       >
         <p className="section-label">{label}</p>
         <h1 className="mt-7 font-display text-3xl font-medium leading-[1.08] tracking-[-0.035em] text-paper sm:text-4xl md:text-5xl">

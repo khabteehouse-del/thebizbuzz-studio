@@ -17,7 +17,6 @@ export default function ServicesPage() {
       <div className="shell relative z-10 pb-14 md:pb-20">
         <PhotoBanner
           src="/images/banners/services-banner.jpg"
-          mobileSrc="/images/banners/services-banner-mobile.jpg"
           alt="Three confident professionals in a dark modern hall with glowing light ribbons"
           label="Services"
           title="Everything we build for you"

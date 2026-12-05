@@ -19,7 +19,6 @@ export default function DemosPage() {
       <div className="shell relative z-10">
         <PhotoBanner
           src="/images/banners/demos-banner.jpg"
-          mobileSrc="/images/banners/demos-banner-mobile.jpg"
           alt="Two women and a man pointing at a wall of glowing website designs"
           label="Demo designs"
           title="Concept sites built for your trade"

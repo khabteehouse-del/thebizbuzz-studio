@@ -15,8 +15,8 @@ export function BodyMap() {
         <svg viewBox="0 0 240 580" aria-hidden>
           <defs>
             <linearGradient id="lsBody" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stopColor="#8fd6d2" stopOpacity="0.34" />
-              <stop offset="1" stopColor="#17465f" stopOpacity="0.1" />
+              <stop offset="0" stopColor="#f2b29b" stopOpacity="0.8" />
+              <stop offset="1" stopColor="#e9967c" stopOpacity="0.35" />
             </linearGradient>
             <path
               id="lsHalf"
@@ -27,9 +27,9 @@ export function BodyMap() {
               d="M84 548 C80 490 92 430 88 384 C92 340 108 304 114 274 M46 284 C54 236 64 196 76 134 M98 236 C102 196 100 150 108 108 L111 86"
             />
           </defs>
-          <ellipse cx="120" cy="40" rx="19" ry="24" fill="url(#lsBody)" stroke="#8fd6d2" strokeOpacity="0.7" strokeWidth="1" />
-          <use href="#lsHalf" fill="url(#lsBody)" stroke="#8fd6d2" strokeOpacity="0.7" strokeWidth="1" />
-          <use href="#lsHalf" fill="url(#lsBody)" stroke="#8fd6d2" strokeOpacity="0.7" strokeWidth="1" transform="translate(240 0) scale(-1 1)" />
+          <ellipse cx="120" cy="40" rx="19" ry="24" fill="url(#lsBody)" stroke="#b9573f" strokeOpacity="0.75" strokeWidth="1" />
+          <use href="#lsHalf" fill="url(#lsBody)" stroke="#b9573f" strokeOpacity="0.75" strokeWidth="1" />
+          <use href="#lsHalf" fill="url(#lsBody)" stroke="#b9573f" strokeOpacity="0.75" strokeWidth="1" transform="translate(240 0) scale(-1 1)" />
           <use href="#lsFlow" className="flow" fill="none" />
           <use href="#lsFlow" className="flow" fill="none" transform="translate(240 0) scale(-1 1)" />
         </svg>

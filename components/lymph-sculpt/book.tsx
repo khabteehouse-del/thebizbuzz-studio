@@ -52,7 +52,7 @@ export function BookForm() {
         <textarea name="note" rows={3} />
       </label>
       <div className="wide act">
-        <Btn label="Request my session" type="submit" variant="light" />
+        <Btn label="Request my session" type="submit" />
         {sent && <p role="status">Your email app should open with the request ready to send.</p>}
       </div>
     </form>

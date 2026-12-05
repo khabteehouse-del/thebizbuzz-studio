@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { CSSProperties, ReactNode } from "react";
 
-/* Petal button: a champagne ripple blooms out from the arrow on hover. */
+/* Button: a soft light sweeps across it on hover. */
 export function Btn({
   label,
   href,
@@ -83,7 +83,7 @@ export function Pic({
   );
 }
 
-/* Fade in, or "drain" an image in from the top like a falling water line. */
+/* Fade up, or "bloom": a picture opens from its centre while settling in. */
 export function Rv({
   children,
   kind = "fade",
@@ -91,7 +91,7 @@ export function Rv({
   className,
 }: {
   children: ReactNode;
-  kind?: "fade" | "drain";
+  kind?: "fade" | "bloom";
   d?: number;
   className?: string;
 }) {
@@ -102,15 +102,22 @@ export function Rv({
   );
 }
 
-/* Moving water line between two sections. */
-export function Wave({ color }: { color: string }) {
+/* Rotating seal of words that sits on the corner of the hero picture. */
+export function Seal() {
   return (
-    <div className="ls-wave" aria-hidden>
-      <svg viewBox="0 0 2400 120" preserveAspectRatio="none">
-        <g fill={color}>
-          <path d="M0 70 Q150 20 300 70 T600 70 T900 70 T1200 70 V120 H0Z" />
-          <path transform="translate(1200 0)" d="M0 70 Q150 20 300 70 T600 70 T900 70 T1200 70 V120 H0Z" />
+    <div className="ls-seal" aria-hidden>
+      <svg viewBox="0 0 200 200">
+        <defs>
+          <path id="lsRing" d="M100 100 m-74 0 a74 74 0 1 1 148 0 a74 74 0 1 1 -148 0" />
+        </defs>
+        <g className="spin">
+          <text>
+            <textPath href="#lsRing" startOffset="0">
+              Drainage · Maderotherapy · Sculpting ·
+            </textPath>
+          </text>
         </g>
+        <path className="leaf" d="M100 74c13 16 20 27 20 39a20 20 0 0 1-40 0c0-12 7-23 20-39Z" />
       </svg>
     </div>
   );

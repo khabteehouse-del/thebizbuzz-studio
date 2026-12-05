@@ -1,44 +1,56 @@
-import { Btn, Draw, Pic, Rv, Wave } from "./ui";
+import { Btn, Draw, Pic, Rv, Seal } from "./ui";
 import { BodyMap } from "./bodymap";
 import { BookForm } from "./book";
 import { brand, faqs, lessons, principles, sessions, sheet, steps } from "./data";
 
 export function Hero() {
   return (
-    <section className="ls-hero">
-      <div className="ls-hero-media">
-        <Pic src="/images/lymph-sculpt/hero.jpg" alt="Three women relaxing in a candlelit spa" pos="70% 40%" priority />
-      </div>
-      <div className="ls-wrap ls-hero-copy">
-        <p className="ls-kick">Brazilian lymphatic specialist and maderotherapy</p>
-        <h1>
-          Drain. <em className="fill">Sculpt.</em> Glow.
-        </h1>
-        <p className="ls-lead">
-          Slow, skilled hands that move fluid, soften puffiness and shape your natural curves. In the studio, or
-          online from home.
-        </p>
-        <div className="ls-actions">
-          <Btn label="Book a session" href="#book" />
-          <Draw label="Explore the body map" href="#map" />
+    <section className="ls-hero" data-bg="#fbf3ea">
+      <span className="ls-blob b1" aria-hidden />
+      <span className="ls-blob b2" aria-hidden />
+      <div className="ls-wrap ls-hero-top">
+        <div>
+          <p className="ls-kick">Brazilian lymphatic specialist and maderotherapy</p>
+          <h1>
+            <span className="w"><span>Drain.</span></span>{" "}
+            <span className="w s"><span><em className="scr">Sculpt</em></span></span>{" "}
+            <span className="w"><span>Glow.</span></span>
+          </h1>
         </div>
-        <ul className="ls-chips">
-          <li>Studio sessions</li>
-          <li>Live online classes</li>
-          <li>At-home tutorials</li>
-        </ul>
+        <div className="ls-hero-side">
+          <p className="ls-lead">
+            Slow, skilled hands that move fluid, soften puffiness and shape your natural curves. In the studio, or
+            online from home.
+          </p>
+          <div className="ls-actions">
+            <Btn label="Book a session" href="#book" />
+            <Draw label="Explore the body map" href="#map" />
+          </div>
+        </div>
       </div>
-      <Wave color="#f3efe9" />
+      <div className="ls-wrap">
+        <div className="ls-hero-frame">
+          <div className="ls-hero-img">
+            <Pic src="/images/lymph-sculpt/hero.jpg" alt="A woman relaxing during a candlelit lymphatic massage" pos="60% 50%" priority />
+          </div>
+          <Seal />
+          <ul className="ls-chips">
+            <li>Studio sessions</li>
+            <li>Live online classes</li>
+            <li>At-home tutorials</li>
+          </ul>
+        </div>
+      </div>
     </section>
   );
 }
 
 export function Method() {
   return (
-    <section id="method" className="ls-sec pearl">
+    <section id="method" className="ls-sec" data-bg="#f8e1d5">
       <div className="ls-wrap">
         <Rv>
-          <p className="ls-kick dark">The method</p>
+          <p className="ls-kick">The method</p>
           <h2 className="ls-big">
             Your lymphatic system has no pump of its own. <em>It relies on movement,</em> and on skilled hands.
           </h2>
@@ -53,36 +65,34 @@ export function Method() {
           ))}
         </div>
       </div>
-      <Wave color="#0b2236" />
     </section>
   );
 }
 
 export function MapSection() {
   return (
-    <section id="map" className="ls-sec deep">
+    <section id="map" className="ls-sec" data-bg="#e1ebd7">
       <div className="ls-wrap">
         <Rv>
           <p className="ls-kick">Body map</p>
-          <h2 className="ls-big light">
-            Tap a point. <em>See exactly</em> where we work.
+          <h2 className="ls-big">
+            Tap a point. See <em className="scr">exactly</em> where we work.
           </h2>
         </Rv>
         <BodyMap />
       </div>
-      <Wave color="#e8e0d4" />
     </section>
   );
 }
 
 export function Sessions() {
   return (
-    <section id="sessions" className="ls-sec sand">
+    <section id="sessions" className="ls-sec" data-bg="#fbe7d0">
       <div className="ls-wrap">
         <Rv>
-          <p className="ls-kick dark">Sessions</p>
+          <p className="ls-kick">Sessions</p>
           <h2 className="ls-big">
-            Four ways to <em>begin.</em>
+            Four ways to <em className="scr">begin</em>
           </h2>
         </Rv>
         <div className="ls-sessions">
@@ -112,19 +122,18 @@ export function Sessions() {
         </div>
         <p className="ls-note">Sample prices for this preview. Final session lengths and prices are set by the studio.</p>
       </div>
-      <Wave color="#f3efe9" />
     </section>
   );
 }
 
 export function Ritual() {
   return (
-    <section id="ritual" className="ls-sec pearl">
+    <section id="ritual" className="ls-sec" data-bg="#f6dccf">
       <div className="ls-wrap">
         <Rv>
-          <p className="ls-kick dark">Your visit</p>
+          <p className="ls-kick">Your visit</p>
           <h2 className="ls-big">
-            Four quiet <em>tides.</em>
+            Four soft <em className="scr">steps</em>
           </h2>
         </Rv>
         <ol className="ls-stack">
@@ -140,26 +149,25 @@ export function Ritual() {
           ))}
         </ol>
       </div>
-      <Wave color="#06121d" />
     </section>
   );
 }
 
 export function Learn() {
   return (
-    <section id="learn" className="ls-sec ink">
+    <section id="learn" className="ls-sec" data-bg="#d6e9dd">
       <div className="ls-wrap ls-learn">
         <Rv className="ls-learn-copy">
           <p className="ls-kick">Learn at home</p>
-          <h2 className="ls-big light">
-            Take the <em>routine</em> home with you.
+          <h2 className="ls-big">
+            Take the <em className="scr">routine</em> home with you.
           </h2>
           <p className="ls-lead">
             Short, easy tutorials and personal online classes, so the work continues between visits. A few calm
             minutes each night is all it takes.
           </p>
           <div className="ls-actions">
-            <Btn label="Book an online class" href="#book" variant="light" />
+            <Btn label="Book an online class" href="#book" />
             <Draw label="Shop my picks" href={brand.shop} />
           </div>
         </Rv>
@@ -177,42 +185,42 @@ export function Learn() {
           ))}
         </ul>
       </div>
-      <Wave color="#f3efe9" />
     </section>
   );
 }
 
 export function Gallery() {
   return (
-    <section className="ls-sec pearl tight">
+    <section className="ls-sec tight" data-bg="#fbf0e2">
       <div className="ls-wrap">
         <Rv>
-          <p className="ls-kick dark">The feeling</p>
+          <p className="ls-kick">The feeling</p>
           <h2 className="ls-big">
-            Soft light. Slow hands. <em>Lighter you.</em>
+            Soft light. Slow hands. <em className="scr">Lighter you</em>
           </h2>
         </Rv>
         <div className="ls-gal">
           {Array.from({ length: 9 }, (_, k) => (
-            <Rv key={k} kind="drain" d={(k % 3) * 110}>
-              <Pic src={sheet(k + 1)} alt="" pos="50% 40%" />
-            </Rv>
+            <div key={k} className="ls-gtile" data-par={[-0.07, 0.06, -0.11][k % 3]}>
+              <Rv kind="bloom" d={(k % 3) * 90}>
+                <Pic src={sheet(k + 1)} alt="" pos="50% 40%" />
+              </Rv>
+            </div>
           ))}
         </div>
       </div>
-      <Wave color="#e8e0d4" />
     </section>
   );
 }
 
 export function Faq() {
   return (
-    <section id="faq" className="ls-sec sand">
+    <section id="faq" className="ls-sec" data-bg="#f8e1d5">
       <div className="ls-wrap ls-faq">
         <Rv>
-          <p className="ls-kick dark">Questions</p>
+          <p className="ls-kick">Questions</p>
           <h2 className="ls-big">
-            Good to <em>know.</em>
+            Good to <em className="scr">know</em>
           </h2>
         </Rv>
         <div className="ls-faq-list">
@@ -224,19 +232,18 @@ export function Faq() {
           ))}
         </div>
       </div>
-      <Wave color="#06121d" />
     </section>
   );
 }
 
 export function Book() {
   return (
-    <section id="book" className="ls-sec ink last">
+    <section id="book" className="ls-sec last" data-bg="#f3c9b3">
       <div className="ls-wrap ls-book">
         <Rv className="ls-book-copy">
           <p className="ls-kick">Book</p>
-          <h2 className="ls-big light">
-            Ready to feel <em>lighter?</em>
+          <h2 className="ls-big">
+            Ready to feel <em className="scr">lighter?</em>
           </h2>
           <p className="ls-lead">
             Tell us what you would like and when. We reply personally, usually within a day.

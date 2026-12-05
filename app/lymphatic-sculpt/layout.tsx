@@ -1,16 +1,23 @@
 import type { Metadata, Viewport } from "next";
-import { Albert_Sans, Fraunces } from "next/font/google";
+import { Cormorant_Garamond, Jost, Pinyon_Script } from "next/font/google";
 import "@/components/lymph-sculpt/ls.css";
 
-const display = Fraunces({
+const display = Cormorant_Garamond({
   subsets: ["latin"],
-  weight: ["300", "400", "500"],
+  weight: ["300", "400", "500", "600"],
   style: ["normal", "italic"],
   variable: "--ls-display",
   display: "swap",
 });
 
-const sans = Albert_Sans({
+const script = Pinyon_Script({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--ls-script",
+  display: "swap",
+});
+
+const sans = Jost({
   subsets: ["latin"],
   variable: "--ls-sans",
   display: "swap",
@@ -23,11 +30,11 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#06121d",
+  themeColor: "#fbf3ea",
 };
 
 export default function LymphaticSculptLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
-  return <div className={`${display.variable} ${sans.variable}`}>{children}</div>;
+  return <div className={`${display.variable} ${script.variable} ${sans.variable}`}>{children}</div>;
 }

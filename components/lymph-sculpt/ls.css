@@ -365,3 +365,20 @@
 .ls-hero .ls-lead { color: #fff6ee; text-shadow: 0 1px 14px rgba(30, 4, 10, 0.95), 0 0 2px rgba(30, 4, 10, 0.6); }
 .ls-hero h1 { text-shadow: 0 4px 40px rgba(30, 4, 10, 0.5); }
 .ls-hero .ls-draw { text-shadow: 0 1px 12px rgba(30, 4, 10, 0.9); }
+
+/* The method: fine gold lines in the side margins, wide screens only */
+.ls-flow { display: none; }
+@media (min-width: 1300px) {
+  .ls-sec.lite { overflow: hidden; }
+  .ls-flow { display: block; position: absolute; top: 4%; bottom: 4%; width: calc((100% - 1180px) / 2); max-width: 300px; min-width: 70px; pointer-events: none; z-index: 1; -webkit-mask-image: linear-gradient(180deg, transparent, #000 12%, #000 88%, transparent); mask-image: linear-gradient(180deg, transparent, #000 12%, #000 88%, transparent); }
+  .ls-flow.l { left: 0; }
+  .ls-flow.r { right: 0; transform: scaleX(-1); }
+  .ls-flow svg { width: 100%; height: 100%; display: block; }
+  .ls-flow path { stroke: #a97b25; stroke-opacity: 0.34; stroke-width: 1; vector-effect: non-scaling-stroke; stroke-linecap: round; }
+  .ls-flow path.alt { stroke-opacity: 0.2; }
+  .ls-flow path.main { stroke-dasharray: 3 11; animation: ls-flow-run 26s linear infinite; }
+  .ls-flow path.main.alt { animation-duration: 34s; animation-direction: reverse; }
+  .ls-flow circle { fill: #f7dfe0; stroke: #a97b25; stroke-opacity: 0.5; stroke-width: 1; vector-effect: non-scaling-stroke; }
+}
+@keyframes ls-flow-run { to { stroke-dashoffset: -280; } }
+@media (prefers-reduced-motion: reduce) { .ls-flow path.main { animation: none; } }

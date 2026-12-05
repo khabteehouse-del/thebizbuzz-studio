@@ -1,6 +1,5 @@
 import { Btn, Draw, Pic, Rv } from "./ui";
 import { BodyMap } from "./bodymap";
-import { Fig } from "./figures";
 import { BookForm } from "./book";
 import { brand, faqs, lessons, principles, sessions, sheet, steps } from "./data";
 
@@ -54,7 +53,6 @@ export function Hero() {
 export function Method() {
   return (
     <section id="method" className="ls-sec lite" data-bg="#f7dfe0">
-      <Fig pose="lying" className="br" />
       <div className="ls-wrap">
         <Rv>
           <p className="ls-kick">The method</p>
@@ -84,7 +82,6 @@ export function Method() {
 export function MapSection() {
   return (
     <section id="map" className="ls-sec" data-bg="#5a0f1d">
-      <Fig pose="reclined" className="tr" />
       <div className="ls-wrap">
         <Rv>
           <p className="ls-kick">Body map</p>
@@ -101,7 +98,6 @@ export function MapSection() {
 export function Sessions() {
   return (
     <section id="sessions" className="ls-sec" data-bg="#3f0912">
-      <Fig pose="lying" className="tr flip" />
       <div className="ls-wrap">
         <Rv>
           <p className="ls-kick">Sessions</p>
@@ -143,7 +139,6 @@ export function Sessions() {
 export function Ritual() {
   return (
     <section id="ritual" className="ls-sec" data-bg="#4d0b16">
-      <Fig pose="reclined" className="tr flip" />
       <div className="ls-wrap">
         <Rv>
           <p className="ls-kick">Your visit</p>
@@ -171,7 +166,6 @@ export function Ritual() {
 export function Learn() {
   return (
     <section id="learn" className="ls-sec lite" data-bg="#f3d3d5">
-      <Fig pose="reclined" className="bl flip" />
       <div className="ls-wrap ls-learn">
         <Rv className="ls-learn-copy">
           <p className="ls-kick">Learn at home</p>
@@ -232,7 +226,6 @@ export function Gallery() {
 export function Faq() {
   return (
     <section id="faq" className="ls-sec lite" data-bg="#f7dfe0">
-      <Fig pose="lying" className="bl" />
       <div className="ls-wrap ls-faq">
         <Rv>
           <p className="ls-kick">Questions</p>
@@ -256,7 +249,6 @@ export function Faq() {
 export function Book() {
   return (
     <section id="book" className="ls-sec last" data-bg="#6a1220">
-      <Fig pose="reclined" className="br flip" />
       <div className="ls-wrap ls-book">
         <Rv className="ls-book-copy">
           <p className="ls-kick">Book</p>

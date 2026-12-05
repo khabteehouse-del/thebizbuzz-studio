@@ -132,8 +132,16 @@
 
 
 /* Hero life: candle glow, rising gold dust, slow push-in, a sheen across the last word */
-.ls-hero-img .ls-pic { animation: ls-push 30s ease-in-out 5s infinite alternate; transform-origin: 40% 50%; }
-@keyframes ls-push { from { transform: scale(1); } to { transform: scale(1.07); } }
+/* Slow camera: face, then arms and back, then hip and hands, then wide again. Transform only, so the photo stays sharp. */
+.ls-hero-img { overflow: hidden; }
+.ls-cam { position: absolute; inset: 0; transform-origin: 50% 50%; will-change: transform; animation: ls-cam 52s linear 4.6s infinite; backface-visibility: hidden; }
+@keyframes ls-cam {
+  0%   { transform: translate3d(0, 0, 0) scale(1.03); animation-timing-function: cubic-bezier(0.45, 0, 0.35, 1); }
+  26%  { transform: translate3d(6.5%, 1.5%, 0) scale(1.14); animation-timing-function: cubic-bezier(0.45, 0, 0.35, 1); }
+  52%  { transform: translate3d(1%, -4.5%, 0) scale(1.1); animation-timing-function: cubic-bezier(0.45, 0, 0.35, 1); }
+  78%  { transform: translate3d(-6.5%, -3%, 0) scale(1.14); animation-timing-function: cubic-bezier(0.45, 0, 0.35, 1); }
+  100% { transform: translate3d(0, 0, 0) scale(1.03); }
+}
 .ls-glow { position: absolute; z-index: 1; width: clamp(70px, 9vw, 150px); aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 50%; background: radial-gradient(circle, rgba(255, 214, 140, 0.55), rgba(255, 190, 110, 0.18) 45%, transparent 70%); mix-blend-mode: screen; pointer-events: none; animation: ls-flick 4.6s ease-in-out infinite; }
 .ls-glow.g1 { left: 7%; top: 44%; }
 .ls-glow.g2 { left: 40.5%; top: 36.7%; animation-delay: -1.3s; }
@@ -153,10 +161,17 @@
 @keyframes ls-line { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @media (max-width: 899px) {
   .ls-hero-img { overflow: hidden; }
-  .ls-hero-img .ls-pic { animation-duration: 22s; }
+  .ls-cam { animation: ls-cam-m 44s linear 4.6s infinite; }
   .ls-dust { display: block; position: absolute; left: 0; right: 0; top: 0; height: 56.25vw; z-index: 2; pointer-events: none; overflow: hidden; }
   .ls-dust i { position: absolute; bottom: -8px; left: var(--x); width: calc(var(--s) * 0.9); height: calc(var(--s) * 0.9); border-radius: 50%; background: radial-gradient(circle, #fff3cf, #e8c47c 45%, transparent 72%); opacity: 0; animation: ls-rise-dust-m var(--t) linear var(--d) infinite; }
   .ls-glow { width: 90px; }
+}
+@keyframes ls-cam-m {
+  0%   { transform: translate3d(0, 0, 0) scale(1.05); animation-timing-function: cubic-bezier(0.45, 0, 0.35, 1); }
+  26%  { transform: translate3d(15%, 2%, 0) scale(1.35); animation-timing-function: cubic-bezier(0.45, 0, 0.35, 1); }
+  52%  { transform: translate3d(3%, -8%, 0) scale(1.28); animation-timing-function: cubic-bezier(0.45, 0, 0.35, 1); }
+  78%  { transform: translate3d(-14%, -6%, 0) scale(1.35); animation-timing-function: cubic-bezier(0.45, 0, 0.35, 1); }
+  100% { transform: translate3d(0, 0, 0) scale(1.05); }
 }
 @keyframes ls-rise-dust-m { 0% { transform: translate(0, 0); opacity: 0; } 15% { opacity: 0.9; } 100% { transform: translate(var(--dx), -56vw); opacity: 0; } }
 
@@ -341,7 +356,7 @@
   .ls-strip { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
   .ls-half[aria-hidden] { display: none; }
   .ls-veil { display: none; }
-  .ls-seal .spin, .ls-dot::before, .ls-fig .flow, .ls-hero-img, .ls-hero-img .ls-pic img, .ls-hero h1 .w > span, .ls-hero-side, .ls-stage, .ls-index-more { animation: none; }
+  .ls-cam, .ls-seal .spin, .ls-dot::before, .ls-fig .flow, .ls-hero-img, .ls-hero-img .ls-pic img, .ls-hero h1 .w > span, .ls-hero-side, .ls-stage, .ls-index-more { animation: none; }
   .ls [data-par] { transform: none; }
 }
 

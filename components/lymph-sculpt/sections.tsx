@@ -16,11 +16,13 @@ export function Hero() {
     <>
       <section className="ls-hero" data-bg="#4d0b16">
         <div className="ls-hero-img">
-          <Pic src="/images/lymph-sculpt/hero.jpg" alt="A woman relaxing during a candlelit lymphatic massage" pos="55% 40%" priority />
-          <span className="ls-glow g1" aria-hidden />
-          <span className="ls-glow g2" aria-hidden />
-          <span className="ls-glow g3" aria-hidden />
-          <span className="ls-glow g4" aria-hidden />
+          <div className="ls-cam">
+            <Pic src="/images/lymph-sculpt/hero.jpg" alt="A woman relaxing during a candlelit lymphatic massage" pos="55% 40%" priority />
+            <span className="ls-glow g1" aria-hidden />
+            <span className="ls-glow g2" aria-hidden />
+            <span className="ls-glow g3" aria-hidden />
+            <span className="ls-glow g4" aria-hidden />
+          </div>
         </div>
         <div className="ls-hero-wash" aria-hidden />
         <div className="ls-dust" aria-hidden>

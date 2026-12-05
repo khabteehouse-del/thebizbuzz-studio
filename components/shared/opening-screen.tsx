@@ -1,6 +1,6 @@
 "use client";
 
-import { useLayoutEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useState } from "react";
 
 /*
   Home opening film, about 3 seconds, once per browser session.
@@ -41,6 +41,12 @@ export function OpeningScreen() {
     } catch {
       /* private mode: just play it */
     }
+  }, []);
+
+  /* When the film is over, take it out of the page completely so nothing of it can linger. */
+  useEffect(() => {
+    const t = window.setTimeout(() => setSkip(true), 3500);
+    return () => window.clearTimeout(t);
   }, []);
 
   if (skip) return null;

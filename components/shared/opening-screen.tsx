@@ -1,6 +1,6 @@
 /*
   Opening screen for the home page. Pure CSS, no script, no animation
-  library: it paints with the first frame, plays for about 1.2 seconds, then
+  library: it paints with the first frame, plays for about 1.3 seconds, then
   fades itself out and stops catching clicks (see .bb-open in globals.css).
   The page underneath keeps loading the whole time, so it never delays the
   site. The logo is a 30 KB WebP made for this screen, preloaded by the
@@ -15,6 +15,7 @@ export function OpeningScreen() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/images/logo/logo-load.webp" alt="" width={640} height={170} fetchPriority="high" decoding="async" />
         <span className="bb-open-sweep" />
+        <span className="bb-open-line" />
       </div>
     </div>
   );

@@ -76,11 +76,11 @@ export function BlogStrip() {
           </Link>
         )}
         <div className={featured ? "grid content-between gap-3" : "grid gap-3 md:grid-cols-3 md:gap-4"}>
-          {latest.map((post) => (
+          {latest.map((post, i) => (
             <Link
               key={post.slug}
               href={`/blog/${post.slug}`}
-              className="group flex items-center gap-4 rounded-xl border border-line blog-card p-3 transition-colors duration-300 hover:border-paper/20"
+              className={`group items-center gap-4 rounded-xl border border-line blog-card p-3 transition-colors duration-300 hover:border-paper/20 ${i >= 2 ? "hidden md:flex" : "flex"}`}
             >
               {post.image && (
                 <div className="relative aspect-[16/10] w-24 shrink-0 overflow-hidden rounded-md border border-line sm:w-28">
@@ -108,6 +108,15 @@ export function BlogStrip() {
             </Link>
           ))}
         </div>
+        </div>
+        <div className="mt-8 flex justify-center">
+          <Link
+            href="/blog"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-[3px] border border-accent-soft/60 bg-accent/10 px-6 py-3.5 text-sm font-medium text-paper transition-colors duration-200 hover:bg-accent/20 sm:w-auto"
+          >
+            View all posts
+            <span aria-hidden="true">&rarr;</span>
+          </Link>
         </div>
       </div>
     </section>

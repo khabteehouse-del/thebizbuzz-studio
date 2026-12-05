@@ -3,7 +3,18 @@
 import { useEffect, useRef, useState } from "react";
 import type { CSSProperties, ReactNode } from "react";
 
-/* Button: a soft light sweeps across it on hover. */
+/* One fine gold line that traces a woman resting on her stomach: head, shoulder, waist, hip, leg. */
+export function Streak() {
+  const d = "M14 84 C6 84 4 62 10 42 C14 36 14 22 24 18 C34 14 42 22 46 30 C52 34 62 30 74 24 C92 16 118 24 140 34 C156 42 172 28 186 14 C198 4 214 4 226 16 C240 28 262 36 282 38 C292 39 298 84 284 84 Z";
+  return (
+    <svg className="streak" viewBox="0 0 300 90" preserveAspectRatio="none" aria-hidden>
+      <path className="fill" d={d} />
+      <path className="line" d={d} vectorEffect="non-scaling-stroke" />
+    </svg>
+  );
+}
+
+/* Button: its outline is the reclining silhouette. */
 export function Btn({
   label,
   href,
@@ -18,10 +29,8 @@ export function Btn({
   const cls = `ls-btn ${variant}`;
   const inner: ReactNode = (
     <>
+      <Streak />
       <span className="t">{label}</span>
-      <svg className="ar" viewBox="0 0 16 16" fill="none" aria-hidden>
-        <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
-      </svg>
     </>
   );
   return href ? (

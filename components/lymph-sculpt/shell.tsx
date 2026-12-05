@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { ReactNode } from "react";
-import { Btn } from "./ui";
+import { Btn, Streak } from "./ui";
 import { brand, nav } from "./data";
 
 /*
@@ -137,7 +137,8 @@ export function Shell({ children }: { children: ReactNode }) {
       <main id="top">{children}</main>
 
       <a href="#book" className={`ls-dock${dock ? " on" : ""}`} aria-hidden={!dock} tabIndex={dock ? 0 : -1}>
-        Book a session
+        <Streak />
+        <span className="t">Book a session</span>
       </a>
     </div>
   );

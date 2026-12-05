@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Jost } from "next/font/google";
 import "@/components/pretty-jin/pj.css";
+import "@/components/pretty-skin/ps.css";
 
 const serif = Cormorant_Garamond({
   subsets: ["latin"],

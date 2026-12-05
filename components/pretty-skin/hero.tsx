@@ -16,16 +16,20 @@ export function Hero() {
     <section ref={ref} id="top" className="pj-hero">
       {/* Replace hero-desktop.webp and hero-mobile.webp with the generated images, same file names. */}
       <motion.div className="bg" style={{ y: bgY, scale: bgScale }}>
-        <picture>
-          <source media="(max-width: 760px)" srcSet="/images/pretty-jin/hero-mobile.webp" />
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="/images/pretty-jin/hero-desktop.webp"
-            alt="A woman with glowing, even skin in a soft spa robe"
-            fetchPriority="high"
-            decoding="async"
-          />
-        </picture>
+        <div className="ps-frame">
+          <div className="ps-cam">
+            <picture>
+              <source media="(max-width: 760px)" srcSet="/images/pretty-jin/hero-mobile.webp" />
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/pretty-jin/hero-desktop.webp"
+                alt="A woman with glowing, even skin in a soft spa robe"
+                fetchPriority="high"
+                decoding="async"
+              />
+            </picture>
+          </div>
+        </div>
       </motion.div>
 
       <div ref={scene} className="pj-scene" aria-hidden>

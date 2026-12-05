@@ -67,21 +67,17 @@
 /* Buttons: fine hairline frame, small caps, a peach fill wipes in from the left. No movement toward the pointer. */
 
 
-/* Buttons: a single fine line shaped like a woman resting on her stomach. Text sits inside the curves. */
-.ls .ls-btn, .ls .ls-dock { --stroke: #d6ad63; --wash: rgba(227, 191, 120, 0.16); --ink: #f7e6bf; --hov: #3a0810; position: relative; isolation: isolate; display: inline-grid; place-items: center; min-width: 290px; height: 90px; padding: 42px 44px 8px; border: 0; background: none; cursor: pointer; white-space: nowrap; color: var(--ink); font: 500 11px/1 var(--ls-sans), sans-serif; letter-spacing: 0.3em; text-transform: uppercase; transition: color 0.5s var(--ease); }
-.ls .ls-btn .streak, .ls .ls-dock .streak { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; overflow: visible; }
-.ls .streak .line { fill: none; stroke: var(--stroke); stroke-width: 1.1; stroke-linejoin: round; transition: stroke 0.5s; }
-.ls .streak .fill { fill: var(--wash); opacity: 0; transition: opacity 0.6s var(--ease); }
-.ls .streak .line.soft { stroke-width: 0.8; opacity: 0.7; }
-.ls .ls-btn:hover .streak .line, .ls .ls-btn:focus-visible .streak .line { stroke: #f4dfae; filter: drop-shadow(0 0 5px rgba(240, 215, 156, 0.6)); }
+/* Buttons: a one-line drawing of a woman at rest, with the label beneath it. */
+.ls .ls-btn, .ls .ls-dock { --ink: #f7e6bf; position: relative; isolation: isolate; display: inline-grid; justify-items: center; align-content: end; gap: 10px; min-width: 360px; padding: 4px 24px 8px; border: 0; background: none; cursor: pointer; white-space: nowrap; color: var(--ink); font: 500 11px/1 var(--ls-sans), sans-serif; letter-spacing: 0.3em; text-transform: uppercase; transition: color 0.5s var(--ease); }
+.ls .ls-btn .streak, .ls .ls-dock .streak { display: block; width: 100%; height: auto; max-width: 360px; transition: filter 0.6s var(--ease), transform 0.8s var(--ease); }
 .ls .ls-btn:hover, .ls .ls-btn:focus-visible { color: #fff4d8; }
-.ls .ls-btn:hover .streak .fill, .ls .ls-btn:focus-visible .streak .fill, .ls .ls-dock:hover .streak .fill { opacity: 1; }
-.ls .ls-pill .ls-btn { min-width: 170px; height: 50px; padding: 22px 26px 3px; margin: -2px 0; font-size: 10px; letter-spacing: 0.26em; }
-.ls .lite .ls-btn, .ls-form .ls-btn { --stroke: #a97b25; --wash: rgba(122, 22, 38, 0.1); --ink: #6a1220; }
-.ls-dock { display: grid; position: fixed; left: 50%; bottom: 12px; z-index: 90; transform: translate(-50%, 160%); width: min(86vw, 340px); transition: transform 0.6s var(--ease), color 0.5s; }
+.ls .ls-btn:hover .streak, .ls .ls-btn:focus-visible .streak { filter: brightness(1.15) drop-shadow(0 0 7px rgba(240, 215, 156, 0.7)); transform: translateY(-2px); }
+.ls .ls-pill .ls-btn { min-width: 0; padding: 0 6px; gap: 6px; font-size: 9.5px; letter-spacing: 0.26em; }
+.ls .ls-pill .ls-btn .streak { width: 170px; }
+.ls .lite .ls-btn, .ls-form .ls-btn { --ink: #6a1220; }
+.ls .lite .ls-btn .streak, .ls-form .ls-btn .streak { content: url("/images/lymph-sculpt/line-dark.png"); }
+.ls-dock { display: grid; position: fixed; left: 50%; bottom: 12px; z-index: 90; transform: translate(-50%, 160%); width: min(88vw, 340px); padding: 14px 20px 14px; background: #3a0810; border-radius: 14px; border: 1px solid rgba(214, 173, 99, 0.5); box-shadow: 0 18px 40px -14px rgba(0, 0, 0, 0.8); transition: transform 0.6s var(--ease); }
 .ls-dock.on { transform: translate(-50%, 0); }
-.ls .ls-dock .streak .fill { fill: #3a0810; opacity: 0.94; }
-.ls-dock .streak .line { filter: drop-shadow(0 0 6px rgba(214, 173, 99, 0.45)); }
 
 .ls .ls-draw { position: relative; display: inline-block; padding: 8px 0; font: 500 11px var(--ls-sans), sans-serif; letter-spacing: 0.26em; text-transform: uppercase; color: var(--fg); }
 .ls .ls-draw::after { content: ""; position: absolute; left: 0; right: 0; bottom: 1px; height: 1.5px; background: var(--peach); transform-origin: 0 50%; transform: scaleX(0.3); transition: transform 0.7s var(--ease); }

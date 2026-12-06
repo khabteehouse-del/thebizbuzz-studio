@@ -30,9 +30,9 @@ const SKILLS: [string, LucideIcon][] = [
   ["Project management", Layers], ["Business analysis", Briefcase], ["Sales", TrendingUp], ["Translation", Languages],
 ];
 const COLORS = ["#7cf3ff", "#bcd8ff", "#d2b8ff", "#7dffc4", "#ffb3dc", "#ffe08a"];
-const SIZES = [13, 14, 16, 18];
+const SIZES = [17, 19, 22, 25];
 
-type Spark = { id: number; skill: number; x: number; y: number; size: number; color: string; delay: number };
+type Spark = { id: number; dx: number; dy: number; skill: number; x: number; y: number; size: number; color: string; delay: number };
 type Box = { l: number; t: number; r: number; b: number };
 
 const hit = (a: Box, b: Box) => a.l < b.r && a.r > b.l && a.t < b.b && a.b > b.t;
@@ -97,26 +97,29 @@ export function SkillSparks() {
       if (skill === null) return null;
       const size = SIZES[Math.floor(Math.random() * SIZES.length)];
       /* Room for the icon (a bit larger than the text) plus the words. */
-      const w = SKILLS[skill][0].length * size * 0.58 + size * 1.7 + 10;
-      const h = size * 1.8;
+      /* Each skill drifts a little while it lives: keep room for the whole path. */
+      const dx = Math.round((Math.random() - 0.5) * 72);
+      const dy = Math.round((Math.random() - 0.5) * 40);
+      const w = SKILLS[skill][0].length * size * 0.58 + size * 1.7 + 10 + Math.abs(dx);
+      const h = size * 1.8 + Math.abs(dy);
       const spot = freeSpot(w, h, near);
       if (!spot) return null;
       const sid = ++id;
       const box = { l: spot.x, t: spot.y, r: spot.x + w, b: spot.y + h };
       live.push({ id: sid, box, skill });
-      setSparks((s) => [...s, { id: sid, skill, x: spot.x, y: spot.y, size, color, delay }]);
+      setSparks((s) => [...s, { id: sid, dx, dy, skill, x: spot.x + Math.max(0, -dx), y: spot.y + Math.max(0, -dy), size, color, delay }]);
       timers.push(
         window.setTimeout(() => {
           setSparks((s) => s.filter((p) => p.id !== sid));
           const i = live.findIndex((p) => p.id === sid);
           if (i >= 0) live.splice(i, 1);
-        }, delay + 3300),
+        }, delay + 4300),
       );
       return spot;
     };
 
     const beat = () => {
-      if (live.length >= 4) return;
+      if (live.length >= 3) return;
       const color = COLORS[Math.floor(Math.random() * COLORS.length)];
       const first = add(color, 0);
       /* Now and then, two more follow in the same corner, one after another. */
@@ -156,6 +159,8 @@ export function SkillSparks() {
             color: s.color,
             animationDelay: `${s.delay}ms`,
             ["--glow" as string]: s.color,
+            ["--dx" as string]: `${s.dx}px`,
+            ["--dy" as string]: `${s.dy}px`,
           }}
         >
           {(() => {

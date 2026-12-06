@@ -1,6 +1,11 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import {
+  Activity, Bot, Brain, Briefcase, Camera, Clapperboard, Cloud, Code, Database, Eye, FileText, Film, Globe,
+  Languages, Layers, LayoutDashboard, Link, Mail, MapPin, Megaphone, MessageCircle, Mic, PenTool, Plug, Search,
+  Server, Share2, Sparkles, Terminal, TrendingUp, Workflow, Zap, type LucideIcon,
+} from "lucide-react";
 
 /*
   Skills that light up inside the "Join our specialist network" card, behind
@@ -12,19 +17,22 @@ import { useEffect, useRef, useState } from "react";
   Runs only while the card is on screen, and not at all for visitors who ask
   for less motion.
 */
-const SKILLS = [
-  "LangGraph", "LangChain", "RAG pipelines", "AI agents", "Prompt engineering", "Voice AI",
-  "Computer vision", "LLM fine-tuning", "Automation", "Content writing", "Copywriting", "SEO",
-  "Local SEO", "Technical writing", "Google Ads", "Social media", "Email marketing", "Analytics",
-  "Graphic design", "Brand identity", "UI and UX design", "Motion design", "Video editing",
-  "Voiceover", "Photography", "Illustration", "Next.js", "TypeScript", "Python", "Node.js",
-  "PostgreSQL", "Supabase", "Database administration", "Cloud and DevOps", "APIs", "Data analysis",
-  "Project management", "Business analysis", "Sales", "Translation",
+const SKILLS: [string, LucideIcon][] = [
+  ["LangGraph", Workflow], ["LangChain", Link], ["RAG pipelines", Database], ["AI agents", Bot],
+  ["Prompt engineering", MessageCircle], ["Voice AI", Mic], ["Computer vision", Eye], ["LLM fine-tuning", Brain],
+  ["Automation", Zap], ["Content writing", FileText], ["Copywriting", PenTool], ["SEO", Search],
+  ["Local SEO", MapPin], ["Technical writing", Terminal], ["Google Ads", Megaphone], ["Social media", Share2],
+  ["Email marketing", Mail], ["Analytics", Activity], ["Graphic design", Palette], ["Brand identity", Sparkles],
+  ["UI and UX design", LayoutDashboard], ["Motion design", Film], ["Video editing", Clapperboard],
+  ["Voiceover", Mic], ["Photography", Camera], ["Illustration", PenTool], ["Next.js", Globe], ["TypeScript", Code],
+  ["Python", Terminal], ["Node.js", Server], ["PostgreSQL", Database], ["Supabase", Layers],
+  ["Database administration", Database], ["Cloud and DevOps", Cloud], ["APIs", Plug], ["Data analysis", Activity],
+  ["Project management", Layers], ["Business analysis", Briefcase], ["Sales", TrendingUp], ["Translation", Languages],
 ];
 const COLORS = ["#7cf3ff", "#9ad0ff", "#b9a4ff", "#7dffc4"];
 const SIZES = [13, 14, 16, 18];
 
-type Spark = { id: number; skill: string; x: number; y: number; size: number; color: string; delay: number };
+type Spark = { id: number; skill: number; x: number; y: number; size: number; color: string; delay: number };
 type Box = { l: number; t: number; r: number; b: number };
 
 const hit = (a: Box, b: Box) => a.l < b.r && a.r > b.l && a.t < b.b && a.b > b.t;
@@ -62,10 +70,11 @@ export function SkillSparks() {
     };
 
     const add = (color: string, delay: number, near?: { x: number; y: number }) => {
-      const skill = SKILLS[Math.floor(Math.random() * SKILLS.length)];
+      const skill = Math.floor(Math.random() * SKILLS.length);
       const size = SIZES[Math.floor(Math.random() * SIZES.length)];
-      const w = skill.length * size * 0.58;
-      const h = size * 1.5;
+      /* Room for the icon (a bit larger than the text) plus the words. */
+      const w = SKILLS[skill][0].length * size * 0.58 + size * 1.7 + 10;
+      const h = size * 1.8;
       const spot = freeSpot(w, h, near);
       if (!spot) return null;
       const sid = ++id;
@@ -115,7 +124,7 @@ export function SkillSparks() {
       {sparks.map((s) => (
         <span
           key={s.id}
-          className="bb-skill-spark absolute whitespace-nowrap font-display font-medium tracking-[-0.01em]"
+          className="bb-skill-spark absolute inline-flex items-center gap-2 whitespace-nowrap font-display font-medium tracking-[-0.01em]"
           style={{
             left: s.x,
             top: s.y,
@@ -125,7 +134,15 @@ export function SkillSparks() {
             ["--glow" as string]: s.color,
           }}
         >
-          {s.skill}
+          {(() => {
+            const [name, Icon] = SKILLS[s.skill];
+            return (
+              <>
+                <Icon size={Math.round(s.size * 1.7)} strokeWidth={1.5} aria-hidden="true" />
+                {name}
+              </>
+            );
+          })()}
         </span>
       ))}
     </div>

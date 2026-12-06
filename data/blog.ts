@@ -25,7 +25,7 @@ export const blogPosts: BlogPost[] = [
     updated: "2026-12-06",
     readTime: "3 min read",
     tags: ["Post-Quantum Cryptography", "AI Encryption", "RSA Encryption", "AI Security", "Claude AI", "ChatGPT"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/post-quantum-cryptography-ai-encryption-openai-anthropic-december-2026.jpg",
     body: [
       "Post-quantum cryptography is suddenly urgent: on December 5, 2026, OpenAI, the maker of ChatGPT, and Anthropic, the maker of Claude AI, confirmed that their researchers had separately used unreleased AI models to find mathematical weaknesses in some of the encryption that protects the internet. The Decoder reports that the joint statement confirms earlier reporting by The New York Times. So has AI cracked encryption? According to the companies and US officials, these AI encryption findings are not an immediate, widespread threat, but they are serious enough to speed up a major security upgrade.",
       "The companies have not said which methods are affected. TechCrunch reports that they described the weaknesses as flaws that \"are in the underlying mathematics and have always existed,\" and said they have restricted access to the findings and will not publish their methods or when the discoveries were made. Cloudflare CEO Matthew Prince publicly advised people to assume that anything using RSA encryption or elliptic curve cryptography could be affected. Fortune notes that these older methods secure web traffic, online banking and card payments. That is his advice, not a confirmed list from OpenAI or Anthropic.",

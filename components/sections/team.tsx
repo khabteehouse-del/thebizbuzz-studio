@@ -5,6 +5,7 @@ import { Reveal } from "@/components/shared/reveal";
 import { Orbs } from "@/components/shared/orbs";
 import { HeroBanner } from "@/components/shared/hero-banner";
 import dynamic from "next/dynamic";
+import { SkillField } from "@/components/sections/skill-field";
 
 /* Below the fold and only needed once a visitor reaches this row. Still server-rendered. */
 const SpecialistCard = dynamic(() =>
@@ -142,6 +143,7 @@ export function Team({ page = false }: { page?: boolean }) {
                   index={index}
                 />
               ))}
+              {specialists.length % 2 === 1 && <SkillField index={specialists.length} />}
               <SpecialistCard index={specialists.length} />
             </div>
           </div>

@@ -109,9 +109,9 @@ export function SpecialistCard({ index }: { index: number }) {
           Join our specialist network
         </h3>
 
-        <div className="relative z-10 mt-5 grid flex-1 items-stretch gap-5 sm:grid-cols-[1.15fr_1fr] sm:gap-6">
+        <div className="relative z-10 mt-3 grid flex-1 items-stretch gap-5 sm:grid-cols-[1.15fr_1fr] sm:gap-6">
           {/* Left: the message in a rounded box. Same text style as the team descriptions. */}
-          <div data-sf-avoid className="flex flex-col justify-center self-center rounded-xl border border-white/[0.06] bg-white/[0.03] p-4">
+          <div data-sf-avoid className="flex flex-col justify-center self-start rounded-xl border border-white/[0.06] bg-white/[0.03] p-4">
             <p className="text-justify text-sm leading-relaxed text-paper">
               Need a skill we do not have in house? Tell us what you do well,
               and we will reach out when a project fits. Share your portfolio
@@ -124,8 +124,7 @@ export function SpecialistCard({ index }: { index: number }) {
           {/* Right: her cut-out, bigger, no frame or backdrop, with a soft shadow behind her. The button sits right under her pointing hands. */}
           <div className="flex flex-col items-center justify-end">
             <div aria-hidden="true" data-sf-avoid className="relative isolate w-full max-w-[18rem] sm:max-w-[21rem]">
-              <span className="absolute inset-x-[10%] inset-y-[12%] -z-10 rounded-full bg-black/45 blur-3xl" />
-              <span className="absolute inset-x-[16%] bottom-0 -z-10 h-6 rounded-[50%] bg-black/60 blur-xl" />
+              <span className="absolute inset-x-[30%] bottom-0 -z-10 h-4 rounded-[50%] bg-black/45 blur-lg" />
               <Image
                 src="/images/anchor/specialist-pointing-v4.png"
                 alt=""
@@ -133,7 +132,7 @@ export function SpecialistCard({ index }: { index: number }) {
                 height={969}
                 quality={90}
                 sizes="(min-width: 640px) 21rem, 80vw"
-                className="h-auto w-full drop-shadow-[0_16px_26px_rgba(0,0,0,0.55)] [-webkit-mask-image:linear-gradient(to_bottom,black_93%,transparent_100%)] [mask-image:linear-gradient(to_bottom,black_93%,transparent_100%)]"
+                className="h-auto w-full [-webkit-mask-image:linear-gradient(to_bottom,black_93%,transparent_100%)] [mask-image:linear-gradient(to_bottom,black_93%,transparent_100%)]"
               />
             </div>
             {/* Same look as the hero buttons: lit fuse around the edge, round arrow

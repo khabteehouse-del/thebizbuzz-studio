@@ -17,6 +17,30 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "post-quantum-cryptography-ai-encryption-openai-anthropic-december-2026",
+    title: "Post-Quantum Cryptography Moves to 2027 After AI Models From OpenAI and Anthropic Find Encryption Weak Spots",
+    description:
+      "Has AI cracked encryption? Not yet, but unreleased AI models from OpenAI and Anthropic found weaknesses in some internet encryption, and both now plan to move to post-quantum cryptography in the first half of 2027.",
+    date: "2026-12-06",
+    updated: "2026-12-06",
+    readTime: "3 min read",
+    tags: ["Post-Quantum Cryptography", "AI Encryption", "RSA Encryption", "AI Security", "Claude AI", "ChatGPT"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    body: [
+      "Post-quantum cryptography is suddenly urgent: on December 5, 2026, OpenAI, the maker of ChatGPT, and Anthropic, the maker of Claude AI, confirmed that their researchers had separately used unreleased AI models to find mathematical weaknesses in some of the encryption that protects the internet. The Decoder reports that the joint statement confirms earlier reporting by The New York Times. So has AI cracked encryption? According to the companies and US officials, these AI encryption findings are not an immediate, widespread threat, but they are serious enough to speed up a major security upgrade.",
+      "The companies have not said which methods are affected. TechCrunch reports that they described the weaknesses as flaws that \"are in the underlying mathematics and have always existed,\" and said they have restricted access to the findings and will not publish their methods or when the discoveries were made. Cloudflare CEO Matthew Prince publicly advised people to assume that anything using RSA encryption or elliptic curve cryptography could be affected. Fortune notes that these older methods secure web traffic, online banking and card payments. That is his advice, not a confirmed list from OpenAI or Anthropic.",
+      "Governments moved first. According to The Decoder, the US agencies ONCD, NSA and CISA said on December 2 that there was no immediate, widespread threat, while urging a fast switch to the post-quantum cryptography standards published by NIST. TechCrunch reports that Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle then issued a statement backing that guidance and saying they are working to speed up the move.",
+      "Why does post-quantum cryptography help here? The companies said the new standards rely on different math that does not share the same weaknesses. Fortune reports that Anthropic and OpenAI have pulled their own migration plans forward \"from several years out to the first half of 2027,\" with critical systems finishing earlier. Both companies are also testing what their AI models can do with cryptography before release, and adding safeguards so the models cannot be used to build new attacks.",
+      "There has been market noise too. TechCrunch cites a New York Times report of a sell-off in Bitcoin and other cryptocurrencies, and quotes sociologist Zeynep Tufekci, who called the panic overblown but said the AI industry needs accountability, standards, monitoring and liability.",
+      "What this means for businesses: this is the clearest sign yet that generative AI and AI agents are now strong enough to change the security of everyday tools, not just write text. You do not need to panic, but you should plan. Ask your website host, payment provider, email service and VPN or remote access vendor when they will support post-quantum cryptography, and keep your software and browsers updated so you get those upgrades automatically. Make a simple list of where your business relies on encryption, such as customer logins, online payments and stored files, so you know what to check first. If you build AI tools or use AI agents that connect to your systems, make sure they use current, supported security libraries. Treat claims that AI has broken all encryption as unconfirmed, and follow guidance from official security agencies and your vendors.",
+    ],
+    sources: [
+      { label: "TechCrunch: OpenAI and Anthropic say newfound cryptography vulnerabilities aren't an immediate threat", url: "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" },
+      { label: "Fortune: Anthropic and OpenAI speed up plans for new security to 2027 'from several years out'", url: "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/" },
+      { label: "The Decoder: OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption", url: "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/" },
+    ],
+  },
+  {
     slug: "cognition-devin-78b-valuation-ai-agents-december-2026",
     title: "Devin AI Maker Cognition Raises $3 Billion at $78 Billion as AI Coding Agents Take Off",
     description:

@@ -3159,3 +3159,20 @@ html[data-tone="demos"] .work-tone {
   0%, 100% { background-position: 0% 50%; }
   50% { background-position: 100% 50%; }
 }
+
+/* Specialist card tile: a deep gradient that slowly drifts between blue, violet, teal and magenta,
+   with an edge and glow that shift colour with it. Dark enough to keep the text easy to read. */
+.bb-spec-tile {
+  background: linear-gradient(120deg, #0a2a63 0%, #3b1c86 25%, #0a5c78 50%, #6a1b6e 75%, #0a2a63 100%);
+  background-size: 320% 320%;
+  animation: bb-spec-shift 14s ease-in-out infinite, bb-spec-edge 14s ease-in-out infinite;
+}
+@keyframes bb-spec-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+@keyframes bb-spec-edge {
+  0%, 100% { border-color: rgba(124, 196, 255, 0.6); box-shadow: 0 0 44px -14px rgba(124, 196, 255, 0.7); }
+  33% { border-color: rgba(185, 140, 255, 0.65); box-shadow: 0 0 44px -14px rgba(160, 110, 255, 0.7); }
+  66% { border-color: rgba(255, 130, 200, 0.6); box-shadow: 0 0 44px -14px rgba(255, 110, 190, 0.65); }
+}

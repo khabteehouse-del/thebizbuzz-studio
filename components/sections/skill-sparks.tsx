@@ -29,7 +29,7 @@ const SKILLS: [string, LucideIcon][] = [
   ["Database administration", Database], ["Cloud and DevOps", Cloud], ["APIs", Plug], ["Data analysis", Activity],
   ["Project management", Layers], ["Business analysis", Briefcase], ["Sales", TrendingUp], ["Translation", Languages],
 ];
-const COLORS = ["#7cf3ff", "#9ad0ff", "#b9a4ff", "#7dffc4"];
+const COLORS = ["#7cf3ff", "#bcd8ff", "#d2b8ff", "#7dffc4", "#ffb3dc", "#ffe08a"];
 const SIZES = [13, 14, 16, 18];
 
 type Spark = { id: number; skill: number; x: number; y: number; size: number; color: string; delay: number };

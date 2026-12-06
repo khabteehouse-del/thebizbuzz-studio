@@ -92,7 +92,7 @@ export function SpecialistCard({ index }: { index: number }) {
 
   return (
     <Reveal delay={index * 0.06} className="sm:col-span-2">
-      <div className="relative flex h-full flex-col rounded-sm border border-dashed border-[#7cc4ff]/40 bg-[#7cc4ff]/[0.04] p-5 shadow-[0_0_40px_-18px_#7cc4ff] sm:p-7">
+      <div className="relative flex h-full flex-col rounded-sm bb-spec-tile border border-dashed p-5 sm:p-7">
         <SkillSparks />
         {/* A live badge in the top right corner: a soft ring pulses out from it. */}
         <span

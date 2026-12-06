@@ -5,6 +5,7 @@ import Image from "next/image";
 import { Users, X } from "lucide-react";
 import { Reveal } from "@/components/shared/reveal";
 import { submitSpecialist } from "@/app/actions/specialist";
+import { SkillSparks } from "@/components/sections/skill-sparks";
 
 /*
   Standby specialist network card. Sits in the "Working with us" row, next
@@ -92,23 +93,25 @@ export function SpecialistCard({ index }: { index: number }) {
   return (
     <Reveal delay={index * 0.06} className="sm:col-span-2">
       <div className="relative flex h-full flex-col rounded-sm border border-dashed border-[#7cc4ff]/40 bg-[#7cc4ff]/[0.04] p-5 shadow-[0_0_40px_-18px_#7cc4ff] sm:p-7">
+        <SkillSparks />
         {/* A live badge in the top right corner: a soft ring pulses out from it. */}
         <span
           aria-hidden="true"
-          className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-full border border-[#7cc4ff]/50 bg-[#7cc4ff]/10 text-[#7cc4ff] sm:right-6 sm:top-6"
+          data-sf-avoid
+          className="absolute right-4 top-4 z-10 flex h-10 w-10 items-center justify-center rounded-full border border-[#7cc4ff]/50 bg-[#7cc4ff]/10 text-[#7cc4ff] sm:right-6 sm:top-6"
         >
           <span className="absolute inset-0 rounded-full border border-[#7cc4ff]/60 motion-safe:animate-ping" />
           <span className="absolute -right-0.5 -top-0.5 h-2.5 w-2.5 rounded-full bg-[#4ade80] shadow-[0_0_8px_#4ade80] motion-safe:animate-pulse" />
           <Users size={18} strokeWidth={1.6} />
         </span>
 
-        <h3 className="max-w-[calc(100%-3.5rem)] font-display text-xl font-medium leading-snug tracking-[-0.01em] text-paper sm:text-2xl">
+        <h3 data-sf-avoid className="relative z-10 w-fit max-w-[calc(100%-3.5rem)] font-display text-xl font-medium leading-snug tracking-[-0.01em] text-paper sm:text-2xl">
           Join our specialist network
         </h3>
 
-        <div className="mt-5 grid flex-1 items-stretch gap-5 sm:grid-cols-[1.15fr_1fr] sm:gap-6">
+        <div className="relative z-10 mt-5 grid flex-1 items-stretch gap-5 sm:grid-cols-[1.15fr_1fr] sm:gap-6">
           {/* Left: the message in a rounded box. Same text style as the team descriptions. */}
-          <div className="flex h-full flex-col justify-center rounded-2xl border border-white/10 bg-white/[0.04] p-5 sm:self-stretch">
+          <div data-sf-avoid className="flex h-full flex-col justify-center rounded-2xl border border-white/10 bg-white/[0.04] p-5 sm:self-stretch">
             <p className="text-justify text-sm leading-relaxed text-paper">
               Need a skill we do not have in house? Tell us what you do well,
               and we will reach out when a project fits. Share your portfolio
@@ -120,7 +123,7 @@ export function SpecialistCard({ index }: { index: number }) {
 
           {/* Right: her picture, with the button right under her pointing hands */}
           <div className="flex flex-col items-center justify-end">
-            <div aria-hidden="true" className="relative isolate w-full max-w-[15rem] overflow-hidden rounded-2xl border border-white/10">
+            <div aria-hidden="true" data-sf-avoid className="relative isolate w-full max-w-[15rem] overflow-hidden rounded-2xl border border-white/10">
               <Image
                 src="/images/banners/banner-2.jpg"
                 alt=""
@@ -141,7 +144,7 @@ export function SpecialistCard({ index }: { index: number }) {
             </div>
             {/* Same look as the hero buttons: lit fuse around the edge, round arrow
                 badge. Opens the form instead of a link. */}
-            <div className="mt-1 flex w-full justify-center">
+            <div data-sf-avoid className="mt-1 flex w-full justify-center">
               <button
                 type="button"
                 onClick={() => {

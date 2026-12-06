@@ -3138,3 +3138,12 @@ html[data-tone="demos"] .work-tone {
 @media (prefers-reduced-motion: reduce) {
   .new-post-badge, .new-post-glow { animation: none; }
 }
+
+/* Specialist card: a skill sharpens out of a blur, glows, then melts away. */
+.bb-skill-spark { opacity: 0; animation: bb-skill-spark 3.3s ease-in-out both; text-shadow: 0 0 10px var(--glow), 0 0 22px var(--glow); }
+@keyframes bb-skill-spark {
+  0% { opacity: 0; filter: blur(7px); transform: translateY(7px) scale(0.96); letter-spacing: 0.12em; }
+  20% { opacity: 1; filter: blur(0); transform: translateY(0) scale(1); letter-spacing: -0.01em; }
+  70% { opacity: 0.85; filter: blur(0); }
+  100% { opacity: 0; filter: blur(5px); transform: translateY(-5px) scale(1.02); }
+}

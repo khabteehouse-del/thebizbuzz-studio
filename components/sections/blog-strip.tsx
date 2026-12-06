@@ -16,6 +16,11 @@ export function BlogStrip() {
   const today = new Date().toISOString().slice(0, 10);
   const featured = sorted.find((p) => p.featuredUntil && p.featuredUntil >= today);
   const latest = sorted.filter((p) => p.slug !== featured?.slug).slice(0, 5);
+  /* The newest post gets a flashing NEW badge and glow for 3 days after its date. */
+  const newSlug =
+    latest[0] && Date.now() - new Date(latest[0].date).getTime() < 4 * 86400000
+      ? latest[0].slug
+      : null;
 
   return (
     <section id="blog" className="blog-cyan py-12 md:py-16">
@@ -80,8 +85,14 @@ export function BlogStrip() {
             <Link
               key={post.slug}
               href={`/blog/${post.slug}`}
-              className={`group items-center gap-4 rounded-xl border border-line blog-card p-3 transition-colors duration-300 hover:border-paper/20 ${i >= 2 ? "hidden md:flex" : "flex"}`}
+              className={`group relative items-center gap-4 rounded-xl border border-line blog-card p-3 transition-colors duration-300 hover:border-paper/20 ${post.slug === newSlug ? "new-post-glow" : ""} ${i >= 2 ? "hidden md:flex" : "flex"}`}
             >
+              {post.slug === newSlug && (
+                <span className="new-post-badge" aria-label="New post">
+                  <span aria-hidden="true" className="new-post-dot" />
+                  New
+                </span>
+              )}
               {post.image && (
                 <div className="relative aspect-[16/10] w-24 shrink-0 overflow-hidden rounded-md border border-line sm:w-28">
                   <Image

@@ -98,7 +98,7 @@ export function SpecialistCard({ index }: { index: number }) {
         <span
           aria-hidden="true"
           data-sf-avoid
-          className="absolute right-4 top-4 z-10 flex h-10 w-10 items-center justify-center rounded-full border border-[#7cc4ff]/50 bg-[#7cc4ff]/10 text-[#7cc4ff] sm:right-6 sm:top-6"
+          className="absolute right-4 top-4 z-10 flex h-10 w-10 items-center justify-center rounded-full bb-dial border border-white/40 text-white sm:right-6 sm:top-6"
         >
           <span className="absolute inset-0 rounded-full border border-[#7cc4ff]/60 motion-safe:animate-ping" />
           <span className="absolute -right-0.5 -top-0.5 h-2.5 w-2.5 rounded-full bg-[#4ade80] shadow-[0_0_8px_#4ade80] motion-safe:animate-pulse" />

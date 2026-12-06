@@ -3147,3 +3147,15 @@ html[data-tone="demos"] .work-tone {
   70% { opacity: 0.85; filter: blur(0); }
   100% { opacity: 0; filter: blur(5px); transform: translateY(-5px) scale(1.02); }
 }
+
+/* Specialist card badge: a bright gradient that keeps drifting through cyan, violet and pink. */
+.bb-dial {
+  background: linear-gradient(135deg, #1dd5ff, #6d6bff, #ff5ca8, #ffb347, #1dd5ff);
+  background-size: 300% 300%;
+  animation: bb-dial-shift 7s ease-in-out infinite;
+  box-shadow: 0 0 18px rgba(109, 107, 255, 0.55);
+}
+@keyframes bb-dial-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}

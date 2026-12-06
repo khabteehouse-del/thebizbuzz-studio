@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import {
   Activity, Bot, Brain, Briefcase, Camera, Clapperboard, Cloud, Code, Database, Eye, FileText, Film, Globe,
-  Languages, Layers, LayoutDashboard, Link, Mail, MapPin, Megaphone, MessageCircle, Mic, PenTool, Plug, Search,
+  Languages, Layers, LayoutDashboard, Link, Mail, MapPin, Megaphone, MessageCircle, Mic, Palette, PenTool, Plug, Search,
   Server, Share2, Sparkles, Terminal, TrendingUp, Workflow, Zap, type LucideIcon,
 } from "lucide-react";
 
@@ -50,7 +50,30 @@ export function SkillSparks() {
     let id = 0;
     let tick: number | undefined;
     const timers: number[] = [];
-    const live: { id: number; box: Box }[] = [];
+    const live: { id: number; box: Box; skill: number }[] = [];
+    /* A shuffled bag: every skill shows once before any comes back, and never the same
+       skill or the same icon twice on screen together. */
+    let bag: number[] = [];
+    const shuffle = () => {
+      const a = SKILLS.map((_, i) => i);
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    };
+    const draw = (): number | null => {
+      for (let tries = 0; tries < SKILLS.length * 2; tries++) {
+        if (!bag.length) bag = shuffle();
+        const i = bag.pop() as number;
+        if (live.some((l) => l.skill === i || SKILLS[l.skill][1] === SKILLS[i][1])) {
+          bag.unshift(i);
+          continue;
+        }
+        return i;
+      }
+      return null;
+    };
 
     const freeSpot = (w: number, h: number, near?: { x: number; y: number }): { x: number; y: number } | null => {
       const cr = card.getBoundingClientRect();
@@ -70,7 +93,8 @@ export function SkillSparks() {
     };
 
     const add = (color: string, delay: number, near?: { x: number; y: number }) => {
-      const skill = Math.floor(Math.random() * SKILLS.length);
+      const skill = draw();
+      if (skill === null) return null;
       const size = SIZES[Math.floor(Math.random() * SIZES.length)];
       /* Room for the icon (a bit larger than the text) plus the words. */
       const w = SKILLS[skill][0].length * size * 0.58 + size * 1.7 + 10;
@@ -79,7 +103,7 @@ export function SkillSparks() {
       if (!spot) return null;
       const sid = ++id;
       const box = { l: spot.x, t: spot.y, r: spot.x + w, b: spot.y + h };
-      live.push({ id: sid, box });
+      live.push({ id: sid, box, skill });
       setSparks((s) => [...s, { id: sid, skill, x: spot.x, y: spot.y, size, color, delay }]);
       timers.push(
         window.setTimeout(() => {

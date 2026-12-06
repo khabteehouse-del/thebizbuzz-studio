@@ -3,6 +3,7 @@ import { Reveal } from "@/components/shared/reveal";
 import { LineReveal } from "@/components/shared/line-reveal";
 import { Button } from "@/components/shared/button";
 import { WorkSwitch } from "@/components/sections/work-switch";
+import { demos } from "@/data/demos";
 
 /* The home page shows the lead four. Everything else lives on /work. */
 const HOME_COUNT = 4;
@@ -24,7 +25,7 @@ export function Work() {
         </Reveal>
 
         <div className="mt-14 md:mt-20">
-          <WorkSwitch items={projects.slice(0, HOME_COUNT)} />
+          <WorkSwitch items={projects.slice(0, HOME_COUNT)} demos={demos} />
         </div>
 
         <Reveal>

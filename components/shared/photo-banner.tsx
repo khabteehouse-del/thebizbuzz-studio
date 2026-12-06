@@ -15,6 +15,7 @@ export function PhotoBanner({
   alt = "",
   position = "100% 50%",
   priority = true,
+  heading = "h1",
   children,
 }: {
   label: string;
@@ -24,8 +25,11 @@ export function PhotoBanner({
   alt?: string;
   position?: string;
   priority?: boolean;
+  /* h2 when the banner sits inside a page that already has its own h1 */
+  heading?: "h1" | "h2";
   children?: ReactNode;
 }) {
+  const Heading = heading;
   return (
     <div className="relative isolate overflow-hidden rounded-3xl border border-line md:flex md:min-h-[26rem] md:items-center md:p-14">
       {src ? (
@@ -65,9 +69,9 @@ export function PhotoBanner({
         className={`hero-seq relative p-6 sm:p-10 md:p-0 ${src ? "md:max-w-[34%]" : "md:max-w-xl"}`}
       >
         <p className="section-label">{label}</p>
-        <h1 className="mt-7 font-display text-3xl font-medium leading-[1.08] tracking-[-0.035em] text-paper sm:text-4xl md:text-5xl">
+        <Heading className="mt-7 font-display text-3xl font-medium leading-[1.08] tracking-[-0.035em] text-paper sm:text-4xl md:text-5xl">
           {title}
-        </h1>
+        </Heading>
         <p className="mt-6 max-w-xl text-base leading-relaxed text-muted">{text}</p>
         {children}
       </div>

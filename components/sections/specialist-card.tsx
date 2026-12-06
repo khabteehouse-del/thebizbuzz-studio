@@ -111,7 +111,7 @@ export function SpecialistCard({ index }: { index: number }) {
 
         <div className="relative z-10 mt-5 grid flex-1 items-stretch gap-5 sm:grid-cols-[1.15fr_1fr] sm:gap-6">
           {/* Left: the message in a rounded box. Same text style as the team descriptions. */}
-          <div data-sf-avoid className="flex h-full flex-col justify-center rounded-2xl border border-white/10 bg-white/[0.04] p-5 sm:self-stretch">
+          <div data-sf-avoid className="flex flex-col justify-center self-center rounded-xl border border-white/[0.06] bg-white/[0.03] p-4">
             <p className="text-justify text-sm leading-relaxed text-paper">
               Need a skill we do not have in house? Tell us what you do well,
               and we will reach out when a project fits. Share your portfolio

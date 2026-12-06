@@ -121,25 +121,19 @@ export function SpecialistCard({ index }: { index: number }) {
             </p>
           </div>
 
-          {/* Right: her picture, with the button right under her pointing hands */}
+          {/* Right: her cut-out, bigger, no frame or backdrop, with a soft shadow behind her. The button sits right under her pointing hands. */}
           <div className="flex flex-col items-center justify-end">
-            <div aria-hidden="true" data-sf-avoid className="relative isolate w-full max-w-[15rem] overflow-hidden rounded-2xl border border-white/10">
-              <Image
-                src="/images/banners/banner-2.jpg"
-                alt=""
-                fill
-                sizes="15rem"
-                className="-z-20 object-cover"
-              />
-              <div className="absolute inset-0 -z-10 bg-gradient-to-t from-[#0b1224]/70 via-[#0b1224]/30 to-[#0b1224]/55" />
+            <div aria-hidden="true" data-sf-avoid className="relative isolate w-full max-w-[18rem] sm:max-w-[21rem]">
+              <span className="absolute inset-x-[10%] inset-y-[12%] -z-10 rounded-full bg-black/45 blur-3xl" />
+              <span className="absolute inset-x-[16%] bottom-0 -z-10 h-6 rounded-[50%] bg-black/60 blur-xl" />
               <Image
                 src="/images/anchor/specialist-pointing-v4.png"
                 alt=""
                 width={1029}
                 height={969}
                 quality={90}
-                sizes="(min-width: 640px) 15rem, 70vw"
-                className="h-auto w-full [-webkit-mask-image:linear-gradient(to_bottom,black_93%,transparent_100%)] [mask-image:linear-gradient(to_bottom,black_93%,transparent_100%)]"
+                sizes="(min-width: 640px) 21rem, 80vw"
+                className="h-auto w-full drop-shadow-[0_16px_26px_rgba(0,0,0,0.55)] [-webkit-mask-image:linear-gradient(to_bottom,black_93%,transparent_100%)] [mask-image:linear-gradient(to_bottom,black_93%,transparent_100%)]"
               />
             </div>
             {/* Same look as the hero buttons: lit fuse around the edge, round arrow

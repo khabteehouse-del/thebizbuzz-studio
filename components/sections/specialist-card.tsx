@@ -6,6 +6,7 @@ import { Users, X } from "lucide-react";
 import { Reveal } from "@/components/shared/reveal";
 import { submitSpecialist } from "@/app/actions/specialist";
 import { SkillSparks } from "@/components/sections/skill-sparks";
+import { SkillBand } from "@/components/sections/skill-band";
 
 /*
   Standby specialist network card. Sits in the "Working with us" row, next
@@ -108,6 +109,9 @@ export function SpecialistCard({ index }: { index: number }) {
         <h3 data-sf-avoid className="relative z-10 w-fit max-w-[calc(100%-3.5rem)] font-display text-xl font-medium leading-snug tracking-[-0.01em] text-paper sm:text-2xl">
           Join our specialist network
         </h3>
+
+        {/* Phones only: the skills get their own lit band, since the card is too narrow to float them around the text. */}
+        <SkillBand />
 
         <div className="relative z-10 mt-3 grid flex-1 items-stretch gap-5 sm:grid-cols-[1.15fr_1fr] sm:gap-6">
           {/* Left: the message in a rounded box. Same text style as the team descriptions. */}

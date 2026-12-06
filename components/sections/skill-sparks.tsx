@@ -17,7 +17,7 @@ import {
   Runs only while the card is on screen, and not at all for visitors who ask
   for less motion.
 */
-const SKILLS: [string, LucideIcon][] = [
+export const SKILLS: [string, LucideIcon][] = [
   ["LangGraph", Workflow], ["LangChain", Link], ["RAG pipelines", Database], ["AI agents", Bot],
   ["Prompt engineering", MessageCircle], ["Voice AI", Mic], ["Computer vision", Eye], ["LLM fine-tuning", Brain],
   ["Automation", Zap], ["Content writing", FileText], ["Copywriting", PenTool], ["SEO", Search],
@@ -26,10 +26,10 @@ const SKILLS: [string, LucideIcon][] = [
   ["UI and UX design", LayoutDashboard], ["Motion design", Film], ["Video editing", Clapperboard],
   ["Voiceover", Mic], ["Photography", Camera], ["Illustration", PenTool], ["Next.js", Globe], ["TypeScript", Code],
   ["Python", Terminal], ["Node.js", Server], ["PostgreSQL", Database], ["Supabase", Layers],
-  ["Database administration", Database], ["Cloud and DevOps", Cloud], ["APIs", Plug], ["Data analysis", Activity],
+  ["Database admin", Database], ["Cloud and DevOps", Cloud], ["APIs", Plug], ["Data analysis", Activity],
   ["Project management", Layers], ["Business analysis", Briefcase], ["Sales", TrendingUp], ["Translation", Languages],
 ];
-const COLORS = ["#7cf3ff", "#bcd8ff", "#d2b8ff", "#7dffc4", "#ffb3dc", "#ffe08a"];
+export const COLORS = ["#7cf3ff", "#bcd8ff", "#d2b8ff", "#7dffc4", "#ffb3dc", "#ffe08a"];
 const SIZES = [17, 19, 22, 25];
 
 type Spark = { id: number; dx: number; dy: number; skill: number; x: number; y: number; size: number; color: string; delay: number };
@@ -119,6 +119,8 @@ export function SkillSparks() {
     };
 
     const beat = () => {
+      /* On a phone the card is too narrow to float words around the text: the skill band takes over there. */
+      if (card.clientWidth < 520) return;
       if (live.length >= 3) return;
       const color = COLORS[Math.floor(Math.random() * COLORS.length)];
       const first = add(color, 0);

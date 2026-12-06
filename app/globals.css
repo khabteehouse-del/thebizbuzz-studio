@@ -3197,3 +3197,36 @@ html[data-tone="demos"] .work-tone {
   33% { border-color: rgba(185, 140, 255, 0.65); box-shadow: 0 0 44px -14px rgba(160, 110, 255, 0.7); }
   66% { border-color: rgba(255, 130, 200, 0.6); box-shadow: 0 0 44px -14px rgba(255, 110, 190, 0.65); }
 }
+
+/* Specialist card, phone version: a lit band where each skill slides in out of a blur, glows in a ring, then slides away. */
+.bb-spot-band {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: linear-gradient(180deg, rgba(5, 10, 28, 0.55), rgba(10, 18, 44, 0.35));
+  box-shadow: inset 0 0 26px -10px rgba(124, 196, 255, 0.45);
+}
+.bb-spot { opacity: 0; animation: bb-spot-life 3.6s ease-in-out both; text-shadow: 0 0 10px var(--glow), 0 0 20px var(--glow); }
+.bb-spot-chip { border: 1px solid var(--glow); box-shadow: 0 0 14px -2px var(--glow), inset 0 0 10px -4px var(--glow); }
+@keyframes bb-spot-life {
+  0% { opacity: 0; filter: blur(9px); transform: translateX(calc(var(--dir) * -28px)) scale(0.94); }
+  16% { opacity: 1; filter: blur(0); transform: translateX(0) scale(1); }
+  72% { opacity: 0.95; filter: blur(0); transform: translateX(calc(var(--dir) * 10px)) scale(1); }
+  100% { opacity: 0; filter: blur(6px); transform: translateX(calc(var(--dir) * 26px)) scale(1.04); }
+}
+.bb-spot-sweep {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 38%;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(124, 196, 255, 0.2), transparent);
+  transform: translateX(-130%) skewX(-18deg);
+  animation: bb-spot-sweep 5.5s ease-in-out infinite;
+}
+@keyframes bb-spot-sweep {
+  0% { transform: translateX(-130%) skewX(-18deg); }
+  55%, 100% { transform: translateX(330%) skewX(-18deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bb-spot-sweep { display: none; }
+}

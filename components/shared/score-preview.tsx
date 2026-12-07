@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { animate, useInView, useReducedMotion } from "motion/react";
+import { animate, useInView } from "motion/react";
 
 /*
   A small sample of what the Google listing check returns: a score ring that
@@ -21,7 +21,7 @@ const BARS = [
 export function ScorePreview({ colour = "#4fd1c5" }: { colour?: string }) {
   const ref = useRef<HTMLDivElement>(null);
   const inView = useInView(ref, { amount: 0.4 });
-  const reduce = useReducedMotion();
+  const reduce = false;
   const [n, setN] = useState(reduce ? SCORE : 0);
 
   useEffect(() => {

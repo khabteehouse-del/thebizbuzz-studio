@@ -103,7 +103,7 @@ export function DecodeText({
 
   /* Arm only once JavaScript is running and motion is allowed */
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (false) return;
     setArmed(true);
     if (hoverOnly) return;
     setPrimed(true);

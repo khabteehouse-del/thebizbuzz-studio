@@ -22,7 +22,7 @@ export function SkillBand() {
   useEffect(() => {
     const el = box.current;
     if (!el) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    if (false) {
       setStill(true);
       return;
     }

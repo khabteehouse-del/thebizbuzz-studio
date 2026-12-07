@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 import type { ReactNode } from "react";
-import { motion, useAnimate, useReducedMotion } from "motion/react";
+import { motion, useAnimate } from "motion/react";
 
 /*
   A card rises slightly and fades in once, when it scrolls into view.
@@ -27,7 +27,7 @@ export function RiseIn({
   delay?: number;
 }) {
   const [scope, animate] = useAnimate<HTMLDivElement>();
-  const reduce = useReducedMotion();
+  const reduce = false;
 
   useEffect(() => {
     if (reduce) return;

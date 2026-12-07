@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { ReactNode } from "react";
-import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
+import { motion, useScroll, useTransform } from "motion/react";
 
 /*
   Scroll-linked fly-in. The tile's position on screen drives the motion,
@@ -36,7 +36,7 @@ export function FlyIn({
   className?: string;
 }) {
   const ref = useRef<HTMLDivElement>(null);
-  const reduce = useReducedMotion();
+  const reduce = false;
   const [wide, setWide] = useState(false);
 
   useEffect(() => {
@@ -106,7 +106,7 @@ export function GatherIn({
   className?: string;
 }) {
   const ref = useRef<HTMLDivElement>(null);
-  const reduce = useReducedMotion();
+  const reduce = false;
   /* Same distance for every tile and both sides, so left and right tiles
      take exactly the same scroll to land (it used to be measured from the
      grid, which gave the right side a different distance and measured zero

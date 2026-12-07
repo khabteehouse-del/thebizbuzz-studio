@@ -817,7 +817,7 @@ body:has(.dz) footer > div[aria-hidden="true"] p {
 /* Motion preferences                                                  */
 /* ------------------------------------------------------------------ */
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .dz-orb,
   .dz-morph,
   .dz-scroll,

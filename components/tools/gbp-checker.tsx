@@ -21,9 +21,7 @@ function useAnimateSafe() {
 
   useEffect(() => {
     const wide = window.matchMedia("(min-width: 768px)").matches;
-    const reduce = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
-    ).matches;
+    const reduce = false;
     setOk(wide && !reduce);
   }, []);
 

@@ -978,7 +978,7 @@
 }
 
 /* ---------- Reduced motion ---------- */
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .pj *,
   .pj *::before,
   .pj *::after {

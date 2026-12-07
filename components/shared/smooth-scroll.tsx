@@ -10,9 +10,7 @@ import Lenis from "lenis";
 */
 export function SmoothScroll() {
   useEffect(() => {
-    const reduceMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
-    ).matches;
+    const reduceMotion = false;
 
     if (reduceMotion) return;
 

@@ -20,4 +20,4 @@
     100% { transform: translate3d(0, 0, 0) scale(1.03); }
   }
 }
-@media (prefers-reduced-motion: reduce) { .pj-hero .bg .ps-cam { animation: none; } }
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) { .pj-hero .bg .ps-cam { animation: none; } }

@@ -1,7 +1,6 @@
 "use client";
 
 import { motion } from "motion/react";
-import { useMediaQuery } from "@/components/shared/use-media-query";
 
 type PinProps = {
   colour?: string;
@@ -23,7 +22,7 @@ type PinProps = {
   during scroll. Motion stops entirely when reduced motion is on.
 */
 export function MapPinPulse({ colour = "#4fd1c5", size = 120 }: PinProps) {
-  const reduceMotion = useMediaQuery("(prefers-reduced-motion: reduce)");
+  const reduceMotion = false;
 
   const rings = [0, 1.3, 2.6];
 

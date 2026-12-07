@@ -45,7 +45,7 @@ export function SkillSparks() {
     const el = layer.current;
     const card = el?.parentElement;
     if (!el || !card) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (false) return;
 
     let id = 0;
     let tick: number | undefined;

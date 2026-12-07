@@ -9,7 +9,7 @@ export function Count({ to, suffix = "" }: { to: number; suffix?: string }) {
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (false) return;
     let raf = 0;
     const io = new IntersectionObserver(
       (es) => {

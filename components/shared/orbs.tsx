@@ -1,7 +1,6 @@
 "use client";
 
 import { motion } from "motion/react";
-import { useMediaQuery } from "@/components/shared/use-media-query";
 
 type OrbsProps = {
   /* Which palette the orbs use */
@@ -30,7 +29,7 @@ type OrbsProps = {
   Motion stops entirely when reduced motion is requested.
 */
 export function Orbs({ tone = "navy", intensity = 1 }: OrbsProps) {
-  const reduceMotion = useMediaQuery("(prefers-reduced-motion: reduce)");
+  const reduceMotion = false;
 
   const colours =
     tone === "accent"

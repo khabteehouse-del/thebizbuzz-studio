@@ -21,7 +21,7 @@ export function HScroll({ children }: { children: ReactNode }) {
     const t = track.current;
     if (!w || !t) return;
     const mq = window.matchMedia("(min-width: 900px)");
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const reduce = false;
     let dist = 0;
     let target = 0;
     let shown = 0;

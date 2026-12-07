@@ -1,10 +1,10 @@
 "use client";
 
-import { motion, useReducedMotion, useScroll, useSpring } from "motion/react";
+import { motion, useScroll, useSpring } from "motion/react";
 
 /* A thin blue line along the top of the screen that grows as you scroll. */
 export function ScrollProgress() {
-  const reduce = useReducedMotion();
+  const reduce = false;
   const { scrollYProgress } = useScroll();
   const scaleX = useSpring(scrollYProgress, { stiffness: 140, damping: 28, mass: 0.4 });
 

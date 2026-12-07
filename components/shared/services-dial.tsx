@@ -463,7 +463,7 @@ export function ServicesDial({ className = "" }: { className?: string }) {
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
 
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const reduce = false;
     const specks: Speck[] = Array.from({ length: 36 }, () => {
       const a = Math.random() * TAU;
       const r = Math.sqrt(Math.random()) * 0.76;

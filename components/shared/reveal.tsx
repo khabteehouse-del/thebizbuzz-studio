@@ -41,9 +41,7 @@ export function Reveal({ children, delay = 0, className, from, always = false }:
   useEffect(() => {
     const wideScreen = window.matchMedia("(min-width: 768px)").matches;
     setWide(wideScreen);
-    const reduceMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
-    ).matches;
+    const reduceMotion = false;
 
     if (reduceMotion && !always) {
       setVisible(true);

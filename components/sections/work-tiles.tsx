@@ -21,7 +21,7 @@ export function WorkTiles({ items }: { items: Project[] }) {
   /* One name glows at a time, passing down the list while the grid is on
      screen. Stopped for reduced motion and when the tab is hidden. */
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (false) return;
     const grid = gridRef.current;
     if (!grid || items.length === 0) return;
 

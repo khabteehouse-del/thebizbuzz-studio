@@ -11,7 +11,7 @@ export function Counter({ to }: { to: number }) {
 
   useEffect(() => {
     if (!seen) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (false) return;
     const c = animate(0, to, { duration: 1.8, ease: "easeOut", onUpdate: (x) => setV(Math.round(x)) });
     return () => c.stop();
   }, [seen, to]);

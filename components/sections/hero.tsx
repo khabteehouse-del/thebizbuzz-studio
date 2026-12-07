@@ -38,7 +38,7 @@ export function Hero() {
   const ref = useRef<HTMLElement>(null);
   const isDesktop = useMediaQuery("(min-width: 768px)");
   const isWide = useMediaQuery("(min-width: 1280px)");
-  const reduceMotion = useMediaQuery("(prefers-reduced-motion: reduce)");
+  const reduceMotion = false;
 
   /*
     Pinning needs the whole hero to fit inside one screen height. On a

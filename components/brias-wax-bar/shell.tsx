@@ -17,7 +17,7 @@ export function Shell({ children }: { children: ReactNode }) {
   useEffect(() => {
     const el = root.current;
     if (!el) return;
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const reduce = false;
     const items = Array.from(el.querySelectorAll<HTMLElement>("[data-reveal]"));
     const showAll = () => items.forEach((n) => n.classList.add("is-in"));
     let io: IntersectionObserver | null = null;

@@ -320,7 +320,7 @@
 .ax-foot .small { margin-top: 14px; font-size: 13px; color: rgba(255, 255, 255, 0.5); }
 @media (min-width: 900px) { .ax .ax-foot { padding-bottom: 50px; } }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .ax-intro { display: none; }
   .ax-hero-media .img, .ax-marq .track, .ax .ax-ring .spin { animation: none; }
   .ax .ax-btn .face::before, .ax .ax-btn.ghost::before, .ax .ax-btn.ghost::after { transition: none; }

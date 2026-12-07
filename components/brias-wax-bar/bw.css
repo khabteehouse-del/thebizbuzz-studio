@@ -253,7 +253,7 @@
 .bw-foot p { font-size: 14px; opacity: 0.75; }
 .bw-foot .small { margin-top: 18px; font-size: 12px; opacity: 0.45; }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .bw-fl .in, .bw-bf .wl, .bw-bf .wr, .bw-marq .track { animation: none; }
 }
 

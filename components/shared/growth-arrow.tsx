@@ -103,7 +103,7 @@ export function GrowthArrow({
   sizeDesktop = 104,
   className,
 }: GrowthArrowProps) {
-  const reduceMotion = useMediaQuery("(prefers-reduced-motion: reduce)");
+  const reduceMotion = false;
   const isDesktop = useMediaQuery("(min-width: 768px)");
   const height = isDesktop ? sizeDesktop : size;
   const box = { height, width: (height * 110) / 70 };

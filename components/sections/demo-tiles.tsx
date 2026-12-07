@@ -15,7 +15,7 @@ export function DemoTiles({ demos }: { demos: Demo[] }) {
   const [lit, setLit] = useState(-1);
 
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (false) return;
     const grid = gridRef.current;
     if (!grid || demos.length === 0) return;
 

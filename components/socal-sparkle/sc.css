@@ -289,7 +289,7 @@
 .sc-foot a:hover { color: #fff; }
 .sc-foot .legal { max-width: 1240px; margin: 44px auto 0; padding: 22px clamp(20px, 4vw, 56px) 0; border-top: 1px solid rgba(255, 255, 255, 0.14); font-size: 12.5px; color: rgba(255, 255, 255, 0.5); }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .sc-fl .in, .sc-marq .track { animation: none; }
   .sc .sc-btn::before, .sc .sc-btn .lbl span, .sc .sc-btn .chip svg { transition: none; }
 }
@@ -449,4 +449,4 @@
 .sc-checks svg{width:24px;height:24px;fill:none;stroke:var(--teal);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .sc-checks path{stroke-dasharray:20;stroke-dashoffset:20;animation:sc-tick 12s ease-in-out infinite;animation-delay:calc(var(--i) * .8s)}
 @keyframes sc-tick{0%{stroke-dashoffset:20}8%,82%{stroke-dashoffset:0}94%,100%{stroke-dashoffset:20}}
-@media(prefers-reduced-motion:reduce){.sc-checks path{animation:none;stroke-dashoffset:0}}
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference){.sc-checks path{animation:none;stroke-dashoffset:0}}

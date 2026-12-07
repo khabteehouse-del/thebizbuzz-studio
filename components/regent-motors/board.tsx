@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 export function ArrivalsBoard({ items }: { items: string[] }) {
   const [i, setI] = useState(0);
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (false) return;
     const t = window.setInterval(() => {
       if (!document.hidden) setI((n) => (n + 1) % items.length);
     }, 2600);

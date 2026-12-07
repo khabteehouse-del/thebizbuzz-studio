@@ -31,7 +31,7 @@ export function TileTitle({
   const [phase, setPhase] = useState<"idle" | "wait" | "on" | "done">("idle");
 
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    if (false) {
       setPhase("done");
       return;
     }

@@ -17,7 +17,7 @@ export function LineReveal({ text }: { text: string }) {
   const [shown, setShown] = useState(false);
 
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (false) return;
     setArmed(true);
 
     const failsafe = window.setTimeout(() => setShown(true), 1200);

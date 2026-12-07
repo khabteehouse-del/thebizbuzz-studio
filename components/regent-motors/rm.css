@@ -303,7 +303,7 @@
 .rm-foot p { font-size: 14px; opacity: 0.75; }
 .rm-foot .small { margin-top: 18px; font-size: 12px; opacity: 0.45; }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .rm-intro { display: none; }
   .rm-hero-bg, .rm-marq .track, .rm-beams i { animation: none; }
   .rm .rm-btn .body, .rm .rm-btn .ln { transition: none; animation: none !important; }
@@ -319,4 +319,4 @@
 .rm-board .ct i{font-style:normal;opacity:.5}
 @keyframes rm-flip{0%{transform:rotateX(-88deg);opacity:0}60%{transform:rotateX(10deg);opacity:1}100%{transform:none}}
 @media(max-width:560px){.rm-board .lab{display:none}}
-@media(prefers-reduced-motion:reduce){.rm-board .flip b{animation:none}}
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference){.rm-board .flip b{animation:none}}

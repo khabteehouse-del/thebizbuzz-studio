@@ -1394,7 +1394,7 @@
 
 /* ---------- Reduced motion ---------- */
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .ac-step-node,
   .ac-path-line::after,
   .ac-net-lines path,
@@ -1506,7 +1506,7 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .ac-soon,
   .ac-soon::after,
   .ac-soon-badge {
@@ -1582,7 +1582,7 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .ac-offer-bar,
   .ac-offer-bar::after,
   .ac-offer-bar strong {

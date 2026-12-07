@@ -53,7 +53,7 @@ export function useSceneParallax(ref: RefObject<HTMLElement | null>) {
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (false) return;
     const fine = window.matchMedia("(pointer: fine)").matches;
     let raf = 0;
 
@@ -98,7 +98,7 @@ export function Petals({ count = 26, tone = "rose" }: { count?: number; tone?: "
   useEffect(() => {
     const canvas = ref.current;
     if (!canvas) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (false) return;
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
 

@@ -1122,7 +1122,7 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   *,
   *::before,
   *::after {
@@ -1232,7 +1232,7 @@ body {
   z-index: -1;
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .fuse-btn::before,
   .fuse-btn::after {
     animation: none;
@@ -1283,7 +1283,7 @@ body {
   7% { transform: translate(-0.003em, 0.001em) rotate(-0.08deg); }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .buzz-word {
     animation: none;
   }
@@ -1341,7 +1341,7 @@ body {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .star {
     opacity: 1;
     text-shadow: 0 0 8px rgba(251, 191, 36, 0.6);
@@ -1444,7 +1444,7 @@ body {
   92% { filter: drop-shadow(0 0 0 transparent); }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .pin-body, .pin-dot, .pin-ripple, .layer-top, .layer-bot, .dash-glow,
   .svc-icon svg, .svc-icon svg * {
     animation: none;
@@ -1532,7 +1532,7 @@ body {
   100% { transform: translateY(560%); opacity: 0; }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .orbit-a, .orbit-b, .orbit-c, .signal-pulse {
     animation: none;
   }
@@ -1593,7 +1593,7 @@ body {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .work-panel,
   .panel-item {
     transition-duration: 0.01s;
@@ -1733,7 +1733,7 @@ body {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .crt-title,
   .crt-title::after {
     animation: none !important;
@@ -1827,7 +1827,7 @@ body {
 @keyframes ta-heart { 0%, 100% { transform: scale(1); } 40% { transform: scale(1.35); } }
 @keyframes ta-spin { to { transform: rotate(360deg); } }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .ta { animation: none !important; }
 }
 
@@ -1865,7 +1865,7 @@ body {
   0%, 60%, 100% { transform: translate(0, 0); }
   80% { transform: translate(3px, -3px); }
 }
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .cta-sweep, .cta-nudge { animation: none !important; }
 }
 
@@ -1944,7 +1944,7 @@ body {
 .scholar-spark.s2 { animation-delay: 1.5s; }
 .scholar-spark.s3 { animation-delay: 3s; }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .scholar-head,
   .scholar-rim,
   .scholar-page,
@@ -1999,7 +1999,7 @@ body {
 .ship-star.s2 { animation-delay: 1.2s; }
 .ship-star.s3 { animation-delay: 2.4s; }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .ship-tile,
   .ship-flame,
   .ship-glow,
@@ -2079,7 +2079,7 @@ section[data-offscreen] *::after {
 }
 
 /* Mizar (data-motion="on") keeps its effects whatever the device setting says. */
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .shot-frame:not([data-motion="on"] *),
   .shot-float:not([data-motion="on"] *) {
     animation: none;
@@ -2109,7 +2109,7 @@ section[data-offscreen] *::after {
 .learn-link:focus-visible {
   color: #fff;
 }
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .learn-dot { transition: none; }
 }
 
@@ -2168,7 +2168,7 @@ section[data-offscreen] *::after {
 .svc-arrow:hover .svc-icon {
   transform: scale(1.12);
 }
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .svc-arrow::after { animation: none; display: none; }
   .svc-arrow, .svc-dot, .svc-icon { transition: none; }
 }
@@ -2219,7 +2219,7 @@ section[data-offscreen] *::after {
   animation: anchor-ground 3.6s ease-in-out infinite alternate;
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .anchor-bob,
   .anchor-ground,
   .anchor-spin {
@@ -2248,7 +2248,7 @@ section[data-offscreen] *::after {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .nav-cap {
     animation: none;
   }
@@ -2294,7 +2294,7 @@ section[data-offscreen] *::after {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .hero-banner-img {
     animation: none;
   }
@@ -2356,7 +2356,7 @@ section[data-offscreen] *::after {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .tile-cue,
   .tile-cue-hand {
     animation: none;
@@ -2553,7 +2553,7 @@ section[data-offscreen] *::after {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .acfloat,
   .acfloat-disc,
   .acfloat-disc::after,
@@ -2821,7 +2821,7 @@ section[data-offscreen] *::after {
   50% { height: 100%; }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .sv:not([data-motion="on"] *),
   .sv:not([data-motion="on"] *)::after,
   .sv-icon:not([data-motion="on"] *),
@@ -2908,7 +2908,7 @@ section[data-offscreen] *::after {
     transform: scale(1.15) rotate(20deg);
   }
 }
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .featured-border,
   .featured-border::before,
   .featured-star {
@@ -2950,7 +2950,7 @@ html[data-tone="demos"] .work-tone {
     filter: none;
   }
 }
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .work-tone { transition: none; }
   .tab-pane { animation: none; }
 }
@@ -2983,7 +2983,7 @@ html[data-tone="demos"] .work-tone {
     to { opacity: 1; transform: none; }
   }
 }
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .page-in, .rise, .hero-seq > * { animation: none; }
 }
 
@@ -3014,7 +3014,7 @@ html[data-tone="demos"] .work-tone {
   .group:hover .team-photo img { transform: scale(1.07); }
 }
 .team-photo img { transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1); }
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .hb-zoom, .hb-sweep, .hb-specks i { animation: none; }
   .hb-specks { display: none; }
 }
@@ -3022,7 +3022,7 @@ html[data-tone="demos"] .work-tone {
 /* FAQ chat: question slides in, the reply follows a beat later */
 .faq-chat-in > div:first-child { animation: bb-fade 0.35s ease both; }
 .faq-chat-reply { animation: bb-rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.28s both; }
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .faq-chat-in > div:first-child, .faq-chat-reply { animation: none; }
 }
 
@@ -3062,7 +3062,7 @@ html[data-tone="demos"] .work-tone {
 @keyframes bb-open-fade { to { opacity: 0; visibility: hidden; } }
 /* Animations turned off: no movement at all, just the still logo on black for about a second, then a plain fade. */
 @keyframes bb-still { to { opacity: 0; visibility: hidden; } }
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .bb-open { background: #02040a; animation: bb-still 0.4s ease 1s forwards !important; animation-duration: 0.4s !important; }
   .bb-streak, .bb-flash, .bb-flare, .bb-sweep { display: none; }
   .bb-stage { animation: none !important; }
@@ -3075,7 +3075,7 @@ html[data-tone="demos"] .work-tone {
   0%, 100% { opacity: 0.3; filter: drop-shadow(0 0 2px rgba(34, 211, 238, 0.25)); }
   50% { opacity: 0.9; filter: drop-shadow(0 0 9px rgba(34, 211, 238, 0.9)); }
 }
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .bb-chev { animation: none !important; opacity: 0.45; }
 }
 
@@ -3092,7 +3092,7 @@ html[data-tone="demos"] .work-tone {
   70% { opacity: 0.7; }
   100% { opacity: 0; transform: translateY(-34px) scale(1.1); }
 }
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .bb-tool-spark { display: none; }
   .bb-tool-glow { animation: none !important; opacity: 0.7; }
 }
@@ -3136,7 +3136,7 @@ html[data-tone="demos"] .work-tone {
   0%, 100% { box-shadow: 0 0 0 0 rgba(78, 163, 236, 0.0); }
   50% { box-shadow: 0 0 18px 2px rgba(78, 163, 236, 0.45); }
 }
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .new-post-badge, .new-post-glow { animation: none; }
 }
 
@@ -3228,6 +3228,6 @@ html[data-tone="demos"] .work-tone {
   0% { transform: translateX(-130%) skewX(-18deg); }
   55%, 100% { transform: translateX(330%) skewX(-18deg); }
 }
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .bb-spot-sweep { display: none; }
 }

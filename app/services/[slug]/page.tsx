@@ -73,7 +73,7 @@ export default async function ServicePageRoute({ params }: Props) {
     "font-display text-2xl font-medium leading-tight tracking-[-0.025em] text-paper md:text-4xl";
 
   return (
-    <div className={`relative min-h-dvh pb-24 pt-28 md:pb-32 md:pt-40${page.id === "brand" ? " dz" : ""}`}>
+    <div data-motion={page.id === "mizar" ? "on" : undefined} className={`relative min-h-dvh pb-24 pt-28 md:pb-32 md:pt-40${page.id === "brand" ? " dz" : ""}`}>
       <BreadcrumbSchema
         items={[
           { name: "Services", path: "/#tracks" },

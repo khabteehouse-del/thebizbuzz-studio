@@ -2078,9 +2078,10 @@ section[data-offscreen] *::after {
   }
 }
 
+/* Mizar (data-motion="on") keeps its effects whatever the device setting says. */
 @media (prefers-reduced-motion: reduce) {
-  .shot-frame,
-  .shot-float {
+  .shot-frame:not([data-motion="on"] *),
+  .shot-float:not([data-motion="on"] *) {
     animation: none;
   }
 }
@@ -2821,10 +2822,10 @@ section[data-offscreen] *::after {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .sv,
-  .sv::after,
-  .sv-icon,
-  .sv-bars i {
+  .sv:not([data-motion="on"] *),
+  .sv:not([data-motion="on"] *)::after,
+  .sv-icon:not([data-motion="on"] *),
+  .sv-bars:not([data-motion="on"] *) i {
     animation: none;
   }
 }

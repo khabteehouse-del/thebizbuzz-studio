@@ -29,9 +29,9 @@ const screens = [
 
 export function MizarFlagship() {
   return (
-    <section id="mizar" className="relative z-10 overflow-hidden bg-deep py-16 md:py-28">
+    <section id="mizar" data-motion="on" className="relative z-10 overflow-hidden bg-deep py-16 md:py-28">
       <div className="shell">
-        <Reveal>
+        <Reveal always>
           <div
             className="relative overflow-hidden rounded-2xl border p-7 sm:p-10 md:p-14"
             style={{ backgroundColor: "#0a1220", borderColor: `${BLUE}40` }}

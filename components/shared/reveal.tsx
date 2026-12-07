@@ -9,6 +9,8 @@ type RevealProps = {
   className?: string;
   /* Slide in from a side instead of rising (desktop only) */
   from?: "left" | "right";
+  /* Play the animation even when the visitor's device asks for reduced motion (used for Mizar) */
+  always?: boolean;
 };
 
 /*
@@ -30,7 +32,7 @@ type RevealProps = {
 
   The animation is a nicety. The text is the product.
 */
-export function Reveal({ children, delay = 0, className, from }: RevealProps) {
+export function Reveal({ children, delay = 0, className, from, always = false }: RevealProps) {
   const ref = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
   const [animate, setAnimate] = useState(false);
@@ -43,7 +45,7 @@ export function Reveal({ children, delay = 0, className, from }: RevealProps) {
       "(prefers-reduced-motion: reduce)"
     ).matches;
 
-    if (reduceMotion) {
+    if (reduceMotion && !always) {
       setVisible(true);
       return;
     }

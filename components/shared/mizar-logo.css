@@ -56,8 +56,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .mizar-logo,
-  .mizar-star {
+  .mizar-logo:not([data-motion="on"] *),
+  .mizar-star:not([data-motion="on"] *) {
     animation: none;
   }
 }

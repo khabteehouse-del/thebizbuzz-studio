@@ -17,6 +17,30 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "gemini-4-neon-google-ai-model-december-2026",
+    title: "Gemini 4 Neon: What Google's New AI Model Means for AI Agents and AI Coding",
+    description:
+      "What is Gemini 4 Neon? It is Google's new Gemini AI model for coding, research and AI agents, priced at $3 per million input tokens, with a 1 million token context window.",
+    date: "2026-12-07",
+    updated: "2026-12-07",
+    readTime: "3 min read",
+    tags: ["Gemini 4 Neon", "Gemini AI", "AI Coding Agent", "AI Agents", "Agentic AI", "Generative AI"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    body: [
+      "Gemini 4 Neon is Google's newest Gemini AI model, and it is built for complex coding, research and agentic AI work at a lower cost than the biggest models. Google launched it on November 18, 2026, and 9to5Google describes it as offering Carbon-level quality at Flash speeds. So what is Gemini 4 Neon exactly? It sits in the middle of the Gemini 4 family, between Carbon, which Google keeps for the hardest long-running projects, and Hydrogen, the faster everyday model, according to Digital Trends.",
+      "Here is where you can use it. Paid Google AI Pro and Ultra subscribers can pick Neon in the Gemini app, where 9to5Google reports it replaces Argon under the \"Deeper analysis\" option. Digital Trends adds that it is also rolling out in the paid Gemini API in Google AI Studio, in Google Antigravity, in Gemini for business, and in Vertex AI for verified enterprise customers. Let's Data Science notes it handles text, spreadsheets, PDFs, charts, audio and video in one prompt.",
+      "The price and specs are clear. Google lists API pricing at $3 per million input tokens and $15 per million output tokens, with cached input at $0.15, a 1 million token context window and four thinking levels. Google says that at its default high setting Neon costs 32 percent less per task than Carbon, and 50 to 80 percent less per task than the leading frontier models. These are Google's own comparisons, so cost on your own work may differ.",
+      "How does it do as an AI coding agent? Google reports that Neon ranks first on the Artificial Analysis Coding Agent Index with a score of 58.6, and second on Arena's new Agent Arena Index, which measures real AI agents in action. On the Artificial Analysis Intelligence Index, Digital Trends says Google's table puts Neon at 61, ahead of Claude Opus 5.5 at 59 and OpenAI's GPT-6.2 Sol at 57, and third overall. The same report says Neon trails Opus 5.5 on Terminal-Bench 4.1 and FrontierCode 2.0. Google also reports a very low 0.09 percent misaligned action rate on its own agent safety tests.",
+      "One detail matters for anyone building AI agents. Let's Data Science points out that on the SWE-sweep coding test, Neon scored 12.8 percent with a basic test setup but 39.0 percent inside Google Antigravity. In plain terms, the tools wrapped around a generative AI model can change the results a lot, so do not assume a headline score will carry over to your own setup.",
+      "What this means for businesses: Gemini 4 Neon shows that strong AI tools are getting cheaper and faster, which is good news if you want AI agents for small business tasks such as research, report writing, spreadsheet checks or code fixes. You do not have to pick the biggest model for every job. Test a mid-priced model like Neon on one real task, such as summarizing customer feedback or fixing small website bugs, and compare the quality, speed and cost against what you use now. Keep a person in charge of reviewing results, because benchmark scores come from the vendors, and watch your token costs, since long prompts add up. If you use ChatGPT or Claude AI today, there is no need to switch everything at once. Run a small side-by-side test and keep whichever tool gives you the best results for the money.",
+    ],
+    sources: [
+      { label: "9to5Google: Google launches Gemini 4 Neon with Carbon quality at Flash speeds, live for AI Pro", url: "https://9to5google.com/2026/11/18/gemini-4-neon/" },
+      { label: "Digital Trends: Google releases Gemini 4 Neon AI model, rivals Claude Opus 5.5 and GPT-6.2 Sol", url: "https://digitaltrends.com/computing/google-says-gemini-4-neon-can-hang-with-claude-opus-5-5-and-gpt-6-2-sol-for-less" },
+      { label: "Let's Data Science: Google releases Gemini 4 Neon, ranking third on Artificial Analysis index", url: "https://letsdatascience.com/news/google-releases-gemini-4-neon-ranking-third-on-artificial-an-a84bb368" },
+    ],
+  },
+  {
     slug: "post-quantum-cryptography-ai-encryption-openai-anthropic-december-2026",
     title: "Post-Quantum Cryptography Moves to 2027 After AI Models From OpenAI and Anthropic Find Encryption Weak Spots",
     description:

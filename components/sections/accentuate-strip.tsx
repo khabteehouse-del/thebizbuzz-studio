@@ -43,13 +43,23 @@ export function AccentuateStrip() {
               aria-hidden="true"
               className="pointer-events-none absolute bottom-0 right-4 hidden w-[30rem] max-w-[42%] md:block"
             >
+              {/* Same lighting as the Accentuate site: a torch swinging behind him, his shadow sliding the other way */}
+              <span className="acc-torch-beam" />
               <Image
                 src="/images/accentuate/owner-cash.webp"
                 alt=""
                 width={1000}
                 height={962}
                 sizes="(min-width: 768px) 30rem, 0px"
-                className="h-auto w-full drop-shadow-[0_14px_22px_rgba(0,0,0,0.55)]"
+                className="acc-torch-shadow absolute inset-0 h-auto w-full"
+              />
+              <Image
+                src="/images/accentuate/owner-cash.webp"
+                alt=""
+                width={1000}
+                height={962}
+                sizes="(min-width: 768px) 30rem, 0px"
+                className="relative h-auto w-full drop-shadow-[0_14px_22px_rgba(0,0,0,0.55)]"
               />
             </div>
 
@@ -87,14 +97,25 @@ export function AccentuateStrip() {
               aria-hidden="true"
               className="pointer-events-none relative -mb-7 mt-6 flex justify-end sm:-mb-10 md:hidden"
             >
-              <Image
-                src="/images/accentuate/owner-cash.webp"
-                alt=""
-                width={1000}
-                height={962}
-                sizes="(min-width: 768px) 0px, 75vw"
-                className="h-auto w-[72%] max-w-[19rem] drop-shadow-[0_14px_22px_rgba(0,0,0,0.55)]"
-              />
+              <div className="relative w-[72%] max-w-[19rem]">
+                <span className="acc-torch-beam" />
+                <Image
+                  src="/images/accentuate/owner-cash.webp"
+                  alt=""
+                  width={1000}
+                  height={962}
+                  sizes="(min-width: 768px) 0px, 75vw"
+                  className="acc-torch-shadow absolute inset-0 h-auto w-full"
+                />
+                <Image
+                  src="/images/accentuate/owner-cash.webp"
+                  alt=""
+                  width={1000}
+                  height={962}
+                  sizes="(min-width: 768px) 0px, 75vw"
+                  className="relative h-auto w-full drop-shadow-[0_14px_22px_rgba(0,0,0,0.55)]"
+                />
+              </div>
             </div>
           </div>
         </Reveal>

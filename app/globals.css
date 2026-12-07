@@ -3231,3 +3231,25 @@ html[data-tone="demos"] .work-tone {
 @media (prefers-reduced-motion: reduce) and (prefers-reduced-motion: no-preference) {
   .bb-spot-sweep { display: none; }
 }
+
+/* Accentuate tile on the home page: a torch swinging behind the owner and his shadow sliding the other way
+   (same lighting as the Accentuate site). Only transform and opacity move, so it stays light. */
+.acc-torch-beam {
+  position: absolute; left: 0; right: 0; top: 4%; bottom: 14%;
+  background: radial-gradient(ellipse 42% 55% at 50% 45%, rgba(255, 226, 160, 0.55), rgba(255, 185, 56, 0.22) 55%, transparent 75%);
+  filter: blur(34px); opacity: 0.8; pointer-events: none;
+  animation: acc-torch-beam 7s ease-in-out infinite;
+}
+.acc-torch-shadow {
+  filter: brightness(0) blur(7px); opacity: 0.6; pointer-events: none;
+  transform-origin: 50% 100%;
+  animation: acc-torch-shadow 7s ease-in-out infinite;
+}
+@keyframes acc-torch-beam {
+  0%, 100% { transform: translateX(-34%) scale(0.95); opacity: 0.55; }
+  50% { transform: translateX(34%) scale(1.05); opacity: 0.95; }
+}
+@keyframes acc-torch-shadow {
+  0%, 100% { transform: translateX(7%) skewX(-7deg) scaleX(1.03); opacity: 0.35; }
+  50% { transform: translateX(-7%) skewX(7deg) scaleX(1.03); opacity: 0.65; }
+}

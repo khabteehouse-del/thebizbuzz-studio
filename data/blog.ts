@@ -25,7 +25,7 @@ export const blogPosts: BlogPost[] = [
     updated: "2026-12-07",
     readTime: "3 min read",
     tags: ["Gemini 4 Neon", "Gemini AI", "AI Coding Agent", "AI Agents", "Agentic AI", "Generative AI"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/gemini-4-neon-google-ai-model-december-2026.jpg",
     body: [
       "Gemini 4 Neon is Google's newest Gemini AI model, and it is built for complex coding, research and agentic AI work at a lower cost than the biggest models. Google launched it on November 18, 2026, and 9to5Google describes it as offering Carbon-level quality at Flash speeds. So what is Gemini 4 Neon exactly? It sits in the middle of the Gemini 4 family, between Carbon, which Google keeps for the hardest long-running projects, and Hydrogen, the faster everyday model, according to Digital Trends.",
       "Here is where you can use it. Paid Google AI Pro and Ultra subscribers can pick Neon in the Gemini app, where 9to5Google reports it replaces Argon under the \"Deeper analysis\" option. Digital Trends adds that it is also rolling out in the paid Gemini API in Google AI Studio, in Google Antigravity, in Gemini for business, and in Vertex AI for verified enterprise customers. Let's Data Science notes it handles text, spreadsheets, PDFs, charts, audio and video in one prompt.",

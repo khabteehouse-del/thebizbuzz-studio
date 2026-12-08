@@ -40,14 +40,14 @@ export function Pillars({ heading = "h2" }: { heading?: "h2" | "h3" }) {
                   style={{ borderColor: `${mark}44`, backgroundColor: first.tint }}
                 >
                   <Link href={`/services/${p.slug}`} className="block" aria-label={`${p.name}: explore services`}>
-                    {page?.banner && (
+                    {(p.banner || page?.banner) && (
                       <Image
-                        src={page.banner.src}
+                        src={p.banner?.src ?? page!.banner!.src}
                         alt=""
-                        width={page.banner.width}
-                        height={page.banner.height}
+                        width={p.banner ? 2000 : page!.banner!.width}
+                        height={p.banner ? 667 : page!.banner!.height}
                         sizes="(min-width: 768px) 560px, 100vw"
-                        className={`w-full object-cover ${p.flagship ? "aspect-[16/7]" : "aspect-[16/6]"}`}
+                        className={`w-full object-cover ${p.banner ? "object-right" : ""} ${p.flagship ? "aspect-[16/7]" : "aspect-[16/6]"}`}
                       />
                     )}
                   </Link>

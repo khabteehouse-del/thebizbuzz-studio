@@ -16,6 +16,8 @@ export type Pillar = {
   /* The service whose banner picture represents the pillar */
   bannerId: string;
   flagship?: boolean;
+  /* Finished banner picture; pillars without one show a drawn banner */
+  banner?: { src: string; alt: string };
   /* One line of proof shown on the overview card */
   proof?: string;
   seoTitle: string;
@@ -38,6 +40,10 @@ export const pillars: Pillar[] = [
     ],
     serviceIds: ["brand", "social-media", "ai-content", "ugc-ads", "youtube"],
     bannerId: "brand",
+    banner: {
+      src: "/images/banners/pillar-brand-and-creative.jpg",
+      alt: "A woman pins a printed brand board to a corkboard while a young man studies a printed logo proof beside her, in a sunlit print studio.",
+    },
     seoTitle: "Brand & Creative Services",
     seoDescription:
       "Brand identity, creative direction, content and social media from BizBuzz, so your business has a recognizable presence in the market.",
@@ -56,6 +62,10 @@ export const pillars: Pillar[] = [
     ],
     serviceIds: ["web", "local-web"],
     bannerId: "web",
+    banner: {
+      src: "/images/banners/pillar-digital-experiences.jpg",
+      alt: "A man and a woman lean toward a large monitor showing a blue interface layout, with the same layout on a phone beside it, in a bright design studio.",
+    },
     flagship: true,
     seoTitle: "Digital Experiences: Websites, UI and UX",
     seoDescription:

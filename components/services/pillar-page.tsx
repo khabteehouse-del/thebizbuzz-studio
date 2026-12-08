@@ -7,6 +7,7 @@ import { servicePages } from "@/data/service-pages";
 import { site } from "@/data/site";
 import { Button } from "@/components/shared/button";
 import { AiShowcase } from "@/components/services/ai-showcase";
+import { PhotoBanner } from "@/components/shared/photo-banner";
 import { BreadcrumbSchema } from "@/components/shared/breadcrumb-schema";
 
 /* Landing page for one pillar: what it is, every service inside it, and a way to the other pillars. */
@@ -54,24 +55,14 @@ export function PillarPage({ pillar }: { pillar: Pillar }) {
           <span className="text-paper/80">{pillar.name}</span>
         </nav>
 
-        <div
-          className="relative mt-6 overflow-hidden rounded-3xl border p-7 sm:p-10 md:p-14"
-          style={{ borderColor: `${mark}44`, backgroundColor: lead.tint }}
-        >
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute -left-24 -top-28 h-96 w-96 rounded-full blur-[100px]"
-            style={{ background: `radial-gradient(circle, ${mark} 0%, transparent 70%)`, opacity: 0.28 }}
-          />
-          <div className="relative">
-            <p className="section-label" style={{ color: mark }}>
-              {pillar.flagship ? "Flagship pillar" : "Service pillar"}
-            </p>
-            <h1 className="mt-5 max-w-3xl font-display text-3xl font-medium leading-[1.08] tracking-[-0.035em] text-paper sm:text-4xl md:text-6xl">
-              {pillar.name}
-            </h1>
-            <p className="mt-5 max-w-2xl text-lg text-paper/90">{pillar.tagline}</p>
-            <p className="mt-4 max-w-2xl text-base leading-relaxed text-paper/70">{pillar.positioning}</p>
+        <div className="mt-6">
+          <PhotoBanner
+            label={pillar.flagship ? "Flagship pillar" : "Service pillar"}
+            title={pillar.name}
+            text={`${pillar.tagline} ${pillar.positioning}`}
+            src={pillar.banner?.src}
+            alt={pillar.banner?.alt}
+          >
             <div className="mt-8 flex flex-wrap gap-4">
               <Button href="/#contact" size="lg">
                 Discuss your project
@@ -80,7 +71,7 @@ export function PillarPage({ pillar }: { pillar: Pillar }) {
                 Explore our work
               </Button>
             </div>
-          </div>
+          </PhotoBanner>
         </div>
 
         <section className="mt-16 md:mt-24">

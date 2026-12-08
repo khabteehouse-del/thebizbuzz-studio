@@ -97,12 +97,12 @@ export function BlogStrip() {
                 </span>
               )}
               {post.image && (
-                <div className={`relative shrink-0 overflow-hidden rounded-md border border-line ${lead ? "aspect-[4/3] w-32 sm:aspect-[16/10] sm:w-48 lg:w-56" : "aspect-[16/10] w-24 sm:w-28"}`}>
+                <div className={`relative shrink-0 overflow-hidden rounded-md border border-line ${lead ? "aspect-[4/3] w-32 sm:aspect-[16/10] sm:w-40 lg:w-44" : "aspect-[16/10] w-24 sm:w-28"}`}>
                   <Image
                     src={post.image}
                     alt=""
                     fill
-                    sizes={lead ? "(min-width: 1024px) 224px, 192px" : "112px"}
+                    sizes={lead ? "(min-width: 1024px) 176px, 160px" : "112px"}
                     className="object-cover transition-transform duration-500 group-hover:scale-[1.06]"
                   />
                 </div>
@@ -115,7 +115,7 @@ export function BlogStrip() {
                     year: "numeric",
                   })}
                 </time>
-                <h3 className={`mt-1 font-medium leading-snug text-paper transition-colors duration-300 group-hover:text-accent-soft ${lead ? "line-clamp-3 text-base lg:text-lg" : "line-clamp-2 text-sm"}`}>
+                <h3 className={`mt-1 font-medium leading-snug text-paper transition-colors duration-300 group-hover:text-accent-soft ${lead ? "line-clamp-3 text-base" : "line-clamp-2 text-sm"}`}>
                   {post.title}
                 </h3>
               </div>

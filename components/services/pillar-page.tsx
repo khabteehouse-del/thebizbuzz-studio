@@ -6,6 +6,7 @@ import { services } from "@/data/services";
 import { servicePages } from "@/data/service-pages";
 import { site } from "@/data/site";
 import { Button } from "@/components/shared/button";
+import { AiShowcase } from "@/components/services/ai-showcase";
 import { BreadcrumbSchema } from "@/components/shared/breadcrumb-schema";
 
 /* Landing page for one pillar: what it is, every service inside it, and a way to the other pillars. */
@@ -125,6 +126,8 @@ export function PillarPage({ pillar }: { pillar: Pillar }) {
             ))}
           </ul>
         </section>
+
+        {pillar.slug === "ai-and-business-automation" && <AiShowcase />}
 
         <section className="mt-16 md:mt-24" aria-label="Other service pillars">
           <h2 className={h2}>Other ways we can help</h2>

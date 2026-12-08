@@ -70,6 +70,11 @@ export function Pillars({ heading = "h2" }: { heading?: "h2" | "h3" }) {
                         </li>
                       ))}
                     </ul>
+                    {p.proof && (
+                      <p className="mt-5 text-sm font-medium" style={{ color: mark }}>
+                        {p.proof}
+                      </p>
+                    )}
                     <div className="mt-6 flex flex-wrap gap-2">
                       {p.serviceIds.map((id) => {
                         const slug = servicePageSlug(id);

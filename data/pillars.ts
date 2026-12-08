@@ -16,6 +16,8 @@ export type Pillar = {
   /* The service whose banner picture represents the pillar */
   bannerId: string;
   flagship?: boolean;
+  /* One line of proof shown on the overview card */
+  proof?: string;
   seoTitle: string;
   seoDescription: string;
 };
@@ -74,6 +76,7 @@ export const pillars: Pillar[] = [
     serviceIds: ["mizar", "ai"],
     bannerId: "ai",
     flagship: true,
+    proof: "Built by us: Mizar, FluxorX, PulsarIQ, VeriDoc and DentiVue.",
     seoTitle: "AI & Business Automation",
     seoDescription:
       "Custom AI solutions, AI agents, workflow automation and the Mizar voice assistant, built by BizBuzz to solve specific business problems.",

@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
-import { Services } from "@/components/sections/services";
+import { Pillars } from "@/components/sections/pillars";
 import { PhotoBanner } from "@/components/shared/photo-banner";
 import { BreadcrumbSchema } from "@/components/shared/breadcrumb-schema";
 
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Everything BizBuzz offers: local search and Google Business Profile, websites, design, social media, AI solutions and the Mizar voice assistant.",
+    "Four service pillars from BizBuzz: Brand & Creative, Digital Experiences, AI & Business Automation, and Search & Local Growth.",
   alternates: { canonical: "/services" },
 };
 
@@ -19,11 +19,11 @@ export default function ServicesPage() {
           src="/images/banners/services-banner-team.jpg"
           alt="Five colleagues in a glass meeting room as a woman in a red blazer presents to four men at the table"
           label="Services"
-          title="Everything we build for you"
-          text="Local search, websites, design, social media and AI solutions. Point at a tile for the detail, or open it for the full page."
+          title="Everything Your Business Needs to Build, Compete and Grow."
+          text="From brand identity and digital experiences to intelligent AI systems and search growth, we bring strategy, creativity and technology together to move businesses forward."
         />
       </div>
-      <Services />
+      <Pillars />
     </div>
   );
 }

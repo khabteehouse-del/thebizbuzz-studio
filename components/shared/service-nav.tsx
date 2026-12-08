@@ -1,8 +1,9 @@
 import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { localServices, studioServices } from "@/data/services";
+import { services } from "@/data/services";
 import type { Service } from "@/data/services";
 import { servicePageSlug } from "@/data/service-pages";
+import { pillars, pillarOfService } from "@/data/pillars";
 
 /*
   Previous and next service, so a visitor can walk through the services
@@ -15,11 +16,18 @@ import { servicePageSlug } from "@/data/service-pages";
   name, so the visitor knows where the arrow leads. A slow light sweep passes
   over it now and then; on hover it takes the neighbour's colour.
 */
-const loop: Service[] = [...studioServices, ...localServices].filter(
-  (s) => servicePageSlug(s.id),
-);
+const loop: Service[] = pillars
+  .flatMap((p) => p.serviceIds)
+  .map((id) => services.find((s) => s.id === id)!)
+  .filter((s) => s && s.id !== "mizar" && servicePageSlug(s.id));
 
-const trackShort = (s: Service) => (s.track === "local" ? "Local" : "Growth");
+const SHORT: Record<string, string> = {
+  "brand-and-creative": "Brand",
+  "digital-experiences": "Digital",
+  "ai-and-business-automation": "AI",
+  "search-and-local-growth": "Search",
+};
+const pillarShort = (s: Service) => SHORT[pillarOfService(s.id)?.slug ?? ""] ?? "";
 
 function neighbours(id: string) {
   const i = loop.findIndex((s) => s.id === id);
@@ -29,7 +37,9 @@ function neighbours(id: string) {
   const next = loop[(i + 1) % loop.length];
   /* When the arrow crosses from one group to the other, the caption says so. */
   const caption = (word: string, s: Service) =>
-    s.track !== current.track ? `${word} · ${trackShort(s)}` : word;
+    pillarOfService(s.id) !== pillarOfService(current.id)
+      ? `${word} · ${pillarShort(s)}`
+      : word;
   return {
     prev,
     next,

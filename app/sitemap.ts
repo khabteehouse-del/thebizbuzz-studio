@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { blogPosts } from "@/data/blog";
 import { site } from "@/data/site";
 import { servicePages } from "@/data/service-pages";
+import { pillars } from "@/data/pillars";
 
 /* Lists every public page so Google can find new blog posts quickly. */
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -21,6 +22,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
+  const pillarUrls = pillars.map((p) => ({
+    url: `${site.url}/services/${p.slug}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly" as const,
+    priority: 0.9,
+  }));
+
   const serviceUrls = servicePages.map((p) => ({
     url: `${site.url}/services/${p.slug}`,
     lastModified: new Date(),
@@ -28,5 +36,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  return [...pages, ...serviceUrls, ...posts];
+  return [...pages, ...pillarUrls, ...serviceUrls, ...posts];
 }

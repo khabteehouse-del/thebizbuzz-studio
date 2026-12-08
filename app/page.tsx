@@ -5,7 +5,7 @@ import { Hero } from "@/components/sections/hero";
 import { site } from "@/data/site";
 import { Intro } from "@/components/sections/intro";
 import { Tracks } from "@/components/sections/tracks";
-import { Services } from "@/components/sections/services";
+import { Pillars } from "@/components/sections/pillars";
 import { ToolsStrip } from "@/components/sections/tools-strip";
 import { Work } from "@/components/sections/work";
 import { DemoStrip } from "@/components/sections/demo-strip";
@@ -86,7 +86,7 @@ export default function Home() {
       <Hero />
       <Tracks />
       <Intro />
-      <Services />
+      <Pillars />
       <MizarFlagship />
       <AcademyStrip />
       <ToolsStrip />

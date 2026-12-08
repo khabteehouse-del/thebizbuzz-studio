@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { services } from "@/data/services";
 import { servicePages, getServicePage } from "@/data/service-pages";
 import { site } from "@/data/site";
+import { pillars, getPillar, pillarOfService } from "@/data/pillars";
+import { PillarPage } from "@/components/services/pillar-page";
 import { Button } from "@/components/shared/button";
 import { BreadcrumbSchema } from "@/components/shared/breadcrumb-schema";
 import { ServiceBanner } from "@/components/shared/service-banner";
@@ -18,11 +20,25 @@ import "@/app/design/design.css";
 type Props = { params: Promise<{ slug: string }> };
 
 export function generateStaticParams() {
-  return servicePages.map((p) => ({ slug: p.slug }));
+  return [...pillars.map((p) => ({ slug: p.slug })), ...servicePages.map((p) => ({ slug: p.slug }))];
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
+  const pillar = getPillar(slug);
+  if (pillar) {
+    return {
+      title: pillar.seoTitle,
+      description: pillar.seoDescription,
+      alternates: { canonical: `/services/${pillar.slug}` },
+      openGraph: {
+        title: pillar.seoTitle,
+        description: pillar.seoDescription,
+        url: `${site.url}/services/${pillar.slug}`,
+        type: "website",
+      },
+    };
+  }
   const page = getServicePage(slug);
   if (!page) return {};
   return {
@@ -40,9 +56,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function ServicePageRoute({ params }: Props) {
   const { slug } = await params;
+  const pillar = getPillar(slug);
+  if (pillar) return <PillarPage pillar={pillar} />;
   const page = getServicePage(slug);
   const service = services.find((s) => s.id === page?.id);
   if (!page || !service) notFound();
+  const parent = pillarOfService(service.id);
 
   const related = page.related
     .map((id) => ({
@@ -76,7 +95,8 @@ export default async function ServicePageRoute({ params }: Props) {
     <div data-motion={page.id === "mizar" ? "on" : undefined} className={`relative min-h-dvh pb-24 pt-28 md:pb-32 md:pt-40${page.id === "brand" ? " dz" : ""}`}>
       <BreadcrumbSchema
         items={[
-          { name: "Services", path: "/#tracks" },
+          { name: "Services", path: "/services" },
+          ...(parent ? [{ name: parent.name, path: `/services/${parent.slug}` }] : []),
           { name: service.title, path: `/services/${page.slug}` },
         ]}
       />
@@ -84,9 +104,21 @@ export default async function ServicePageRoute({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       <div className="shell">
-        <Link href="/#tracks" className="text-sm text-muted transition-colors hover:text-paper">
-          All services
-        </Link>
+        <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted">
+          <Link href="/services" className="transition-colors hover:text-paper">
+            Services
+          </Link>
+          {parent && (
+            <>
+              <span aria-hidden="true">/</span>
+              <Link href={`/services/${parent.slug}`} className="transition-colors hover:text-paper">
+                {parent.name}
+              </Link>
+            </>
+          )}
+          <span aria-hidden="true">/</span>
+          <span className="text-paper/80">{service.title}</span>
+        </nav>
 
         <div className="mt-6 rise">
           <ServiceBannerFrame id={service.id}>
@@ -96,11 +128,7 @@ export default async function ServicePageRoute({ params }: Props) {
         </div>
 
         <p className="section-label rise rise-d1 mt-12" style={{ color: service.mark }}>
-          {service.id === "mizar"
-            ? "Our flagship app"
-            : service.track === "local"
-              ? "Local growth"
-              : "Brand and AI"}
+          {service.id === "mizar" ? "Our flagship app" : (parent?.name ?? "Services")}
         </p>
         <h1 className="rise rise-d2 mt-6 max-w-3xl font-display text-3xl font-medium leading-[1.08] tracking-[-0.035em] text-paper sm:text-4xl md:text-6xl">
           {service.title}
@@ -265,6 +293,41 @@ export default async function ServicePageRoute({ params }: Props) {
             ))}
           </div>
         </section>
+
+        {parent && (
+          <section className="mt-20 md:mt-28" aria-label={`More in ${parent.name}`}>
+            <h2 className={h2}>More in {parent.name}</h2>
+            <p className="mt-4 max-w-xl text-sm leading-relaxed text-paper/65">{parent.tagline}</p>
+            <ul className="mt-6 flex flex-wrap gap-3">
+              {parent.serviceIds
+                .filter((id) => id !== service.id)
+                .map((id) => {
+                  const sib = services.find((x) => x.id === id);
+                  const sibSlug = servicePages.find((x) => x.id === id)?.slug;
+                  if (!sib || !sibSlug) return null;
+                  return (
+                    <li key={id}>
+                      <Link
+                        href={`/services/${sibSlug}`}
+                        className="inline-block rounded-full border px-4 py-2 text-sm text-paper/80 transition-colors hover:text-paper"
+                        style={{ borderColor: `${sib.mark}55` }}
+                      >
+                        {sib.title}
+                      </Link>
+                    </li>
+                  );
+                })}
+              <li>
+                <Link
+                  href={`/services/${parent.slug}`}
+                  className="inline-block rounded-full border border-paper/20 px-4 py-2 text-sm text-paper transition-colors hover:border-paper/40"
+                >
+                  All of {parent.name} &rarr;
+                </Link>
+              </li>
+            </ul>
+          </section>
+        )}
 
         {related.length > 0 && (
           <section className="mt-20 md:mt-28">

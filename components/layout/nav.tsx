@@ -65,7 +65,7 @@ export function Nav() {
 
         <ul className="hidden flex-1 items-center justify-center gap-7 md:flex lg:gap-10">
           {navLinks.map((link) => (
-            <li key={link.href} className="flex items-center">
+            <li key={link.href} className={`flex items-center ${link.children ? "group/svc relative" : ""}`}>
               <Link
                 href={link.href}
                 className={`group relative inline-flex h-6 items-center gap-1.5 text-[0.8125rem] leading-none tracking-[0.02em] transition-colors duration-200 hover:text-paper ${
@@ -78,6 +78,31 @@ export function Nav() {
                 {link.label}
                 <span className="absolute -bottom-1 left-0 h-px w-0 bg-accent transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:w-full" />
               </Link>
+              {link.children && (
+                <div className="invisible absolute left-1/2 top-full z-50 w-[22rem] -translate-x-1/2 pt-6 opacity-0 transition-opacity duration-200 group-focus-within/svc:visible group-focus-within/svc:opacity-100 group-hover/svc:visible group-hover/svc:opacity-100">
+                  <ul className="rounded-2xl border border-line bg-ink/95 p-2 shadow-[0_24px_60px_-12px_rgba(0,0,0,0.6)] backdrop-blur-xl">
+                    {link.children.map((child) => (
+                      <li key={child.href}>
+                        <Link
+                          href={child.href}
+                          className="block rounded-xl px-4 py-3 transition-colors hover:bg-paper/[0.06] focus-visible:bg-paper/[0.06]"
+                        >
+                          <span className="block font-display text-sm text-paper">{child.label}</span>
+                          <span className="mt-0.5 block text-xs leading-snug text-paper/55">{child.hint}</span>
+                        </Link>
+                      </li>
+                    ))}
+                    <li>
+                      <Link
+                        href={link.href}
+                        className="block rounded-xl px-4 py-2.5 text-xs text-accent transition-colors hover:bg-paper/[0.06]"
+                      >
+                        See all services &rarr;
+                      </Link>
+                    </li>
+                  </ul>
+                </div>
+              )}
             </li>
           ))}
         </ul>
@@ -154,7 +179,7 @@ export function Nav() {
                       <Link
                         href={link.href}
                         onClick={() => setOpen(false)}
-                        className={`flex items-center gap-2 border-b border-line py-3 font-display text-lg ${
+                        className={`flex items-center gap-2 ${link.children ? "" : "border-b border-line"} py-3 font-display text-lg ${
                           link.icon === "cap" ? "nav-academy text-[#8fe6ff]" : "text-paper"
                         }`}
                       >
@@ -163,6 +188,20 @@ export function Nav() {
                         )}
                         {link.label}
                       </Link>
+                      {link.children && (
+                        <div className="border-b border-line pb-2 pl-4">
+                          {link.children.map((child) => (
+                            <Link
+                              key={child.href}
+                              href={child.href}
+                              onClick={() => setOpen(false)}
+                              className="block py-2 text-[0.95rem] text-paper/70"
+                            >
+                              {child.label}
+                            </Link>
+                          ))}
+                        </div>
+                      )}
                     </motion.div>
                   ))}
                   <motion.div

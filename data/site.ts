@@ -36,15 +36,27 @@ export const site = {
   },
 } as const;
 
+import { pillars } from "@/data/pillars";
+
 export type NavLink = {
   label: string;
   href: string;
+  /* Dropdown entries (desktop) and indented links (phone menu) */
+  children?: { label: string; href: string; hint: string }[];
   /* "cap" draws the glowing graduate cap before the label (the Academy link) */
   icon?: "cap";
 };
 
 export const navLinks: NavLink[] = [
-  { label: "Services", href: "/services" },
+  {
+    label: "Services",
+    href: "/services",
+    children: pillars.map((p) => ({
+      label: p.name,
+      href: `/services/${p.slug}`,
+      hint: p.tagline,
+    })),
+  },
   { label: "Work", href: "/work" },
   { label: "Demos", href: "/demos" },
   { label: "Approach", href: "/approach" },
@@ -73,14 +85,16 @@ export const footerGroups: { title: string; links: FooterLink[] }[] = [
     title: "Local",
     links: [
       { label: "Free listing check", href: "/tools/gbp-check" },
-      { label: "Local services", href: "/#local-services" },
+      { label: "Search & Local Growth", href: "/services/search-and-local-growth" },
       { label: "Two ways in", href: "/#tracks" },
     ],
   },
   {
     title: "Studio",
     links: [
-      { label: "Studio services", href: "/#studio-services" },
+      { label: "Brand & Creative", href: "/services/brand-and-creative" },
+      { label: "Digital Experiences", href: "/services/digital-experiences" },
+      { label: "AI & Business Automation", href: "/services/ai-and-business-automation" },
       { label: "Our work", href: "/work" },
       { label: "How we work", href: "/approach" },
     ],

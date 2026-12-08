@@ -81,11 +81,14 @@ export function BlogStrip() {
           </Link>
         )}
         <div className={featured ? "grid content-between gap-3" : "grid gap-3 md:grid-cols-3 md:gap-4"}>
-          {latest.map((post, i) => (
+          {latest.map((post, i) => {
+            /* The newest post sits between the featured tile and the older cards in size. */
+            const lead = i === 0;
+            return (
             <Link
               key={post.slug}
               href={`/blog/${post.slug}`}
-              className={`group relative items-center gap-4 rounded-xl border border-line blog-card p-3 transition-colors duration-300 hover:border-paper/20 ${post.slug === newSlug ? "new-post-glow" : ""} ${i >= 2 ? "hidden md:flex" : "flex"}`}
+              className={`group relative items-center gap-4 rounded-xl border border-line blog-card transition-colors duration-300 hover:border-paper/20 ${post.slug === newSlug ? "new-post-glow" : ""} ${lead ? "p-3 md:p-4" : "p-3"} ${i >= 2 ? "hidden md:flex" : "flex"}`}
             >
               {post.slug === newSlug && (
                 <span className="new-post-badge" aria-label="New post">
@@ -94,12 +97,12 @@ export function BlogStrip() {
                 </span>
               )}
               {post.image && (
-                <div className="relative aspect-[16/10] w-24 shrink-0 overflow-hidden rounded-md border border-line sm:w-28">
+                <div className={`relative shrink-0 overflow-hidden rounded-md border border-line ${lead ? "aspect-[4/3] w-32 sm:aspect-[16/10] sm:w-48 lg:w-56" : "aspect-[16/10] w-24 sm:w-28"}`}>
                   <Image
                     src={post.image}
                     alt=""
                     fill
-                    sizes="112px"
+                    sizes={lead ? "(min-width: 1024px) 224px, 192px" : "112px"}
                     className="object-cover transition-transform duration-500 group-hover:scale-[1.06]"
                   />
                 </div>
@@ -112,12 +115,13 @@ export function BlogStrip() {
                     year: "numeric",
                   })}
                 </time>
-                <h3 className="mt-1 line-clamp-2 text-sm font-medium leading-snug text-paper transition-colors duration-300 group-hover:text-accent-soft">
+                <h3 className={`mt-1 font-medium leading-snug text-paper transition-colors duration-300 group-hover:text-accent-soft ${lead ? "line-clamp-3 text-base lg:text-lg" : "line-clamp-2 text-sm"}`}>
                   {post.title}
                 </h3>
               </div>
             </Link>
-          ))}
+            );
+          })}
         </div>
         </div>
         <div className="mt-8 flex justify-center">

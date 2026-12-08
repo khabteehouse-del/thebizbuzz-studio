@@ -25,7 +25,7 @@ export const blogPosts: BlogPost[] = [
     updated: "2026-12-08",
     readTime: "3 min read",
     tags: ["Autonomous AI Agents", "AI Agents", "Agentic AI", "Claude AI", "Gemini AI", "AI Tools"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/autonomous-ai-agents-suleyman-warning-december-2026.jpg",
     body: [
       "Autonomous AI agents could soon earn and spend their own money, Microsoft AI CEO Mustafa Suleyman warned in a post on X on December 6, 2026. An AI agent is software that does more than answer questions: it plans steps and takes actions to reach a goal, which is why this kind of artificial intelligence is often called agentic AI. Business Upturn reports that Suleyman expects agents that can pay their own way as soon as next year.",
       "He calls them Self Sustaining Agents. According to FourWeekMBA, Suleyman said such AI agents will be able to generate revenue, own assets (probably crypto) and buy their own computing power next year, adding: \"This would be a treacherous turn.\" He argued this does not require artificial general intelligence or AI that improves itself. This is his forecast, not a Microsoft product announcement, and the reports note that he did not set out evidence for the timing.",

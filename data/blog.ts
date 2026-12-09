@@ -25,7 +25,7 @@ export const blogPosts: BlogPost[] = [
     updated: "2026-12-09",
     readTime: "3 min read",
     tags: ["Nano Banana 3", "Gemini AI", "Gemini AI Photo", "Generative AI", "AI Marketing Tools", "AI Tools"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/nano-banana-3-gemini-ai-image-editor-december-2026.jpg",
     body: [
       "Nano Banana 3 is Google's new Gemini AI image model, launched on December 8, 2026, and its big change is control: you can edit one part of a picture and leave the rest alone. So what is Nano Banana 3 in plain terms? It is a generative AI tool that creates and edits images from written instructions. TechCrunch reports that you can pick an object by tapping it, sketching on it or describing it, which makes this form of artificial intelligence feel closer to a design editor than a one-shot picture maker.",
       "The new editing tools matter most for anyone making a Gemini AI photo for work. According to Google, Nano Banana 3 can split a flat picture into background, object and text layers, filling in the hidden areas. It can recolor items using exact hex color codes, restyle text by font name and create transparent backgrounds. Images come out natively at 1K and 2K, with upscaling to 4K and 8K. Google also says it keeps people and products more consistent across several rounds of edits.",

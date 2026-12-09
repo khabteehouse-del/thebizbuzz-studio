@@ -17,6 +17,33 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "nano-banana-3-gemini-ai-image-editor-december-2026",
+    title: "Nano Banana 3: Google's New Gemini AI Photo Editor Adds Layers and Precise Edits",
+    description:
+      "What is Nano Banana 3? It is Google's new Gemini AI image model, launched December 8, 2026, that edits single objects, splits pictures into layers and makes transparent backgrounds.",
+    date: "2026-12-09",
+    updated: "2026-12-09",
+    readTime: "3 min read",
+    tags: ["Nano Banana 3", "Gemini AI", "Gemini AI Photo", "Generative AI", "AI Marketing Tools", "AI Tools"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    body: [
+      "Nano Banana 3 is Google's new Gemini AI image model, launched on December 8, 2026, and its big change is control: you can edit one part of a picture and leave the rest alone. So what is Nano Banana 3 in plain terms? It is a generative AI tool that creates and edits images from written instructions. TechCrunch reports that you can pick an object by tapping it, sketching on it or describing it, which makes this form of artificial intelligence feel closer to a design editor than a one-shot picture maker.",
+      "The new editing tools matter most for anyone making a Gemini AI photo for work. According to Google, Nano Banana 3 can split a flat picture into background, object and text layers, filling in the hidden areas. It can recolor items using exact hex color codes, restyle text by font name and create transparent backgrounds. Images come out natively at 1K and 2K, with upscaling to 4K and 8K. Google also says it keeps people and products more consistent across several rounds of edits.",
+      "Where can you use it? Google says the model is rolling out globally in the Gemini app, Google Search and Gemini Notebook, with usage limits that depend on your plan. Google AI Pro, Ultra and AI Pro for Education subscribers also get it in Google Pics, Docs, Slides and Drive. In the Gemini app, where Google says it is open to users 18 and older, you can make up to four images per prompt, or up to 10 on Pro and Ultra. You can also save a custom style and reuse it by name.",
+      "What is the Nano Banana 3 price? For developers and companies, Google Cloud lists $0.034 per 1K image, the same price as Nano Banana 2.1. TestingCatalog reports higher per-image rates for larger sizes, including $0.113 for 4K. Check Google's current price list before you plan a large batch, because resolution and volume change the bill.",
+      "How does it compare with other AI tools, such as the image tools in ChatGPT? TestingCatalog reports that in Google's own tests, Nano Banana 3 scored higher than OpenAI's GPT-Image-2.5 Sunburst on layered SVG files and on splitting images into layers, while Sunburst stayed ahead on color control. These are vendor tests, so try your own pictures before deciding which is better.",
+      "There is a trust angle too. Google says every image made or edited with Nano Banana 3 carries an invisible SynthID watermark and C2PA Content Credentials, a record that helps people check that AI was involved. If you use these pictures in adverts or on your website, be open about it, and never use an edited image to show a product doing something it cannot do.",
+      "What this means for businesses: Nano Banana 3 can cut the time it takes to make product shots, social posts and banners, especially if you do not have a full-time designer. Good prompt engineering still counts, so name the object, the color code, the font and what must not change. Start with one real job, such as a seasonal version of a product photo, and have a person check every label, price and face before publishing. Treat it as one of your AI marketing tools, not a replacement for brand judgment. It also sits well beside other AI helpers: Claude AI or ChatGPT for drafting captions, an AI coding assistant for page updates, and AI agents or an AI receptionist for customer questions. Agentic AI can pass work between these steps, but keep human approval on anything public. For visibility in AI answers, often called GEO or AEO, give each image a clear file name, alt text and nearby text that says what it shows.",
+    ],
+    sources: [
+      { label: "Google: Nano Banana 3 brings precise creative control to your images", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" },
+      { label: "Google: Introducing Nano Banana 3 and a fresh new image experience in Gemini", url: "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/" },
+      { label: "Google Cloud: Announcing Nano Banana 3", url: "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3" },
+      { label: "TechCrunch: Google's new image model Nano Banana 3 brings non-destructive editing with support for layers", url: "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/" },
+      { label: "TestingCatalog: Google launches Nano Banana 3 with layers and object editing", url: "https://www.testingcatalog.com/google-launches-nano-banana-3-with-layers-and-object-editing/" },
+    ],
+  },
+  {
     slug: "autonomous-ai-agents-suleyman-warning-december-2026",
     title: "Autonomous AI Agents: Microsoft AI Chief Warns They Could Fund Themselves Next Year",
     description:

@@ -9,6 +9,8 @@ import {
   AcademyFinalCta,
   AcademyGains,
   AcademyHero,
+  AcademyEnrollBand,
+  AcademyStickyEnroll,
   AcademyFacts,
   AcademyInstructor,
   AcademyJourney,
@@ -92,6 +94,7 @@ export default function AcademyPage() {
       />
 
       <AcademyHero />
+      <AcademyEnrollBand />
       <AcademyFacts />
       <AcademySeoSoon />
       <AcademyVoiceSoon />
@@ -104,6 +107,7 @@ export default function AcademyPage() {
       <AcademyCertificate />
       <AcademyFaq />
       <AcademyFinalCta />
+      <AcademyStickyEnroll />
     </div>
   );
 }

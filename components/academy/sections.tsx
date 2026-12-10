@@ -94,6 +94,50 @@ export function AcademyHero() {
   );
 }
 
+export function AcademyEnrollBand() {
+  return (
+    <section className="ac-enroll-band" aria-label="Enrol now">
+      <div className="shell">
+        <div className="ac-eb">
+          <span className="ac-eb-glow" aria-hidden="true" />
+          <div className="ac-eb-copy">
+            <p className="ac-eb-live">
+              <span className="ac-eb-dot" aria-hidden="true" />
+              Classes are on
+            </p>
+            <h2 className="ac-eb-title">Enrol in the AI Masterclass</h2>
+            <p className="ac-eb-sub">
+              Basic, Intermediate and Advanced. Fill the 1-minute form and we
+              will message you.
+            </p>
+          </div>
+          <div className="ac-eb-actions">
+            <a href="/academy/enroll" className="ac-eb-btn">
+              <span className="ac-eb-shine" aria-hidden="true" />
+              Fill the enrolment form
+              <ArrowIcon />
+            </a>
+            <a href={academyJoinHref} className="ac-eb-alt">
+              Or enrol on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export function AcademyStickyEnroll() {
+  return (
+    <div className="ac-sticky-enroll">
+      <a href="/academy/enroll" className="ac-sticky-btn">
+        <span className="ac-eb-dot" aria-hidden="true" />
+        Classes are on. Enrol now
+      </a>
+    </div>
+  );
+}
+
 export function AcademyFacts() {
   return (
     <section className="ac-facts-wrap" aria-label="Academy at a glance">

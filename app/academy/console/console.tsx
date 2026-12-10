@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useMemo, useState, type FormEvent } from "react";
-import { addStudent, consoleLogout, listStudents, updateStudent } from "@/app/actions/academy";
+import { addStudent, consoleLogout, deleteStudent, listStudents, updateStudent } from "@/app/actions/academy";
 import { PLANS, planName, planOffer } from "@/lib/academy/plans";
 import { STATUSES, type Status, type Student } from "@/lib/academy/types";
 
@@ -34,7 +34,7 @@ function exportCsv(rows: Student[]) {
   URL.revokeObjectURL(a.href);
 }
 
-function StudentCard({ s, open, onToggle, onSaved }: { s: Student; open: boolean; onToggle: () => void; onSaved: (row: Student) => void }) {
+function StudentCard({ s, open, onToggle, onSaved, onDeleted }: { s: Student; open: boolean; onToggle: () => void; onSaved: (row: Student) => void; onDeleted: (id: number) => void }) {
   const [status, setStatus] = useState<Status>(s.status);
   const [plan, setPlan] = useState(s.plan);
   const [batch, setBatch] = useState(s.batch);
@@ -44,6 +44,16 @@ function StudentCard({ s, open, onToggle, onSaved }: { s: Student; open: boolean
   const [notes, setNotes] = useState(s.notes);
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState("");
+  const [confirming, setConfirming] = useState(false);
+
+  async function remove() {
+    setBusy(true);
+    setMsg("");
+    const res = await deleteStudent(s.id);
+    setBusy(false);
+    if (!res.ok) return setMsg(res.error);
+    onDeleted(s.id);
+  }
 
   async function save() {
     setBusy(true);
@@ -151,7 +161,27 @@ function StudentCard({ s, open, onToggle, onSaved }: { s: Student; open: boolean
               {busy ? "Saving..." : "Save"}
             </button>
             {msg ? <span className={msg === "Saved." ? "ok" : "err"}>{msg}</span> : null}
+            <span style={{ flex: 1 }} />
+            {!confirming ? (
+              <button type="button" className="chip" onClick={() => setConfirming(true)} disabled={busy}>
+                Delete student
+              </button>
+            ) : null}
           </div>
+
+          {confirming ? (
+            <div className="row2" style={{ border: "1px solid var(--bad)", borderRadius: 12, padding: "12px 14px" }}>
+              <span className="err">
+                Delete {s.name} permanently? This cannot be undone.
+              </span>
+              <button type="button" className="chip" onClick={remove} disabled={busy} style={{ borderColor: "var(--bad)", color: "var(--bad)" }}>
+                {busy ? "Deleting..." : "Yes, delete"}
+              </button>
+              <button type="button" className="chip" onClick={() => setConfirming(false)} disabled={busy}>
+                Cancel
+              </button>
+            </div>
+          ) : null}
         </div>
       ) : null}
     </article>
@@ -302,6 +332,10 @@ export function AdminConsole() {
             open={openId === s.id}
             onToggle={() => setOpenId(openId === s.id ? null : s.id)}
             onSaved={(row) => setRows((r) => r.map((x) => (x.id === row.id ? row : x)))}
+            onDeleted={(id) => {
+              setRows((r) => r.filter((x) => x.id !== id));
+              setOpenId(null);
+            }}
           />
         ))}
       </div>

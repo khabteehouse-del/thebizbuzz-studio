@@ -175,3 +175,16 @@ export async function addStudent(i: {
     return { ok: false, error: "Not added. Please try again." };
   }
 }
+
+export async function deleteStudent(id: number): Promise<Result> {
+  if (!(await isAdmin())) return { ok: false, error: "Please sign in again." };
+  const n = Math.floor(Number(id));
+  if (!Number.isFinite(n) || n < 1) return { ok: false, error: "Student not found." };
+  try {
+    const rows = (await db("DELETE", `?id=eq.${n}`)) as Student[];
+    if (!rows[0]) return { ok: false, error: "Student not found." };
+    return { ok: true };
+  } catch {
+    return { ok: false, error: "Not deleted. Please try again." };
+  }
+}

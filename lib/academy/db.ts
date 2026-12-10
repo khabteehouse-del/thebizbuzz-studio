@@ -14,7 +14,7 @@ function conf() {
 }
 
 export async function db(
-  method: "GET" | "POST" | "PATCH",
+  method: "GET" | "POST" | "PATCH" | "DELETE",
   query: string,
   body?: unknown,
   returning = true,

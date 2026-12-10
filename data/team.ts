@@ -58,13 +58,13 @@ export const team: Member[] = [
     linkedin: "",
   },
   {
-    id: "ghosia",
+    id: "zainab",
     tier: "specialist",
-    name: "Ghosia Qureshi",
-    role: "Content Writing Specialist",
+    name: "Zainab A.",
+    role: "Content Writer and Lead Generation Specialist",
     focus:
-      "Writes the words that carry the work: site copy, service pages, campaigns and the long-form content behind search.",
-    image: "/images/team/ghosia-v3.jpg",
+      "Writes the words that carry the work and finds the right prospects for it, with a digital marketing eye on every campaign.",
+    image: "/images/team/zainab.jpg",
     linkedin: "",
   },
   {

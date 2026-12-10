@@ -205,13 +205,27 @@ export const academyFaq: { q: string; a: string }[] = [
   },
 ];
 
-export const academyInstructor = {
-  name: "Faraz Akhtar",
-  role: "Founder of BizBuzz and AI Solutions Engineer",
-  points: [
-    "20+ years in enterprise IT",
-    "Builds production AI systems for real clients",
-    "Former university lecturer",
-    "Practical, tool-first teaching, not lengthy theory",
-  ],
-};
+export const academyTrainers = [
+  {
+    name: "Faraz Akhtar",
+    role: "Founder of BizBuzz and AI Solutions Engineer",
+    photo: "/images/academy/trainer-faraz.jpg",
+    points: [
+      "20+ years in enterprise IT",
+      "Builds production AI systems for real clients",
+      "Former university lecturer",
+      "Practical, tool-first teaching, not lengthy theory",
+    ],
+  },
+  {
+    name: "Amret Hayat",
+    role: "Co-Founder of BizBuzz and Head of Brand and Creative",
+    photo: "/images/academy/trainer-amret.jpg",
+    points: [
+      "10+ years of professional experience",
+      "Has trained teams and led awareness sessions at universities and schools",
+      "AI automation, content creation and digital marketing",
+      "Hands-on, practical sessions built around real work",
+    ],
+  },
+];

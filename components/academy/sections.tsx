@@ -5,7 +5,7 @@ import {
   academyFacts,
   academyFaq,
   academyGains,
-  academyInstructor,
+  academyTrainers,
   academyJoinHref,
   academyPlans,
   academyTools,
@@ -327,34 +327,39 @@ export function AcademyTools() {
 export function AcademyInstructor() {
   return (
     <section className="ac-sec ac-instructor" id="instructor">
-      <div className="shell ac-instructor-grid">
-        <div className="ac-instructor-photo">
-          <Image
-            src="/images/team/faraz.jpg"
-            alt={`${academyInstructor.name}, ${academyInstructor.role}`}
-            width={900}
-            height={1125}
-            sizes="(min-width: 900px) 420px, 80vw"
-            quality={80}
-          />
-        </div>
-        <div>
-          <Eyebrow>Meet your instructor</Eyebrow>
-          <h2 className="ac-h2">{academyInstructor.name}</h2>
-          <p className="ac-instructor-role">{academyInstructor.role}</p>
-          <p className="ac-lead">
-            You learn from someone who builds with these tools every day, not
-            from a slide deck. Every session is practical, and every plan ends
-            with something you have made yourself.
-          </p>
-          <ul className="ac-ticks">
-            {academyInstructor.points.map((p) => (
-              <li key={p}>
-                <CheckIcon width={18} height={18} />
-                {p}
-              </li>
-            ))}
-          </ul>
+      <div className="shell">
+        <Eyebrow>Meet your trainers</Eyebrow>
+        <h2 className="ac-h2">Learn from people who build with these tools</h2>
+        <p className="ac-lead">
+          You learn from people who work with these tools every day, not from a
+          slide deck. Every session is practical, and every plan ends with
+          something you have made yourself.
+        </p>
+        <div className="ac-trainers">
+          {academyTrainers.map((t) => (
+            <article className="ac-trainer" key={t.name}>
+              <div className="ac-instructor-photo">
+                <Image
+                  src={t.photo}
+                  alt={`${t.name}, ${t.role}`}
+                  width={900}
+                  height={1125}
+                  sizes="(min-width: 900px) 340px, 80vw"
+                  quality={80}
+                />
+              </div>
+              <h3 className="ac-trainer-name">{t.name}</h3>
+              <p className="ac-instructor-role">{t.role}</p>
+              <ul className="ac-ticks">
+                {t.points.map((p) => (
+                  <li key={p}>
+                    <CheckIcon width={18} height={18} />
+                    {p}
+                  </li>
+                ))}
+              </ul>
+            </article>
+          ))}
         </div>
       </div>
     </section>

@@ -949,6 +949,37 @@
   }
 }
 
+.ac-trainers {
+  display: grid;
+  gap: 3.2rem;
+  margin-top: 2.6rem;
+  grid-template-columns: 1fr;
+}
+
+.ac-trainer .ac-instructor-photo {
+  width: min(100%, 19rem);
+  margin-inline: auto;
+  margin-bottom: 1.8rem;
+}
+
+.ac-trainer-name {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--ac-navy);
+}
+
+@media (min-width: 900px) {
+  .ac-trainers {
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+  }
+
+  .ac-trainer .ac-instructor-photo {
+    margin-inline: 0;
+  }
+}
+
 /* ---------- Connect ---------- */
 
 .ac-connect {

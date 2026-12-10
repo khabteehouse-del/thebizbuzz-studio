@@ -77,7 +77,12 @@ export function Footer() {
               Website designed and operated by {site.name}.
             </p>
           </div>
-          <p>Karachi, Pakistan and Dubai, UAE. Serving the US.</p>
+          <div className="flex flex-col gap-1.5 md:items-end">
+            <p>Karachi, Pakistan and Dubai, UAE. Serving the US.</p>
+            <Link href="/team/admin" rel="nofollow" className="text-muted/60 transition-colors hover:text-muted">
+              Admin
+            </Link>
+          </div>
         </div>
       </div>
 

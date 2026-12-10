@@ -1,0 +1,17 @@
+.acx .ta-specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 4px 0 18px;
+}
+.acx .ta-new {
+  color: var(--acc2);
+}
+.acx .ta-contacted {
+  color: var(--warm);
+  border-color: rgba(255, 196, 109, 0.5);
+}
+.acx .ta-onboarded {
+  color: var(--ok);
+  border-color: rgba(69, 227, 160, 0.5);
+}

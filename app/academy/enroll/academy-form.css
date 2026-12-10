@@ -432,6 +432,8 @@
   border: 0;
   padding: 14px 16px;
   cursor: pointer;
+  color: var(--tx);
+  font: inherit;
 }
 .acx .stu-head:hover {
   background: var(--hover);

@@ -73,6 +73,9 @@ function StudentCard({ s, open, onToggle, onSaved }: { s: Student; open: boolean
         <span className="stu-sub">
           {planName(s.plan)} &middot; {s.city || "No city"} &middot; {dateLabel(s.created)}
         </span>
+        <span className="stu-sub">
+          WhatsApp +{s.whatsapp} &middot; {s.level || "Experience not given"} &middot; Laptop: {s.has_laptop || "not given"} &middot; Time: {s.class_time || "any"} &middot; via {s.source}
+        </span>
         {s.fee > 0 ? (
           <span className="stu-sub">
             Paid {money(s.paid)}

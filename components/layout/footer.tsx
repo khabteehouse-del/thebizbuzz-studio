@@ -79,9 +79,14 @@ export function Footer() {
           </div>
           <div className="flex flex-col gap-1.5 md:items-end">
             <p>Karachi, Pakistan and Dubai, UAE. Serving the US.</p>
-            <Link href="/team/admin" rel="nofollow" className="text-muted/60 transition-colors hover:text-muted">
-              Admin
-            </Link>
+            <span className="flex gap-4">
+              <Link href="/team/admin" rel="nofollow" className="text-muted/60 transition-colors hover:text-muted">
+                Talent admin
+              </Link>
+              <Link href="/academy/console" rel="nofollow" className="text-muted/60 transition-colors hover:text-muted">
+                Academy admin
+              </Link>
+            </span>
           </div>
         </div>
       </div>

@@ -25,7 +25,7 @@ export const blogPosts: BlogPost[] = [
     updated: "2026-12-10",
     readTime: "3 min read",
     tags: ["Claude AI vs ChatGPT", "Personal AI Agents", "Claude Duet", "ChatGPT Dots", "AI Agents", "Agentic AI"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/claude-ai-vs-chatgpt-personal-ai-agents-duet-dots-december-2026.jpg",
     body: [
       "Claude AI vs ChatGPT is no longer just a chatbot contest, because both now offer personal AI agents that keep working after you close the chat. Anthropic has Claude Duet and OpenAI has ChatGPT Dots. A personal AI agent is a type of artificial intelligence that checks your email, calendar and apps on its own, plans steps and does tasks for you, which is why people call this agentic AI. Here is how the two compare in plain English.",
       "What is Claude Duet? Anthropic says Duet is a new app where Claude works as a proactive agent. It opened as a research preview on October 21, 2026, starting with US Pro, Max and Ultra subscribers through a waitlist. It runs as an app on iOS and Android and on claude.ai. Duet prepares a morning brief on important items across your connected apps and checks those accounts every few hours. It can run tasks in the background on its own virtual machine with its own browser, and it can use over 6,000 connectors and plugins. It also carries over the memory, skills and apps already linked to your Claude account.",

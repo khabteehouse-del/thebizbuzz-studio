@@ -61,9 +61,9 @@ export const team: Member[] = [
     id: "zainab",
     tier: "specialist",
     name: "Zainab A.",
-    role: "Content Writer and Lead Generation Specialist",
+    role: "Content, Digital Marketing and Lead Generation Specialist",
     focus:
-      "Writes the words that carry the work and finds the right prospects for it, with a digital marketing eye on every campaign.",
+      "Six years of SEO content, digital marketing campaigns and lead generation. Turns research into copy that ranks and outreach that brings in the right prospects.",
     image: "/images/team/zainab.jpg",
     linkedin: "",
   },

@@ -22,7 +22,7 @@ export function SiteChrome({
 }) {
   const pathname = usePathname();
 
-  if (pathname?.startsWith("/academy/enroll") || pathname?.startsWith("/academy/console") || pathname?.startsWith("/demo/") || pathname?.startsWith("/socal-sparkle") || pathname?.startsWith("/leads") || pathname?.startsWith("/brias-wax-bar") || pathname?.startsWith("/regent-motors") || pathname?.startsWith("/apx") || pathname?.startsWith("/lymphatic-sculpt")) {
+  if (pathname?.startsWith("/academy/enroll") || pathname?.startsWith("/academy/console") || pathname?.startsWith("/team/admin") || pathname?.startsWith("/demo/") || pathname?.startsWith("/socal-sparkle") || pathname?.startsWith("/leads") || pathname?.startsWith("/brias-wax-bar") || pathname?.startsWith("/regent-motors") || pathname?.startsWith("/apx") || pathname?.startsWith("/lymphatic-sculpt")) {
     return <>{children}</>;
   }
 

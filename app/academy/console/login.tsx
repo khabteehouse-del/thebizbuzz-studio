@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
+import { PasswordInput } from "@/components/shared/password-input";
 import { consoleLogin } from "@/app/actions/academy";
 
 export function Login() {
@@ -27,7 +28,7 @@ export function Login() {
       <h2>Console sign in</h2>
       <label className="field">
         <span>Passcode</span>
-        <input type="password" autoComplete="current-password" value={pass} onChange={(e) => setPass(e.target.value)} />
+        <PasswordInput value={pass} onChange={setPass} />
       </label>
       {msg ? <p className="err">{msg}</p> : null}
       <button className="go" disabled={busy || !pass}>

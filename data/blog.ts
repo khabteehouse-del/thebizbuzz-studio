@@ -17,6 +17,31 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "claude-ai-vs-chatgpt-personal-ai-agents-duet-dots-december-2026",
+    title: "Claude AI vs ChatGPT: Claude Duet and ChatGPT Dots Personal AI Agents Compared",
+    description:
+      "Claude AI vs ChatGPT, which personal AI agent should you try? Claude Duet and ChatGPT Dots both work in the background on your email, calendar and apps, but they differ on access, price and controls.",
+    date: "2026-12-10",
+    updated: "2026-12-10",
+    readTime: "3 min read",
+    tags: ["Claude AI vs ChatGPT", "Personal AI Agents", "Claude Duet", "ChatGPT Dots", "AI Agents", "Agentic AI"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    body: [
+      "Claude AI vs ChatGPT is no longer just a chatbot contest, because both now offer personal AI agents that keep working after you close the chat. Anthropic has Claude Duet and OpenAI has ChatGPT Dots. A personal AI agent is a type of artificial intelligence that checks your email, calendar and apps on its own, plans steps and does tasks for you, which is why people call this agentic AI. Here is how the two compare in plain English.",
+      "What is Claude Duet? Anthropic says Duet is a new app where Claude works as a proactive agent. It opened as a research preview on October 21, 2026, starting with US Pro, Max and Ultra subscribers through a waitlist. It runs as an app on iOS and Android and on claude.ai. Duet prepares a morning brief on important items across your connected apps and checks those accounts every few hours. It can run tasks in the background on its own virtual machine with its own browser, and it can use over 6,000 connectors and plugins. It also carries over the memory, skills and apps already linked to your Claude account.",
+      "What are ChatGPT Dots? OpenAI first showed Dots at its DevDay event in September, for Pro and Business users in selected markets. Engadget reported on December 2, 2026 that OpenAI is rolling them out to all ChatGPT Plus subscribers, at $20 a month, and that users can create their first Dot at no extra cost. Analytics India Magazine reports that Dots connect to email, calendar and Google Drive, can start tasks without waiting for a prompt, and work with services such as OpenTable, Instacart and DoorDash, as well as in Slack.",
+      "How do they handle safety? Both ask before they act. Anthropic says that before Duet sends a message, makes a payment, signs a document or deletes anything, \"it shows you exactly what it's about to do and waits for your approval.\" Trading securities and moving money between accounts are off-limits even with approval. For Dots, Analytics India Magazine reports that sending emails and completing purchases need user approval, and that ChatGPT Wallet lets a Dot buy things once you approve, for Plus and Pro users in the US.",
+      "What are the limits? Anthropic says Duet is weaker at personal errands such as booking tickets and cannot yet show you its browser. Duet uses the same usage limits as the rest of Claude, and its background checks count toward them. Engadget reports that Dot usage also counts toward ChatGPT limits, that OpenAI has not published the daily caps for Plus and Pro, and that you cannot delete a single Dot memory: clearing its context means deleting the whole Dot. Texting a Dot by iMessage or RCS is still limited to Pro users.",
+      "So which is better? It depends on where your work already lives. If your team uses ChatGPT, Slack and Google Drive, Dots on a Plus plan is the cheaper place to start. If you already pay for Claude Pro or higher in the US and want wide app coverage, Duet is worth joining the waitlist for. Both are early, so test them on low-risk jobs first.",
+      "What this means for businesses: personal AI agents and AI agents in general are moving from demos to tools that small teams can actually use. Start with one job, such as a daily inbox and calendar brief, and keep approvals switched on for anything sent, paid or deleted. Write clear instructions, because prompt engineering still shapes how well an agent works. These AI tools sit alongside others, such as Gemini AI for images, AI coding assistants for site updates and an AI receptionist for calls, and generative AI can tie them together. If you want customers to find you through these assistants, keep your website and business details clear and up to date, which is what GEO and AEO are about.",
+    ],
+    sources: [
+      { label: "Anthropic: Introducing Claude Duet", url: "https://claude.com/resources/articles/claude-duet" },
+      { label: "Engadget: OpenAI brings its Dots personal agents to users of its $20 per month Plus tier", url: "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/" },
+      { label: "Analytics India Magazine: OpenAI brings its Dots personal AI agents to ChatGPT Plus users worldwide", url: "https://analyticsindiamag.com/ai-news/openai-brings-its-dots-personal-ai-agents-to-chatgpt-plus-users-worldwide" },
+    ],
+  },
+  {
     slug: "nano-banana-3-gemini-ai-image-editor-december-2026",
     title: "Nano Banana 3: Google's New Gemini AI Photo Editor Adds Layers and Precise Edits",
     description:

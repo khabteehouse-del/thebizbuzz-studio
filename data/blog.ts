@@ -25,7 +25,7 @@ export const blogPosts: BlogPost[] = [
     updated: "2026-12-11",
     readTime: "3 min read",
     tags: ["Gemini AI", "Gemini Minis", "AI Agents", "What Are AI Agents", "Agentic AI", "Google Workspace AI"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/gemini-ai-minis-ai-agents-google-workspace-december-2026.jpg",
     body: [
       "Gemini AI minis are Google's newest AI agents, and they are built to work like small digital coworkers inside Google Workspace. Google Cloud CEO Thomas Kurian announced them on December 9, 2026, alongside a wider rollout of the Gemini agent to businesses of every size. So what are AI agents in this case? They are a type of artificial intelligence that plans steps and does recurring tasks for you, rather than only answering one question at a time, which is why people call it agentic AI.",
       "What is a Gemini mini? Google describes two kinds. Personal minis are extensions of your own Gemini agent. They only reach the systems and data you grant them and only work with you. OfficeChai reports that you create one with a plain-language prompt, give it a character avatar, and can use it for jobs such as writing in your brand voice from a style guide or handling recurring tasks.",

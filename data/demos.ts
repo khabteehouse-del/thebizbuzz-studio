@@ -78,4 +78,14 @@ export const demos: Demo[] = [
     href: "/apx",
     tags: ["Single page", "44 day challenge", "Membership picker", "Full page motion"],
   },
+  {
+    id: "fixora",
+    name: "FIXORA",
+    category: "Home repair and handyman, USA",
+    blurb:
+      "A premium home repair site for US homeowners: a clickable house explorer, 12 services, a scroll story, and phone call, text and booking bar.",
+    image: "/images/fixora/hero.jpg",
+    href: "https://fixora-pink.vercel.app/",
+    tags: ["House explorer", "12 services", "Scroll story", "Phone booking bar"],
+  },
 ];

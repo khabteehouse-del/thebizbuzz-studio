@@ -47,7 +47,7 @@ export function Estimator() {
         </p>
         {combo > 0 && <p className="save">Combo saving of {pound(combo)} applied</p>}
         <Btn label="Request this booking" href="#book" size="lg" variant="gold" />
-        <p className="fine">Sample prices for the preview. Final menu is set by Bria.</p>
+        <p className="fine">Sample prices for the preview. Final menu is set by Maria.</p>
       </div>
     </div>
   );

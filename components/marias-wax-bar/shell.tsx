@@ -135,16 +135,16 @@ export function Shell({ children }: { children: ReactNode }) {
 
       <header className={`bw-head${hide ? " hide" : ""}`}>
         <div className="bar">
-          <a href="#top" className="bw-logo" aria-label="Bria's Wax Bar, home">
+          <a href="#top" className="bw-logo" aria-label="Maria's Wax Bar, home">
             <Butterfly size={34} />
             <span>
-              Bria&apos;s <b>Wax Bar</b>
+              Maria&apos;s <b>Wax Bar</b>
             </span>
           </a>
           <nav className="bw-nav" aria-label="Sections">
             <a href="#treatments">Treatments</a>
             <a href="#price">Price builder</a>
-            <a href="#story">Bria</a>
+            <a href="#story">Maria</a>
             <a href="#academy">Academy</a>
             <a href="#reviews">Reviews</a>
             <a href="#faq">FAQ</a>

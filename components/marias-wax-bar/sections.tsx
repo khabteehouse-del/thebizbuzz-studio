@@ -154,10 +154,10 @@ export function Price() {
 }
 
 const gallery = [
-  { src: "/images/brias-wax-bar/p5-props.jpg", alt: "Pink wax, strips and tools laid out on a table", w: 1245, h: 1401, cap: "The kit" },
-  { src: "/images/brias-wax-bar/p6-macro.jpg", alt: "Close up of glossy pink wax dripping", w: 1239, h: 1401, cap: "The wax" },
-  { src: "/images/brias-wax-bar/p8-room.jpg", alt: "The glowing neon treatment room", w: 1248, h: 1401, cap: "The room" },
-  { src: "/images/brias-wax-bar/p3-arms.jpg", alt: "Smooth glowing arms", w: 1239, h: 1407, cap: "The glow" },
+  { src: "/images/marias-wax-bar/p5-props.jpg", alt: "Pink wax, strips and tools laid out on a table", w: 1245, h: 1401, cap: "The kit" },
+  { src: "/images/marias-wax-bar/p6-macro.jpg", alt: "Close up of glossy pink wax dripping", w: 1239, h: 1401, cap: "The wax" },
+  { src: "/images/marias-wax-bar/p8-room.jpg", alt: "The glowing neon treatment room", w: 1248, h: 1401, cap: "The room" },
+  { src: "/images/marias-wax-bar/p3-arms.jpg", alt: "Smooth glowing arms", w: 1239, h: 1407, cap: "The glow" },
 ];
 
 export function Gallery() {
@@ -189,17 +189,17 @@ export function Story() {
       <div className="bw-wrap bw-story">
         <div className="pic" data-reveal>
           <div className="frame">
-            <Image src="/images/brias-wax-bar/p7-portrait.jpg" alt="Bria, master waxer" width={1239} height={1401} sizes="(max-width: 900px) 90vw, 40vw" />
+            <Image src="/images/marias-wax-bar/p7-portrait.jpg" alt="Maria, master waxer" width={1239} height={1401} sizes="(max-width: 900px) 90vw, 40vw" />
           </div>
           <Float speed={0.12} dur={6} className="soft" style={pos({ right: "-6%", top: "-5%" })}><Butterfly size={84} /></Float>
         </div>
         <div className="txt">
-          <p className="bw-eyebrow">Meet Bria</p>
+          <p className="bw-eyebrow">Meet Maria</p>
           <h2 className="bw-h2" data-reveal>
             The waxer with the <em>28 tattoos.</em>
           </h2>
           <p className="sub" data-reveal>
-            Bria is a master waxer, beauty educator and licensed esthetician with more than ten years behind
+            Maria is a master waxer, beauty educator and licensed esthetician with more than ten years behind
             the wax pot. She built a 73K community by being real, being skilled and making every client feel
             completely at ease.
           </p>
@@ -230,7 +230,7 @@ export function Academy() {
             Learn from the <em>master.</em>
           </h2>
           <p className="sub" data-reveal>
-            Beyond the studio, Bria teaches. Trainings, coaching and guides for people who want to wax like
+            Beyond the studio, Maria teaches. Trainings, coaching and guides for people who want to wax like
             her and grow like her.
           </p>
         </div>
@@ -307,13 +307,13 @@ export function Final() {
           Your glow-up is <em>one wax away.</em>
         </h2>
         <p className="sub light" data-reveal>
-          Book a treatment, ask about a training or just say hello. Bria replies personally.
+          Book a treatment, ask about a training or just say hello. Maria replies personally.
         </p>
         <div className="cta" data-reveal>
           <Btn label="Book your wax" href="#book" size="lg" variant="gold" />
           <Btn label="Ask about training" href="#academy" size="lg" variant="light" />
         </div>
-        <p className="fine">Preview: booking connects to Bria&apos;s calendar and messages once approved.</p>
+        <p className="fine">Preview: booking connects to Maria&apos;s calendar and messages once approved.</p>
       </div>
       <Float speed={0.2} dur={6} className="soft" style={pos({ left: "6%", top: "18%" })}><Butterfly size={80} /></Float>
       <Float speed={0.3} dur={7} delay={1.2} className="soft" style={pos({ right: "8%", top: "12%" })}><Butterfly size={58} hue="violet" /></Float>
@@ -326,7 +326,7 @@ export function Foot() {
   return (
     <footer className="bw-foot">
       <div className="bw-wrap">
-        <p className="logo">Bria&apos;s <b>Wax Bar</b></p>
+        <p className="logo">Maria&apos;s <b>Wax Bar</b></p>
         <p>Master waxing and beauty education.</p>
         <p className="small">Private website preview prepared by BizBuzz. Prices and reviews shown are samples.</p>
       </div>

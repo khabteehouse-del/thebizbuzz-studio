@@ -1,8 +1,8 @@
-/* Private preview content for Bria's Wax Bar. Prices and reviews are sample
+/* Private preview content for Maria's Wax Bar. Prices and reviews are sample
    placeholders, to be replaced with the real menu before launch. */
 
 export const brand = {
-  name: "Bria's Wax Bar",
+  name: "Maria's Wax Bar",
   tag: "Master Waxer and Beauty Educator",
   community: "73K",
 };
@@ -26,7 +26,7 @@ export const treatments = [
     line: "Quick, clean and long lasting. Smooth for weeks, not days.",
     from: "£12",
     time: "15 min",
-    img: "/images/brias-wax-bar/p1-underarm.jpg",
+    img: "/images/marias-wax-bar/p1-underarm.jpg",
     alt: "A woman with her arm raised showing smooth underarms",
   },
   {
@@ -35,7 +35,7 @@ export const treatments = [
     line: "Half or full, soft pink wax that grips hair, not skin.",
     from: "£25",
     time: "25 to 40 min",
-    img: "/images/brias-wax-bar/p2-legs.jpg",
+    img: "/images/marias-wax-bar/p2-legs.jpg",
     alt: "Smooth glowing legs after a wax treatment",
   },
   {
@@ -44,7 +44,7 @@ export const treatments = [
     line: "Light, even and kind to sensitive skin, finished with a calming glaze.",
     from: "£18",
     time: "25 min",
-    img: "/images/brias-wax-bar/p3-arms.jpg",
+    img: "/images/marias-wax-bar/p3-arms.jpg",
     alt: "Smooth arms with a soft glow",
   },
   {
@@ -53,7 +53,7 @@ export const treatments = [
     line: "A precise, comfortable wax for the places you cannot reach yourself.",
     from: "£28",
     time: "30 min",
-    img: "/images/brias-wax-bar/p4-back.jpg",
+    img: "/images/marias-wax-bar/p4-back.jpg",
     alt: "A smooth back after waxing",
   },
 ];
@@ -85,16 +85,16 @@ export const academy = [
 
 export const reviews = [
   { n: "Hannah R.", t: "Honestly the calmest wax I have ever had. In and out, no drama, and my skin looked amazing after." },
-  { n: "Layla M.", t: "Bria explains everything and makes you feel completely at ease. I will never go anywhere else." },
+  { n: "Layla M.", t: "Maria explains everything and makes you feel completely at ease. I will never go anywhere else." },
   { n: "Priya S.", t: "Smooth for weeks. The studio is gorgeous and the whole experience feels like a treat." },
 ];
 
 export const faqs = [
-  { q: "Does waxing hurt?", a: "Most people find it quick and very manageable. Bria uses soft wax and a gentle technique, and talks you through it so you always know what is coming." },
+  { q: "Does waxing hurt?", a: "Most people find it quick and very manageable. Maria uses soft wax and a gentle technique, and talks you through it so you always know what is coming." },
   { q: "How long should my hair be?", a: "About the length of a grain of rice, roughly a quarter inch. If it is shorter, we will tell you honestly whether to wait." },
   { q: "How long does it last?", a: "Usually three to six weeks, and regular waxing makes hair finer and slower to return." },
   { q: "Is it okay on sensitive skin?", a: "Yes. Tell us about your skin when you book and the wax and aftercare are chosen to suit it." },
-  { q: "Do you run trainings?", a: "Yes. Bria teaches wax trainings and content coaching for beauty professionals. Ask about the next dates." },
+  { q: "Do you run trainings?", a: "Yes. Maria teaches wax trainings and content coaching for beauty professionals. Ask about the next dates." },
 ];
 
 export const ticker = ["Underarms", "Legs", "Arms", "Back", "Bikini", "Brows", "Pink wax", "Master waxer", "Trainings"];

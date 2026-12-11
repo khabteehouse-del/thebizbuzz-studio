@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Instrument_Serif, Manrope, Syne } from "next/font/google";
-import "@/components/brias-wax-bar/bw.css";
+import "@/components/marias-wax-bar/bw.css";
 
 const display = Syne({
   subsets: ["latin"],
@@ -24,8 +24,8 @@ const sans = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Bria's Wax Bar | Private preview",
-  description: "Private website preview prepared for Bria's Wax Bar.",
+  title: "Maria's Wax Bar | Private preview",
+  description: "Private website preview prepared for Maria's Wax Bar.",
   robots: { index: false, follow: false, nocache: true },
 };
 
@@ -33,7 +33,7 @@ export const viewport: Viewport = {
   themeColor: "#0e0116",
 };
 
-export default function BriasWaxBarLayout({
+export default function MariasWaxBarLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (

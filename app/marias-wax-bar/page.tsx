@@ -1,4 +1,4 @@
-import { Shell } from "@/components/brias-wax-bar/shell";
+import { Shell } from "@/components/marias-wax-bar/shell";
 import {
   Hero,
   Marquee,
@@ -12,9 +12,9 @@ import {
   Faq,
   Final,
   Foot,
-} from "@/components/brias-wax-bar/sections";
+} from "@/components/marias-wax-bar/sections";
 
-export default function BriasWaxBarPage() {
+export default function MariasWaxBarPage() {
   return (
     <Shell>
       <Hero />

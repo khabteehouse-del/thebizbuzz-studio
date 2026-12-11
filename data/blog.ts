@@ -17,6 +17,33 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "gemini-ai-minis-ai-agents-google-workspace-december-2026",
+    title: "Gemini AI Minis: Google's New AI Agents Get Their Own Work Email and Calendar",
+    description:
+      "What are Gemini AI minis? They are Google's new AI agents inside Workspace, announced December 9, 2026, that handle recurring work, and team minis even get their own email address, Drive and calendar.",
+    date: "2026-12-11",
+    updated: "2026-12-11",
+    readTime: "3 min read",
+    tags: ["Gemini AI", "Gemini Minis", "AI Agents", "What Are AI Agents", "Agentic AI", "Google Workspace AI"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    body: [
+      "Gemini AI minis are Google's newest AI agents, and they are built to work like small digital coworkers inside Google Workspace. Google Cloud CEO Thomas Kurian announced them on December 9, 2026, alongside a wider rollout of the Gemini agent to businesses of every size. So what are AI agents in this case? They are a type of artificial intelligence that plans steps and does recurring tasks for you, rather than only answering one question at a time, which is why people call it agentic AI.",
+      "What is a Gemini mini? Google describes two kinds. Personal minis are extensions of your own Gemini agent. They only reach the systems and data you grant them and only work with you. OfficeChai reports that you create one with a plain-language prompt, give it a character avatar, and can use it for jobs such as writing in your brand voice from a style guide or handling recurring tasks.",
+      "Team minis are the bigger change. Google says each one gets its own verified company identity and a Workspace account, with an address in the form name@agents.yourcompany.com. BetaNews and OfficeChai report that team minis also get Drive storage, a calendar and a cloud computer. They start with zero default access to private email, chats or files, and only see the folders, email threads and Chat spaces that someone explicitly shares with them. Android Headlines reports that you call a mini by @mentioning it in Chat or tagging it in a Doc comment.",
+      "Which tools and models does it work with? According to Google, the Gemini agent connects to Gmail, Docs, Sheets, Slides, Drive and Chat, plus Slack, Microsoft 365, SharePoint, Teams, Salesforce, ServiceNow, Jira and BigQuery. It runs on Gemini 4 Neon, and admins can switch on Anthropic's Claude Opus 5.5 and Claude Sonnet 5.5 today. Google says OpenAI models will arrive inside the Gemini agent in preview the following week. Google also lists more than 20 partner plugins at launch.",
+      "How are these AI agents kept in check? Google says every mini shows an agent badge and has a named human owner. There is a live registry of agents, least-privilege access, human approval before sensitive actions, and a full log of what each agent does. Admins get a single console to inspect, manage or block agents, connectors and plugins and to watch spending. Google also says customer data is not used to train its foundation models.",
+      "When can you use it, and what does it cost? Kurian wrote that \"Personal and team minis are in preview now and will be rolling out over the next 10 days.\" Android Headlines and OfficeChai report that team minis come first. The Gemini agent itself starts with new self-service Workspace customers, with existing customers getting it over the coming weeks. Google mentions a Team Standard plan with a 30-day free trial for up to five seats and a Team Premium plan with five times the usage, but OfficeChai notes that Google has not announced separate pricing for minis.",
+      "How does this compare with ChatGPT Dots and Muse AI? OfficeChai places minis in the same race as OpenAI's Dots, launched in September as always-on agents, and Meta's Muse agents. The difference is focus: Dots and Muse lean toward personal use, while Gemini minis are aimed at teams working inside company email, files and calendars.",
+      "What this means for businesses: AI agents are moving from personal helpers to shared team members with their own inboxes, so it is worth planning now. Pick one recurring job, such as a weekly report or sorting support emails, and test a team mini on it with access limited to one shared folder. Keep human approval switched on for anything sent or changed, and name a clear owner. Good prompt engineering still matters, because a mini only works as well as its instructions. If your team already uses ChatGPT or Claude AI, note that Gemini AI now lets admins pick Claude models inside the same agent, so you may not have to choose just one set of AI tools. Generative AI, AI coding helpers and an AI receptionist can all sit alongside these agents, and as more customers ask AI assistants for recommendations, keeping your website and business details clear, which is what GEO and AEO are about, helps those assistants find you.",
+    ],
+    sources: [
+      { label: "Google Cloud Blog: Scaling the Gemini agent for every business", url: "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent" },
+      { label: "BetaNews: Google opens Gemini agent to every business, adds minis", url: "https://betanews.com/article/google-gemini-agent-every-business-minis/" },
+      { label: "Android Headlines: Google's New Gemini Minis AI Agents Get Their Own Work Email Addresses", url: "https://www.androidheadlines.com/2026/12/google-workspace-gemini-agent-minis-rollout.html" },
+      { label: "OfficeChai: Google Launches Gemini Minis, AI Coworkers With Their Own Email Addresses", url: "https://officechai.com/ai/gemini-minis/" },
+    ],
+  },
+  {
     slug: "claude-ai-vs-chatgpt-personal-ai-agents-duet-dots-december-2026",
     title: "Claude AI vs ChatGPT: Claude Duet and ChatGPT Dots Personal AI Agents Compared",
     description:

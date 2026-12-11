@@ -88,4 +88,14 @@ export const demos: Demo[] = [
     href: "https://fixora-pink.vercel.app/",
     tags: ["House explorer", "12 services", "Scroll story", "Phone booking bar"],
   },
+  {
+    id: "hydraglow",
+    name: "HydraGlow Skin & Beauty Clinic",
+    category: "Skin clinic, HydraFacial",
+    blurb:
+      "A calm, premium clinic site: a water ripple backdrop, treatment menu, masonry gallery and a guided booking form.",
+    image: "/images/hydraglow/hero.jpg",
+    href: "https://hydraglow-zeta.vercel.app/",
+    tags: ["Treatment menu", "Gallery", "Booking form", "Water ripple motion"],
+  },
 ];

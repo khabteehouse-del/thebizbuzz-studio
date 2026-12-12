@@ -16,7 +16,7 @@ const anton = Anton({ subsets: ["latin"], weight: "400", display: "swap" });
 const CYAN = "#22e0ff";
 
 /* Slow cyan dust: left %, size px, seconds, delay, sideways drift px. Same set as the live screen. */
-const DUST: [number, number, number, number, number][] = [
+export const DUST: [number, number, number, number, number][] = [
   [6, 4, 16, 0, 26], [14, 3, 20, 4, -22], [22, 5, 18, 9, 24], [31, 3, 22, 2, -28], [39, 3, 17, 11, 18],
   [47, 4, 21, 6, -20], [55, 3, 19, 13, 30], [63, 5, 23, 1, -26], [70, 3, 16, 8, 22], [77, 4, 20, 15, -24],
   [84, 3, 18, 5, 28], [91, 5, 22, 10, -18], [27, 3, 24, 17, 20], [58, 4, 25, 3, -30], [95, 3, 19, 12, 16],

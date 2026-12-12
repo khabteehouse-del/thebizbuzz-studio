@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import type { Project } from "@/data/projects";
 import { TileTitle } from "@/components/shared/tile-title";
+import { VoyagerTileArt } from "@/components/sections/voyager-tile-art";
 
 /*
   Landscape project tiles in a two-column grid.
@@ -128,7 +129,9 @@ function Tile({
           </svg>
         </div>
       )}
-      {project.image && (
+      {project.id === "voyager" ? (
+        <VoyagerTileArt />
+      ) : project.image && (
         <Image
           src={project.image}
           alt={`${project.name} interface`}

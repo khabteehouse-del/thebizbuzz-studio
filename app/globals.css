@@ -3367,3 +3367,40 @@ html[data-tone="demos"] .work-tone {
   .vy-art { position: relative; inset: auto; height: 300px; }
   .vy-card { width: auto; margin: -44px 14px 14px; }
 }
+
+/* ===== Voyager tile in Delivered work (.vyt-*) =====
+   Plays the same effects as the home section (.vy-art, .vy-cam, .vy-dust, .vy-streak) and sizes the
+   logo, title and sign-in card from the tile itself, so one set of rules fits the PC and phone tiles.
+   z-index 0 keeps its layers under the tile's "Own product" tag and detail panel. */
+.vyt { position: absolute; inset: 0; z-index: 0; overflow: hidden; container-type: size; background: #0a0f1f; }
+.vyt-logo {
+  position: absolute; z-index: 2; top: 5cqh; left: 4cqw; width: 42cqw; pointer-events: none;
+  filter: drop-shadow(0 0 1.6cqw rgba(46, 168, 255, 0.4));
+}
+.vyt-logo img { display: block; width: 100%; height: auto; }
+.vyt-title {
+  position: absolute; z-index: 1; top: max(44px, 14cqh); right: 4cqw; max-width: 44cqw; text-align: right; color: #fff;
+  font-size: max(11px, 3.4cqw); line-height: 1.12; font-weight: 400; letter-spacing: 0.06em; text-transform: uppercase;
+  text-shadow: 0 2px 14px rgba(10, 8, 50, 0.8);
+}
+.vyt-title small {
+  display: block; margin-bottom: 0.5em; font-family: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  font-size: max(7px, 1.3cqw); font-weight: 600; line-height: 1; letter-spacing: 0.14em; color: #22e0ff;
+}
+.vyt-card {
+  position: absolute; z-index: 1; left: 4cqw; bottom: 6cqh; width: 33cqw; padding: 2cqw; border-radius: 1.8cqw;
+  color: #eaf2ff; font: max(7px, 1.5cqw) / 1.4 var(--font-geist), ui-sans-serif, system-ui, sans-serif; pointer-events: none;
+  background: linear-gradient(145deg, #141e36, #101829); border: 1px solid rgba(160, 200, 255, 0.07);
+  box-shadow: 0.9cqw 0.9cqw 2.2cqw rgba(2, 5, 16, 0.75), -0.6cqw -0.6cqw 1.7cqw rgba(70, 105, 160, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.045);
+}
+.vyt-card img { display: block; width: 10cqw; height: auto; }
+.vyt-name { margin-top: 1.2cqw; font-size: max(8px, 1.7cqw); }
+.vyt-in {
+  margin-top: 1.4cqw; padding: 1.1cqw 1.4cqw; border-radius: 1.2cqw; color: #6b7d99; background: #0a1020;
+  border: 1px solid rgba(160, 200, 255, 0.1);
+}
+.vyt-btn {
+  margin-top: 1.2cqw; display: flex; align-items: center; justify-content: center; height: max(14px, 3.6cqw);
+  border-radius: 1.2cqw; border: 1px solid rgba(143, 208, 255, 0.5); color: #04142b; letter-spacing: 0.1em; text-transform: uppercase;
+  background: linear-gradient(145deg, #2fb0ff, #1a86e0);
+}

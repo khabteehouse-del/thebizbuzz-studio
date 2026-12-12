@@ -93,9 +93,25 @@ function Tile({
     <div className="flex h-full flex-col">
       <header className="mb-3 flex flex-1 items-start justify-between gap-4 px-1 md:mb-4">
         <div className="min-w-0">
-          <h3 className="font-display text-2xl font-medium tracking-[-0.03em] text-paper md:text-3xl">
-            <TileTitle text={project.name} lit={lit} delay={order * 220} />
-          </h3>
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+            <h3 className="font-display text-2xl font-medium tracking-[-0.03em] text-paper md:text-3xl">
+              <TileTitle text={project.name} lit={lit} delay={order * 220} />
+            </h3>
+            {(project.isNew || project.featured) && (
+              <span className="flex items-center gap-1.5">
+                {project.isNew && (
+                  <span className="rounded-full bg-[#22e0ff] px-2.5 py-1 text-[0.625rem] font-semibold uppercase tracking-[0.14em] text-[#04142b]">
+                    New
+                  </span>
+                )}
+                {project.featured && (
+                  <span className="rounded-full border border-[#22e0ff]/60 bg-[#22e0ff]/10 px-2.5 py-1 text-[0.625rem] font-semibold uppercase tracking-[0.14em] text-[#22e0ff]">
+                    Featured
+                  </span>
+                )}
+              </span>
+            )}
+          </div>
           <p className="mt-1.5 text-sm text-paper/60">{project.blurb}</p>
         </div>
       </header>
@@ -112,7 +128,7 @@ function Tile({
         if (e.key === "Escape") setOpen(false);
       }}
       data-open={open ? "true" : "false"}
-      className="work-tile group relative aspect-[16/10] cursor-pointer overflow-hidden rounded-xl border border-line bg-paper/[0.03] outline-none transition-[border-color,box-shadow,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] focus-visible:border-accent [@media(hover:hover)]:hover:-translate-y-1 [@media(hover:hover)]:hover:border-paper/25 [@media(hover:hover)]:hover:shadow-[0_24px_60px_-24px_rgba(0,0,0,0.85)] md:aspect-[16/9]"
+      className={`work-tile group relative aspect-[16/10] cursor-pointer overflow-hidden rounded-xl border ${project.featured ? "border-[#22e0ff]/40" : "border-line"} bg-paper/[0.03] outline-none transition-[border-color,box-shadow,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] focus-visible:border-accent [@media(hover:hover)]:hover:-translate-y-1 [@media(hover:hover)]:hover:border-paper/25 [@media(hover:hover)]:hover:shadow-[0_24px_60px_-24px_rgba(0,0,0,0.85)] md:aspect-[16/9]`}
     >
       {!project.image && (
         <div

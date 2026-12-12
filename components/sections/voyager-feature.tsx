@@ -142,6 +142,16 @@ export function VoyagerFeature() {
                   </button>
                 </form>
               </div>
+              <aside className="vy-info" aria-label="About Voyager">
+                <span className="vy-info-tag">Featured product</span>
+                <h3 className={`vy-info-name ${anton.className}`}>BizBuzz Voyager</h3>
+                <p>Our lead finder. It ranks local businesses by how provable their problem is, then lines up the call.</p>
+                <ul>
+                  <li>Pipeline, map, site checker, campaigns and a browser dialer in one place</li>
+                  <li>Built in-house by BizBuzz, for our own outreach</li>
+                  <li>Exclusive access: every sign-in is approved by our team</li>
+                </ul>
+              </aside>
             </div>
             <p className="mt-4 text-center text-[0.8125rem] text-paper/50">
               A copy of the live sign-in screen. Sign-in is switched off on this page.

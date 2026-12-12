@@ -14,6 +14,8 @@ export const metadata: Metadata = {
 };
 
 export default function WorkPage() {
+  /* Featured projects lead the page. */
+  const ordered = [...projects.filter((p) => p.featured), ...projects.filter((p) => !p.featured)];
   return (
     <div className="blog-cyan relative min-h-dvh pb-24 pt-32 md:pb-32 md:pt-48">
       <BreadcrumbSchema items={[{ name: "Work", path: "/work" }]} />
@@ -28,7 +30,7 @@ export default function WorkPage() {
         />
 
         <div className="mt-14 md:mt-20">
-          <WorkSwitch items={projects} demos={demos} />
+          <WorkSwitch items={ordered} demos={demos} />
         </div>
 
         <div className="mt-16 flex justify-center">

@@ -3258,7 +3258,7 @@ html[data-tone="demos"] .work-tone {
    A copy of the live Voyager sign-in screen: slow camera drift, flashing rover lights, rising dust and the
    wordmark with a light streak. Only transform and opacity move. Nothing here is a link and the form does nothing. */
 .vy-hero {
-  position: relative; display: flex; align-items: flex-end; overflow: hidden;
+  position: relative; display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; overflow: hidden;
   min-height: clamp(500px, 46vw, 640px); padding: 28px; border-radius: 18px; background: #0a0f1f;
   border: 1px solid rgba(160, 200, 255, 0.11);
   box-shadow: 7px 7px 18px rgba(2, 5, 16, 0.75), -5px -5px 14px rgba(70, 105, 160, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.045);
@@ -3362,10 +3362,11 @@ html[data-tone="demos"] .work-tone {
 @media (max-width: 700px) {
   .vy-cam.ready { animation-duration: 14s; }
 }
-@media (max-width: 640px) {
+@media (max-width: 760px) {
   .vy-hero { display: block; min-height: 0; padding: 0; }
   .vy-art { position: relative; inset: auto; height: 300px; }
   .vy-card { width: auto; margin: -44px 14px 14px; }
+  .vy-info { width: auto; margin: 0 14px 14px; }
 }
 
 /* ===== Voyager tile in Delivered work (.vyt-*) =====
@@ -3404,3 +3405,19 @@ html[data-tone="demos"] .work-tone {
   border-radius: 1.2cqw; border: 1px solid rgba(143, 208, 255, 0.5); color: #04142b; letter-spacing: 0.1em; text-transform: uppercase;
   background: linear-gradient(145deg, #2fb0ff, #1a86e0);
 }
+
+/* Voyager info box on the banner: nearly clear with a hairline border, so the picture stays visible behind it. */
+.vy-info {
+  position: relative; z-index: 1; width: min(340px, 34%); padding: 16px 18px; border-radius: 14px; color: #eaf2ff;
+  font: 13px/1.45 var(--font-geist), ui-sans-serif, system-ui, sans-serif; text-shadow: 0 1px 10px rgba(5, 8, 20, 0.95);
+  background: rgba(8, 14, 30, 0.26); border: 1px solid rgba(255, 255, 255, 0.18);
+}
+.vy-info-tag {
+  display: inline-block; padding: 3px 10px; border-radius: 999px; border: 1px solid rgba(34, 224, 255, 0.55); color: #22e0ff;
+  font-size: 10px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+}
+.vy-info-name { margin: 10px 0 6px; font-size: 22px; font-weight: 400; line-height: 1.1; letter-spacing: 0.06em; text-transform: uppercase; color: #fff; }
+.vy-info p { margin: 0 0 8px; color: rgba(234, 242, 255, 0.92); }
+.vy-info ul { margin: 0; padding: 0; list-style: none; }
+.vy-info li { position: relative; padding-left: 14px; margin-top: 4px; color: rgba(234, 242, 255, 0.85); }
+.vy-info li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 6px; height: 6px; border-radius: 50%; background: #22e0ff; box-shadow: 0 0 8px #22e0ff; }

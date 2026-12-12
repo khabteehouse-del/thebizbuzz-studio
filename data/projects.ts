@@ -25,6 +25,10 @@ export type Project = {
     the least important bottom strip. DentiVue uses it.
   */
   imageFit?: "cover" | "contain" | "fill-top";
+  /* Shown first on the Work page, with a Featured badge. */
+  featured?: boolean;
+  /* Shows a New badge next to the name. */
+  isNew?: boolean;
 };
 
 export const projects: Project[] = [
@@ -123,6 +127,8 @@ export const projects: Project[] = [
     image: "/images/work/voyager.jpg",
     live: null,
     repo: null,
+    featured: true,
+    isNew: true,
     stats: [
       { label: "Screens", value: "Leads, map, queue, dialer" },
       { label: "Sign-in", value: "One-time email code" },

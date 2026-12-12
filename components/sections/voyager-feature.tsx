@@ -145,11 +145,11 @@ export function VoyagerFeature() {
               <aside className="vy-info" aria-label="About Voyager">
                 <span className="vy-info-tag">Featured product</span>
                 <h3 className={`vy-info-name ${anton.className}`}>BizBuzz Voyager</h3>
-                <p>Our lead finder. It ranks local businesses by how provable their problem is, then lines up the call.</p>
+                <p>One window for the whole lead job: find the business, see it on the map, and call it, without switching tools.</p>
                 <ul>
-                  <li>Pipeline, map, site checker, campaigns and a browser dialer in one place</li>
-                  <li>Built in-house by BizBuzz, for our own outreach</li>
-                  <li>Exclusive access: every sign-in is approved by our team</li>
+                  <li>Lead generation, maps and the calling dialer in a single app</li>
+                  <li>Dialer with different modes, built around how we work</li>
+                  <li>Highly customized and built in-house by BizBuzz, so you will not find it anywhere else</li>
                 </ul>
               </aside>
             </div>

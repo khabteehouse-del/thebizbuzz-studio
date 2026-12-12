@@ -17,6 +17,31 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "best-ai-for-coding-claude-code-codex-copilot-december-2026",
+    title: "Best AI for Coding in December 2026: Claude Code, Codex and Copilot Compared",
+    description:
+      "Which AI is best for coding right now? A December 2026 ranking puts GitHub Copilot first on Terminal-Bench 4.1, with Claude Code close behind and Codex the cheapest to run.",
+    date: "2026-12-12",
+    updated: "2026-12-12",
+    readTime: "3 min read",
+    tags: ["Best AI for Coding", "Which AI Is Best for Coding", "AI Coding Agents", "Claude Code", "Codex", "AI Tools"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    body: [
+      "The best AI for coding depends on what you measure, and a December 2026 ranking shows why. So which AI is best for coding? On the Terminal-Bench 4.1 test, GitHub Copilot with Copilot Fusion came first, Claude Code was close behind, and OpenAI's Codex was the cheapest to run. Searches for this exact question have jumped lately, which is why we are answering it in plain English.",
+      "Here is the Terminal-Bench 4.1 table from Morph's AI coding agent ranking, which uses a November 19, 2026 snapshot of the tbench.ai test. Each score is the share of tasks solved, shown with the cost of the full run. GitHub Copilot with Copilot Fusion scored 71.2% for about $2.0k. Claude Code with Claude Opus 5.5 scored 65.8% for $4.7k, and Claude Code with Claude Fable 5.2 also scored 65.8% but cost $16.5k. Google's Antigravity CLI with Gemini 4 Carbon scored 64.5% for $1.4k. Codex with GPT-6.2 Sol scored 61.5% for just $0.3k. Morph says Terminal-Bench 4.1 replaced version 4.0 on November 9, 2026.",
+      "Why do the rankings change from test to test? On the older Terminal-Bench 4.0, Morph's Codex versus Claude Code comparison has Claude Code with Opus 5.5 at 65.76% and Codex with GPT-6.1 Sol at 60.91%. Its verdict is that Claude Code suits people who want the highest scores and teams of coordinated AI agents, while Codex wins on price. Claude Code has run on Claude Opus 5.5 by default since September 22, 2026, according to a Claude Code news roundup. Treat any single leaderboard with care, and note that Morph sells its own AI tools, so its pages are not a neutral referee.",
+      "What do AI coding tools cost? Morph's pricing table, dated August 21, 2026, lists Claude Code Pro at $20 a month, Codex Plus at $20 a month and GitHub Copilot Pro at $10 a month. Prices change often, so check each vendor before you pay. If you want a free option, Morph says Google's Antigravity CLI is free to everyone, and a December 10 digest on DEV Community reports that Proton released Lumo Code, a free and open-source coding agent for macOS, Windows and Linux that can use Proton, OpenAI, Anthropic or local models.",
+      "AI coding is also moving into security work. The same digest reports that on December 8 OpenAI published a security post saying Codex, together with its Daybreak model, helped analyze and verify a chained .NET flaw called NemesIIS that affects Exchange Server and SharePoint Server, and that it was disclosed to Microsoft and CISA. That is an example of AI agents doing careful, checkable engineering work, not only writing snippets. This is the kind of agentic AI task that generative AI chat tools such as ChatGPT and Claude AI are now being pointed at.",
+      "What this means for businesses: do not pick the best AI for coding from one headline score. Run a small, real task from your own work, such as fixing a bug on your website or building a simple internal tool, through two or three AI tools and compare the result, the time and the cost. Keep a person reviewing every change, and use good prompt engineering, meaning clear instructions with the goal, the files involved and what done looks like. AI coding agents can also help a small team ship faster alongside an AI receptionist or other generative AI tools. And because customers increasingly ask AI assistants for recommendations, clear service pages and accurate business details, the basics of GEO and AEO, help those assistants describe your company correctly.",
+    ],
+    sources: [
+      { label: "Morph: Best AI Coding Agents (December 2026)", url: "https://www.morphllm.com/ai-coding-agent" },
+      { label: "Morph: Codex vs Claude Code (December 2026)", url: "https://www.morphllm.com/comparisons/codex-vs-claude-code" },
+      { label: "Claude Code News (December 2026)", url: "https://blog.mean.ceo/claude-code-news-december-2026/" },
+      { label: "DEV Community: AI Daily Digest December 10, 2026", url: "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-10-2026-google-ships-agent-coworkers-nvidias-damaging-10-q-codex-gec" },
+    ],
+  },
+  {
     slug: "gemini-ai-minis-ai-agents-google-workspace-december-2026",
     title: "Gemini AI Minis: Google's New AI Agents Get Their Own Work Email and Calendar",
     description:

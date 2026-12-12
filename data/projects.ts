@@ -53,6 +53,26 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: "ahcl-website",
+    kind: "client",
+    blurb:
+      "A corporate website for a Karachi workforce and facility services company with a history since 1970.",
+    name: "Ameer Hayat & Company",
+    category: "Web design, corporate website",
+    problem:
+      "A Karachi business support company serving organizations since 1970 had an outdated site that did not show the full range of its work to procurement teams.",
+    solution:
+      "We designed and built a new corporate website: five service divisions with their own pages, an interactive sector explorer, client logos, a downloadable company profile and honest enquiry forms, with WhatsApp, call and email on every page.",
+    stack: ["Next.js", "Corporate web design", "SEO", "Enquiry forms"],
+    image: "/images/work/ahcl-website.jpg",
+    live: "https://hayat-group-websitee.vercel.app",
+    repo: null,
+    stats: [
+      { label: "Pages", value: "26" },
+      { label: "Sectors covered", value: "7" },
+    ],
+  },
+  {
     id: "fluxorx",
     kind: "product",
     blurb:

@@ -3421,3 +3421,8 @@ html[data-tone="demos"] .work-tone {
 .vy-info ul { margin: 0; padding: 0; list-style: none; }
 .vy-info li { position: relative; padding-left: 14px; margin-top: 4px; color: rgba(234, 242, 255, 0.85); }
 .vy-info li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 6px; height: 6px; border-radius: 50%; background: #22e0ff; box-shadow: 0 0 8px #22e0ff; }
+
+@media (max-width: 760px) {
+  .vy-info { width: auto; margin: 0 14px 14px; }
+  .vy-info-name { font-size: 20px; }
+}

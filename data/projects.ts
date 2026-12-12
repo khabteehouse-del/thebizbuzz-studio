@@ -69,6 +69,26 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: "voyager",
+    kind: "product",
+    blurb:
+      "Our lead finder: ranks local businesses by how provable their problem is and lines up the call.",
+    name: "BizBuzz Voyager",
+    category: "Lead generation tool",
+    problem:
+      "Cold outreach starts with guesswork: which business to call, and what to say once they pick up.",
+    solution:
+      "Voyager ranks local businesses by how provable their problem is, shows them on a map, checks their website and queues the call, so each pitch leads with one real finding. Sign-in is by one-time email code.",
+    stack: ["Next.js", "React", "Supabase", "Vercel"],
+    image: "/images/work/voyager.jpg",
+    live: null,
+    repo: null,
+    stats: [
+      { label: "Screens", value: "Leads, map, queue, dialer" },
+      { label: "Sign-in", value: "One-time email code" },
+    ],
+  },
+  {
     id: "veridoc",
     kind: "product",
     blurb:

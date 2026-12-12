@@ -1,4 +1,5 @@
 import { MizarFlagship } from "@/components/sections/mizar-flagship";
+import { VoyagerFeature } from "@/components/sections/voyager-feature";
 import { AccentuateStrip } from "@/components/sections/accentuate-strip";
 import { AcademyStrip } from "@/components/sections/academy-strip";
 import { Hero } from "@/components/sections/hero";
@@ -88,6 +89,7 @@ export default function Home() {
       <Intro />
       <Pillars />
       <MizarFlagship />
+      <VoyagerFeature />
       <AcademyStrip />
       <ToolsStrip />
       <DemoStrip />

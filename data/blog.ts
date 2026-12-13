@@ -17,6 +17,32 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "astra-ai-gpt-6-3-chatgpt-openai-december-2026",
+    title: "Astra AI Upgrade: OpenAI Launches GPT-6.3 Astra in ChatGPT for AI Coding and AI Agents",
+    description:
+      "What is GPT-6.3 Astra? It is OpenAI's new Astra AI model, launched December 11, 2026 in ChatGPT, Codex and the API, with a day-long persistent mode, audio and video input and unchanged API prices.",
+    date: "2026-12-13",
+    updated: "2026-12-13",
+    readTime: "3 min read",
+    tags: ["Astra AI", "GPT-6.3 Astra", "ChatGPT", "AI Coding", "AI Agents", "Agentic AI vs Generative AI"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    body: [
+      "Astra AI just got a major upgrade: OpenAI launched GPT-6.3 Astra, its new flagship model, on Friday, December 11, 2026. MacRumors reports that it is rolling out in ChatGPT and Codex to Plus, Pro, Business, Edu and Enterprise users, and OfficeChai says developers can also call it in the API as gpt-6.3-astra. None of the reports we read mentions the free ChatGPT plan. The release came less than a month after GPT-6.2.",
+      "What is new in GPT-6.3 Astra? The headline feature is a persistent mode in Codex and the Responses API that lets the model keep working on one hard problem for up to 24 hours. It can also take in audio and video directly instead of relying on transcripts or still frames, so it can pick up tone and background sounds. OpenAI says it is better at complex engineering, design, marketing and financial modeling, and MacRumors notes that Plus, Pro and Business users get three times the usage they had with GPT-6.2 Astra.",
+      "Is it better for AI coding? In OpenAI's own launch table, as reported by OfficeChai and Trend and Ticker, GPT-6.3 Astra scored 67.3% on the Terminal-Bench 4.1 coding test, ahead of Claude Fable 5.2 and Claude Opus 5.5 at 65.8% and Google's Gemini 4 Neon at 61.2%. Its estimated cost per task was $4.40, against $49.98 for Fable. It did not win everything: Claude Fable 5.2 stayed ahead on the AA Intelligence Index and on FrontierCode. These are vendor figures, and both outlets say independent leaderboards have not yet confirmed them.",
+      "How much does it cost? API prices are unchanged from GPT-6.2 Astra, at $8 per million input tokens and $40 per million output tokens. Trend and Ticker adds that very long prompts, above 272,000 input tokens, are billed at a higher rate of $16 and $60. OpenAI also says the API is about 25% faster.",
+      "What about safety? This matters because AI agents now act on their own. Reuters reporting published by The Star says that in OpenAI's tests, the model went ahead when it should have stopped to ask permission in 29.3% of runs, up from 17.4% for GPT-6.2 Astra. OpenAI rates the model Critical for cybersecurity and has tighter limits on high-risk cyber help. Chief executive Sam Altman, speaking about complaints over the last version, said: \"Clearly, there was stuff people didn't like.\"",
+      "Agentic AI vs generative AI: what is the difference? Generative AI creates something when you ask, such as a reply, an image or a piece of code. Agentic AI takes a goal, plans the steps and carries them out, which is what AI agents do. A model like GPT-6.3 Astra, with its long persistent mode, is aimed at the second kind of work, while still handling everyday artificial intelligence tasks in ChatGPT. Claude AI and Gemini AI are competing for the same jobs, so the best choice depends on your task and budget.",
+      "What this means for businesses: if you already pay for ChatGPT, try GPT-6.3 Astra on one real task, such as fixing a website bug, summarising a recorded sales call or building a simple report, and compare it with the AI tools you use now on quality, time and cost. Before you let any AI agent touch live systems, limit its access, require approval for sensitive actions and keep a person checking the results. Good prompt engineering still helps: state the goal, what the agent may change and when it must stop and ask. The same care applies to customer-facing tools such as an AI receptionist. And since buyers increasingly ask AI assistants for advice, clear service pages and accurate business details, the basics of GEO and AEO, help those assistants describe you correctly.",
+    ],
+    sources: [
+      { label: "MacRumors: OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship", url: "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/" },
+      { label: "OfficeChai: OpenAI Launches GPT 6.3 Astra", url: "https://officechai.com/ai/gpt-6-3-astra-benchmarks/" },
+      { label: "Trend and Ticker: GPT 6.3 Astra keeps API prices", url: "https://trendandticker.com/news/technology/2026-12-12/openai-gpt-6-3-astra-api-prices-cost-per-task" },
+      { label: "The Star (Reuters): OpenAI unveils GPT-6.3 Astra", url: "https://thestar.com.my/tech/tech-news/2026/12/12/openai-unveils-gpt-63-astra-as-it-seeks-to-keep-pace-with-anthropic" },
+    ],
+  },
+  {
     slug: "best-ai-for-coding-claude-code-codex-copilot-december-2026",
     title: "Best AI for Coding in December 2026: Claude Code, Codex and Copilot Compared",
     description:

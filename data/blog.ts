@@ -25,7 +25,7 @@ export const blogPosts: BlogPost[] = [
     updated: "2026-12-13",
     readTime: "3 min read",
     tags: ["Astra AI", "GPT-6.3 Astra", "ChatGPT", "AI Coding", "AI Agents", "Agentic AI vs Generative AI"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/astra-ai-gpt-6-3-chatgpt-openai-december-2026.jpg",
     body: [
       "Astra AI just got a major upgrade: OpenAI launched GPT-6.3 Astra, its new flagship model, on Friday, December 11, 2026. MacRumors reports that it is rolling out in ChatGPT and Codex to Plus, Pro, Business, Edu and Enterprise users, and OfficeChai says developers can also call it in the API as gpt-6.3-astra. None of the reports we read mentions the free ChatGPT plan. The release came less than a month after GPT-6.2.",
       "What is new in GPT-6.3 Astra? The headline feature is a persistent mode in Codex and the Responses API that lets the model keep working on one hard problem for up to 24 hours. It can also take in audio and video directly instead of relying on transcripts or still frames, so it can pick up tone and background sounds. OpenAI says it is better at complex engineering, design, marketing and financial modeling, and MacRumors notes that Plus, Pro and Business users get three times the usage they had with GPT-6.2 Astra.",

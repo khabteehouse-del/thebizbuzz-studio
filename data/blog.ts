@@ -25,7 +25,7 @@ export const blogPosts: BlogPost[] = [
     updated: "2026-12-14",
     readTime: "3 min read",
     tags: ["Muse AI", "AI Agents", "What Are AI Agents", "AI Receptionist for Small Business", "WhatsApp AI", "Agentic AI"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/muse-ai-meta-personal-agent-whatsapp-rules-december-2026.jpg",
     body: [
       "Muse AI is Meta's personal AI agent, and searches for it have climbed sharply just as Meta tightens who else can run an AI assistant on WhatsApp. From today, Monday, December 14, 2026, general-purpose AI assistants are being removed from the WhatsApp Business API, the channel companies use to message customers. Meta's statement, as quoted by 24/7 Wall St, is plain: \"General purpose AI assistants are not permitted to use the WhatsApp Business API.\"",
       "What can Muse AI do? According to 9to5Mac, it can book travel, manage email, fill out forms, chase refunds and build small tools such as family planners or savings trackers. Android Headlines reports that it is rolling out in Messenger chats, already works in Instagram DMs, WhatsApp and Apple CarPlay, and that Meta says more than 10 million people use it, with online shopping the most popular use. Muse launched in the US on September 8, reached the UK in late November and opened to adults in the EU on December 7. None of the reports we read mentions Pakistan or the UAE.",

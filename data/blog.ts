@@ -17,6 +17,35 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "muse-ai-meta-personal-agent-whatsapp-rules-december-2026",
+    title: "Muse AI: Meta's Personal AI Agent Grows as WhatsApp Bars Rival AI Assistants",
+    description:
+      "What is Muse AI? It is Meta's personal AI agent for tasks like email, bookings and shopping. From December 14, 2026, Meta also keeps general-purpose AI assistants off the WhatsApp Business API, with some regional exceptions.",
+    date: "2026-12-14",
+    updated: "2026-12-14",
+    readTime: "3 min read",
+    tags: ["Muse AI", "AI Agents", "What Are AI Agents", "AI Receptionist for Small Business", "WhatsApp AI", "Agentic AI"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    body: [
+      "Muse AI is Meta's personal AI agent, and searches for it have climbed sharply just as Meta tightens who else can run an AI assistant on WhatsApp. From today, Monday, December 14, 2026, general-purpose AI assistants are being removed from the WhatsApp Business API, the channel companies use to message customers. Meta's statement, as quoted by 24/7 Wall St, is plain: \"General purpose AI assistants are not permitted to use the WhatsApp Business API.\"",
+      "What can Muse AI do? According to 9to5Mac, it can book travel, manage email, fill out forms, chase refunds and build small tools such as family planners or savings trackers. Android Headlines reports that it is rolling out in Messenger chats, already works in Instagram DMs, WhatsApp and Apple CarPlay, and that Meta says more than 10 million people use it, with online shopping the most popular use. Muse launched in the US on September 8, reached the UK in late November and opened to adults in the EU on December 7. None of the reports we read mentions Pakistan or the UAE.",
+      "Is Muse AI free? Meta offers it free for most needs, with optional paid plans for heavier use. On safety, Muse asks for approval before it sends an email or makes a purchase, and Meta says it never sees your actual passwords or payment cards. Online Tech Tips still advises reading the controls before you connect your inbox or shopping accounts, and turning on two-factor authentication. Meta has also started selling Muse Charm, a $299 gadget in the US that lets people talk to the agent without taking out their phone.",
+      "What are AI agents, and how are they different from a chatbot? A generative AI chatbot answers a question or writes something when you ask. Agentic AI takes a goal, plans the steps and carries them out, such as filling a form or placing an order. Muse belongs to the second group, and it is competing for the same everyday artificial intelligence tasks that people now give to ChatGPT, Claude AI and Gemini AI. It is a personal helper, not an AI coding tool.",
+      "Who does the WhatsApp rule affect? One named example is Instinct, an AI agent startup, which says it is being removed everywhere except Europe, Brazil and Turkey. Meta did not explain the exceptions, and it has not said how many other assistants are affected. Competition regulators are watching: Britain's Competition and Markets Authority opened an investigation on December 9, according to 24/7 Wall St.",
+      "Can you still use an AI receptionist on WhatsApp? Based on what we read, a business using AI to serve its own customers is a different case. A Z-API guide, citing Meta's comments to TechCrunch, says the policy \"doesn't affect businesses that are using AI to serve customers on WhatsApp\". The terms target products where AI is the main thing on offer, and Meta has the final say on that. The same guide notes that automated chats must offer a clear route to a human. Vendor guides are not legal advice, so check Meta's current terms for your own setup.",
+      "What this means for businesses: if you run an AI receptionist for small business enquiries on WhatsApp, keep it focused on your own bookings, orders and support rather than open-ended chat, and make it easy to reach a person. Test Muse AI or other AI tools on one low-risk task before giving any agent access to email or payments. Simple prompt engineering helps: say what the agent may do and when it must stop and ask. And as more people let AI agents shop and research for them, clear service pages, prices and contact details, the basics of GEO and AEO, make it easier for those assistants to describe your business correctly.",
+    ],
+    sources: [
+      { label: "24/7 Wall St (Yahoo Finance): Meta is closing WhatsApp to outside AI assistants", url: "https://finance.yahoo.com/technology/ai/articles/meta-closing-whatsapp-outside-ai-121815040.html" },
+      { label: "MediaPost (Yahoo Finance): Meta to ban third-party AI agents from WhatsApp Business API", url: "https://finance.yahoo.com/technology/ai/articles/meta-ban-third-party-ai-191355215.html" },
+      { label: "Android Headlines: Meta brings Muse AI agent to Facebook and Messenger chats", url: "https://www.androidheadlines.com/2026/12/meta-muse-ai-agent-facebook-messenger-chats.html" },
+      { label: "9to5Mac: Meta's Muse AI agent expands to the EU", url: "https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/" },
+      { label: "PYMNTS: Meta launches Muse and local connectors in EU", url: "https://www.pymnts.com/news/artificial-intelligence/2026/meta-launches-muse-and-local-connectors-in-eu/" },
+      { label: "Online Tech Tips: Meta rolls out its Muse personal AI agent in the EU", url: "https://www.online-tech-tips.com/meta-muse-personal-ai-agent-eu-launch/" },
+      { label: "Z-API: WhatsApp AI chatbot policy, what Meta's terms allow", url: "https://omni.z-api.io/academy/articles/whatsapp-business-ai-policy-general-purpose-chatbots/" },
+    ],
+  },
+  {
     slug: "astra-ai-gpt-6-3-chatgpt-openai-december-2026",
     title: "Astra AI Upgrade: OpenAI Launches GPT-6.3 Astra in ChatGPT for AI Coding and AI Agents",
     description:

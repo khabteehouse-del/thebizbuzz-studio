@@ -1,40 +1,27 @@
 import { projects } from "@/data/projects";
 import { Reveal } from "@/components/shared/reveal";
 import { LineReveal } from "@/components/shared/line-reveal";
-import { Button } from "@/components/shared/button";
-import { WorkSwitch } from "@/components/sections/work-switch";
+import { WorkConsole } from "@/components/sections/work-console";
 import { demos } from "@/data/demos";
-
-/* The home page shows the lead four. Everything else lives on /work. */
-const HOME_COUNT = 4;
 
 export function Work() {
   return (
-    <section id="work" className="bg-ink py-20 md:py-36">
+    <section id="work" className="bg-ink py-14 md:py-24">
       <div className="shell">
         <Reveal>
           <p className="section-label">Selected work</p>
-          <h2 className="mt-7 max-w-2xl font-display text-3xl font-medium leading-[1.08] tracking-[-0.03em] text-paper sm:text-4xl md:text-6xl">
+          <h2 className="mt-5 max-w-3xl font-display text-3xl font-medium leading-[1.08] tracking-[-0.03em] text-paper sm:text-4xl md:text-5xl">
             <LineReveal text="Websites and AI tools we built and shipped" />
           </h2>
-          <p className="mt-6 max-w-xl text-base leading-relaxed text-muted">
-            Websites and AI tools, each with what it does and what it
-            measured. Point at a tile for the detail, open the live ones and
-            judge the engineering before we speak.
+          <p className="mt-4 max-w-xl text-base leading-relaxed text-muted">
+            Pick a project to open it. Each one shows what it does and what
+            it measured, and the live ones are open for you to judge.
           </p>
         </Reveal>
 
-        <div className="mt-14 md:mt-20">
-          <WorkSwitch items={projects.slice(0, HOME_COUNT)} demos={demos} />
+        <div className="mt-8 md:mt-10">
+          <WorkConsole items={projects} demos={demos} />
         </div>
-
-        <Reveal>
-          <div className="mt-14 flex justify-center md:mt-20">
-            <Button href="/work" size="lg">
-              See all work
-            </Button>
-          </div>
-        </Reveal>
       </div>
     </section>
   );

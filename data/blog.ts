@@ -25,7 +25,8 @@ export const blogPosts: BlogPost[] = [
     updated: "2026-12-15",
     readTime: "3 min read",
     tags: ["AI Agents", "JPMorgan AI Agents", "What Are AI Agents", "Autonomous AI Agents", "Agentic AI", "AI Banking Risks"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/ai-agents-blocked-jpmorgan-banks-december-2026.jpg",
+    featuredUntil: "2026-12-31",
     body: [
       "AI agents are hitting a locked door at some of the biggest banks, led by JPMorgan Chase. The bank does not let outside agents sign in with a customer's Chase username and password and act on the account. Its chief executive, Jamie Dimon, explained the worry on the bank's October earnings call, as reported by BeInCrypto: \"You don't want rogue agents.\"",
       "What exactly has JPMorgan blocked? According to Memeburn's breakdown, outside agents cannot use your Chase login, send money or pay bills from your account. They can still see your balance and transactions through an approved data link such as Plaid, which is read-only. Crypto Briefing reports a second limit: since November 13, agents have also been blocked from shopping with Chase card numbers. On December 7 it said the bank was in talks about approved ways for agents to buy with Chase cards, with no deal or launch date announced.",

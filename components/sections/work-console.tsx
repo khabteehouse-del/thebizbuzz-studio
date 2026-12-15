@@ -2,12 +2,13 @@
 
 import { useRef, useState, type CSSProperties, type KeyboardEvent } from "react";
 import Image from "next/image";
-import Link from "next/link";
+import { Button } from "@/components/shared/button";
 import type { Project } from "@/data/projects";
 import { VoyagerTileArt } from "@/components/sections/voyager-tile-art";
 
 /*
-  Selected work as one compact HUD console.
+  Selected work as one compact console, in the same cell as the featured
+  blog tile (moving light border, soft glow, twinkling stars).
 
   Left rail: two categories (Client work, Own products) and small
   thumbnails. Pressing a thumbnail opens that project in the stage on the
@@ -102,7 +103,7 @@ export function WorkConsole({
     thumbRefs.current[id]?.focus();
   };
 
-  const catButton = (key: "client" | "product", label: string, count: number, n: string) => (
+  const catButton = (key: "client" | "product", label: string, count: number) => (
     <button
       type="button"
       role="tab"
@@ -111,43 +112,29 @@ export function WorkConsole({
       className="wc-cat"
       data-on={cat === key ? "true" : "false"}
     >
-      <span className="wc-cat-n">{n}</span>
-      <span className="wc-cat-t">{label}</span>
+      <span>{label}</span>
       <span className="wc-cat-c">{pad(count)}</span>
     </button>
   );
 
   return (
-    <div className="wc-frame">
-      <span className="wc-c wc-c-tl" aria-hidden="true" />
-      <span className="wc-c wc-c-tr" aria-hidden="true" />
-      <span className="wc-c wc-c-bl" aria-hidden="true" />
-      <span className="wc-c wc-c-br" aria-hidden="true" />
-
-      <div className="wc-bar">
-        <span className="wc-bar-l">
-          <span className="wc-dot" aria-hidden="true" />
-          BizBuzz // Work index
-        </span>
-        <span className="wc-bar-r">
-          <span className="wc-count">
-            {pad(activeIndex + 1)} / {pad(list.length)}
-          </span>
-          <Link href="/work" className="wc-all">
-            All work
-          </Link>
-        </span>
-      </div>
+    <div className="featured-border relative overflow-hidden rounded-xl border border-accent/40 bg-paper/[0.03]">
+      <svg aria-hidden="true" viewBox="0 0 24 24" className="featured-star right-3 top-3 h-5 w-5" fill="currentColor">
+        <path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" />
+      </svg>
+      <svg aria-hidden="true" viewBox="0 0 24 24" className="featured-star s2 bottom-4 right-4 h-4 w-4" fill="currentColor">
+        <path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" />
+      </svg>
 
       <div className="wc-body">
         <nav className="wc-rail" aria-label="Work navigation">
           <div role="tablist" aria-label="Work category" className="wc-cats">
-            {catButton("client", "Client work", totalClient, "01")}
-            {catButton("product", "Own products", totalProduct, "02")}
+            {catButton("client", "Client work", totalClient)}
+            {catButton("product", "Own products", totalProduct)}
           </div>
 
           <ul className="wc-thumbs" onKeyDown={onRailKey} aria-label="Projects">
-            {list.map((it, i) => (
+            {list.map((it) => (
               <li key={it.id}>
                 <button
                   type="button"
@@ -172,7 +159,6 @@ export function WorkConsole({
                     ) : null}
                   </span>
                   <span className="wc-th-txt">
-                    <span className="wc-th-i">{pad(i + 1)}</span>
                     <span className="wc-th-n">{it.name}</span>
                   </span>
                 </button>
@@ -180,10 +166,11 @@ export function WorkConsole({
             ))}
           </ul>
 
-          <Link href="/work" className="wc-more">
-            See all {cat === "client" ? totalClient : totalProduct} {cat === "client" ? "client projects" : "products"}
-            <span aria-hidden="true">&rarr;</span>
-          </Link>
+          <div className="wc-more">
+            <Button href="/work" variant="ghost">
+              See all {cat === "client" ? totalClient : totalProduct}
+            </Button>
+          </div>
         </nav>
 
         <div className="wc-stage">
@@ -205,7 +192,6 @@ export function WorkConsole({
                     />
                   ) : null}
                   <span className="wc-shot-tag">{it.tag}</span>
-                  <span className="wc-sweep" aria-hidden="true" />
                 </div>
 
                 <div className="wc-read">
@@ -248,10 +234,9 @@ export function WorkConsole({
 
                     <div className="wc-actions wc-in" style={{ "--i": 6 } as CSSProperties}>
                       {it.href && (
-                        <a href={it.href} target="_blank" rel="noopener noreferrer" className="wc-btn">
+                        <Button href={it.href} external>
                           {it.cta}
-                          <span aria-hidden="true">&rarr;</span>
-                        </a>
+                        </Button>
                       )}
                       {it.repo && (
                         <a href={it.repo} target="_blank" rel="noopener noreferrer" className="wc-src">

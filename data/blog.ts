@@ -17,6 +17,35 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "ai-agents-blocked-jpmorgan-banks-december-2026",
+    title: "AI Agents Blocked: Why JPMorgan and Other Banks Are Shutting Out Outside Agents",
+    description:
+      "Why are banks blocking AI agents? JPMorgan and others cite security and liability risks when outside agents use customer logins or card numbers. Here is what is blocked, what still works and what it means for your business.",
+    date: "2026-12-15",
+    updated: "2026-12-15",
+    readTime: "3 min read",
+    tags: ["AI Agents", "JPMorgan AI Agents", "What Are AI Agents", "Autonomous AI Agents", "Agentic AI", "AI Banking Risks"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    body: [
+      "AI agents are hitting a locked door at some of the biggest banks, led by JPMorgan Chase. The bank does not let outside agents sign in with a customer's Chase username and password and act on the account. Its chief executive, Jamie Dimon, explained the worry on the bank's October earnings call, as reported by BeInCrypto: \"You don't want rogue agents.\"",
+      "What exactly has JPMorgan blocked? According to Memeburn's breakdown, outside agents cannot use your Chase login, send money or pay bills from your account. They can still see your balance and transactions through an approved data link such as Plaid, which is read-only. Crypto Briefing reports a second limit: since November 13, agents have also been blocked from shopping with Chase card numbers. On December 7 it said the bank was in talks about approved ways for agents to buy with Chase cards, with no deal or launch date announced.",
+      "Are other banks doing the same? The rules differ. American Banker reported in late October that Citi, Bank of America, Wells Fargo and Morgan Stanley were also blocking outside agents, while Crypto Briefing says Bank of America and Capital One let agents make purchases that the customer has authorised. Wells Fargo updated its online access terms from November 24, and Gizmodo reports they now warn that using any AI agent is at the customer's own risk. In the UK, Cointelegraph reports that lenders including HSBC, Barclays, Lloyds and NatWest have moved to block or restrict third-party agents.",
+      "What are AI agents and how do they work? A generative AI chatbot answers when you ask. Agentic AI takes a goal, plans the steps and carries them out, such as checking a balance, comparing offers or paying a bill. To do that, an agent often needs your logins or card details, which is where autonomous AI agents create banking risks. If an agent makes a wrong payment, someone has to carry the loss, and banks are telling customers it may be them.",
+      "Is security the only reason? JPMorgan says it is about risk to customers and the bank. Some critics argue that banks are also protecting their own business, since an agent that can move money could shift savings to a rival paying more interest. Both points can be true. US open banking rules that might settle who gets access are stalled: AI News reports that a federal court has blocked enforcement while the Consumer Financial Protection Bureau reconsiders them.",
+      "What about your own AI tools? Using ChatGPT, Claude AI or Gemini AI to draft emails, explain a bank statement you paste in, or help with AI coding is different from handing an agent your banking password. Good prompt engineering cannot replace access controls. Treat any artificial intelligence that can spend money like a new member of staff: give it the least access it needs and check its work.",
+      "What this means for businesses: check your bank's terms before connecting any agent to a business account or card, prefer read-only links, require human approval for every payment and keep a record of what each agent did. The same rule suits customer-facing AI such as an AI receptionist: let it book and answer, and pass money matters to a person or a secure payment page. Expect more sites to decide which agents they let in. Clear service pages, prices and contact details, the basics of GEO and AEO, help AI assistants describe your business correctly even when they cannot act on your behalf.",
+    ],
+    sources: [
+      { label: "BeInCrypto (Yahoo Finance): JPMorgan blocks outside AI agents from customer accounts", url: "https://finance.yahoo.com/technology/ai/articles/jpmorgan-blocks-outside-ai-agents-214548634.html" },
+      { label: "Memeburn: JPMorgan shuts the door on AI agents like Muse", url: "https://memeburn.com/jpmorgan-ai-agents/" },
+      { label: "Crypto Briefing: JPMorgan blocks AI agents from shopping with Chase cards", url: "https://cryptobriefing.com/jpmorgan-ai-agents-chase-card-purchases/" },
+      { label: "American Banker: Banks are blocking external AI agents. Is this sustainable?", url: "https://www.americanbanker.com/news/banks-are-blocking-external-ai-agents-is-this-sustainable" },
+      { label: "Gizmodo: Banks are getting scared of AI agents, including their own", url: "https://gizmodo.com/banks-are-getting-scared-of-ai-agents-including-their-own-2000844134" },
+      { label: "Cointelegraph: Banks are banning AI agents over security and competition concerns", url: "https://cointelegraph.com/magazine/banks-are-banning-ai-agents-over-security-and-competition-concerns" },
+      { label: "AI News: Banks block AI agents as US open banking rule stalls", url: "https://www.artificialintelligence-news.com/news/banks-block-ai-agents-open-banking-rule/" },
+    ],
+  },
+  {
     slug: "muse-ai-meta-personal-agent-whatsapp-rules-december-2026",
     title: "Muse AI: Meta's Personal AI Agent Grows as WhatsApp Bars Rival AI Assistants",
     description:

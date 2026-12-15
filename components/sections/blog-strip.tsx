@@ -62,6 +62,7 @@ export function BlogStrip() {
                   src={featured.image}
                   alt=""
                   fill
+                  unoptimized
                   sizes="(min-width: 768px) 50vw, 100vw"
                   className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
                 />
@@ -102,6 +103,7 @@ export function BlogStrip() {
                     src={post.image}
                     alt=""
                     fill
+                    unoptimized
                     sizes={lead ? "(min-width: 1024px) 176px, 160px" : "112px"}
                     className="object-cover transition-transform duration-500 group-hover:scale-[1.06]"
                   />

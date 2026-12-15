@@ -119,6 +119,7 @@ export default async function BlogPostPage({ params }: Props) {
               src={post.image}
               alt={post.title}
               fill
+              unoptimized
               sizes="(min-width: 768px) 768px, 92vw"
               className="object-cover"
               priority

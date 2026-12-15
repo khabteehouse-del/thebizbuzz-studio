@@ -1,0 +1,104 @@
+/* SOLARA: fictional private island resort, a BizBuzz demo design.
+   Every name, price and detail here is invented. */
+
+export const BASE = "/solara";
+export const IMG = "/images/solara";
+
+export const nav = [
+  { label: "The Island", href: `${BASE}/island` },
+  { label: "Villas", href: `${BASE}/villas` },
+  { label: "Spa", href: `${BASE}/spa` },
+  { label: "Dining", href: `${BASE}/dining` },
+  { label: "Pools", href: `${BASE}/pools` },
+  { label: "Experiences", href: `${BASE}/experiences` },
+];
+
+export type Villa = {
+  name: string;
+  line: string;
+  size: string;
+  guests: string;
+  from: string;
+  img: string;
+  alt: string;
+  points: string[];
+};
+
+export const villas: Villa[] = [
+  {
+    name: "Overwater Villa",
+    line: "A daybed over the lagoon, the reef beneath your feet.",
+    size: "210 m²",
+    guests: "2 adults",
+    from: "$2,400",
+    img: `${IMG}/villa-daybed.webp`,
+    alt: "Poolside daybed facing a line of overwater villas on a turquoise lagoon",
+    points: ["Private infinity pool", "Glass floor panel", "Steps into the lagoon"],
+  },
+  {
+    name: "Beach Residence",
+    line: "Barefoot from bed to sand, with a pool of its own.",
+    size: "260 m²",
+    guests: "2 adults, 1 child",
+    from: "$2,900",
+    img: `${IMG}/villa-bedroom.webp`,
+    alt: "Villa bedroom opening onto a private pool, palms and the ocean",
+    points: ["Garden pavilion", "Outdoor rain shower", "Private stretch of beach"],
+  },
+  {
+    name: "Sunset Pool Villa",
+    line: "A west-facing living room made for the last light.",
+    size: "320 m²",
+    guests: "4 adults",
+    from: "$3,800",
+    img: `${IMG}/villa-lounge.webp`,
+    alt: "Open living room with ivory sofas looking out to a sunset over the sea",
+    points: ["Sunset deck", "Butler service", "Twin bedrooms"],
+  },
+  {
+    name: "Island Retreat",
+    line: "Two pavilions, one garden and a bath carved from stone.",
+    size: "480 m²",
+    guests: "6 adults",
+    from: "$6,200",
+    img: `${IMG}/villa-bath.webp`,
+    alt: "Stone bathroom with a freestanding tub, rain shower and ocean view",
+    points: ["Three bedrooms", "Private chef on call", "Spa treatment room"],
+  },
+];
+
+export const treatments = [
+  { name: "Ocean Ritual", time: "120 min", note: "Coconut scrub, warm stone massage, reef salt bath." },
+  { name: "Tide Massage", time: "90 min", note: "Long, slow strokes timed to the breath and the water below." },
+  { name: "Island Renewal Facial", time: "75 min", note: "Marine botanicals, cool jade and a scalp ritual." },
+];
+
+export const restaurants = [
+  {
+    name: "Lumen",
+    kind: "Overwater fine dining",
+    note: "A seven course tasting menu of reef fish, island spice and Indian Ocean produce, served on a deck lit by lanterns.",
+    hours: "Dinner, 7 pm to 11 pm",
+  },
+  {
+    name: "Sand & Salt",
+    kind: "Beach grill",
+    note: "Line-caught fish and slow-roasted meats over coconut husk embers, eaten with your toes in the sand.",
+    hours: "Lunch and dinner",
+  },
+  {
+    name: "Morning Pavilion",
+    kind: "All-day breakfast",
+    note: "Tropical fruit, pastries from our own ovens and eggs any way you like them, until 3 pm.",
+    hours: "7 am to 3 pm",
+  },
+];
+
+export const experiences = [
+  { name: "House reef snorkel", note: "Thirty metres from the beach, with a marine biologist on the first swim." },
+  { name: "Sandbank picnic", note: "A private sandbank, a white canopy and a hamper, for as long as the tide allows." },
+  { name: "Sunset dhoni cruise", note: "A traditional wooden boat, dolphins at dusk and a glass of something cold." },
+  { name: "Paddleboard at sunrise", note: "Glassy water, a guide and the whole lagoon to yourselves." },
+  { name: "Cinema under the stars", note: "A screen on the sand, cushions, blankets and popcorn made to order." },
+  { name: "Private yoga", note: "Sessions on the ocean pavilion at sunrise or with the evening breeze." },
+];

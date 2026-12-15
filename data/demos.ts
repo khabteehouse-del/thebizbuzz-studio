@@ -98,4 +98,14 @@ export const demos: Demo[] = [
     href: "https://hydraglow-zeta.vercel.app/",
     tags: ["Treatment menu", "Gallery", "Booking form", "Water ripple motion"],
   },
+  {
+    id: "solara",
+    name: "SOLARA",
+    category: "Private island resort, Maldives",
+    blurb:
+      "A five-star resort site: seven pages of villas, spa, dining, pools and experiences, editorial layouts and a reservation enquiry.",
+    image: "/images/demos/solara.webp",
+    href: "/solara",
+    tags: ["Multi-page", "Editorial layout", "Reservation enquiry", "Smooth scroll"],
+  },
 ];

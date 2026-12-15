@@ -52,7 +52,7 @@ export default function Dining() {
 
       <section className="sl-full">
         <div className="media">
-          <Image
+          <Image unoptimized
             src={`${IMG}/dining-hero.webp`}
             alt="A couple dining by candlelight on a beach terrace at blue hour"
             fill

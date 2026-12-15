@@ -37,7 +37,7 @@ export default function Pools() {
             {pools.map((p) => (
               <figure key={p.src} data-reveal>
                 <div className="sl-pic">
-                  <Image src={`${IMG}/${p.src}.webp`} alt={p.alt} width={623} height={623} quality={90} sizes="(max-width: 760px) 85vw, 400px" />
+                  <Image unoptimized src={`${IMG}/${p.src}.webp`} alt={p.alt} width={623} height={623} quality={90} sizes="(max-width: 760px) 85vw, 400px" />
                 </div>
                 <figcaption className="cap">{p.cap}</figcaption>
               </figure>

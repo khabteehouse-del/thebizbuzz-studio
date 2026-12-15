@@ -69,6 +69,7 @@ export function DemoTiles({ demos }: { demos: Demo[] }) {
               <div className="relative aspect-[16/10] overflow-hidden rounded-xl border border-line bg-paper/[0.03] transition-[border-color,box-shadow,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] [@media(hover:hover)]:group-hover:-translate-y-1 [@media(hover:hover)]:group-hover:border-paper/25 [@media(hover:hover)]:group-hover:shadow-[0_24px_60px_-24px_rgba(0,0,0,0.85)] md:aspect-[16/9]">
                 <Image
                   src={d.image}
+                  unoptimized={d.raw}
                   alt={`${d.name} demo website`}
                   fill
                   sizes="(min-width: 768px) 46vw, 92vw"

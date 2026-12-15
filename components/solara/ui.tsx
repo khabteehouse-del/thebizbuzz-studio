@@ -60,7 +60,7 @@ export function Pic({
 }) {
   return (
     <figure className={`sl-pic ${className}`} data-reveal>
-      <Image
+      <Image unoptimized
         src={src}
         alt={alt}
         width={w}
@@ -113,7 +113,7 @@ export function Banner({
 }) {
   return (
     <header className="sl-banner">
-      <Image src={src} alt={alt} fill priority quality={90} sizes="100vw" style={{ objectPosition: pos }} />
+      <Image unoptimized src={src} alt={alt} fill priority quality={90} sizes="100vw" style={{ objectPosition: pos }} />
       <div className="shade" aria-hidden />
       <div className="sl-wrap">
         <div className="txt">

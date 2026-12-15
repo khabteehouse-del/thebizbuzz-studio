@@ -15,6 +15,8 @@ export type Demo = {
   image: string;
   href: string;
   tags: string[];
+  /* Serve the cover file as is, skipping Vercel image resizing. */
+  raw?: boolean;
 };
 
 export const demos: Demo[] = [
@@ -106,6 +108,7 @@ export const demos: Demo[] = [
       "A five-star resort site: seven pages of villas, spa, dining, pools and experiences, editorial layouts and a reservation enquiry.",
     image: "/images/demos/solara.webp",
     href: "/solara",
+    raw: true,
     tags: ["Multi-page", "Editorial layout", "Reservation enquiry", "Smooth scroll"],
   },
 ];

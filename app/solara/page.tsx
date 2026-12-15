@@ -3,13 +3,13 @@ import { Pic, Go, Eyebrow } from "@/components/solara/ui";
 import { BASE, IMG, villas } from "@/components/solara/data";
 
 function HeroPicture() {
-  const common = { alt: "A couple relaxing on a daybed beside an infinity pool at sunset", sizes: "100vw", quality: 90 };
+  const common = { unoptimized: true, alt: "A couple relaxing on a daybed beside an infinity pool at sunset", sizes: "100vw", quality: 90 };
+  const { props: pc } = getImageProps({ ...common, width: 1672, height: 941, src: `${IMG}/hero.webp` });
+  const desktop = pc.srcSet || pc.src;
   const {
-    props: { srcSet: desktop },
-  } = getImageProps({ ...common, width: 1672, height: 941, src: `${IMG}/hero.webp` });
-  const {
-    props: { srcSet: phone, ...rest },
+    props: { srcSet, ...rest },
   } = getImageProps({ ...common, width: 941, height: 1672, src: `${IMG}/hero-phone.webp`, priority: true });
+  const phone = srcSet || rest.src;
   return (
     <picture className="bg">
       <source media="(min-width: 761px)" srcSet={desktop} />
@@ -93,7 +93,7 @@ export default function SolaraHome() {
             {villas.map((v) => (
               <a key={v.name} href={`${BASE}/villas`} className="sl-villa" data-reveal>
                 <figure className="sl-pic">
-                  <Image src={v.img} alt={v.alt} width={623} height={623} quality={90} sizes="(max-width: 760px) 78vw, (max-width: 1080px) 45vw, 300px" />
+                  <Image unoptimized src={v.img} alt={v.alt} width={623} height={623} quality={90} sizes="(max-width: 760px) 78vw, (max-width: 1080px) 45vw, 300px" />
                 </figure>
                 <h3>{v.name}</h3>
                 <p>{v.line}</p>
@@ -133,7 +133,7 @@ export default function SolaraHome() {
 
       <section className="sl-full">
         <div className="media">
-          <Image
+          <Image unoptimized
             src={`${IMG}/dining-hero.webp`}
             alt="A couple dining by candlelight on a beach terrace at blue hour"
             fill
@@ -171,14 +171,14 @@ export default function SolaraHome() {
           <div className="sl-duo">
             <a href={`${BASE}/pools`} className="it" data-reveal>
               <div className="ph">
-                <Image src={`${IMG}/pool-infinity.webp`} alt="The main infinity pool framed by palms" fill quality={90} sizes="(max-width: 760px) 80vw, 400px" />
+                <Image unoptimized src={`${IMG}/pool-infinity.webp`} alt="The main infinity pool framed by palms" fill quality={90} sizes="(max-width: 760px) 80vw, 400px" />
               </div>
               <h3>Pools and jacuzzis</h3>
               <p>An infinity pool that meets the ocean, a lounge pool and stone jacuzzis hidden in the garden.</p>
             </a>
             <a href={`${BASE}/experiences`} className="it" data-reveal>
               <div className="ph">
-                <Image src={`${IMG}/snorkel.webp`} alt="A couple snorkelling over coral beside the beach" fill quality={90} sizes="(max-width: 760px) 92vw, 600px" />
+                <Image unoptimized src={`${IMG}/snorkel.webp`} alt="A couple snorkelling over coral beside the beach" fill quality={90} sizes="(max-width: 760px) 92vw, 600px" />
               </div>
               <h3>Experiences</h3>
               <p>The house reef, sandbank picnics, sunset cruises and a gym that faces the lagoon.</p>

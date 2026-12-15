@@ -1,127 +1,117 @@
 import Image from "next/image";
 import type { ReactNode } from "react";
 
-/* Wordmark: a half sun resting on the horizon, then SOLARA in spaced serif capitals. */
-export function Mark({ small = false }: { small?: boolean }) {
+/* Wordmark: a sun dial (ring, horizon, rising sun) and SOLARA in soft serif. */
+export function Mark() {
   return (
-    <span className={`sl-mark${small ? " small" : ""}`}>
-      <svg viewBox="0 0 40 24" aria-hidden>
-        <path d="M8 18a12 12 0 0 1 24 0" fill="none" stroke="currentColor" strokeWidth="1.4" />
-        <path d="M14 18a6 6 0 0 1 12 0" fill="currentColor" opacity="0.85" />
-        <path d="M2 18h36M8 21.5h24" stroke="currentColor" strokeWidth="1.1" strokeLinecap="round" />
+    <span className="sl-mark">
+      <svg viewBox="0 0 32 32" aria-hidden>
+        <circle cx="16" cy="16" r="14.5" fill="none" stroke="currentColor" strokeWidth="1" />
+        <path d="M5 19.5h22" stroke="currentColor" strokeWidth="1" />
+        <path d="M10.5 19.5a5.5 5.5 0 0 1 11 0" fill="currentColor" />
+        <path d="M16 6.5v3M8.6 9.6l2 2M23.4 9.6l-2 2" stroke="currentColor" strokeWidth="1" strokeLinecap="round" />
       </svg>
       <b>SOLARA</b>
     </span>
   );
 }
 
-/* SOLARA's own link style: a fine underline that draws in from the left,
-   and a long arrow whose shaft stretches on hover. Nothing ever drifts toward the pointer. */
-export function Go({
+/* SOLARA's button: a slim pill with a small sun. On hover the sun rises
+   behind the label and floods the pill with light. Nothing drifts toward the pointer. */
+export function Rise({
   href,
   children,
-  light = false,
+  tone = "ink",
+  type,
 }: {
-  href: string;
+  href?: string;
   children: ReactNode;
-  light?: boolean;
+  tone?: "ink" | "light";
+  type?: "submit";
 }) {
+  const inner = (
+    <>
+      <i className="sun" aria-hidden />
+      <span className="lbl">{children}</span>
+      <i className="dot" aria-hidden />
+    </>
+  );
+  if (type) {
+    return (
+      <button type={type} className={`sl-rise ${tone}`}>
+        {inner}
+      </button>
+    );
+  }
   return (
-    <a href={href} className={`sl-go${light ? " light" : ""}`}>
-      <span>{children}</span>
-      <svg viewBox="0 0 40 10" aria-hidden>
-        <path d="M0 5h37M33 1l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="1.2" />
-      </svg>
+    <a href={href} className={`sl-rise ${tone}`}>
+      {inner}
     </a>
   );
 }
 
-export function Eyebrow({ children }: { children: ReactNode }) {
-  return <p className="sl-eyebrow">{children}</p>;
+/* Chapter mark: the hour of the day this part of the page belongs to. */
+export function Hour({ time, label }: { time: string; label: string }) {
+  return (
+    <div className="sl-hour" data-hour={time} data-reveal>
+      <span className="num">{time}</span>
+      <span className="ln" aria-hidden />
+      <span className="lb">{label}</span>
+    </div>
+  );
 }
 
-/* Photo at its own size. Small sheet crops get a max width so they never stretch soft. */
-export function Pic({
+/* A wide photo that opens from a rounded window to full width as it scrolls in. */
+export function Frame({
   src,
   alt,
-  w,
-  h,
-  className = "",
-  sizes,
+  pos = "50% 50%",
+  tall = false,
   priority = false,
+  phone,
+  children,
 }: {
   src: string;
   alt: string;
-  w: number;
-  h: number;
-  className?: string;
-  sizes?: string;
+  phone?: string;
+  pos?: string;
+  tall?: boolean;
   priority?: boolean;
+  children?: ReactNode;
 }) {
   return (
-    <figure className={`sl-pic ${className}`} data-reveal>
-      <Image unoptimized
-        src={src}
-        alt={alt}
-        width={w}
-        height={h}
-        quality={90}
-        priority={priority}
-        sizes={sizes ?? `(max-width: 800px) 85vw, ${Math.min(w, 600)}px`}
-      />
+    <figure className={`sl-frame${tall ? " tall" : ""}`} data-open>
+      <div className="in" data-par="60">
+        <Image unoptimized src={src} alt={alt} fill priority={priority} sizes="100vw" style={{ objectPosition: pos }} className={phone ? "dk" : undefined} />
+        {phone && <Image unoptimized src={phone} alt={alt} fill sizes="100vw" className="mb" />}
+      </div>
+      {children && <figcaption className="over">{children}</figcaption>}
     </figure>
   );
 }
 
-/* Text-only page opening: no hero photo, just type and space. */
-export function Intro({
-  eyebrow,
-  title,
-  children,
-}: {
-  eyebrow: string;
-  title: ReactNode;
-  children?: ReactNode;
-}) {
-  return (
-    <header className="sl-intro">
-      <div className="sl-wrap narrow">
-        <Eyebrow>{eyebrow}</Eyebrow>
-        <h1 data-reveal>{title}</h1>
-        <i className="sl-rule" aria-hidden data-reveal />
-        {children && <div className="sl-lede" data-reveal>{children}</div>}
-      </div>
-    </header>
-  );
-}
-
-/* Full-bleed photo opening with words laid over the lower edge. */
-export function Banner({
+/* A square photo at its own size, never stretched past 400px. */
+export function Square({
   src,
   alt,
-  eyebrow,
-  title,
-  children,
-  pos = "50% 50%",
+  cap,
+  drift = 30,
+  className = "",
+  big = false,
 }: {
   src: string;
   alt: string;
-  eyebrow: string;
-  title: ReactNode;
-  children?: ReactNode;
-  pos?: string;
+  cap?: string;
+  drift?: number;
+  className?: string;
+  big?: boolean;
 }) {
   return (
-    <header className="sl-banner">
-      <Image unoptimized src={src} alt={alt} fill priority quality={90} sizes="100vw" style={{ objectPosition: pos }} />
-      <div className="shade" aria-hidden />
-      <div className="sl-wrap">
-        <div className="txt">
-          <Eyebrow>{eyebrow}</Eyebrow>
-          <h1>{title}</h1>
-          {children && <div className="sub">{children}</div>}
-        </div>
+    <figure className={`sl-sq${big ? " big" : ""} ${className}`} data-reveal>
+      <div className="ph" data-par={drift}>
+        <Image unoptimized src={src} alt={alt} width={big ? 1254 : 623} height={big ? 1254 : 623} />
       </div>
-    </header>
+      {cap && <figcaption>{cap}</figcaption>}
+    </figure>
   );
 }

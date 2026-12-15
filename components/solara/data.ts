@@ -5,12 +5,12 @@ export const BASE = "/solara";
 export const IMG = "/images/solara";
 
 export const nav = [
-  { label: "The Island", href: `${BASE}/island` },
-  { label: "Villas", href: `${BASE}/villas` },
-  { label: "Spa", href: `${BASE}/spa` },
-  { label: "Dining", href: `${BASE}/dining` },
-  { label: "Pools", href: `${BASE}/pools` },
-  { label: "Experiences", href: `${BASE}/experiences` },
+  { label: "The Island", href: `${BASE}/island`, hour: "06:00" },
+  { label: "Villas", href: `${BASE}/villas`, hour: "08:00" },
+  { label: "Experiences", href: `${BASE}/experiences`, hour: "10:30" },
+  { label: "Pools", href: `${BASE}/pools`, hour: "14:00" },
+  { label: "Spa", href: `${BASE}/spa`, hour: "17:30" },
+  { label: "Dining", href: `${BASE}/dining`, hour: "20:00" },
 ];
 
 export type Villa = {

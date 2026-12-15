@@ -105,10 +105,10 @@ export const demos: Demo[] = [
     name: "SOLARA",
     category: "Private island resort, Maldives",
     blurb:
-      "A five-star resort site: seven pages of villas, spa, dining, pools and experiences, editorial layouts and a reservation enquiry.",
+      "A five-star resort site where scrolling moves the island through one day: dawn colours, a live clock and a sun dial, night falling on dining.",
     image: "/images/demos/solara.webp",
     href: "/solara",
     raw: true,
-    tags: ["Multi-page", "Editorial layout", "Reservation enquiry", "Smooth scroll"],
+    tags: ["Seven pages", "Day-to-night scroll", "Sun dial navigation", "Reservation enquiry"],
   },
 ];

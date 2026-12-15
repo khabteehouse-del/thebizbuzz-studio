@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Intro, Pic, Go, Eyebrow } from "@/components/solara/ui";
+import { Rise, Hour, Square } from "@/components/solara/ui";
 import { IMG, treatments } from "@/components/solara/data";
 
 export const metadata: Metadata = { title: "Spa and Wellness" };
@@ -7,48 +7,36 @@ export const metadata: Metadata = { title: "Spa and Wellness" };
 export default function Spa() {
   return (
     <>
-      <Intro
-        eyebrow="Spa and wellness"
-        title={
-          <>
+      <header className="sl-open">
+        <div className="sl-wrap">
+          <Hour time="16:00" label="Afternoon · Spa and wellness" />
+          <h1 data-reveal>
             Where the ocean
             <br />
             <em>slows you down.</em>
-          </>
-        }
-      >
-        <p>
-          Six pavilions over the lagoon, a hydrotherapy garden and therapists trained in the island traditions of
-          touch, salt and coconut.
-        </p>
-      </Intro>
+          </h1>
+          <p className="sl-lead" data-reveal>
+            Six pavilions over the lagoon, a hydrotherapy garden and therapists trained in the island traditions of
+            touch, salt and coconut.
+          </p>
+        </div>
+      </header>
 
       <section className="sl-sec" style={{ paddingTop: 0 }}>
         <div className="sl-wrap">
-          <div className="sl-split">
-            <div className="media big">
-              <Pic
-                src={`${IMG}/spa-massage.webp`}
-                alt="A therapist giving a massage in an overwater pavilion at sunset"
-                w={1254}
-                h={1254}
-                sizes="(max-width: 760px) 92vw, 600px"
-              />
-            </div>
-            <div className="copy" data-reveal>
-              <Eyebrow>Signature rituals</Eyebrow>
+          <div className="sl-pair">
+            <Square big src={`${IMG}/spa-massage.webp`} alt="A therapist giving a massage in an overwater pavilion at sunset" cap="The overwater pavilions" drift={-25} />
+            <div className="txt" data-reveal>
+              <Hour time="17:30" label="Golden hour · Rituals" />
               <h2 className="sl-h2">
-                Hands, oil and
+                Hands, oil
                 <br />
-                <em>open water.</em>
+                and <em>open water.</em>
               </h2>
-              <p className="sl-body">
-                Every treatment begins with a warm footbath and a few minutes of nothing at all. Then the pavilion
-                doors fold back and the sea takes over.
-              </p>
-              <div className="sl-list" style={{ marginTop: 36 }}>
+              <p className="sl-lead">Every treatment begins with a warm footbath and a few minutes of nothing at all.</p>
+              <div className="sl-rows two" style={{ marginTop: 34 }}>
                 {treatments.map((t) => (
-                  <div key={t.name} className="it compact">
+                  <div key={t.name} className="r">
                     <div>
                       <h3>{t.name}</h3>
                       <p style={{ marginTop: 6 }}>{t.note}</p>
@@ -62,49 +50,37 @@ export default function Spa() {
         </div>
       </section>
 
-      <section className="sl-sec tint">
+      <section className="sl-sec">
         <div className="sl-wrap">
-          <div className="sl-split rev">
-            <div className="media small">
-              <Pic
-                src={`${IMG}/spa-shower.webp`}
-                alt="A guest under a rain shower in a stone hydrotherapy room lit by candles"
-                w={623}
-                h={623}
-                sizes="(max-width: 760px) 85vw, 400px"
-              />
+          <div className="sl-pair rev">
+            <div style={{ display: "flex", justifyContent: "center" }}>
+              <Square src={`${IMG}/spa-shower.webp`} alt="A guest under a rain shower in a candlelit stone room" cap="Hydrotherapy garden" drift={30} />
             </div>
-            <div className="copy" data-reveal>
-              <Eyebrow>Hydrotherapy garden</Eyebrow>
+            <div className="txt" data-reveal>
+              <Hour time="19:00" label="Dusk · Water rituals" />
               <h2 className="sl-h2">
                 Rain, stone
                 <br />
                 and <em>steam.</em>
               </h2>
-              <p className="sl-body">
-                A circuit of rain showers, a coral stone steam room and a cold plunge, open to every guest from
-                sunrise until the last treatment of the evening.
+              <p className="sl-lead">
+                A circuit of rain showers, a coral stone steam room and a cold plunge, open to every guest until the
+                last treatment of the evening.
               </p>
-              <Go href="#enquire">Book a treatment</Go>
+              <Rise href="#enquire">Book a treatment</Rise>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="sl-sec sl-close">
+      <section className="sl-sec sl-say">
         <div className="sl-wrap">
-          <Pic
-            src={`${IMG}/spa-loungers.webp`}
-            alt="Spa pool deck with loungers and a bowl of floating frangipani"
-            w={623}
-            h={623}
-            className="capped"
-            sizes="(max-width: 760px) 85vw, 400px"
-          />
-          <p className="q" data-reveal>
-            &ldquo;Stay after your treatment. The loungers by the spa pool are yours until the sun goes down.&rdquo;
+          <div style={{ display: "flex", justifyContent: "center", marginBottom: 60 }}>
+            <Square src={`${IMG}/spa-loungers.webp`} alt="Spa pool deck with loungers and a bowl of floating frangipani" drift={-20} />
+          </div>
+          <p className="big" data-reveal>
+            Stay after your treatment. The loungers by the spa pool are yours <em>until the stars come out.</em>
           </p>
-          <Go href="#enquire">Reserve your ritual</Go>
         </div>
       </section>
     </>

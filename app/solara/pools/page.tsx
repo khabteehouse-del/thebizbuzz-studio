@@ -1,58 +1,72 @@
 import type { Metadata } from "next";
-import Image from "next/image";
-import { Intro, Go } from "@/components/solara/ui";
+import { Rise, Hour, Square } from "@/components/solara/ui";
 import { IMG } from "@/components/solara/data";
 
 export const metadata: Metadata = { title: "Pools and Jacuzzis" };
 
-const pools = [
-  { src: "pool-infinity", cap: "The infinity pool", alt: "The main infinity pool framed by palms and ocean" },
-  { src: "pool-villa", cap: "Villa pools", alt: "A private villa pool on a teak deck at dusk" },
-  { src: "jacuzzi", cap: "Garden jacuzzi", alt: "A stone jacuzzi lit at dusk in a tropical garden" },
-  { src: "pool-lounge", cap: "The lounge pool", alt: "A shallow lounge pool with in-water loungers" },
-];
-
 export default function Pools() {
   return (
     <>
-      <Intro
-        eyebrow="Pools and jacuzzis"
-        title={
-          <>
+      <header className="sl-open">
+        <div className="sl-wrap">
+          <Hour time="11:00" label="Late morning · Pools" />
+          <h1 data-reveal>
             Still water,
             <br />
             <em>warm stone.</em>
-          </>
-        }
-      >
-        <p>
-          A forty-metre infinity pool that seems to pour into the ocean, a shallow lounge pool for long afternoons,
-          a private pool for every villa and stone jacuzzis hidden in the garden for the evening.
-        </p>
-      </Intro>
+          </h1>
+          <p className="sl-lead" data-reveal>
+            A forty-metre infinity pool that seems to pour into the ocean, a private pool for every villa and stone
+            jacuzzis hidden in the garden for the evening.
+          </p>
+        </div>
+      </header>
 
       <section className="sl-sec" style={{ paddingTop: 0 }}>
         <div className="sl-wrap">
-          <div className="sl-mosaic">
-            {pools.map((p) => (
-              <figure key={p.src} data-reveal>
-                <div className="sl-pic">
-                  <Image unoptimized src={`${IMG}/${p.src}.webp`} alt={p.alt} width={623} height={623} quality={90} sizes="(max-width: 760px) 85vw, 400px" />
-                </div>
-                <figcaption className="cap">{p.cap}</figcaption>
-              </figure>
-            ))}
+          <div className="sl-duo">
+            <Square src={`${IMG}/pool-infinity.webp`} alt="The main infinity pool framed by palms and ocean" cap="12:00 · The infinity pool" drift={-30} />
+            <Square src={`${IMG}/pool-lounge.webp`} alt="A shallow lounge pool with in-water loungers" cap="14:00 · The lounge pool" drift={35} />
           </div>
         </div>
       </section>
 
-      <section className="sl-sec tint sl-close">
-        <div className="sl-wrap narrow">
-          <p className="q" data-reveal>
-            &ldquo;The infinity pool is open around the clock. After dark it is lit from below, and almost always
-            empty.&rdquo;
-          </p>
-          <Go href="#enquire">Plan your stay</Go>
+      <section className="sl-sec">
+        <div className="sl-wrap">
+          <div className="sl-pair">
+            <div className="stack">
+              <Square src={`${IMG}/pool-villa.webp`} alt="A private villa pool on a teak deck at dusk" cap="Villa pools" drift={-20} />
+            </div>
+            <div className="txt" data-reveal>
+              <Hour time="17:00" label="Afternoon · Your own pool" />
+              <h2 className="sl-h2">
+                A pool for
+                <br />
+                <em>every villa.</em>
+              </h2>
+              <p className="sl-lead">Teak decks, steps down to the lagoon and water kept just cool enough for the hottest hour.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="sl-sec">
+        <div className="sl-wrap">
+          <div className="sl-pair rev">
+            <div style={{ display: "flex", justifyContent: "center" }}>
+              <Square src={`${IMG}/jacuzzi.webp`} alt="A stone jacuzzi lit at dusk in a tropical garden" cap="Garden jacuzzi" drift={30} />
+            </div>
+            <div className="txt" data-reveal>
+              <Hour time="19:30" label="Dusk · Jacuzzis" />
+              <h2 className="sl-h2">
+                Warm water
+                <br />
+                under <em>the first stars.</em>
+              </h2>
+              <p className="sl-lead">Stone jacuzzis tucked into the garden, lit low after dark and almost always empty.</p>
+              <Rise href="#enquire">Plan your stay</Rise>
+            </div>
+          </div>
         </div>
       </section>
     </>

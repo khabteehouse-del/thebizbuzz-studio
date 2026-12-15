@@ -3,6 +3,7 @@
 import { useState } from "react";
 import type { FormEvent } from "react";
 import { villas } from "./data";
+import { Rise } from "./ui";
 
 /* Reservation enquiry. This is a demo: nothing is sent anywhere. */
 export function Enquire() {
@@ -20,7 +21,7 @@ export function Enquire() {
     <section id="enquire" className="sl-enquire">
       <div className="sl-wrap">
         <div className="lead" data-reveal>
-          <p className="sl-eyebrow">Reservations</p>
+          <p className="sl-eyebrow">21:30 · Reservations</p>
           <h2>
             Tell us when the
             <br />
@@ -36,8 +37,8 @@ export function Enquire() {
           <div className="done" role="status">
             <h3>Thank you{name ? `, ${name}` : ""}.</h3>
             <p>Your enquiry is with our reservations team. This is a demo site, so no message was actually sent.</p>
-            <button type="button" className="sl-go light" onClick={() => setSent(false)}>
-              <span>Send another enquiry</span>
+            <button type="button" className="again" onClick={() => setSent(false)}>
+              Send another enquiry
             </button>
           </div>
         ) : (
@@ -83,12 +84,9 @@ export function Enquire() {
                 </select>
               </label>
             </div>
-            <button type="submit" className="sl-go light submit">
-              <span>Send enquiry</span>
-              <svg viewBox="0 0 40 10" aria-hidden>
-                <path d="M0 5h37M33 1l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="1.2" />
-              </svg>
-            </button>
+            <div className="submit">
+              <Rise type="submit" tone="light">Send enquiry</Rise>
+            </div>
           </form>
         )}
       </div>

@@ -1,188 +1,201 @@
-import Image, { getImageProps } from "next/image";
-import { Pic, Go, Eyebrow } from "@/components/solara/ui";
-import { BASE, IMG, villas } from "@/components/solara/data";
+import Image from "next/image";
+import { Rise, Hour, Frame, Square } from "@/components/solara/ui";
+import { BASE, IMG, nav, restaurants } from "@/components/solara/data";
 
-function HeroPicture() {
-  const common = { unoptimized: true, alt: "A couple relaxing on a daybed beside an infinity pool at sunset", sizes: "100vw", quality: 90 };
-  const { props: pc } = getImageProps({ ...common, width: 1672, height: 941, src: `${IMG}/hero.webp` });
-  const desktop = pc.srcSet || pc.src;
-  const {
-    props: { srcSet, ...rest },
-  } = getImageProps({ ...common, width: 941, height: 1672, src: `${IMG}/hero-phone.webp`, priority: true });
-  const phone = srcSet || rest.src;
-  return (
-    <picture className="bg">
-      <source media="(min-width: 761px)" srcSet={desktop} />
-      <source media="(max-width: 760px)" srcSet={phone} />
-      {/* eslint-disable-next-line jsx-a11y/alt-text */}
-      <img {...rest} />
-    </picture>
-  );
-}
+const day = [
+  { line: "A seaplane over the atolls and a jetty into the lagoon.", img: "island-aerial" },
+  { line: "Wake up with the ocean through a wall of glass.", img: "villa-daybed" },
+  { line: "The house reef, sandbanks and a gym that faces the lagoon.", img: "snorkel" },
+  { line: "Still water and warm stone, from noon until the stars.", img: "pool-infinity" },
+  { line: "Treatments that begin as the light turns gold.", img: "spa-massage" },
+  { line: "Candles, sand and three kitchens under the night sky.", img: "dining-hero" },
+];
 
 export default function SolaraHome() {
   return (
     <>
-      <section className="sl-hero">
-        <HeroPicture />
-        <div className="shade" aria-hidden />
-        <div className="sl-wrap">
-          <div className="txt">
-            <div className="top">
-              <Eyebrow>North Malé Atoll, Maldives</Eyebrow>
-              <h1>
-                An island that
-                <br />
-                keeps time with
-                <br />
-                <em>the sun.</em>
-              </h1>
-            </div>
-            <div className="bot">
-              <p className="sub">
-                Thirty-eight villas, one house reef and nothing on the horizon but the next sunset.
-              </p>
-              <div className="acts">
-                <Go href={`${BASE}/villas`} light>Explore the villas</Go>
-                <Go href="#enquire" light>Reserve</Go>
-              </div>
-            </div>
+      {/* 06:00 Dawn */}
+      <section className="sl-dawn" data-hour="06:00">
+        <div className="win">
+          <Image
+            unoptimized
+            src={`${IMG}/island-aerial.webp`}
+            alt="Aerial view of the private island with an arc of overwater villas in the soft light"
+            fill
+            priority
+            sizes="100vw"
+            style={{ objectPosition: "62% 50%" }}
+          />
+        </div>
+        <div className="copy">
+          <div>
+            <p className="sl-eyebrow">06:00 · North Malé Atoll, Maldives</p>
+            <h1>
+              One island.
+              <br />
+              One <em>perfect</em> day.
+            </h1>
+          </div>
+          <div className="side">
+            <p>Scroll, and the island moves through a day: dawn, the reef at noon, gold over the spa, candles at night.</p>
+            <Rise href="#morning" tone="light">Begin the day</Rise>
           </div>
         </div>
-        <span className="scroll">Scroll</span>
       </section>
 
-      <section className="sl-sec sl-statement">
+      <section className="sl-sec sl-say">
         <div className="sl-wrap">
           <p className="big" data-reveal>
-            Limestone warmed by the morning, teak that smells of rain, and water so clear the reef seems to float.
-            SOLARA was built to disappear into its island, so you can too.
+            Thirty-eight villas on a ring of white sand, built from coral limestone and teak. Nothing on the horizon
+            but <em>the next sunrise.</em>
           </p>
-          <p className="sig" data-reveal>Welcome to SOLARA</p>
         </div>
       </section>
 
-      <section className="sl-wide">
-        <Pic
-          src={`${IMG}/island-aerial.webp`}
-          alt="Aerial view of the private island at sunset with an arc of overwater villas"
-          w={1672}
-          h={941}
-          sizes="100vw"
-        />
-        <div className="card" data-reveal>
-          <Eyebrow>The island</Eyebrow>
-          <h2>Twelve hectares, one horizon.</h2>
-          <p>A ring of white sand, a lagoon in every shade of blue and a single jetty curving out to the villas.</p>
-          <Go href={`${BASE}/island`}>Discover the island</Go>
-        </div>
-      </section>
-
-      <section className="sl-sec" style={{ paddingTop: "clamp(150px, 20vh, 220px)" }}>
+      <section className="sl-sec" style={{ paddingTop: 0 }}>
         <div className="sl-wrap">
-          <div className="sl-head2">
-            <div data-reveal>
-              <Eyebrow>Villas and residences</Eyebrow>
-              <h2 className="sl-h2">
-                Four ways to <em>stay.</em>
-              </h2>
-            </div>
-            <Go href={`${BASE}/villas`}>All villas</Go>
-          </div>
-          <div className="sl-villas">
-            {villas.map((v) => (
-              <a key={v.name} href={`${BASE}/villas`} className="sl-villa" data-reveal>
-                <figure className="sl-pic">
-                  <Image unoptimized src={v.img} alt={v.alt} width={623} height={623} quality={90} sizes="(max-width: 760px) 78vw, (max-width: 1080px) 45vw, 300px" />
-                </figure>
-                <h3>{v.name}</h3>
-                <p>{v.line}</p>
-                <p className="from">From {v.from} a night</p>
+          <p className="sl-eyebrow" style={{ marginBottom: 26 }} data-reveal>Your day, hour by hour</p>
+          <div className="sl-tt" data-reveal>
+            {nav.map((n, i) => (
+              <a key={n.href} href={n.href}>
+                <span className="h">{n.hour}</span>
+                <span className="n">{n.label}</span>
+                <span className="d">{day[i].line}</span>
+                <span className="ar" aria-hidden>
+                  <svg viewBox="0 0 14 14" fill="none"><path d="M1 7h11M8 3l4 4-4 4" stroke="currentColor" strokeWidth="1.3" /></svg>
+                </span>
+                <span className="th" aria-hidden>
+                  <Image unoptimized src={`${IMG}/${day[i].img}.webp`} alt="" fill sizes="220px" />
+                </span>
               </a>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="sl-sec tint">
+      {/* 08:00 Morning: villas */}
+      <section className="sl-sec" id="morning">
         <div className="sl-wrap">
-          <div className="sl-split">
-            <div className="media big">
-              <Pic
-                src={`${IMG}/spa-massage.webp`}
-                alt="A guest receiving a massage in an overwater pavilion at sunset"
-                w={1254}
-                h={1254}
-                sizes="(max-width: 760px) 92vw, 600px"
-              />
-            </div>
-            <div className="copy" data-reveal>
-              <Eyebrow>Spa and wellness</Eyebrow>
-              <h2 className="sl-h2">
-                Treatments that move at the pace of <em>the tide.</em>
+          <Hour time="08:00" label="Morning · Villas" />
+          <div className="sl-collage">
+            <Square className="a" src={`${IMG}/villa-bedroom.webp`} alt="Villa bedroom opening onto a private pool and the ocean" cap="Beach Residence" drift={-30} />
+            <Square className="b" src={`${IMG}/villa-daybed.webp`} alt="Poolside daybed facing a line of overwater villas" cap="Overwater Villa" drift={40} />
+            <Square className="c" src={`${IMG}/villa-bath.webp`} alt="Stone bathroom with a freestanding tub and ocean view" cap="Island Retreat" drift={-20} />
+            <div className="card sl-glass" data-reveal>
+              <h2>
+                Wake up
+                <br />
+                <em>over the water.</em>
               </h2>
-              <p className="sl-body">
-                Six treatment pavilions stand over the lagoon. Through the glass you watch the reef, and the only
-                sound is the water below.
+              <p className="sl-lead">
+                Every villa has its own pool, a deck over the lagoon and glass walls that slide away. Breakfast
+                arrives by boat if you ask.
               </p>
-              <Go href={`${BASE}/spa`}>Visit the spa</Go>
+              <Rise href={`${BASE}/villas`}>See the four villas</Rise>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="sl-full">
-        <div className="media">
-          <Image unoptimized
-            src={`${IMG}/dining-hero.webp`}
-            alt="A couple dining by candlelight on a beach terrace at blue hour"
-            fill
-            quality={90}
-            sizes="100vw"
-            style={{ objectPosition: "50% 50%" }}
-          />
-        </div>
-        <div className="sl-wrap">
-          <div className="txt" data-reveal>
-            <Eyebrow>Dining</Eyebrow>
-            <h2>
-              Dinner, when the sky
-              <br />
-              turns <em>blue.</em>
-            </h2>
-            <p>Three restaurants, one private beach and a chef who will cook wherever on the island you like.</p>
-            <div style={{ marginTop: 26 }}>
-              <Go href={`${BASE}/dining`} light>Dining at SOLARA</Go>
-            </div>
-          </div>
-        </div>
+      {/* 10:30 Midday: the reef */}
+      <section data-hour="10:30">
+        <Frame src={`${IMG}/snorkel.webp`} alt="A couple snorkelling over coral and tropical fish beside the beach" pos="50% 60%">
+          <p className="sl-eyebrow">10:30 · Midday on the reef</p>
+          <h2>
+            The reef starts
+            <br />
+            <em>at your feet.</em>
+          </h2>
+          <p>Thirty metres from the sand: turtles, reef sharks and more fish than you can name.</p>
+          <Rise href={`${BASE}/experiences`} tone="light">Island experiences</Rise>
+        </Frame>
       </section>
 
+      {/* 14:00 Afternoon: pools */}
       <section className="sl-sec">
         <div className="sl-wrap">
-          <div className="sl-head2">
-            <div data-reveal>
-              <Eyebrow>Water, everywhere</Eyebrow>
+          <div className="sl-pair rev">
+            <div className="sl-duo">
+              <Square src={`${IMG}/pool-infinity.webp`} alt="The main infinity pool framed by palms" cap="Infinity pool" drift={-25} />
+              <Square src={`${IMG}/pool-lounge.webp`} alt="A shallow lounge pool with in-water loungers" cap="Lounge pool" drift={35} />
+            </div>
+            <div className="txt" data-reveal>
+              <Hour time="14:00" label="Afternoon · Pools" />
               <h2 className="sl-h2">
-                Pools above, <em>reef below.</em>
+                Still water,
+                <br />
+                <em>warm stone.</em>
               </h2>
+              <p className="sl-lead">A forty-metre infinity pool that pours into the ocean, and a shallow lounge pool for the hottest hours.</p>
+              <Rise href={`${BASE}/pools`}>Pools and jacuzzis</Rise>
             </div>
           </div>
-          <div className="sl-duo">
-            <a href={`${BASE}/pools`} className="it" data-reveal>
-              <div className="ph">
-                <Image unoptimized src={`${IMG}/pool-infinity.webp`} alt="The main infinity pool framed by palms" fill quality={90} sizes="(max-width: 760px) 80vw, 400px" />
+        </div>
+      </section>
+
+      {/* 17:30 Golden hour: spa */}
+      <section className="sl-sec">
+        <div className="sl-wrap">
+          <div className="sl-pair">
+            <div className="stack">
+              <Square big src={`${IMG}/spa-massage.webp`} alt="A guest receiving a massage in an overwater pavilion at sunset" drift={-20} />
+              <Square className="over" src={`${IMG}/spa-shower.webp`} alt="A rain shower in a candlelit stone hydrotherapy room" drift={30} />
+            </div>
+            <div className="txt" data-reveal>
+              <Hour time="17:30" label="Golden hour · Spa" />
+              <h2 className="sl-h2">
+                Treatments that
+                <br />
+                move with <em>the tide.</em>
+              </h2>
+              <p className="sl-lead">Six pavilions over the lagoon. The doors fold back, the light turns gold and the sea takes over.</p>
+              <Rise href={`${BASE}/spa`}>Visit the spa</Rise>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 18:45 Sunset */}
+      <section data-hour="18:45">
+        <Frame src={`${IMG}/hero.webp`} phone={`${IMG}/hero-phone.webp`} alt="A couple on a daybed by the infinity pool as the sun sets" pos="30% 50%" tall>
+          <p className="sl-eyebrow">18:45 · Sunset</p>
+          <h2>
+            The hour the whole
+            <br />
+            island <em>waits for.</em>
+          </h2>
+        </Frame>
+      </section>
+
+      {/* 20:00 Night: dining */}
+      <section className="sl-sec">
+        <div className="sl-wrap">
+          <Hour time="20:00" label="Night · Dining" />
+          <div className="sl-pair">
+            <div className="sl-sq big" data-reveal style={{ maxWidth: "none" }}>
+              <div className="ph" style={{ aspectRatio: "4 / 3" }} data-par="-30">
+                <Image unoptimized src={`${IMG}/dining-hero.webp`} alt="A couple dining by candlelight on a beach terrace" width={1672} height={941} />
               </div>
-              <h3>Pools and jacuzzis</h3>
-              <p>An infinity pool that meets the ocean, a lounge pool and stone jacuzzis hidden in the garden.</p>
-            </a>
-            <a href={`${BASE}/experiences`} className="it" data-reveal>
-              <div className="ph">
-                <Image unoptimized src={`${IMG}/snorkel.webp`} alt="A couple snorkelling over coral beside the beach" fill quality={90} sizes="(max-width: 760px) 92vw, 600px" />
+            </div>
+            <div className="txt" data-reveal>
+              <h2 className="sl-h2">
+                Dinner when
+                <br />
+                <em>the sky turns blue.</em>
+              </h2>
+              <div className="sl-rows two" style={{ marginTop: 34, marginBottom: 30 }}>
+                {restaurants.map((r) => (
+                  <div key={r.name} className="r">
+                    <h3>
+                      {r.name}
+                      <span className="k">{r.kind}</span>
+                    </h3>
+                    <span className="t">{r.hours.split(",")[0]}</span>
+                  </div>
+                ))}
               </div>
-              <h3>Experiences</h3>
-              <p>The house reef, sandbank picnics, sunset cruises and a gym that faces the lagoon.</p>
-            </a>
+              <Rise href={`${BASE}/dining`}>Dining at SOLARA</Rise>
+            </div>
           </div>
         </div>
       </section>

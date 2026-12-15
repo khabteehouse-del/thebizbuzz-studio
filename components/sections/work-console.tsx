@@ -213,7 +213,7 @@ export function WorkConsole({ items, demos }: { items: Project[]; demos: Demo[] 
             const on = it.id === activeId && (cat === "work" ? !it.id.startsWith("demo-") : it.id.startsWith("demo-"));
             return (
               <article key={it.id} hidden={!on} className="wc-panel" aria-label={it.name}>
-                <div className="wc-shot">
+                <div className="wc-shot" data-art={it.voyager ? "voyager" : undefined}>
                   {on && it.voyager ? (
                     <VoyagerTileArt />
                   ) : it.image ? (
@@ -231,52 +231,56 @@ export function WorkConsole({ items, demos }: { items: Project[]; demos: Demo[] 
                 </div>
 
                 <div className="wc-read">
-                  <p className="section-label wc-in" style={{ "--i": 0 } as CSSProperties}>
-                    {it.category}
-                  </p>
-                  <h3 className="wc-name wc-in" style={{ "--i": 1 } as CSSProperties}>
-                    {it.name}
-                    {it.badges.map((b) => (
-                      <span key={b} className="wc-badge">
-                        {b}
-                      </span>
-                    ))}
-                  </h3>
-                  {it.paragraphs.map((t, n) => (
-                    <p key={n} className="wc-p wc-in" style={{ "--i": 2 + n } as CSSProperties}>
-                      {t}
+                  <div className="wc-main">
+                    <p className="section-label wc-in" style={{ "--i": 0 } as CSSProperties}>
+                      {it.category}
                     </p>
-                  ))}
-
-                  <ul className="wc-chips wc-in" style={{ "--i": 4 } as CSSProperties}>
-                    {it.stack.map((s) => (
-                      <li key={s}>{s}</li>
-                    ))}
-                  </ul>
-
-                  {it.stats.length > 0 && (
-                    <dl className="wc-stats wc-in" style={{ "--i": 5 } as CSSProperties}>
-                      {it.stats.map((s) => (
-                        <div key={s.label}>
-                          <dt>{s.label}</dt>
-                          <dd>{s.value}</dd>
-                        </div>
+                    <h3 className="wc-name wc-in" style={{ "--i": 1 } as CSSProperties}>
+                      {it.name}
+                      {it.badges.map((b) => (
+                        <span key={b} className="wc-badge">
+                          {b}
+                        </span>
                       ))}
-                    </dl>
-                  )}
+                    </h3>
+                    {it.paragraphs.map((t, n) => (
+                      <p key={n} className="wc-p wc-in" style={{ "--i": 2 + n } as CSSProperties}>
+                        {t}
+                      </p>
+                    ))}
+                  </div>
 
-                  <div className="wc-actions wc-in" style={{ "--i": 6 } as CSSProperties}>
-                    {it.href && (
-                      <a href={it.href} target="_blank" rel="noopener noreferrer" className="wc-btn">
-                        {it.cta}
-                        <span aria-hidden="true">&rarr;</span>
-                      </a>
+                  <div className="wc-side">
+                    <ul className="wc-chips wc-in" style={{ "--i": 4 } as CSSProperties}>
+                      {it.stack.map((s) => (
+                        <li key={s}>{s}</li>
+                      ))}
+                    </ul>
+
+                    {it.stats.length > 0 && (
+                      <dl className="wc-stats wc-in" style={{ "--i": 5 } as CSSProperties}>
+                        {it.stats.map((s) => (
+                          <div key={s.label}>
+                            <dt>{s.label}</dt>
+                            <dd>{s.value}</dd>
+                          </div>
+                        ))}
+                      </dl>
                     )}
-                    {it.repo && (
-                      <a href={it.repo} target="_blank" rel="noopener noreferrer" className="wc-src">
-                        Source code
-                      </a>
-                    )}
+
+                    <div className="wc-actions wc-in" style={{ "--i": 6 } as CSSProperties}>
+                      {it.href && (
+                        <a href={it.href} target="_blank" rel="noopener noreferrer" className="wc-btn">
+                          {it.cta}
+                          <span aria-hidden="true">&rarr;</span>
+                        </a>
+                      )}
+                      {it.repo && (
+                        <a href={it.repo} target="_blank" rel="noopener noreferrer" className="wc-src">
+                          Source code
+                        </a>
+                      )}
+                    </div>
                   </div>
                 </div>
               </article>

@@ -4,6 +4,9 @@ import { LineReveal } from "@/components/shared/line-reveal";
 import { WorkConsole } from "@/components/sections/work-console";
 import { demos } from "@/data/demos";
 
+/* The home page shows the lead three of each kind. Everything else lives on /work. */
+const HOME_COUNT = 3;
+
 export function Work() {
   return (
     <section id="work" className="bg-ink py-14 md:py-24">
@@ -20,7 +23,7 @@ export function Work() {
         </Reveal>
 
         <div className="mt-8 md:mt-10">
-          <WorkConsole items={projects} demos={demos} />
+          <WorkConsole items={projects.slice(0, HOME_COUNT)} demos={demos.slice(0, HOME_COUNT)} totalWork={projects.length} totalDemos={demos.length} />
         </div>
       </div>
     </section>

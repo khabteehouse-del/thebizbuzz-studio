@@ -82,7 +82,17 @@ function fromDemo(d: Demo): Item {
 
 const pad = (n: number) => String(n).padStart(2, "0");
 
-export function WorkConsole({ items, demos }: { items: Project[]; demos: Demo[] }) {
+export function WorkConsole({
+  items,
+  demos,
+  totalWork,
+  totalDemos,
+}: {
+  items: Project[];
+  demos: Demo[];
+  totalWork: number;
+  totalDemos: number;
+}) {
   const workItems = items.map(fromProject);
   const demoItems = demos.map(fromDemo);
 
@@ -169,8 +179,8 @@ export function WorkConsole({ items, demos }: { items: Project[]; demos: Demo[] 
       <div className="wc-body">
         <nav className="wc-rail" aria-label="Work navigation">
           <div role="tablist" aria-label="Work type" className="wc-cats">
-            {catButton("work", "Delivered work", workItems.length, "01")}
-            {catButton("demos", "Demo designs", demoItems.length, "02")}
+            {catButton("work", "Delivered work", totalWork, "01")}
+            {catButton("demos", "Demo designs", totalDemos, "02")}
           </div>
 
           <ul className="wc-thumbs" onKeyDown={onRailKey} aria-label="Projects">
@@ -206,6 +216,11 @@ export function WorkConsole({ items, demos }: { items: Project[]; demos: Demo[] 
               </li>
             ))}
           </ul>
+
+          <Link href={cat === "work" ? "/work" : "/work#demos"} className="wc-more">
+            See all {cat === "work" ? totalWork : totalDemos} {cat === "work" ? "projects" : "demos"}
+            <span aria-hidden="true">&rarr;</span>
+          </Link>
         </nav>
 
         <div className="wc-stage">

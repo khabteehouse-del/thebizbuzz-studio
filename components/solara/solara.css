@@ -136,10 +136,11 @@
 .sl-dawn { position: relative; height: 100svh; min-height: 640px; padding: 12px; }
 .sl-dawn .win { position: relative; height: 100%; border-radius: 30px; overflow: hidden; }
 .sl-dawn .win img { object-fit: cover; animation: sl-wake 3.2s var(--ease) both; }
-.sl-dawn .win::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20, 10, 30, 0.35) 0%, transparent 30%, transparent 48%, rgba(20, 10, 30, 0.6) 100%); }
-.sl-dawn .copy { position: absolute; z-index: 2; left: clamp(32px, 5vw, 80px); right: clamp(32px, 5vw, 80px); bottom: clamp(36px, 7vh, 80px); color: #fff9f0; display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 40px; }
+.sl-dawn .win::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20, 10, 30, 0.3) 0%, transparent 26%), linear-gradient(35deg, rgba(10, 20, 40, 0.62) 0%, rgba(10, 20, 40, 0.25) 38%, transparent 60%); }
+.sl-dawn .win img.hero { object-position: 50% 50%; }
+.sl-dawn .copy { position: absolute; z-index: 2; left: clamp(32px, 5vw, 80px); bottom: clamp(36px, 7vh, 80px); max-width: min(620px, 52%); color: #fff9f0; display: grid; gap: 26px; }
 .sl-dawn .sl-eyebrow { color: #ffd49a; margin-bottom: 20px; }
-.sl-dawn h1 { font-size: clamp(3.4rem, 9vw, 9rem); letter-spacing: -0.04em; }
+.sl-dawn h1 { font-size: clamp(3.2rem, 6vw, 6.6rem); letter-spacing: -0.04em; white-space: nowrap; }
 .sl-dawn h1 em { color: #ffd49a; }
 .sl-dawn .side { max-width: 320px; font-size: 0.98rem; opacity: 0.92; }
 .sl-dawn .side .sl-rise { margin-top: 22px; }
@@ -288,8 +289,10 @@
   .sl-sec { padding: 90px 0; }
   .sl-dawn { padding: 8px; }
   .sl-dawn .win { border-radius: 22px; }
-  .sl-dawn .copy { grid-template-columns: 1fr; gap: 20px; left: 26px; right: 26px; bottom: 30px; }
-  .sl-dawn h1 { font-size: clamp(3rem, 15vw, 4.4rem); }
+  .sl-dawn .copy { gap: 18px; left: 26px; right: 26px; bottom: 30px; max-width: none; }
+  .sl-dawn .win img.hero { object-position: 74% 50%; }
+  .sl-dawn .win::after { background: linear-gradient(180deg, rgba(20, 10, 30, 0.3) 0%, transparent 25%, transparent 45%, rgba(10, 20, 40, 0.75) 100%); }
+  .sl-dawn h1 { font-size: clamp(2.6rem, 12vw, 3.6rem); white-space: normal; }
   .sl-frame { height: 78svh; margin: 0 8px; border-radius: 22px; }
   .sl-frame .in img.dk { display: none; }
   .sl-frame .in img.mb { display: block; }

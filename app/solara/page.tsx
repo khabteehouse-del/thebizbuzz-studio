@@ -19,12 +19,12 @@ export default function SolaraHome() {
         <div className="win">
           <Image
             unoptimized
-            src={`${IMG}/island-aerial.webp`}
-            alt="Aerial view of the private island with an arc of overwater villas in the soft light"
+            src={`${IMG}/hero-dawn.webp`}
+            alt="A couple walking a lantern-lit jetty toward overwater villas at sunrise, a seaplane resting on the lagoon"
             fill
             priority
             sizes="100vw"
-            style={{ objectPosition: "62% 50%" }}
+            className="hero"
           />
         </div>
         <div className="copy">

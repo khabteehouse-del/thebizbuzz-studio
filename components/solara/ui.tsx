@@ -69,8 +69,10 @@ export function Frame({
   tall = false,
   priority = false,
   phone,
+  side,
   children,
 }: {
+  side?: "right";
   src: string;
   alt: string;
   phone?: string;
@@ -80,7 +82,7 @@ export function Frame({
   children?: ReactNode;
 }) {
   return (
-    <figure className={`sl-frame${tall ? " tall" : ""}`} data-open>
+    <figure className={`sl-frame${tall ? " tall" : ""}${side ? ` ${side}` : ""}`} data-open>
       <div className="in" data-par="60">
         <Image unoptimized src={src} alt={alt} fill priority={priority} sizes="100vw" style={{ objectPosition: pos }} className={phone ? "dk" : undefined} />
         {phone && <Image unoptimized src={phone} alt={alt} fill sizes="100vw" className="mb" />}

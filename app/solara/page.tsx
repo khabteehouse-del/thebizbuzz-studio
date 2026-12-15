@@ -157,7 +157,7 @@ export default function SolaraHome() {
 
       {/* 18:45 Sunset */}
       <section data-hour="18:45">
-        <Frame src={`${IMG}/hero.webp`} phone={`${IMG}/hero-phone.webp`} alt="A couple on a daybed by the infinity pool as the sun sets" pos="30% 50%" tall>
+        <Frame src={`${IMG}/sunset.webp`} phone={`${IMG}/hero-phone.webp`} alt="A couple on a daybed by the infinity pool as the sun sets over the ocean" pos="50% 50%" side="right" tall>
           <p className="sl-eyebrow">18:45 · Sunset</p>
           <h2>
             The hour the whole

@@ -117,6 +117,8 @@
 .sl-frame .over p { margin-top: 18px; max-width: 520px; opacity: 0.9; }
 .sl-frame .over .sl-eyebrow { color: #ffd49a; margin-bottom: 18px; }
 .sl-frame .over .sl-rise { margin-top: 28px; }
+.sl-frame.right .over { inset: 0 0 0 auto; width: 52%; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; text-align: right; padding-top: 140px; padding-bottom: 140px; background: linear-gradient(270deg, rgba(8, 12, 28, 0.58) 0%, rgba(8, 12, 28, 0.28) 55%, transparent 100%); }
+.sl-frame.right .over h2 { font-size: clamp(2.4rem, 4.2vw, 4.4rem); text-shadow: 0 2px 30px rgba(8, 12, 28, 0.35); }
 
 /* Square photo */
 .sl-sq { width: 100%; max-width: 400px; }
@@ -297,7 +299,9 @@
   .sl-frame .in img.dk { display: none; }
   .sl-frame .in img.mb { display: block; }
   .sl-open .sl-wrap::after, .sl-open .sl-wrap::before { display: none; }
+  .sl-frame.right .over { inset: auto 0 0 0; width: auto; align-items: flex-start; text-align: left; padding-top: 0; padding-bottom: 86px; background: linear-gradient(180deg, transparent, rgba(8, 12, 28, 0.62)); }
   .sl-frame .over h2 { font-size: clamp(2.3rem, 10vw, 3.2rem); }
+  .sl-frame .over { padding-bottom: 86px; }
   .sl-tt a { grid-template-columns: 64px minmax(0, 1fr) 36px; gap: 14px; }
   .sl-tt .n { font-size: 1.9rem; }
   .sl-collage { display: flex; flex-direction: column; gap: 26px; }

@@ -1,22 +1,23 @@
 "use client";
 
-import { useEffect, useRef, useState, type CSSProperties, type KeyboardEvent } from "react";
+import { useRef, useState, type CSSProperties, type KeyboardEvent } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import type { Project } from "@/data/projects";
-import type { Demo } from "@/data/demos";
 import { VoyagerTileArt } from "@/components/sections/voyager-tile-art";
 
 /*
   Selected work as one compact HUD console.
 
-  Left rail: two categories (Delivered work, Demo designs) and small
+  Left rail: two categories (Client work, Own products) and small
   thumbnails. Pressing a thumbnail opens that project in the stage on the
   right, inline, no popup. On phones the rail becomes a category switch and
   a swipeable thumbnail strip above the stage.
 
   Every project's text stays in the page (inactive stages are only hidden),
-  so nothing is lost to search. A #demos link opens the Demo designs category.
+  so nothing is lost to search. The home page shows only the lead three of
+  each category; "See all" goes to /work. Demo sites are not here, they have
+  their own home section and the /demos page.
   Styles: .wc-* at the end of app/globals.css.
 */
 
@@ -61,68 +62,30 @@ function fromProject(p: Project): Item {
   };
 }
 
-function fromDemo(d: Demo): Item {
-  return {
-    id: `demo-${d.id}`,
-    name: d.name,
-    category: d.category,
-    tag: "Demo concept",
-    badges: [],
-    paragraphs: [d.blurb],
-    stack: d.tags,
-    stats: [],
-    image: d.image,
-    fit: "object-cover object-top",
-    voyager: false,
-    href: d.href,
-    cta: "Open demo",
-    repo: null,
-  };
-}
-
 const pad = (n: number) => String(n).padStart(2, "0");
 
 export function WorkConsole({
-  items,
-  demos,
-  totalWork,
-  totalDemos,
+  client,
+  product,
+  totalClient,
+  totalProduct,
 }: {
-  items: Project[];
-  demos: Demo[];
-  totalWork: number;
-  totalDemos: number;
+  client: Project[];
+  product: Project[];
+  totalClient: number;
+  totalProduct: number;
 }) {
-  const workItems = items.map(fromProject);
-  const demoItems = demos.map(fromDemo);
+  const clientItems = client.map(fromProject);
+  const productItems = product.map(fromProject);
 
-  const [cat, setCat] = useState<"work" | "demos">("work");
-  const [workId, setWorkId] = useState(workItems[0]?.id ?? "");
-  const [demoId, setDemoId] = useState(demoItems[0]?.id ?? "");
+  const [cat, setCat] = useState<"client" | "product">("client");
+  const [clientId, setClientId] = useState(clientItems[0]?.id ?? "");
+  const [productId, setProductId] = useState(productItems[0]?.id ?? "");
   const thumbRefs = useRef<Record<string, HTMLButtonElement | null>>({});
 
-  /* A #demos link opens the Demo designs category. */
-  useEffect(() => {
-    const sync = () => {
-      if (window.location.hash === "#demos") setCat("demos");
-    };
-    sync();
-    window.addEventListener("hashchange", sync);
-    return () => window.removeEventListener("hashchange", sync);
-  }, []);
-
-  /* The page tone follows the category: Demos shifts the whole page to a
-     warmer colour (see .work-tone in globals.css). Cleared on leave. */
-  useEffect(() => {
-    const root = document.documentElement;
-    if (cat === "demos") root.setAttribute("data-tone", "demos");
-    else root.removeAttribute("data-tone");
-    return () => root.removeAttribute("data-tone");
-  }, [cat]);
-
-  const list = cat === "work" ? workItems : demoItems;
-  const activeId = cat === "work" ? workId : demoId;
-  const setActive = cat === "work" ? setWorkId : setDemoId;
+  const list = cat === "client" ? clientItems : productItems;
+  const activeId = cat === "client" ? clientId : productId;
+  const setActive = cat === "client" ? setClientId : setProductId;
   const activeIndex = Math.max(0, list.findIndex((i) => i.id === activeId));
 
   const onRailKey = (e: KeyboardEvent<HTMLUListElement>) => {
@@ -139,7 +102,7 @@ export function WorkConsole({
     thumbRefs.current[id]?.focus();
   };
 
-  const catButton = (key: "work" | "demos", label: string, count: number, n: string) => (
+  const catButton = (key: "client" | "product", label: string, count: number, n: string) => (
     <button
       type="button"
       role="tab"
@@ -155,7 +118,7 @@ export function WorkConsole({
   );
 
   return (
-    <div id="demos" className="wc-frame">
+    <div className="wc-frame">
       <span className="wc-c wc-c-tl" aria-hidden="true" />
       <span className="wc-c wc-c-tr" aria-hidden="true" />
       <span className="wc-c wc-c-bl" aria-hidden="true" />
@@ -178,9 +141,9 @@ export function WorkConsole({
 
       <div className="wc-body">
         <nav className="wc-rail" aria-label="Work navigation">
-          <div role="tablist" aria-label="Work type" className="wc-cats">
-            {catButton("work", "Delivered work", totalWork, "01")}
-            {catButton("demos", "Demo designs", totalDemos, "02")}
+          <div role="tablist" aria-label="Work category" className="wc-cats">
+            {catButton("client", "Client work", totalClient, "01")}
+            {catButton("product", "Own products", totalProduct, "02")}
           </div>
 
           <ul className="wc-thumbs" onKeyDown={onRailKey} aria-label="Projects">
@@ -217,15 +180,15 @@ export function WorkConsole({
             ))}
           </ul>
 
-          <Link href={cat === "work" ? "/work" : "/work#demos"} className="wc-more">
-            See all {cat === "work" ? totalWork : totalDemos} {cat === "work" ? "projects" : "demos"}
+          <Link href="/work" className="wc-more">
+            See all {cat === "client" ? totalClient : totalProduct} {cat === "client" ? "client projects" : "products"}
             <span aria-hidden="true">&rarr;</span>
           </Link>
         </nav>
 
         <div className="wc-stage">
-          {[...workItems, ...demoItems].map((it) => {
-            const on = it.id === activeId && (cat === "work" ? !it.id.startsWith("demo-") : it.id.startsWith("demo-"));
+          {[...clientItems, ...productItems].map((it) => {
+            const on = it.id === activeId;
             return (
               <article key={it.id} hidden={!on} className="wc-panel" aria-label={it.name}>
                 <div className="wc-shot" data-art={it.voyager ? "voyager" : undefined}>

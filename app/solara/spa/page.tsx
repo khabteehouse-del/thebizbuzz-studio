@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 import { Rise, Hour, Square } from "@/components/solara/ui";
 import { IMG, treatments } from "@/components/solara/data";
 
-export const metadata: Metadata = { title: "Spa and Wellness" };
+export const metadata: Metadata = {
+  title: "Spa and Wellness",
+  description: "The SOLARA spa: six overwater treatment pavilions, a hydrotherapy garden and signature island rituals.",
+};
 
 export default function Spa() {
   return (

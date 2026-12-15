@@ -1,14 +1,35 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { FormEvent } from "react";
 import { villas } from "./data";
 import { Rise } from "./ui";
 
-/* Reservation enquiry. This is a demo: nothing is sent anywhere. */
+const arranged = [
+  "Seaplane transfer timed to your flight",
+  "A personal island host from the first message",
+  "The villa matched to your dates and party",
+  "Your first days planned around the tide",
+];
+
+/* Reservation enquiry. A demonstration: nothing is sent anywhere, and the page says so. */
 export function Enquire() {
   const [sent, setSent] = useState(false);
   const [name, setName] = useState("");
+  const [villa, setVilla] = useState("");
+
+  /* Any "Enquire about this villa" link pre-selects that villa. */
+  useEffect(() => {
+    const onClick = (e: MouseEvent) => {
+      const a = (e.target as HTMLElement).closest<HTMLElement>("[data-villa]");
+      if (a?.dataset.villa) {
+        setVilla(a.dataset.villa);
+        setSent(false);
+      }
+    };
+    document.addEventListener("click", onClick);
+    return () => document.removeEventListener("click", onClick);
+  }, []);
 
   const submit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -28,15 +49,21 @@ export function Enquire() {
             <em>sun should find you.</em>
           </h2>
           <p>
-            Our reservations team replies within a few hours with availability, seaplane times and a quiet word on
-            the best villa for your dates.
+            Share your dates and our reservations team replies within a few hours with availability, seaplane times
+            and a quiet word on the best villa for you.
           </p>
+          <ul className="arr">
+            {arranged.map((a) => <li key={a}>{a}</li>)}
+          </ul>
         </div>
 
         {sent ? (
           <div className="done" role="status">
             <h3>Thank you{name ? `, ${name}` : ""}.</h3>
-            <p>Your enquiry is with our reservations team. This is a demo site, so no message was actually sent.</p>
+            <p>
+              In a real SOLARA site, your island host would now reply with availability{villa ? ` for the ${villa}` : ""}.
+              This is a BizBuzz demonstration, so no message was sent.
+            </p>
             <button type="button" className="again" onClick={() => setSent(false)}>
               Send another enquiry
             </button>
@@ -76,7 +103,7 @@ export function Enquire() {
               </label>
               <label>
                 <span>Villa</span>
-                <select name="villa" defaultValue="">
+                <select name="villa" value={villa} onChange={(e) => setVilla(e.target.value)}>
                   <option value="">Help me choose</option>
                   {villas.map((v) => (
                     <option key={v.name} value={v.name}>{v.name}</option>
@@ -85,7 +112,8 @@ export function Enquire() {
               </label>
             </div>
             <div className="submit">
-              <Rise type="submit" tone="light">Send enquiry</Rise>
+              <Rise type="submit" tone="gold">Send enquiry</Rise>
+              <p className="note">Demonstration site. Enquiries are not sent or stored.</p>
             </div>
           </form>
         )}

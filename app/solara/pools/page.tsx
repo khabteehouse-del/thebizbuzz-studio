@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 import { Rise, Hour, Square } from "@/components/solara/ui";
 import { IMG } from "@/components/solara/data";
 
-export const metadata: Metadata = { title: "Pools and Jacuzzis" };
+export const metadata: Metadata = {
+  title: "Pools and Jacuzzis",
+  description: "Pools at SOLARA: a forty-metre infinity pool, a lounge pool, a private pool for every villa and garden jacuzzis.",
+};
 
 export default function Pools() {
   return (

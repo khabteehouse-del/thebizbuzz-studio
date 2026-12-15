@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 import { Rise, Hour, Frame } from "@/components/solara/ui";
 import { IMG } from "@/components/solara/data";
 
-export const metadata: Metadata = { title: "The Island" };
+export const metadata: Metadata = {
+  title: "The Island",
+  description: "SOLARA's private island in the North Malé Atoll: twelve hectares, thirty-eight villas, one house reef, forty-five minutes by seaplane.",
+};
 
 const facts = [
   { n: "12", l: "Hectares of island" },

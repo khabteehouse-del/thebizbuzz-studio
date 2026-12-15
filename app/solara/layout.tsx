@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Fraunces, Hanken_Grotesk } from "next/font/google";
+import { Fraunces, Hanken_Grotesk, Unbounded } from "next/font/google";
 import "@/components/solara/solara.css";
 import { Shell } from "@/components/solara/shell";
 
@@ -8,6 +8,13 @@ const serif = Fraunces({
   style: ["normal", "italic"],
   axes: ["SOFT", "opsz"],
   variable: "--sl-serif",
+  display: "swap",
+});
+
+const display = Unbounded({
+  subsets: ["latin"],
+  weight: ["300", "400"],
+  variable: "--sl-display",
   display: "swap",
 });
 
@@ -31,7 +38,7 @@ export default function SolaraLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <div className={`${serif.variable} ${sans.variable}`}>
+    <div className={`${serif.variable} ${sans.variable} ${display.variable}`}>
       <Shell>{children}</Shell>
       <a
         href="/demos"

@@ -1,6 +1,22 @@
+import type { CSSProperties } from "react";
 import Image from "next/image";
 import { Rise, Hour, Frame, Square } from "@/components/solara/ui";
 import { BASE, IMG, nav, restaurants } from "@/components/solara/data";
+
+/* Jetty lanterns in the sunrise photo: x, y (in the 1672 x 941 image), glow size, order along the path. */
+const LAMPS: [number, number, number, number][] = [
+  [1190, 826, 90, 0],
+  [1528, 590, 72, 0],
+  [1134, 566, 58, 1],
+  [1372, 475, 48, 1],
+  [1098, 472, 46, 2],
+  [1183, 381, 32, 2],
+  [1072, 416, 38, 3],
+  [1049, 376, 32, 4],
+  [1027, 350, 26, 5],
+  [965, 328, 20, 6],
+  [921, 322, 18, 7],
+];
 
 const day = [
   { line: "A seaplane over the atolls and a jetty into the lagoon.", img: "island-aerial" },
@@ -9,6 +25,13 @@ const day = [
   { line: "Still water and warm stone, from noon until the stars.", img: "pool-infinity" },
   { line: "Treatments that begin as the light turns gold.", img: "spa-massage" },
   { line: "Candles, sand and three kitchens under the night sky.", img: "dining-hero" },
+];
+
+const promise = [
+  { n: "38", l: "Villas on the island, and never more" },
+  { n: "45′", l: "By seaplane, met at the airport by our team" },
+  { n: "1:1", l: "An island host for every villa, from first message" },
+  { n: "0", l: "Neighbours looking onto your deck" },
 ];
 
 export default function SolaraHome() {
@@ -26,19 +49,33 @@ export default function SolaraHome() {
             sizes="100vw"
             className="hero"
           />
+          <div className="lamps" aria-hidden>
+            {LAMPS.map(([x, y, size, step], i) => (
+              <i
+                key={i}
+                style={{ left: `${(x / 1672) * 100}%`, top: `${(y / 941) * 100}%`, "--s": size / 1672, animationDelay: `${step * 0.42}s` } as CSSProperties}
+              />
+            ))}
+          </div>
         </div>
         <div className="copy">
           <div>
             <p className="sl-eyebrow">06:00 · North Malé Atoll, Maldives</p>
-            <h1>
-              One island.
+            <h1 aria-label="One island. One perfect day.">
+              <span className="w" style={{ "--i": 0 } as CSSProperties}>One</span>{" "}
+              <span className="w" style={{ "--i": 1 } as CSSProperties}>island.</span>
               <br />
-              One <em>perfect</em> day.
+              <span className="w" style={{ "--i": 2 } as CSSProperties}>One</span>{" "}
+              <em className="w" style={{ "--i": 3 } as CSSProperties}>perfect</em>{" "}
+              <span className="w" style={{ "--i": 4 } as CSSProperties}>day.</span>
             </h1>
           </div>
           <div className="side">
             <p>Scroll, and the island moves through a day: dawn, the reef at noon, gold over the spa, candles at night.</p>
-            <Rise href="#morning" tone="light">Begin the day</Rise>
+            <div className="acts">
+              <Rise href="#enquire" tone="gold">Reserve your villa</Rise>
+              <Rise href="#morning" tone="light">Begin the day</Rise>
+            </div>
           </div>
         </div>
       </section>
@@ -111,24 +148,24 @@ export default function SolaraHome() {
         </Frame>
       </section>
 
-      {/* 14:00 Afternoon: pools */}
-      <section className="sl-sec">
+      {/* 14:00 Afternoon: pools, typography first */}
+      <section className="sl-sec sl-type">
         <div className="sl-wrap">
-          <div className="sl-pair rev">
-            <div className="sl-duo">
-              <Square src={`${IMG}/pool-infinity.webp`} alt="The main infinity pool framed by palms" cap="Infinity pool" drift={-25} />
-              <Square src={`${IMG}/pool-lounge.webp`} alt="A shallow lounge pool with in-water loungers" cap="Lounge pool" drift={35} />
-            </div>
-            <div className="txt" data-reveal>
-              <Hour time="14:00" label="Afternoon · Pools" />
-              <h2 className="sl-h2">
-                Still water,
-                <br />
-                <em>warm stone.</em>
-              </h2>
-              <p className="sl-lead">A forty-metre infinity pool that pours into the ocean, and a shallow lounge pool for the hottest hours.</p>
-              <Rise href={`${BASE}/pools`}>Pools and jacuzzis</Rise>
-            </div>
+          <div className="center" data-reveal>
+            <Hour time="14:00" label="Afternoon · Pools" />
+            <h2>
+              Still water,
+              <br />
+              <em>warm stone.</em>
+            </h2>
+            <p className="sl-lead">A forty-metre infinity pool that pours into the ocean, and a shallow lounge pool for the hottest hours.</p>
+          </div>
+          <div className="sl-duo" style={{ marginTop: 70 }}>
+            <Square src={`${IMG}/pool-infinity.webp`} alt="The main infinity pool framed by palms" cap="Infinity pool" drift={-25} />
+            <Square src={`${IMG}/pool-lounge.webp`} alt="A shallow lounge pool with in-water loungers" cap="Lounge pool" drift={35} />
+          </div>
+          <div className="center" style={{ marginTop: 50 }}>
+            <Rise href={`${BASE}/pools`}>Pools and jacuzzis</Rise>
           </div>
         </div>
       </section>
@@ -167,35 +204,48 @@ export default function SolaraHome() {
         </Frame>
       </section>
 
-      {/* 20:00 Night: dining */}
-      <section className="sl-sec">
+      {/* 20:00 Night: dining, dark editorial */}
+      <section className="sl-sec sl-type night">
         <div className="sl-wrap">
-          <Hour time="20:00" label="Night · Dining" />
-          <div className="sl-pair">
-            <div className="sl-sq big" data-reveal style={{ maxWidth: "none" }}>
-              <div className="ph" style={{ aspectRatio: "4 / 3" }} data-par="-30">
-                <Image unoptimized src={`${IMG}/dining-hero.webp`} alt="A couple dining by candlelight on a beach terrace" width={1672} height={941} />
-              </div>
+          <div className="center" data-reveal>
+            <Hour time="20:00" label="Night · Dining" />
+            <h2>
+              Dinner when
+              <br />
+              <em>the sky turns blue.</em>
+            </h2>
+          </div>
+          <div className="sl-pano" data-reveal>
+            <div className="ph" data-par="-30">
+              <Image unoptimized src={`${IMG}/dining-hero.webp`} alt="A couple dining by candlelight on a beach terrace at blue hour" fill sizes="(max-width: 760px) 100vw, 1200px" />
             </div>
-            <div className="txt" data-reveal>
-              <h2 className="sl-h2">
-                Dinner when
-                <br />
-                <em>the sky turns blue.</em>
-              </h2>
-              <div className="sl-rows two" style={{ marginTop: 34, marginBottom: 30 }}>
-                {restaurants.map((r) => (
-                  <div key={r.name} className="r">
-                    <h3>
-                      {r.name}
-                      <span className="k">{r.kind}</span>
-                    </h3>
-                    <span className="t">{r.hours.split(",")[0]}</span>
-                  </div>
-                ))}
+          </div>
+          <div className="sl-three">
+            {restaurants.map((r) => (
+              <div key={r.name} data-reveal>
+                <span className="k">{r.kind}</span>
+                <h3>{r.name}</h3>
+                <p>{r.note}</p>
               </div>
-              <Rise href={`${BASE}/dining`}>Dining at SOLARA</Rise>
-            </div>
+            ))}
+          </div>
+          <div className="center" style={{ marginTop: 50 }}>
+            <Rise href={`${BASE}/dining`} tone="light">Dining at SOLARA</Rise>
+          </div>
+        </div>
+      </section>
+
+      {/* 21:00 Promise */}
+      <section className="sl-sec sl-promise">
+        <div className="sl-wrap">
+          <Hour time="21:00" label="Night · The SOLARA promise" />
+          <div className="grid">
+            {promise.map((x) => (
+              <div key={x.l} data-reveal>
+                <b>{x.n}</b>
+                <span>{x.l}</span>
+              </div>
+            ))}
           </div>
         </div>
       </section>

@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 import { Rise, Hour, Frame } from "@/components/solara/ui";
 import { IMG, restaurants } from "@/components/solara/data";
 
-export const metadata: Metadata = { title: "Dining" };
+export const metadata: Metadata = {
+  title: "Dining",
+  description: "Dining at SOLARA: overwater fine dining, a beach grill, an all-day breakfast pavilion and private dinners anywhere on the island.",
+};
 
 export default function Dining() {
   return (

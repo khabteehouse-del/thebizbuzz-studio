@@ -23,11 +23,13 @@ export function Rise({
   children,
   tone = "ink",
   type,
+  villa,
 }: {
   href?: string;
   children: ReactNode;
-  tone?: "ink" | "light";
+  tone?: "ink" | "light" | "gold";
   type?: "submit";
+  villa?: string;
 }) {
   const inner = (
     <>
@@ -44,7 +46,7 @@ export function Rise({
     );
   }
   return (
-    <a href={href} className={`sl-rise ${tone}`}>
+    <a href={href} className={`sl-rise ${tone}`} data-villa={villa}>
       {inner}
     </a>
   );

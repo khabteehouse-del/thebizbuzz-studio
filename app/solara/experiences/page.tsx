@@ -3,7 +3,10 @@ import Image from "next/image";
 import { Rise, Hour, Frame, Square } from "@/components/solara/ui";
 import { IMG, experiences } from "@/components/solara/data";
 
-export const metadata: Metadata = { title: "Experiences" };
+export const metadata: Metadata = {
+  title: "Experiences",
+  description: "Experiences at SOLARA: the house reef, sandbank picnics, sunset cruises, an ocean-view gym and private yoga.",
+};
 
 export default function Experiences() {
   return (

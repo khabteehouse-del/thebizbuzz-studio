@@ -4,6 +4,7 @@ import { Space_Grotesk, Geist } from "next/font/google";
 import { Nav } from "@/components/layout/nav";
 import { Footer } from "@/components/layout/footer";
 import { SiteChrome } from "@/components/shared/site-chrome";
+import { DemoCredit } from "@/components/shared/demo-credit";
 import { SmoothScroll } from "@/components/shared/smooth-scroll";
 import { ScrollProgress } from "@/components/shared/scroll-progress";
 import { Cursor } from "@/components/shared/cursor";
@@ -181,6 +182,10 @@ export default function RootLayout({
         >
           {children}
         </SiteChrome>
+        <DemoCredit
+          brand="BizBuzz"
+          paths={["/apx", "/blaze", "/glossworks", "/lymphatic-sculpt", "/marias-wax-bar", "/regent-motors", "/socal-sparkle", "/solara", "/veridane", "/demo/"]}
+        />
       </body>
     </html>
   );

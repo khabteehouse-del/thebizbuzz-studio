@@ -5,10 +5,10 @@ import { Button } from "@/components/shared/button";
 import { demos } from "@/data/demos";
 
 /*
-  Home page strip: three of the strongest demo sites, one tap from the visitor,
+  Home page strip: four of the strongest demo sites, one tap from the visitor,
   so they do not have to find the Demos tab inside Work first.
 */
-const PICKS = ["blaze", "apx", "regent-motors"];
+const PICKS = ["blaze", "glossworks", "apx", "regent-motors"];
 
 export function DemoStrip() {
   const picks = PICKS.map((id) => demos.find((d) => d.id === id)).filter(
@@ -25,12 +25,12 @@ export function DemoStrip() {
             <LineReveal text="See what your website could look like" />
           </h2>
           <p className="mt-6 max-w-xl text-base leading-relaxed text-muted">
-            Full working sites we designed for a pressure washing company, a gym and a car dealership. Open one on your phone,
+            Full working sites we designed for a pressure washing company, a car detailer, a gym and a car dealership. Open one on your phone,
             scroll it, then tell us what you want yours to do.
           </p>
         </Reveal>
 
-        <div className="mt-12 grid gap-x-6 gap-y-12 md:mt-16 md:grid-cols-[1.7fr_1fr_1fr]">
+        <div className="mt-12 grid gap-x-6 gap-y-12 md:mt-16 md:grid-cols-2">
           {picks.map((d, i) => (
             <div key={d.id} className="h-full">
               <a href={d.href} target="_blank" rel="noopener noreferrer" className="group flex h-full flex-col">
@@ -40,7 +40,7 @@ export function DemoStrip() {
                     unoptimized={d.raw}
                     alt={`${d.name} demo website`}
                     fill
-                    sizes="(min-width: 768px) 44vw, 92vw"
+                    sizes="(min-width: 768px) 46vw, 92vw"
                     className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] [@media(hover:hover)]:group-hover:scale-[1.05]"
                   />
                   {d.featured ? (

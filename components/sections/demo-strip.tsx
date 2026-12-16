@@ -30,18 +30,24 @@ export function DemoStrip() {
           </p>
         </Reveal>
 
-        <div className="mt-12 grid gap-x-6 gap-y-12 md:mt-16 md:grid-cols-3">
+        <div className="mt-12 grid gap-x-6 gap-y-12 md:mt-16 md:grid-cols-[1.7fr_1fr_1fr]">
           {picks.map((d, i) => (
             <div key={d.id} className="h-full">
               <a href={d.href} target="_blank" rel="noopener noreferrer" className="group flex h-full flex-col">
                 <div className="relative aspect-[16/11] overflow-hidden rounded-xl border border-line bg-paper/[0.03] transition-[border-color,box-shadow,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] [@media(hover:hover)]:group-hover:-translate-y-1 [@media(hover:hover)]:group-hover:border-paper/25 [@media(hover:hover)]:group-hover:shadow-[0_24px_60px_-24px_rgba(0,0,0,0.85)]">
                   <Image
                     src={d.image}
+                    unoptimized={d.raw}
                     alt={`${d.name} demo website`}
                     fill
-                    sizes="(min-width: 768px) 30vw, 92vw"
+                    sizes="(min-width: 768px) 44vw, 92vw"
                     className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] [@media(hover:hover)]:group-hover:scale-[1.05]"
                   />
+                  {d.featured ? (
+                    <span className="absolute left-3 top-3 rounded-full bg-[#18d4e8] px-3 py-1 text-[0.625rem] font-semibold uppercase tracking-[0.14em] text-[#101417]">
+                      {d.featured}
+                    </span>
+                  ) : null}
                   <span className="absolute bottom-3 left-3 inline-flex items-center gap-2 rounded-full bg-paper px-4 py-2 text-[0.6875rem] font-medium uppercase tracking-[0.14em] text-ink transition-transform duration-500 [@media(hover:hover)]:group-hover:translate-x-1">
                     Open demo
                     <span aria-hidden>→</span>

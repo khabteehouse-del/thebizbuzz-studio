@@ -30,6 +30,7 @@ export const demos: Demo[] = [
       "A scroll-driven pressure washing site: scroll and a jet wipes a dirty driveway clean in front of you, then a live price estimator, before and after slider, crew and instant quote form.",
     image: "/images/demos/blaze.webp",
     href: "/blaze",
+    raw: true,
     featured: "Featured 3D web",
     tags: ["Scroll wash animation", "Instant price estimator", "Before and after slider", "Call and quote bar", "Chat helper"],
   },
@@ -132,6 +133,7 @@ export const demos: Demo[] = [
       "A prestige university site: a living photo wall hero, programmes, faculty, research, admissions and scholarships, with an admissions chat helper.",
     image: "/images/demos/veridane.webp",
     href: "/veridane",
+    raw: true,
     tags: ["Photo wall hero", "Programmes", "Admissions", "Scholarships"],
   },
 ];

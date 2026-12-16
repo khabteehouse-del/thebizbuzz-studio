@@ -44,7 +44,7 @@ export const demos: Demo[] = [
     href: "/glossworks",
     raw: true,
     featured: "Featured 3D web",
-    tags: ["Scroll to polish animation", "Live shine meter", "Instant price estimator", "Before and after slider", "Monthly wash club", "ZIP coverage check"],
+    tags: ["Scroll to polish animation", "Live shine meter", "Instant price estimator", "Flame before and after", "Meet the crew", "Monthly wash club", "ZIP coverage check"],
   },
   {
     id: "alder-ash",

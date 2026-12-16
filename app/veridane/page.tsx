@@ -13,6 +13,12 @@ import {
 } from "@/components/veridane/data";
 import { centres, news, partners, pillars, researchNums, team, timeline } from "@/components/veridane/data2";
 
+const PILLAR_ICONS = [
+  "M3 9l9-5 9 5-9 5-9-5zM7 11.5V16c0 1.5 2.2 3 5 3s5-1.5 5-3v-4.5",
+  "M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM14.5 14.5L20 20M8 10h4M10 8v4",
+  "M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z",
+];
+
 export default function VeridaneHome() {
   return (
     <>
@@ -41,6 +47,9 @@ export default function VeridaneHome() {
           <div className="vd-pillars">
             {pillars.map((p, i) => (
               <article key={p.t}>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d={PILLAR_ICONS[i]} fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
                 <small>{String(i + 1).padStart(2, "0")}</small>
                 <h3>{p.t}</h3>
                 <p>{p.d}</p>
@@ -191,14 +200,33 @@ export default function VeridaneHome() {
             <span>Spring intake closes 28 February</span>
             <span>Autumn intake closes 30 June</span>
           </p>
+          <div className="vd-adm-photos">
+            {[
+              ["t31", "Residence halls"],
+              ["t30", "Canteen and cafes"],
+              ["t32", "Clubs and societies"],
+            ].map(([id, cap]) => (
+              <figure key={id}>
+                <Image src={`${IMG}/${id}.webp`} alt={ALT[id]} fill sizes="(max-width: 900px) 90vw, 30vw" unoptimized />
+                <figcaption>{cap}</figcaption>
+              </figure>
+            ))}
+          </div>
         </div>
       </section>
 
       {/* Scholarships: wide rows */}
       <section id="scholarships" className="vd-sec vd-sch">
         <div className="vd-wrap">
-          <p className="vd-kicker">Scholarships</p>
-          <h2 className="vd-h2">Talent should never be turned away by a fee.</h2>
+          <div className="vd-sch-head">
+            <div>
+              <p className="vd-kicker">Scholarships</p>
+              <h2 className="vd-h2">Talent should never be turned away by a fee.</h2>
+            </div>
+            <div className="vd-sch-photo">
+              <Image src={`${IMG}/t25.webp`} alt={ALT.t25} fill sizes="(max-width: 900px) 90vw, 28vw" unoptimized />
+            </div>
+          </div>
           <div className="vd-sch-rows">
             {scholarships.map((s) => (
               <article key={s.t}>
@@ -258,6 +286,9 @@ export default function VeridaneHome() {
           <div className="vd-news-grid">
             {news.map((n) => (
               <article key={n.t}>
+                <div className="vd-news-photo">
+                  <Image src={`${IMG}/${n.img}.webp`} alt={ALT[n.img]} fill sizes="(max-width: 900px) 90vw, 30vw" unoptimized />
+                </div>
                 <time>{n.d}</time>
                 <em>{n.tag}</em>
                 <h3>{n.t}</h3>

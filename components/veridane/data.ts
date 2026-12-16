@@ -55,7 +55,10 @@ export const SMALL = [
 export const PHONE_SMALL = 24;
 
 export const nav = [
+  { label: "Vision", href: "/veridane#vision" },
   { label: "Programmes", href: "/veridane#programmes" },
+  { label: "Faculty", href: "/veridane#faculty" },
+  { label: "Research", href: "/veridane#research" },
   { label: "Admissions", href: "/veridane#admissions" },
   { label: "Scholarships", href: "/veridane#scholarships" },
   { label: "Campus", href: "/veridane#campus" },

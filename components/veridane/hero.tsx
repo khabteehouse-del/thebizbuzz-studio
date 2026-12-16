@@ -46,6 +46,16 @@ export function VdHero() {
 
       <div className="vd-shimmer" aria-hidden="true" />
 
+      <div className="vd-ribbon">
+        <p>
+          <b>Veridane University</b>
+          <span>Est. 1894 &middot; British honours degrees &middot; American credit transfer</span>
+        </p>
+        <a href="/veridane/apply" className="vd-btn vd-btn-sm vd-btn-light">
+          Apply now
+        </a>
+      </div>
+
       <h1 className="vd-sr">Veridane University</h1>
     </section>
   );

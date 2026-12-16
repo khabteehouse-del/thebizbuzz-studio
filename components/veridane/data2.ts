@@ -98,9 +98,9 @@ export const researchNums = [
 ];
 
 export const news = [
-  { d: "12 Jan", tag: "Open day", t: "Spring Open Day on the main lawn", x: "Tours, taster lectures and a scholarships desk. Free entry for families." },
-  { d: "27 Jan", tag: "Research", t: "Student built drone wins national prize", x: "A third year team mapped flood zones in under an hour." },
-  { d: "09 Feb", tag: "Campus", t: "New riverside library opens late", x: "Open until 2 a.m. every day, with quiet floors and group rooms." },
+  { img: "t32", d: "12 Jan", tag: "Open day", t: "Spring Open Day on the main lawn", x: "Tours, taster lectures and a scholarships desk. Free entry for families." },
+  { img: "t20", d: "27 Jan", tag: "Research", t: "Student built drone wins national prize", x: "A third year team mapped flood zones in under an hour." },
+  { img: "t15", d: "09 Feb", tag: "Campus", t: "New riverside library opens late", x: "Open until 2 a.m. every day, with quiet floors and group rooms." },
 ];
 
 export const partners = ["NORTHBRIDGE", "Halden Labs", "CASCADE", "Meridian Health", "ARCLIGHT", "Pembrook Trust"];

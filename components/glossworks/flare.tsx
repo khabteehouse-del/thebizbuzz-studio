@@ -16,9 +16,9 @@ function sprite(rgb: string) {
   const g = c.getContext("2d");
   if (!g) return c;
   const gr = g.createRadialGradient(32, 32, 0, 32, 32, 32);
-  gr.addColorStop(0, "rgba(255,255,255,0.95)");
-  gr.addColorStop(0.22, `rgba(${rgb},0.85)`);
-  gr.addColorStop(0.6, `rgba(${rgb},0.25)`);
+  gr.addColorStop(0, "rgba(255,255,255,0.3)");
+  gr.addColorStop(0.18, `rgba(${rgb},0.8)`);
+  gr.addColorStop(0.55, `rgba(${rgb},0.2)`);
   gr.addColorStop(1, `rgba(${rgb},0)`);
   g.fillStyle = gr;
   g.fillRect(0, 0, 64, 64);
@@ -73,11 +73,11 @@ export function GwFlare() {
         parts.push({
           x: xe + (Math.random() - 0.5) * 36 * k - (red ? 14 : 0),
           y: Math.random() * H * 1.05,
-          vx: -(40 + Math.random() * 240) * k,
-          vy: -(70 + Math.random() * 300) * k,
+          vx: -(30 + Math.random() * 130) * k,
+          vy: -(140 + Math.random() * 420) * k,
           life,
           max: life,
-          size: (46 + Math.random() * 90) * k,
+          size: (34 + Math.random() * 62) * k,
           spr: red ? (Math.random() < 0.55 ? 2 : 3) : Math.random() < 0.55 ? 0 : 1,
         });
       }
@@ -115,15 +115,15 @@ export function GwFlare() {
       ctx.globalCompositeOperation = "lighter";
 
       if (active) {
-        emit(xe, Math.round(dt * 1100));
+        emit(xe, Math.round(dt * 900));
         const pulse = Math.sin(Math.PI * u);
         // light bar and halo at the edge
-        const bw = Math.max(70, W * 0.09);
+        const bw = Math.max(46, W * 0.055);
         const g = ctx.createLinearGradient(xe - bw, 0, xe + bw, 0);
         g.addColorStop(0, "rgba(255,70,40,0)");
-        g.addColorStop(0.38, `rgba(255,90,50,${0.22 * pulse})`);
-        g.addColorStop(0.5, `rgba(255,255,255,${0.85 * pulse})`);
-        g.addColorStop(0.62, `rgba(63,166,255,${0.45 * pulse})`);
+        g.addColorStop(0.35, `rgba(255,70,40,${0.3 * pulse})`);
+        g.addColorStop(0.5, `rgba(235,245,255,${0.5 * pulse})`);
+        g.addColorStop(0.65, `rgba(40,130,255,${0.5 * pulse})`);
         g.addColorStop(1, "rgba(28,107,255,0)");
         ctx.fillStyle = g;
         ctx.fillRect(xe - bw, 0, bw * 2, H);
@@ -136,8 +136,8 @@ export function GwFlare() {
         ctx.fillStyle = sg;
         ctx.fillRect(xe - W * 0.55, sy - 2.5, W * 1.1, 5);
         const cg = ctx.createRadialGradient(xe, sy, 0, xe, sy, H * 0.5);
-        cg.addColorStop(0, `rgba(255,255,255,${0.8 * pulse})`);
-        cg.addColorStop(0.2, `rgba(63,166,255,${0.45 * pulse})`);
+        cg.addColorStop(0, `rgba(255,255,255,${0.45 * pulse})`);
+        cg.addColorStop(0.25, `rgba(63,166,255,${0.25 * pulse})`);
         cg.addColorStop(1, "rgba(28,107,255,0)");
         ctx.fillStyle = cg;
         ctx.fillRect(xe - H * 0.5, 0, H, H);
@@ -155,8 +155,8 @@ export function GwFlare() {
         p.vy *= 0.985;
         const a = p.life / p.max;
         const s = p.size * (0.35 + 0.65 * a);
-        ctx.globalAlpha = Math.min(1, a * 1.15) * 0.85;
-        ctx.drawImage(sprs[p.spr], p.x - s / 2, p.y - s / 2, s, s);
+        ctx.globalAlpha = Math.min(1, a * 1.2) * 0.6;
+        ctx.drawImage(sprs[p.spr], p.x - s * 0.36, p.y - s * 0.85, s * 0.72, s * 1.7);
       }
       ctx.globalAlpha = 1;
       ctx.globalCompositeOperation = "source-over";

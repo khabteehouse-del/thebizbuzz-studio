@@ -30,7 +30,7 @@ export function GwMotion() {
       const vh = window.innerHeight;
       for (const el of zs) {
         const r = el.getBoundingClientRect();
-        const t = (vh - r.top) / (vh * 0.75 + r.height * 0.25);
+        const t = (vh - r.top) / (vh * 0.5 + r.height * 0.5);
         el.style.setProperty("--zp", Math.max(0, Math.min(1, t)).toFixed(3));
       }
     };

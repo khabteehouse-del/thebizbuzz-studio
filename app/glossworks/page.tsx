@@ -1,6 +1,6 @@
 import { GwHero } from "@/components/glossworks/hero";
 import { GwCar } from "@/components/glossworks/car";
-import { GwCompare } from "@/components/glossworks/compare";
+import { GwFlare } from "@/components/glossworks/flare";
 import { GwEstimator } from "@/components/glossworks/estimator";
 import { GwBookForm } from "@/components/glossworks/quote-form";
 import { GwZipCheck } from "@/components/glossworks/zip-check";
@@ -119,11 +119,11 @@ export default function GlossworksPage() {
             <i>03</i> Proof
           </p>
           <h2 className="gw-title gw-reveal">
-            Drag to <em>polish.</em>
+            Burned <em>clean.</em>
           </h2>
-          <p className="gw-body gw-reveal">Same car, same sun, same driveway. Slide the line and watch the mud lift.</p>
+          <p className="gw-body gw-reveal">Same car, same sun, same driveway. Watch the light sweep through and the mud disappear.</p>
           <div className="gw-reveal">
-            <GwCompare />
+            <GwFlare />
           </div>
         </div>
       </section>

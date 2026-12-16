@@ -402,16 +402,16 @@
 .ls-dock .sp6 { left: 82%; width: 3px; height: 3px; animation-delay: 2.8s; } .ls-dock .sp7 { left: 90%; animation-delay: 0.6s; animation-duration: 4.4s; }
 @keyframes ls-spark { 0% { opacity: 0; transform: translate(0, 0) scale(0.4); } 15% { opacity: 1; } 100% { opacity: 0; transform: translate(10px, -64px) scale(1); } }
 
-/* ---------- Hero mist: dusty rose smoke drifting over her body, face left clear ---------- */
+/* ---------- Hero mist: dusty candy pink smoke drifting over her body, face left clear ---------- */
 .ls-mist { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 2; }
 .ls-mist .veil {
   position: absolute; inset: 46% 0 0 0;
-  background: linear-gradient(180deg, rgba(222, 168, 168, 0) 0%, rgba(222, 168, 168, 0.34) 45%, rgba(214, 150, 152, 0.5) 100%);
+  background: linear-gradient(180deg, rgba(255, 60, 150, 0) 0%, rgba(255, 60, 150, 0.14) 50%, rgba(232, 30, 124, 0.24) 100%);
   filter: blur(10px);
 }
 .ls-mist .wisp {
   position: absolute; border-radius: 50%; filter: blur(30px);
-  background: radial-gradient(ellipse at 45% 45%, rgba(244, 214, 210, 0.78), rgba(212, 148, 150, 0.46) 52%, rgba(212, 148, 150, 0) 74%);
+  background: radial-gradient(ellipse at 45% 45%, rgba(255, 120, 190, 0.5), rgba(236, 40, 140, 0.34) 52%, rgba(236, 40, 140, 0) 74%);
   animation: lsMistDrift 18s ease-in-out infinite alternate;
   will-change: transform, opacity;
 }
@@ -425,8 +425,8 @@
 .ls-mist .w7 { width: 38%; height: 26%; left: 80%; top: 50%; animation-duration: 18s; animation-delay: -10s; }
 .ls-mist .w8 { width: 42%; height: 24%; left: 30%; top: 84%; animation-duration: 22s; animation-delay: -6s; }
 @keyframes lsMistDrift {
-  0% { transform: translate3d(-6%, 4%, 0) scale(1); opacity: 0.7; }
-  50% { transform: translate3d(7%, -5%, 0) scale(1.14); opacity: 1; }
-  100% { transform: translate3d(-3%, -11%, 0) scale(1.06); opacity: 0.78; }
+  0% { transform: translate3d(-6%, 4%, 0) scale(1); opacity: 0.55; }
+  50% { transform: translate3d(7%, -5%, 0) scale(1.14); opacity: 0.9; }
+  100% { transform: translate3d(-3%, -11%, 0) scale(1.06); opacity: 0.6; }
 }
 @media (max-width: 760px) { .ls-mist .wisp { filter: blur(20px); } }

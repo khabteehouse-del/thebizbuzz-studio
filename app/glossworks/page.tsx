@@ -122,7 +122,7 @@ export default function GlossworksPage() {
           <h2 className="gw-title gw-reveal">
             Burned <em>clean.</em>
           </h2>
-          <p className="gw-body gw-reveal">Same car, same sun, same driveway. Watch the light sweep through and the mud disappear.</p>
+          <p className="gw-body gw-reveal">Watch blue and red fire sweep across the car and burn the mud away. Same car, same driveway, no tricks.</p>
           <div className="gw-reveal">
             <GwFlare />
           </div>

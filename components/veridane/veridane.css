@@ -1088,8 +1088,15 @@
     display: flex;
   }
   .vd-hero {
-    height: min(100dvh, 780px);
-    min-height: 620px;
+    height: auto;
+    min-height: 0;
+    padding-top: calc(68px + 74svh);
+  }
+  .vd-name,
+  .vd-mosaic,
+  .vd-shimmer {
+    inset: 68px 0 auto 0;
+    height: 74svh;
   }
   .vd-mosaic {
     grid-template-columns: repeat(4, 1fr);
@@ -1104,8 +1111,17 @@
     grid-row: 1 / span 2;
   }
   .vd-plate {
-    padding: 1.7rem 1.4rem 1.6rem;
-    border-left-width: 6px;
+    position: relative;
+    left: auto;
+    top: auto;
+    translate: none;
+    width: auto;
+    margin: 0;
+    padding: 1.9rem 1.4rem 2.2rem;
+    border-left: 0;
+    border-top: 6px solid var(--vd-red);
+    background: var(--vd-white);
+    backdrop-filter: none;
   }
   .vd-plate-sub {
     font-size: 0.98rem;

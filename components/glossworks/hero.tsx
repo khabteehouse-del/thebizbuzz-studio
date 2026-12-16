@@ -4,55 +4,17 @@ import { useEffect, useRef } from "react";
 import type { CSSProperties } from "react";
 import { PHONE, TEL, stages } from "./data";
 
-const COUNT = 27;
-const src = (i: number) => `/images/glossworks/frames/f${String(i + 1).padStart(2, "0")}.webp`;
-
 /*
-  Scroll scrubbed shine. The page scrolls while the stage stays pinned. Twenty seven frames of one
-  muddy car being polished to a mirror finish are drawn on a canvas and blended into each other,
-  so the shine follows the visitor's finger or wheel.
+  Scroll scrubbed shine. The page scrolls while the stage stays pinned. A crisp clean photo is
+  revealed over the same car in mud by a moving shine beam that follows the visitor's finger or wheel.
 */
 export function GwHero() {
   const wrap = useRef<HTMLElement>(null);
   const stage = useRef<HTMLDivElement>(null);
-  const canvas = useRef<HTMLCanvasElement>(null);
   const num = useRef<HTMLElement>(null);
 
   useEffect(() => {
-    const imgs: HTMLImageElement[] = [];
     let raf = 0;
-    let lastFF = -1;
-    let ff = 0;
-
-    const ready = (im: HTMLImageElement | undefined) => !!im && im.complete && im.naturalWidth > 0;
-    const pick = (i: number) => {
-      for (let k = i; k >= 0; k--) if (ready(imgs[k])) return imgs[k];
-      for (let k = i + 1; k < COUNT; k++) if (ready(imgs[k])) return imgs[k];
-      return null;
-    };
-
-    const draw = () => {
-      const c = canvas.current;
-      if (!c) return;
-      const ctx = c.getContext("2d");
-      if (!ctx) return;
-      const i0 = Math.min(COUNT - 1, Math.max(0, Math.floor(ff)));
-      const i1 = Math.min(COUNT - 1, i0 + 1);
-      const a = ff - i0;
-      const A = pick(i0);
-      if (!A) return;
-      ctx.globalAlpha = 1;
-      ctx.drawImage(A, 0, 0, c.width, c.height);
-      if (i1 !== i0 && a > 0.01) {
-        const B = pick(i1);
-        if (B && B !== A) {
-          ctx.globalAlpha = a;
-          ctx.drawImage(B, 0, 0, c.width, c.height);
-          ctx.globalAlpha = 1;
-        }
-      }
-      lastFF = ff;
-    };
 
     const calc = () => {
       raf = 0;
@@ -63,26 +25,17 @@ export function GwHero() {
       const total = r.height - window.innerHeight;
       const p = Math.min(1, Math.max(0, total > 0 ? -r.top / total : 0));
       const shine = Math.min(1, Math.max(0, (p - 0.05) / 0.82));
-      ff = shine * (COUNT - 1);
       const pct = Math.round(shine * 100);
       s.style.setProperty("--s", shine.toFixed(4));
       s.style.setProperty("--p", p.toFixed(4));
+      s.style.setProperty("--w", `${(shine * 120 - 10).toFixed(2)}%`);
       s.dataset.stage = String(pct < 12 ? 0 : pct < 50 ? 1 : pct < 92 ? 2 : 3);
       if (num.current) num.current.textContent = String(pct).padStart(2, "0");
-      if (Math.abs(ff - lastFF) > 0.002) draw();
     };
 
     const onScroll = () => {
       if (!raf) raf = requestAnimationFrame(calc);
     };
-
-    for (let i = 0; i < COUNT; i++) {
-      const im = new Image();
-      im.decoding = "async";
-      im.onload = onScroll;
-      im.src = src(i);
-      imgs.push(im);
-    }
 
     calc();
     window.addEventListener("scroll", onScroll, { passive: true });
@@ -115,13 +68,14 @@ export function GwHero() {
 
         <div className="gw-card">
           <div className="gw-card-frame">
-            <canvas
-              ref={canvas}
-              width={1106}
-              height={614}
-              role="img"
-              aria-label="A muddy performance sedan being polished to a mirror finish as you scroll"
+            <img className="gw-lay gw-lay-dirty" src="/images/glossworks/muddy.webp" alt="" fetchPriority="high" decoding="async" />
+            <img
+              className="gw-lay gw-lay-clean"
+              src="/images/glossworks/clean.webp"
+              alt="A muddy performance sedan being polished to a mirror finish as you scroll"
+              decoding="async"
             />
+            <i className="gw-beam" aria-hidden />
             <i className="gw-glare" aria-hidden />
           </div>
         </div>

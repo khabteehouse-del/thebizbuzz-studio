@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import "./loader.css";
-import { GwMark } from "./logo";
 
 /* Opening screen: the badge draws in, a shine bar fills, then the page is revealed. */
 export function GwLoader() {
@@ -23,14 +22,8 @@ export function GwLoader() {
     <div className={`gwl ${out ? "is-out" : ""}`} aria-hidden>
       <div className="gwl-in">
         <div className="gwl-mark">
-          <GwMark size={84} />
-          <i className="gwl-ring" />
+          <img src="/images/glossworks/logo.webp" alt="" width={420} />
         </div>
-        <p className="gwl-word">
-          <b>GLOSS</b>
-          <i>WORKS</i>
-        </p>
-        <p className="gwl-sub">Mobile Detailing</p>
         <div className="gwl-bar">
           <span />
         </div>

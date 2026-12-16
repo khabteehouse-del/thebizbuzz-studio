@@ -102,10 +102,12 @@ html:has(.gw-root) { scroll-behavior: smooth; }
 
 .gw-card { position: relative; z-index: 1; width: max(min(100%, calc((100svh - 410px) * 1.8)), min(100%, 360px)); max-width: 1106px; }
 .gw-card-frame {
-  position: relative; aspect-ratio: 1106 / 614; border-radius: 22px; overflow: hidden; background: #0b0e14 url(/images/glossworks/muddy.webp) center / cover no-repeat;
+  position: relative; aspect-ratio: 16 / 9; border-radius: 22px; overflow: hidden; background: #0b0e14 url(/images/glossworks/muddy.webp) center / cover no-repeat;
   box-shadow: 0 0 0 1px rgba(200, 220, 255, 0.28), 0 0 0 7px rgba(255, 255, 255, 0.03), 0 40px 90px -30px rgba(28, 107, 255, 0.6), 0 0 90px -24px rgba(63, 166, 255, 0.4);
 }
-.gw-card-frame canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.gw-lay { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.gw-lay-clean { -webkit-mask-image: linear-gradient(90deg, #000 calc(var(--w, -10%) - 5%), transparent calc(var(--w, -10%) + 1%)); mask-image: linear-gradient(90deg, #000 calc(var(--w, -10%) - 5%), transparent calc(var(--w, -10%) + 1%)); }
+.gw-beam { position: absolute; top: -10%; bottom: -10%; left: calc(var(--w, -10%) - 2%); width: 7%; transform: translateX(-50%) skewX(-12deg); pointer-events: none; background: linear-gradient(90deg, transparent, rgba(143, 208, 255, 0.55) 45%, rgba(255, 255, 255, 0.95) 50%, rgba(143, 208, 255, 0.55) 55%, transparent); filter: blur(2px); mix-blend-mode: screen; opacity: calc(var(--s, 0) * 40); }
 .gw-glare { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(115deg, transparent 42%, rgba(255, 255, 255, 0.14) 50%, transparent 58%); transform: translateX(-120%); animation: gwGlare 6.5s ease-in-out infinite; }
 @keyframes gwGlare { 0%, 60% { transform: translateX(-120%); } 100% { transform: translateX(120%); } }
 
@@ -181,7 +183,7 @@ html:has(.gw-root) { scroll-behavior: smooth; }
 @media (max-width: 860px) { .gw-grid { grid-template-columns: repeat(2, 1fr); } .gw-tile span { display: none; } }
 
 /* Before and after */
-.gw-cmp { --c: 50%; position: relative; aspect-ratio: 1106 / 614; max-width: 1106px; margin: 32px auto 0; border-radius: 24px; overflow: hidden; border: 1px solid rgba(200, 220, 255, 0.28); box-shadow: 0 40px 90px -34px rgba(28, 107, 255, 0.55); touch-action: pan-y; user-select: none; }
+.gw-cmp { --c: 50%; position: relative; aspect-ratio: 16 / 9; max-width: 1106px; margin: 32px auto 0; border-radius: 24px; overflow: hidden; border: 1px solid rgba(200, 220, 255, 0.28); box-shadow: 0 40px 90px -34px rgba(28, 107, 255, 0.55); touch-action: pan-y; user-select: none; }
 .gw-cmp-img { position: absolute; inset: 0; background-size: cover; background-position: center; }
 .gw-cmp-dirty { background-image: url(/images/glossworks/muddy.webp); }
 .gw-cmp-clean { background-image: url(/images/glossworks/clean.webp); }

@@ -432,3 +432,14 @@ html:has(.gw-root) { scroll-behavior: smooth; }
   .gw-crew-row { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; margin-left: -4px; padding: 6px 4px 14px; -webkit-overflow-scrolling: touch; }
   .gw-crew-card { flex: 0 0 68%; max-width: 280px; scroll-snap-align: start; }
 }
+
+/* ---------- Docked car on phone and tablet: square chip that changes angle per section ---------- */
+@media (max-width: 1179px) {
+  .gw-car { width: 92px; aspect-ratio: 1 / 1; top: 74px; right: 10px; border-radius: 20px; border-color: rgba(120, 190, 255, 0.55); box-shadow: 0 0 0 3px rgba(5, 7, 11, 0.55), 0 0 30px rgba(28, 107, 255, 0.55); }
+  .gw-car-img { background-repeat: no-repeat; background-size: auto calc(100% * var(--z, 1)); background-position: var(--x, 10%) var(--y, 50%); transition: background-size 1.1s cubic-bezier(0.2, 0.7, 0.2, 1), background-position 1.1s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .gw-car[data-pose="front"] .gw-car-img { --z: 1; --x: 6%; --y: 50%; }
+  .gw-car[data-pose="wheel"] .gw-car-img { --z: 1.9; --x: 14%; --y: 88%; }
+  .gw-car[data-pose="side"] .gw-car-img { --z: 1; --x: 52%; --y: 50%; }
+  .gw-car[data-pose="rear"] .gw-car-img { --z: 1.25; --x: 100%; --y: 60%; }
+  .gw-car-tag { display: block; position: absolute; left: 6px; right: 6px; bottom: 6px; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-family: var(--gw-display), sans-serif; font-size: 0.4rem; letter-spacing: 0.08em; text-transform: uppercase; color: #eaf0fb; padding: 4px 4px; border-radius: 999px; background: rgba(5, 7, 11, 0.7); border: 1px solid rgba(120, 170, 255, 0.35); }
+}

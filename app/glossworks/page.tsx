@@ -1,4 +1,5 @@
 import { GwHero } from "@/components/glossworks/hero";
+import { GwCar } from "@/components/glossworks/car";
 import { GwCompare } from "@/components/glossworks/compare";
 import { GwEstimator } from "@/components/glossworks/estimator";
 import { GwBookForm } from "@/components/glossworks/quote-form";
@@ -27,9 +28,10 @@ export default function GlossworksPage() {
   return (
     <>
       <GwHero />
+      <GwCar />
 
       {/* Packages */}
-      <section className="gw-section" id="packages">
+      <section className="gw-section gw-split" data-gw-car="front" id="packages">
         <div className="gw-wrap">
           <p className="gw-tag gw-reveal">
             <i>01</i> Packages
@@ -70,7 +72,7 @@ export default function GlossworksPage() {
       </section>
 
       {/* Details */}
-      <section className="gw-section gw-details" id="details">
+      <section className="gw-section gw-details gw-split" data-gw-car="wheel" id="details">
         <div className="gw-wrap">
           <p className="gw-tag gw-reveal">
             <i>02</i> Zoom in
@@ -142,7 +144,7 @@ export default function GlossworksPage() {
       </section>
 
       {/* Club */}
-      <section className="gw-section gw-club" id="club">
+      <section className="gw-section gw-club gw-split" data-gw-car="rear" id="club">
         <div className="gw-wrap">
           <p className="gw-tag gw-reveal">
             <i>05</i> The Club
@@ -179,7 +181,7 @@ export default function GlossworksPage() {
       </section>
 
       {/* Coverage and steps */}
-      <section className="gw-section gw-cover" id="coverage">
+      <section className="gw-section gw-cover gw-split" data-gw-car="side" id="coverage">
         <div className="gw-wrap gw-cover-grid">
           <div>
             <p className="gw-tag gw-reveal">
@@ -218,7 +220,7 @@ export default function GlossworksPage() {
       </section>
 
       {/* Reviews */}
-      <section className="gw-section" id="reviews">
+      <section className="gw-section gw-split" data-gw-car="front" id="reviews">
         <div className="gw-wrap">
           <p className="gw-tag gw-reveal">
             <i>07</i> Owners say

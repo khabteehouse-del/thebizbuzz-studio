@@ -182,7 +182,7 @@
 .sl-pair { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(40px, 7vw, 110px); align-items: center; }
 .sl-pair.rev > :first-child { order: 2; }
 .sl-pair .stack { position: relative; }
-.sl-pair .stack .sl-sq.over { position: absolute; right: -6%; bottom: -14%; width: 44%; z-index: 2; }
+.sl-pair .stack .sl-sq.over { position: absolute; left: -7%; right: auto; bottom: -16%; width: 40%; z-index: 2; }
 .sl-pair .stack .sl-sq.over .ph { border: 8px solid var(--bg2); border-radius: 28px; }
 .sl-pair .txt .sl-rise { margin-top: 30px; }
 
@@ -311,7 +311,8 @@
   .sl-pair, .sl-pair.rev { grid-template-columns: 1fr; gap: 50px; }
   .sl-pair.rev > :first-child { order: 0; }
   .sl-pair .stack { padding-bottom: 60px; }
-  .sl-pair .stack .sl-sq.over { right: 0; bottom: 0; width: 48%; }
+  .sl-pair .stack .sl-sq.over { left: 0; right: auto; bottom: 0; width: 44%; }
+  .sl-pair .stack .sl-sq:not(.over) { margin-left: auto; }
   .sl-pair .stack .sl-sq:not(.over) { max-width: 92%; }
   .sl-duo { flex-direction: column; align-items: center; gap: 30px; }
   .sl-duo .sl-sq { max-width: 85%; }

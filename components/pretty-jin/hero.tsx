@@ -26,16 +26,6 @@ export function Hero() {
             decoding="async"
           />
         </picture>
-        {/* Soft pink haze drifting over her shoulders and chest. */}
-        <div className="pj-haze" aria-hidden>
-          <b className="base" />
-          {[0, 1, 2, 3, 4, 5, 6, 7].map((n) => (
-            <i key={n} className={`puff p${n}`} />
-          ))}
-          {Array.from({ length: 18 }, (_, n) => (
-            <u key={n} className={`mote m${n % 6}`} style={{ left: `${44 + ((n * 37) % 56)}%`, animationDelay: `${-(n * 1.3)}s` }} />
-          ))}
-        </div>
       </motion.div>
 
       <div ref={scene} className="pj-scene" aria-hidden>

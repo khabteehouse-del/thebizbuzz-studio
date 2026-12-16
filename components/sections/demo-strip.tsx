@@ -55,6 +55,14 @@ export function DemoStrip() {
                 </div>
                 <h3 className="mt-4 px-1 font-display text-2xl font-medium tracking-[-0.03em] text-paper">{d.name}</h3>
                 <p className="mt-1 px-1 text-sm text-paper/60">{d.category}</p>
+                <p className="mt-3 line-clamp-2 px-1 text-sm leading-relaxed text-paper/70">{d.blurb}</p>
+                <ul className="mt-4 flex flex-wrap gap-2 px-1">
+                  {d.tags.slice(0, 3).map((t) => (
+                    <li key={t} className="rounded-full border border-line px-3 py-1 text-[0.6875rem] uppercase tracking-[0.1em] text-paper/60">
+                      {t}
+                    </li>
+                  ))}
+                </ul>
               </a>
             </div>
           ))}

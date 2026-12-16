@@ -447,6 +447,22 @@ html:has(.gw-root) { scroll-behavior: smooth; }
 .gw-logo-img { width: auto; display: block; filter: drop-shadow(0 0 10px rgba(63, 166, 255, 0.35)); }
 @media (max-width: 560px) { .gw-nav .gw-logo-img { height: 54px !important; } }
 
-/* Crew scroll zoom: starts close up, settles to full frame as it scrolls into view */
-.gw-crew-hero img { scale: calc(1.9 - 0.9 * var(--zp, 1)); transform-origin: 50% 40%; will-change: scale; }
-.gw-crew-ph img { scale: calc(1.6 - 0.6 * var(--zp, 1)); transform-origin: 50% 25%; }
+/* Crew camera move (same idea as the Pretty Skin hero): slow pan and zoom across the photo, wide, faces, detail, wide. Always plays. */
+.gw-crew-hero img { transform-origin: 50% 50%; will-change: transform; backface-visibility: hidden; animation: gwCam 48s linear infinite; }
+.gw-crew-ph img { transform-origin: 50% 30%; will-change: transform; backface-visibility: hidden; animation: gwCamP 30s linear infinite; }
+.gw-crew-card:nth-child(2) .gw-crew-ph img { animation-delay: -7s; }
+.gw-crew-card:nth-child(3) .gw-crew-ph img { animation-delay: -14s; }
+.gw-crew-card:nth-child(4) .gw-crew-ph img { animation-delay: -21s; }
+@keyframes gwCam {
+  0%   { transform: translate3d(0, 0, 0) scale(1.03); animation-timing-function: cubic-bezier(0.45, 0, 0.35, 1); }
+  27%  { transform: translate3d(8%, 3%, 0) scale(1.38); animation-timing-function: cubic-bezier(0.45, 0, 0.35, 1); }
+  54%  { transform: translate3d(-8%, 2%, 0) scale(1.34); animation-timing-function: cubic-bezier(0.45, 0, 0.35, 1); }
+  78%  { transform: translate3d(0, -7%, 0) scale(1.3); animation-timing-function: cubic-bezier(0.45, 0, 0.35, 1); }
+  100% { transform: translate3d(0, 0, 0) scale(1.03); }
+}
+@keyframes gwCamP {
+  0%   { transform: translate3d(0, 0, 0) scale(1.03); animation-timing-function: cubic-bezier(0.45, 0, 0.35, 1); }
+  35%  { transform: translate3d(0, 3%, 0) scale(1.3); animation-timing-function: cubic-bezier(0.45, 0, 0.35, 1); }
+  70%  { transform: translate3d(-3%, -4%, 0) scale(1.18); animation-timing-function: cubic-bezier(0.45, 0, 0.35, 1); }
+  100% { transform: translate3d(0, 0, 0) scale(1.03); }
+}

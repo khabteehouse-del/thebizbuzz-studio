@@ -8,7 +8,7 @@ import { demos } from "@/data/demos";
   Home page strip: three of the strongest demo sites, one tap from the visitor,
   so they do not have to find the Demos tab inside Work first.
 */
-const PICKS = ["apx", "regent-motors", "alder-ash"];
+const PICKS = ["blaze", "apx", "regent-motors"];
 
 export function DemoStrip() {
   const picks = PICKS.map((id) => demos.find((d) => d.id === id)).filter(
@@ -25,7 +25,7 @@ export function DemoStrip() {
             <LineReveal text="See what your website could look like" />
           </h2>
           <p className="mt-6 max-w-xl text-base leading-relaxed text-muted">
-            Full working sites we designed for a gym, a car dealership and a restaurant. Open one on your phone,
+            Full working sites we designed for a pressure washing company, a gym and a car dealership. Open one on your phone,
             scroll it, then tell us what you want yours to do.
           </p>
         </Reveal>

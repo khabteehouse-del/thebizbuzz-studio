@@ -17,9 +17,22 @@ export type Demo = {
   tags: string[];
   /* Serve the cover file as is, skipping Vercel image resizing. */
   raw?: boolean;
+  /* Badge text for a demo we want to push, e.g. "Featured 3D web". Featured demos are listed first. */
+  featured?: string;
 };
 
 export const demos: Demo[] = [
+  {
+    id: "blaze",
+    name: "Blaze Pressure Co.",
+    category: "Pressure washing, USA",
+    blurb:
+      "A scroll-driven pressure washing site: scroll and a jet wipes a dirty driveway clean in front of you, then a live price estimator, before and after slider, crew and instant quote form.",
+    image: "/images/demos/blaze.webp",
+    href: "/blaze",
+    featured: "Featured 3D web",
+    tags: ["Scroll wash animation", "Instant price estimator", "Before and after slider", "Call and quote bar", "Chat helper"],
+  },
   {
     id: "alder-ash",
     name: "Alder & Ash",
@@ -110,5 +123,15 @@ export const demos: Demo[] = [
     href: "/solara",
     raw: true,
     tags: ["Seven pages", "Day-to-night scroll", "Sun dial navigation", "Reservation enquiry"],
+  },
+  {
+    id: "veridane",
+    name: "Veridane University",
+    category: "University, UK and USA credit transfer",
+    blurb:
+      "A prestige university site: a living photo wall hero, programmes, faculty, research, admissions and scholarships, with an admissions chat helper.",
+    image: "/images/demos/veridane.webp",
+    href: "/veridane",
+    tags: ["Photo wall hero", "Programmes", "Admissions", "Scholarships"],
   },
 ];

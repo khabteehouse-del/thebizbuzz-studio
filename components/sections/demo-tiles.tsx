@@ -75,6 +75,11 @@ export function DemoTiles({ demos }: { demos: Demo[] }) {
                   sizes="(min-width: 768px) 46vw, 92vw"
                   className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] [@media(hover:hover)]:group-hover:scale-[1.05]"
                 />
+                {d.featured ? (
+                  <span className="absolute left-3 top-3 rounded-full bg-[#18d4e8] px-3 py-1 text-[0.625rem] font-semibold uppercase tracking-[0.14em] text-[#101417] shadow-[0_6px_20px_-6px_rgba(24,212,232,0.8)]">
+                    {d.featured}
+                  </span>
+                ) : null}
                 <span className="absolute right-3 top-3 rounded-full bg-[rgba(10,14,26,0.72)] px-2.5 py-1 text-[0.625rem] font-medium uppercase tracking-[0.14em] text-paper/85 shadow-[inset_0_0_0_1px_rgba(245,248,255,0.25)] backdrop-blur-md">
                   Demo concept
                 </span>

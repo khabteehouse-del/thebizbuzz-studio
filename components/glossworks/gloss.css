@@ -443,3 +443,6 @@ html:has(.gw-root) { scroll-behavior: smooth; }
   .gw-car[data-pose="rear"] .gw-car-img { --z: 1.25; --x: 100%; --y: 60%; }
   .gw-car-tag { display: block; position: absolute; left: 6px; right: 6px; bottom: 6px; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-family: var(--gw-display), sans-serif; font-size: 0.4rem; letter-spacing: 0.08em; text-transform: uppercase; color: #eaf0fb; padding: 4px 4px; border-radius: 999px; background: rgba(5, 7, 11, 0.7); border: 1px solid rgba(120, 170, 255, 0.35); }
 }
+
+.gw-logo-img { width: auto; display: block; filter: drop-shadow(0 0 10px rgba(63, 166, 255, 0.35)); }
+@media (max-width: 560px) { .gw-nav .gw-logo-img { height: 48px !important; } }

@@ -6,7 +6,7 @@ export function GwFooter() {
     <footer className="gw-footer">
       <div className="gw-wrap gw-footer-grid">
         <div>
-          <GwLogo size={44} tagline />
+          <GwLogo size={96} />
           <p className="gw-footer-text">
             Premium mobile car detailing for homes and offices across the Phoenix Valley, Arizona.
           </p>

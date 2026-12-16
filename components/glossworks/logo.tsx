@@ -24,17 +24,10 @@ export function GwMark({ size = 40 }: { size?: number }) {
   );
 }
 
-export function GwLogo({ size = 38, tagline = true }: { size?: number; tagline?: boolean }) {
+export function GwLogo({ size = 54 }: { size?: number; tagline?: boolean }) {
   return (
     <span className="gw-logo" aria-label="GLOSSWORKS Mobile Detailing" role="img">
-      <GwMark size={size} />
-      <span className="gw-logo-text">
-        <span className="gw-word">
-          <b>GLOSS</b>
-          <i>WORKS</i>
-        </span>
-        {tagline && <small>Mobile Detailing</small>}
-      </span>
+      <img className="gw-logo-img" src="/images/glossworks/logo.webp" alt="" style={{ height: size }} />
     </span>
   );
 }

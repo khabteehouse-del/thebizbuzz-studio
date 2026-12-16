@@ -1,18 +1,19 @@
 import type { Metadata, Viewport } from "next";
-import { Bodoni_Moda, Instrument_Sans } from "next/font/google";
+import { Cormorant_Garamond, Figtree } from "next/font/google";
 import "@/components/veridane/veridane.css";
 import { VdNav } from "@/components/veridane/nav";
 import { VdFooter } from "@/components/veridane/footer";
 import { Assistant } from "@/components/veridane/assistant";
 
-const display = Bodoni_Moda({
+const display = Cormorant_Garamond({
   subsets: ["latin"],
+  weight: ["500", "600", "700"],
   style: ["normal", "italic"],
   variable: "--vd-display",
   display: "swap",
 });
 
-const sans = Instrument_Sans({
+const sans = Figtree({
   subsets: ["latin"],
   variable: "--vd-sans",
   display: "swap",

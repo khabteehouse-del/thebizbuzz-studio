@@ -2118,3 +2118,31 @@
     margin-right: 0.6rem;
   }
 }
+
+/* Cormorant runs small, so the display sizes get a lift */
+.vd-root h1,
+.vd-root h2,
+.vd-root h3 {
+  letter-spacing: -0.005em;
+}
+.vd-h2 {
+  font-size: clamp(2.3rem, 5vw, 4.1rem);
+}
+.vd-vision-quote {
+  font-size: clamp(2.3rem, 5.4vw, 4.6rem);
+}
+.vd-logo-text b {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+.vd-name b {
+  font-weight: 700;
+}
+.vd-pg-list b,
+.vd-pg-acc b {
+  font-size: clamp(1.8rem, 2.9vw, 2.7rem);
+}
+.vd-voice-grid blockquote,
+.vd-lead blockquote {
+  font-weight: 600;
+}

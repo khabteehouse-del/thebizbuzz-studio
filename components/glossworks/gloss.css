@@ -445,4 +445,4 @@ html:has(.gw-root) { scroll-behavior: smooth; }
 }
 
 .gw-logo-img { width: auto; display: block; filter: drop-shadow(0 0 10px rgba(63, 166, 255, 0.35)); }
-@media (max-width: 560px) { .gw-nav .gw-logo-img { height: 48px !important; } }
+@media (max-width: 560px) { .gw-nav .gw-logo-img { height: 54px !important; } }

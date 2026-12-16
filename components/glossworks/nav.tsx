@@ -5,7 +5,7 @@ export function GwNav() {
   return (
     <header className="gw-nav">
       <a href="#top" className="gw-nav-logo" aria-label="GLOSSWORKS home">
-        <GwLogo size={54} />
+        <GwLogo size={58} />
       </a>
       <nav className="gw-nav-links" aria-label="Main">
         {nav.map((n) => (

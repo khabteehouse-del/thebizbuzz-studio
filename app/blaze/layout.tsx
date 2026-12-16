@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Barlow, Big_Shoulders_Display } from "next/font/google";
+import { Barlow, Barlow_Condensed } from "next/font/google";
 import "@/components/blaze/blaze.css";
 import { BzNav } from "@/components/blaze/nav";
 import { BzFooter } from "@/components/blaze/footer";
@@ -7,7 +7,7 @@ import { BzChat } from "@/components/blaze/chat";
 import { BzMotion } from "@/components/blaze/motion";
 import { PHONE, TEL } from "@/components/blaze/data";
 
-const display = Big_Shoulders_Display({
+const display = Barlow_Condensed({
   subsets: ["latin"],
   weight: ["700", "800", "900"],
   variable: "--bz-display",

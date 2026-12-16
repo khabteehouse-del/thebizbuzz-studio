@@ -1,25 +1,17 @@
 import Image from "next/image";
 import { VdHero } from "@/components/veridane/hero";
 import { VdMotion } from "@/components/veridane/motion";
+import { Programmes } from "@/components/veridane/programmes";
 import {
   ALT,
   IMG,
   campusStrip,
-  faculties,
   scholarships,
   stats,
   steps,
   voices,
 } from "@/components/veridane/data";
-
-const ICONS: Record<string, string> = {
-  chip: "M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3M7 7h10v10H7zM10 10h4v4h-4z",
-  chart: "M4 20V10M10 20V4M16 20v-8M22 20H2",
-  pulse: "M3 12h4l2-6 4 12 2-6h6",
-  scale: "M12 3v18M5 7h14M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0zM8 21h8",
-  brush: "M4 20c4 0 5-2 5-4a3 3 0 0 1 3-3M12 13L20 4l-1-1-9 8M4 20c1 0 2 0 2-1",
-  flask: "M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M8 15h8",
-};
+import { centres, news, partners, pillars, researchNums, team, timeline } from "@/components/veridane/data2";
 
 export default function VeridaneHome() {
   return (
@@ -39,31 +31,43 @@ export default function VeridaneHome() {
         </div>
       </section>
 
-      {/* Programmes */}
-      <section id="programmes" className="vd-sec">
+      {/* Vision and mission */}
+      <section id="vision" className="vd-vision">
         <div className="vd-wrap">
-          <p className="vd-kicker">Programmes</p>
-          <h2 className="vd-h2">Six faculties. One hundred and forty ways to begin.</h2>
-          <div className="vd-fac-grid">
-            {faculties.map((f) => (
-              <article key={f.name} className="vd-fac">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d={ICONS[f.icon]} fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
-                <h3>{f.name}</h3>
-                <em>{f.count}</em>
-                <ul>
-                  {f.items.map((i) => (
-                    <li key={i}>{i}</li>
-                  ))}
-                </ul>
+          <p className="vd-kicker vd-kicker-light">Vision and mission</p>
+          <h2 className="vd-vision-quote">
+            To be the university where every curious mind finds the people, the place and the push to do work that matters.
+          </h2>
+          <div className="vd-pillars">
+            {pillars.map((p, i) => (
+              <article key={p.t}>
+                <small>{String(i + 1).padStart(2, "0")}</small>
+                <h3>{p.t}</h3>
+                <p>{p.d}</p>
               </article>
             ))}
           </div>
+          <ol className="vd-timeline" aria-label="Our history">
+            {timeline.map((t) => (
+              <li key={t.y}>
+                <b>{t.y}</b>
+                <span>{t.d}</span>
+              </li>
+            ))}
+          </ol>
         </div>
       </section>
 
-      {/* Transatlantic: navy, white and red bands */}
+      {/* Programmes */}
+      <section id="programmes" className="vd-sec vd-prog">
+        <div className="vd-wrap">
+          <p className="vd-kicker">Programmes</p>
+          <h2 className="vd-h2">Six faculties. One hundred and forty ways to begin.</h2>
+          <Programmes />
+        </div>
+      </section>
+
+      {/* Transatlantic */}
       <section className="vd-trans" aria-label="British and American recognition">
         <div className="vd-trans-navy">
           <h3>British honours degrees</h3>
@@ -79,18 +83,18 @@ export default function VeridaneHome() {
         </div>
       </section>
 
-      {/* Why Veridane: photo and points */}
+      {/* Why Veridane */}
       <section className="vd-sec vd-why">
         <div className="vd-wrap vd-why-grid">
           <div className="vd-why-photos">
             <div className="vd-ph vd-ph-a">
-              <Image src={`${IMG}/t12.webp`} alt={ALT.t12} fill sizes="(max-width: 900px) 60vw, 25vw" unoptimized />
+              <Image src={`${IMG}/t08.webp`} alt={ALT.t08} fill sizes="(max-width: 900px) 60vw, 25vw" unoptimized />
             </div>
             <div className="vd-ph vd-ph-b">
-              <Image src={`${IMG}/t03.webp`} alt={ALT.t03} fill sizes="(max-width: 900px) 50vw, 22vw" unoptimized />
+              <Image src={`${IMG}/t15.webp`} alt={ALT.t15} fill sizes="(max-width: 900px) 50vw, 22vw" unoptimized />
             </div>
             <div className="vd-ph vd-ph-c">
-              <Image src={`${IMG}/t06.webp`} alt={ALT.t06} fill sizes="(max-width: 900px) 40vw, 18vw" unoptimized />
+              <Image src={`${IMG}/t19.webp`} alt={ALT.t19} fill sizes="(max-width: 900px) 40vw, 18vw" unoptimized />
             </div>
           </div>
           <div>
@@ -117,7 +121,59 @@ export default function VeridaneHome() {
         </div>
       </section>
 
-      {/* Admissions timeline */}
+      {/* Faculty and teachers */}
+      <section id="faculty" className="vd-sec vd-team">
+        <div className="vd-wrap">
+          <p className="vd-kicker">Faculty</p>
+          <h2 className="vd-h2">Learn from people who lead their fields.</h2>
+          <div className="vd-team-grid">
+            {team.map((m) => (
+              <article key={m.n}>
+                <div className="vd-team-photo">
+                  <Image src={`${IMG}/${m.img}.webp`} alt={ALT[m.img]} fill sizes="(max-width: 900px) 80vw, 28vw" unoptimized />
+                </div>
+                <div className="vd-team-text">
+                  <h3>{m.n}</h3>
+                  <em>{m.r}</em>
+                  <p>{m.f}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+          <p className="vd-team-note">
+            More than 1,200 academics teach at Veridane. Every first year class is led by a senior member of staff.
+          </p>
+        </div>
+      </section>
+
+      {/* Research */}
+      <section id="research" className="vd-sec vd-research">
+        <div className="vd-wrap">
+          <p className="vd-kicker vd-kicker-light">Research and innovation</p>
+          <h2 className="vd-h2 vd-h2-light">Discovery starts in first year.</h2>
+          <div className="vd-res-grid">
+            {centres.map((c) => (
+              <article key={c.t}>
+                <div className="vd-res-photo">
+                  <Image src={`${IMG}/${c.img}.webp`} alt={ALT[c.img]} fill sizes="(max-width: 900px) 90vw, 30vw" unoptimized />
+                </div>
+                <h3>{c.t}</h3>
+                <p>{c.d}</p>
+              </article>
+            ))}
+          </div>
+          <div className="vd-res-nums">
+            {researchNums.map((r) => (
+              <div key={r.l}>
+                <b>{r.n}</b>
+                <span>{r.l}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Admissions */}
       <section id="admissions" className="vd-sec vd-adm">
         <div className="vd-wrap">
           <p className="vd-kicker">Admissions</p>
@@ -138,24 +194,47 @@ export default function VeridaneHome() {
         </div>
       </section>
 
-      {/* Scholarships */}
+      {/* Scholarships: wide rows */}
       <section id="scholarships" className="vd-sec vd-sch">
         <div className="vd-wrap">
           <p className="vd-kicker">Scholarships</p>
           <h2 className="vd-h2">Talent should never be turned away by a fee.</h2>
-          <div className="vd-sch-grid">
+          <div className="vd-sch-rows">
             {scholarships.map((s) => (
               <article key={s.t}>
                 <em>{s.a}</em>
-                <h3>{s.t}</h3>
-                <p>{s.d}</p>
+                <div>
+                  <h3>{s.t}</h3>
+                  <p>{s.d}</p>
+                </div>
+                <a href="/veridane/apply" aria-label={`Apply for ${s.t}`} />
               </article>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Campus strip: an accordion, no scrolling */}
+      {/* Leadership message */}
+      <section className="vd-sec vd-lead">
+        <div className="vd-wrap vd-lead-grid">
+          <div className="vd-lead-photo">
+            <Image src={`${IMG}/t12.webp`} alt={ALT.t12} fill sizes="(max-width: 900px) 80vw, 30vw" unoptimized />
+          </div>
+          <div>
+            <p className="vd-kicker">From the Vice Chancellor</p>
+            <blockquote>
+              We do not measure ourselves by the size of our campus. We measure ourselves by what our graduates build, mend and
+              lead once they leave it.
+            </blockquote>
+            <p className="vd-lead-sign">
+              <strong>Prof. Arjun Menon</strong>
+              Vice Chancellor, Veridane University
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Campus strip */}
       <section id="campus" className="vd-camp" aria-label="Campus life">
         <div className="vd-wrap vd-camp-head">
           <p className="vd-kicker">Campus life</p>
@@ -168,6 +247,24 @@ export default function VeridaneHome() {
               <figcaption>{c.t}</figcaption>
             </figure>
           ))}
+        </div>
+      </section>
+
+      {/* News and events */}
+      <section className="vd-sec vd-news">
+        <div className="vd-wrap">
+          <p className="vd-kicker">News and events</p>
+          <h2 className="vd-h2">What is happening on campus.</h2>
+          <div className="vd-news-grid">
+            {news.map((n) => (
+              <article key={n.t}>
+                <time>{n.d}</time>
+                <em>{n.tag}</em>
+                <h3>{n.t}</h3>
+                <p>{n.x}</p>
+              </article>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -190,6 +287,18 @@ export default function VeridaneHome() {
                   </span>
                 </figcaption>
               </figure>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Partners */}
+      <section className="vd-partners" aria-label="Partners and accreditation">
+        <div className="vd-wrap">
+          <p>Recognised by and working with</p>
+          <div>
+            {partners.map((p) => (
+              <span key={p}>{p}</span>
             ))}
           </div>
         </div>

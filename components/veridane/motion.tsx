@@ -14,6 +14,17 @@ const TARGETS = [
   ".vd-why-photos .vd-ph",
   ".vd-camp-strip",
   ".vd-final-in > *",
+  ".vd-vision .vd-wrap > *",
+  ".vd-pillars article",
+  ".vd-timeline li",
+  ".vd-pg",
+  ".vd-team-grid article",
+  ".vd-res-grid article",
+  ".vd-res-nums > div",
+  ".vd-sch-rows article",
+  ".vd-lead-grid > *",
+  ".vd-news-grid article",
+  ".vd-partners .vd-wrap > *",
 ].join(",");
 
 /* Scroll reveal. Adds a class to the root, tags targets, and flips them on as they enter the screen. */

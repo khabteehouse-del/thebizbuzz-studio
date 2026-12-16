@@ -35,6 +35,18 @@ export const demos: Demo[] = [
     tags: ["Scroll wash animation", "Instant price estimator", "Before and after slider", "Call and quote bar", "Chat helper"],
   },
   {
+    id: "glossworks",
+    name: "GLOSSWORKS Mobile Detailing",
+    category: "Mobile car detailing, USA",
+    blurb:
+      "A scroll-driven car detailing site: scroll and one muddy performance sedan is polished to a mirror finish in front of you, with a live shine meter, 16 close-up detail shots, instant price estimator, monthly wash club and ZIP check.",
+    image: "/images/demos/glossworks.webp",
+    href: "/glossworks",
+    raw: true,
+    featured: "Featured 3D web",
+    tags: ["Scroll to polish animation", "Live shine meter", "Instant price estimator", "Before and after slider", "Monthly wash club", "ZIP coverage check"],
+  },
+  {
     id: "alder-ash",
     name: "Alder & Ash",
     category: "Restaurant, modern continental",

@@ -17,6 +17,31 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "what-are-ai-agents-ey-survey-agent-failures-december-2026",
+    title: "What Are AI Agents? EY Survey Finds 99% of Firms Using Them Had a Failure or Near Miss",
+    description:
+      "What are AI agents, and are they safe to trust with business decisions? A new EY survey of 1,754 leaders says 99% of firms using AI agents had a failure or near miss, and only 6% can reliably catch and undo mistakes.",
+    date: "2026-12-16",
+    updated: "2026-12-16",
+    readTime: "3 min read",
+    tags: ["What Are AI Agents", "AI Agents", "Agentic AI", "Best AI Agents", "Agentic AI vs Generative AI", "AI Receptionist for Small Business"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    body: [
+      "What are AI agents, and can you trust them with real work? A new EY survey says most companies already have, and almost all of them have seen an agent go wrong. EY asked 1,754 senior leaders at organizations that use AI agents, and 99% reported at least one issue or near miss in the past 12 months that needed intervention or a fix. Axios first reported the research on December 3, 2026, and Fortune covered the full report on December 11.",
+      "So what are AI agents in plain English? A generative AI chatbot answers a question when you ask it. Agentic AI is different: you give an agent a goal, and it plans the steps and acts, such as approving a refund, updating a record or starting a payment. That is why the question of agentic AI vs generative AI matters for risk. A chatbot that writes a bad sentence is an annoyance. An agent that takes a bad action can cost money.",
+      "What did the survey find? According to Fortune, EY worked with Oxford Economics and surveyed leaders at organizations with at least $250 million in annual revenue or budget. About 41% let agents make or approve material business decisions, and roughly one in five let them start financial transactions, Axios reports. Some 53% reported an issue with real consequences, such as data exposure, a privacy breach or an incorrect action that took effect. Only 6% said they have what EY calls an \"agentic chain of control\", meaning they can monitor agents, spot runaway behavior and recover from wrong actions across most or all of them. Slightly less than half of CEOs said they could immediately halt an agent if something went wrong.",
+      "Are the 99% as scary as they sound? Fortune notes that the figure includes mistakes caught before they had any effect, and the survey did not measure how serious each one was. Atul Arya of Blackstraw told Fortune that most failures are not dramatic. In his words, an agent usually does something slightly outside what it should, such as approving refunds that do not fully meet policy, and keeps doing it until someone notices. He added that the cause is usually poor data, too much access or no clear owner, not the model itself.",
+      "Does oversight slow things down? EY says the opposite. Joe Depa, EY's global chief innovation officer, told Axios that governance is \"the accelerator\", not the brake. Fortune reports that organizations with connected controls were more likely to report time or cost savings from agents, 64% versus 39%, although EY stresses this is a link and not proof of cause. Axios adds that those organizations were twice as likely to trust agents with financial transactions. Depa also said many firms struggle to see returns because they did not change their processes, and that using expensive models for simple jobs such as meeting notes drives up bills.",
+      "What should you look for in the best AI agents? Fortune's experts point to narrow, well-defined jobs with clear rules, such as claims processing or expense handling, rather than automating everything at once. They also suggest starting with a human checking the agent's work and moving to lighter supervision only as accuracy proves itself. Gartner's Anushree Verma predicts the average Fortune 500 company will run more than 150,000 agents by 2028, up from fewer than 15 in 2025. The same logic applies to autonomous AI agents and to everyday artificial intelligence tools such as ChatGPT, Claude AI and Gemini AI.",
+      "What this means for businesses: if you use AI agents, or plan to add an AI receptionist for small business use, treat each one like a new hire with limited access. Give it one clear job, only the data and permissions that job needs, and a named person who owns its decisions. Keep a human approval step for refunds, payments and anything customers will rely on, and make sure you can switch the agent off quickly. Good prompt engineering helps, but access limits and monitoring matter more. Teams using AI coding agents should apply the same rule to code and credentials. Clear, accurate service pages, prices and contact details, the basics of GEO and AEO, also help AI assistants describe your business correctly while you keep agents on a short leash.",
+    ],
+    sources: [
+      { label: "Axios: Exclusive: AI agents are outrunning corporate guardrails", url: "https://axios.com/2026/12/03/ey-ai-agents-governance-failures-survey" },
+      { label: "Fortune: 41% of companies let AI agents approve major decisions. Only 6% can reliably catch and undo mistakes", url: "https://fortune.com/2026/12/11/ai-agents-ey-survey-near-misses-controls/" },
+      { label: "Runtime Wire: EY survey finds 6% of respondents report connected AI agent controls", url: "https://runtimewire.com/article/only-6-of-organizations-can-monitor-detect-and-undo-their-ai-agents-ey-finds" },
+    ],
+  },
+  {
     slug: "ai-agents-blocked-jpmorgan-banks-december-2026",
     title: "AI Agents Blocked: Why JPMorgan and Other Banks Are Shutting Out Outside Agents",
     description:

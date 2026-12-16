@@ -34,7 +34,7 @@
   margin: 0;
   line-height: 1.08;
 }
-.vd-root p {
+.vd-root :where(p) {
   margin: 0;
 }
 .vd-wrap {
@@ -2366,5 +2366,36 @@
   .vd-adm::before {
     left: 1rem;
     right: auto;
+  }
+}
+
+/* ================= Round 7: spacing and photo fixes ================= */
+.vd-steps {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-bottom: 0;
+}
+.vd-steps li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  min-width: 0;
+}
+.vd-steps h3,
+.vd-steps p {
+  overflow-wrap: anywhere;
+}
+.vd-dates {
+  margin-top: 3rem;
+}
+.vd-team-photo img {
+  object-position: 50% 6%;
+}
+.vd-lead-photo img {
+  object-position: 50% 15%;
+}
+@media (max-width: 900px) {
+  .vd-steps {
+    grid-template-columns: minmax(0, 1fr);
   }
 }

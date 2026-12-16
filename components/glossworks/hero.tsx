@@ -4,12 +4,13 @@ import { useEffect, useRef, useState } from "react";
 import type { CSSProperties } from "react";
 import { PHONE, TEL, stages } from "./data";
 
-/* What the page says at each stage of the polish. */
-const says: string[][] = [
-  ["We bring", "the van,", "the water,", "the power", "to your", "driveway."],
-  ["Foam, lift", "and rinse.", "No queue.", "No trip to", "a car wash."],
-  ["Hand polished,", "panel by panel.", "Every corner."],
-  ["Showroom", "shine.", "At your", "door."],
+/* What the page says. The first line is a single big opener, then one block per stage of the polish. */
+const says: { k: string; lines: string[] }[] = [
+  { k: "", lines: ["We come to you."] },
+  { k: "01 Muddy", lines: ["We bring", "the van,", "the water,", "the power", "to your", "driveway."] },
+  { k: "02 Lifting", lines: ["Foam, lift", "and rinse.", "No queue.", "No trip to", "a car wash."] },
+  { k: "03 Polishing", lines: ["Hand polished,", "panel by panel.", "Every corner."] },
+  { k: "04 Mirror", lines: ["Showroom", "shine.", "At your", "door."] },
 ];
 
 /*
@@ -38,14 +39,15 @@ export function GwHero() {
       const shine = Math.min(1, Math.max(0, (p - 0.05) / 0.82));
       const pct = Math.round(shine * 100);
       const ns = pct < 12 ? 0 : pct < 50 ? 1 : pct < 92 ? 2 : 3;
+      const si = pct < 5 ? 0 : pct < 26 ? 1 : pct < 52 ? 2 : pct < 92 ? 3 : 4;
       s.style.setProperty("--s", shine.toFixed(4));
       s.style.setProperty("--p", p.toFixed(4));
       s.style.setProperty("--w", `${(shine * 120 - 10).toFixed(2)}%`);
       s.dataset.stage = String(ns);
       if (num.current) num.current.textContent = String(pct).padStart(2, "0");
-      if (ns !== cur.current) {
-        cur.current = ns;
-        setSt(ns);
+      if (si !== cur.current) {
+        cur.current = si;
+        setSt(si);
       }
     };
 
@@ -69,10 +71,11 @@ export function GwHero() {
         <div className="gw-glow" aria-hidden />
 
         <div className="gw-hero-grid">
+          <p className="gw-eyebrow">
+            <span /> Mobile detailing &middot; Phoenix Valley, Arizona
+          </p>
+
           <div className="gw-hero-left">
-            <p className="gw-eyebrow">
-              <span /> Mobile detailing &middot; Phoenix Valley, Arizona
-            </p>
             <h1 className="gw-h1">
               <span className="gw-h1-a">Mud in.</span>
               <span className="gw-h1-b">Mirror out.</span>
@@ -95,14 +98,20 @@ export function GwHero() {
 
           <div className="gw-hero-right">
             <div className="gw-says">
-              {says.map((lines, i) => (
-                <p key={i} className="gw-say" data-st={i < st ? "past" : i === st ? "now" : "next"} aria-hidden={i !== st}>
-                  {lines.map((l, j) => (
+              {says.map((blk, i) => (
+                <div
+                  key={i}
+                  className={`gw-say ${i === 0 ? "gw-say-intro" : ""}`}
+                  data-st={i < st ? "past" : i === st ? "now" : "next"}
+                  aria-hidden={i !== st}
+                >
+                  {blk.k && <span className="gw-say-k">{blk.k}</span>}
+                  {blk.lines.map((l, j) => (
                     <span key={l} className="gw-ext" data-t={l} style={{ "--d": `${j * 85}ms` } as CSSProperties}>
                       <b>{l}</b>
                     </span>
                   ))}
-                </p>
+                </div>
               ))}
             </div>
 

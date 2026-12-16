@@ -22,6 +22,12 @@ export function Hero() {
             <span className="ls-glow g2" aria-hidden />
             <span className="ls-glow g3" aria-hidden />
             <span className="ls-glow g4" aria-hidden />
+            <div className="ls-mist" aria-hidden>
+              <b className="veil" />
+              {[0, 1, 2, 3, 4, 5, 6, 7, 8].map((n) => (
+                <i key={n} className={`wisp w${n}`} />
+              ))}
+            </div>
           </div>
         </div>
         <div className="ls-hero-wash" aria-hidden />

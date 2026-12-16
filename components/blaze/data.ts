@@ -72,3 +72,9 @@ export const areas = [
   "Tampa", "Brandon", "Riverview", "Wesley Chapel", "Lutz", "Land O' Lakes",
   "Clearwater", "St. Petersburg", "Largo", "Plant City", "Apollo Beach", "Odessa",
 ];
+
+export const crew = [
+  { name: "Jade R.", role: "Crew lead", note: "Soft-wash certified" },
+  { name: "Marco D.", role: "Senior technician", note: "Roofs and pool cages" },
+  { name: "Eli K.", role: "Technician", note: "Decks and fine detail" },
+];

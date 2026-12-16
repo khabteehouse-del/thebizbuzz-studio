@@ -2,7 +2,7 @@ import { BzHero } from "@/components/blaze/hero";
 import { BzCompare } from "@/components/blaze/compare";
 import { BzEstimator } from "@/components/blaze/estimator";
 import { BzQuoteForm } from "@/components/blaze/quote-form";
-import { PHONE, TEL, areas, numbers, reviews, services, steps } from "@/components/blaze/data";
+import { PHONE, TEL, areas, crew, numbers, reviews, services, steps } from "@/components/blaze/data";
 
 export default function BlazePage() {
   return (
@@ -141,6 +141,31 @@ export default function BlazePage() {
         </div>
       </section>
 
+      {/* Crew */}
+      <section className="bz-section bz-crew" id="crew">
+        <div className="bz-wrap">
+          <p className="bz-tag bz-reveal">06 / The crew</p>
+          <h2 className="bz-title bz-reveal">
+            Meet the crew. <em>They bring the blast.</em>
+          </h2>
+          <p className="bz-body bz-reveal">
+            Same friendly faces on every job. Trained on every surface, insured, and proud of the finish line.
+          </p>
+          <div className="bz-crew-banner bz-reveal">
+            <div className="bz-crew-photo" role="img" aria-label="Three smiling Blaze crew members beside the work truck" />
+            <div className="bz-crew-plaques">
+              {crew.map((c) => (
+                <div key={c.name} className="bz-plaque">
+                  <b>{c.name}</b>
+                  <span>{c.role}</span>
+                  <small>{c.note}</small>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Areas */}
       <section className="bz-section bz-areas" id="areas">
         <div className="bz-wrap bz-areas-grid">
@@ -155,7 +180,7 @@ export default function BlazePage() {
             </span>
           </div>
           <div>
-            <p className="bz-tag bz-reveal">06 / Where we work</p>
+            <p className="bz-tag bz-reveal">07 / Where we work</p>
             <h2 className="bz-title bz-reveal">
               All over <em>Tampa Bay.</em>
             </h2>
@@ -175,7 +200,7 @@ export default function BlazePage() {
       <section className="bz-section bz-quote" id="quote">
         <div className="bz-wrap bz-quote-grid">
           <div>
-            <p className="bz-tag bz-reveal">07 / Free quote</p>
+            <p className="bz-tag bz-reveal">08 / Free quote</p>
             <h2 className="bz-title bz-reveal">
               Ready for the <em>big clean?</em>
             </h2>

@@ -970,13 +970,72 @@ html:has(.bz-root) {
   font-size: 0.85rem;
 }
 
+
+/* ---------- crew ---------- */
+.bz-crew {
+  margin-top: -3.4vw;
+  padding-top: calc(3.4vw + clamp(4.5rem, 9vw, 8rem));
+  background:
+    radial-gradient(50rem 28rem at 12% 0%, rgba(24, 212, 232, 0.16), transparent 62%),
+    radial-gradient(40rem 24rem at 92% 100%, rgba(255, 106, 26, 0.16), transparent 62%),
+    #0f191d;
+  clip-path: polygon(0 0, 100% 3.4vw, 100% 100%, 0 100%);
+  z-index: 8;
+}
+.bz-crew-banner {
+  position: relative;
+  margin-top: 2.4rem;
+}
+.bz-crew-photo {
+  aspect-ratio: 16 / 9;
+  background: url("/images/blaze/crew.webp") 50% 20% / cover no-repeat;
+  box-shadow: 0 0 0 3px var(--bz-steel2), 0 36px 70px -24px rgba(0, 0, 0, 0.8);
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 36px), calc(100% - 36px) 100%, 0 100%);
+}
+.bz-crew-plaques {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: -3.2rem 2rem 0;
+}
+.bz-plaque {
+  display: grid;
+  gap: 0.1rem;
+  padding: 1rem 1.3rem 1.1rem;
+  background: var(--bz-ink);
+  box-shadow: inset 5px 0 0 var(--bz-orange), 0 18px 30px -14px rgba(0, 0, 0, 0.7);
+  clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%);
+}
+.bz-plaque:nth-child(even) {
+  box-shadow: inset 5px 0 0 var(--bz-aqua), 0 18px 30px -14px rgba(0, 0, 0, 0.7);
+}
+.bz-plaque b {
+  font-family: var(--bz-display), Impact, sans-serif;
+  font-weight: 900;
+  font-size: 1.9rem;
+  line-height: 1;
+  text-transform: uppercase;
+}
+.bz-plaque span {
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--bz-aqua);
+}
+.bz-plaque small {
+  color: var(--bz-mute);
+  font-size: 0.92rem;
+}
+
 /* ---------- areas ---------- */
 .bz-areas {
   margin-top: -3.4vw;
   padding-top: calc(3.4vw + clamp(4.5rem, 9vw, 8rem));
   background: var(--bz-steel);
-  clip-path: polygon(0 0, 100% 3.4vw, 100% 100%, 0 100%);
-  z-index: 8;
+  clip-path: polygon(0 3.4vw, 100% 0, 100% 100%, 0 100%);
+  z-index: 9;
 }
 .bz-areas-grid {
   display: grid;
@@ -1068,8 +1127,8 @@ html:has(.bz-root) {
     radial-gradient(40rem 24rem at 12% 90%, rgba(255, 106, 26, 0.22), transparent 70%),
     radial-gradient(48rem 26rem at 90% 8%, rgba(24, 212, 232, 0.2), transparent 65%),
     #0d1f25;
-  clip-path: polygon(0 3.4vw, 100% 0, 100% 100%, 0 100%);
-  z-index: 9;
+  clip-path: polygon(0 0, 100% 3.4vw, 100% 100%, 0 100%);
+  z-index: 10;
 }
 .bz-quote-grid {
   display: grid;
@@ -1205,7 +1264,7 @@ html:has(.bz-root) {
 /* ---------- footer ---------- */
 .bz-footer {
   position: relative;
-  z-index: 10;
+  z-index: 11;
   padding: 4rem 0 6.5rem;
   background: #0a0d0f;
 }
@@ -1493,6 +1552,13 @@ html:has(.bz-root) {
   .bz-steps,
   .bz-rev-grid {
     grid-template-columns: 1fr;
+  }
+  .bz-crew-photo {
+    aspect-ratio: 16 / 10;
+  }
+  .bz-crew-plaques {
+    grid-template-columns: 1fr;
+    margin: 1rem 0 0;
   }
   .bz-form-row {
     grid-template-columns: 1fr;

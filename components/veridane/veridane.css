@@ -1316,3 +1316,153 @@
     min-height: 0;
   }
 }
+
+/* ================= Round 3: new colour tones ================= */
+.vd-stats {
+  background: linear-gradient(115deg, #0a3140 0%, #14566b 50%, #2a7f94 100%);
+}
+#programmes {
+  background: linear-gradient(180deg, #f6f8fb 0%, #e2f3f0 100%);
+}
+.vd-fac:hover {
+  background: linear-gradient(160deg, #d3efe9 0%, #a9ddd3 100%);
+}
+.vd-trans-navy {
+  background: linear-gradient(140deg, #1a2467 0%, #3c52b0 100%);
+}
+.vd-trans-white {
+  background: linear-gradient(180deg, #ffffff 0%, #e5f4f1 100%);
+}
+.vd-trans-red {
+  background: linear-gradient(140deg, #cf3a52 0%, #8a1a35 100%);
+}
+.vd-why {
+  background: radial-gradient(900px 500px at 85% 10%, #cfd6f7 0%, transparent 60%),
+    linear-gradient(180deg, #eceefc 0%, #d4daf5 100%);
+}
+.vd-adm {
+  background: radial-gradient(800px 420px at 10% 0%, #c9ece6 0%, transparent 60%),
+    linear-gradient(180deg, #ffffff 0%, #eef8f6 100%);
+}
+.vd-sch {
+  background: linear-gradient(200deg, #f6f8fb 0%, #dde3f8 100%);
+}
+.vd-sch-grid article:nth-child(1) {
+  background: linear-gradient(150deg, #1a2467 0%, #4b63c9 100%);
+}
+.vd-sch-grid article:nth-child(2) {
+  background: linear-gradient(150deg, #0e4a5a 0%, #34a6ad 100%);
+}
+.vd-sch-grid article:nth-child(3) {
+  background: linear-gradient(150deg, #243b6b 0%, #6f86c4 100%);
+}
+.vd-camp {
+  background: linear-gradient(180deg, #ffffff 0%, #e8f5f2 100%);
+}
+.vd-voices {
+  background: linear-gradient(170deg, #cdd5f4 0%, #dfe6f8 55%, #f6f8fb 100%);
+}
+.vd-final {
+  background: radial-gradient(700px 360px at 80% 0%, rgba(70, 190, 180, 0.5) 0%, transparent 65%),
+    linear-gradient(120deg, #141c52 0%, #1f2f84 50%, #14707f 100%);
+}
+.vd-steps li:nth-child(1) {
+  background: linear-gradient(160deg, #7fdccf 0%, #2f9aa8 100%);
+}
+.vd-steps li:nth-child(2) {
+  background: linear-gradient(160deg, #2f9aa8 0%, #3a68b8 100%);
+}
+.vd-steps li:nth-child(3) {
+  background: linear-gradient(160deg, #3a58b8 0%, #232c78 100%);
+}
+.vd-steps li:nth-child(4) {
+  background: linear-gradient(160deg, #232c78 0%, #14305a 55%, #a3203a 150%);
+}
+
+/* ================= Round 3: moving gradients ================= */
+.vd-stats,
+.vd-final,
+.vd-why,
+.vd-voices,
+.vd-adm,
+.vd-sch,
+.vd-trans > div,
+.vd-sch-grid article,
+.vd-steps li {
+  background-size: 220% 220%;
+  animation: vd-drift 12s ease-in-out infinite alternate;
+}
+.vd-trans-navy,
+.vd-steps li:nth-child(2n) {
+  animation-duration: 15s;
+}
+.vd-sch-grid article:nth-child(2) {
+  animation-delay: -4s;
+}
+.vd-sch-grid article:nth-child(3) {
+  animation-delay: -8s;
+}
+@keyframes vd-drift {
+  0% {
+    background-position: 0% 30%;
+  }
+  100% {
+    background-position: 100% 70%;
+  }
+}
+
+/* ================= Round 3: scroll reveal ================= */
+.vd-js [data-vd] {
+  opacity: 0;
+  transform: translateY(36px);
+  transition: opacity 0.8s ease, transform 0.9s cubic-bezier(0.2, 0.8, 0.25, 1);
+  transition-delay: calc(var(--i, 0) * 110ms);
+}
+.vd-js [data-vd].vd-in {
+  opacity: 1;
+  transform: none;
+}
+.vd-js .vd-trans > div[data-vd]:nth-child(odd) {
+  transform: translateX(-40px);
+}
+.vd-js .vd-trans > div[data-vd]:nth-child(even) {
+  transform: translateX(40px);
+}
+.vd-js .vd-trans > div[data-vd].vd-in {
+  transform: none;
+}
+.vd-js .vd-steps li[data-vd] {
+  transform: translateY(90px) scale(0.96);
+  transition-delay: calc(var(--i, 0) * 220ms);
+}
+.vd-js .vd-steps li[data-vd].vd-in {
+  transform: none;
+}
+.vd-js .vd-camp-strip[data-vd] {
+  transform: scaleX(0.92);
+  transform-origin: left center;
+}
+.vd-js .vd-camp-strip[data-vd].vd-in {
+  transform: none;
+}
+.vd-js .vd-fac[data-vd].vd-in:hover {
+  transform: translateY(-6px);
+  transition-delay: 0s;
+}
+.vd-js .vd-sch-grid article[data-vd].vd-in:hover {
+  transform: translateY(-6px);
+  transition-delay: 0s;
+}
+
+/* step badges pulse once the step has landed */
+.vd-steps li.vd-in b {
+  animation: vd-pop 0.7s cubic-bezier(0.2, 1.4, 0.4, 1) calc(var(--i, 0) * 220ms + 500ms) both;
+}
+@keyframes vd-pop {
+  0% {
+    transform: scale(0.2) rotate(-90deg);
+  }
+  100% {
+    transform: none;
+  }
+}

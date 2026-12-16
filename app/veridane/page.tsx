@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { VdHero } from "@/components/veridane/hero";
+import { VdMotion } from "@/components/veridane/motion";
 import {
   ALT,
   IMG,
@@ -23,6 +24,7 @@ const ICONS: Record<string, string> = {
 export default function VeridaneHome() {
   return (
     <>
+      <VdMotion />
       <VdHero />
 
       {/* Numbers */}

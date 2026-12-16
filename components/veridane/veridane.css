@@ -1195,3 +1195,124 @@
     justify-content: center;
   }
 }
+
+/* ---------- Fresh gradients, a different tone for each section ---------- */
+.vd-stats {
+  background: linear-gradient(115deg, #0f2547 0%, #14305a 45%, #21589a 100%);
+}
+#programmes {
+  background: linear-gradient(180deg, #f6f8fb 0%, #e6f0fa 100%);
+}
+.vd-fac {
+  background: linear-gradient(160deg, #ffffff 0%, #f0f6fc 100%);
+}
+.vd-fac:hover {
+  background: linear-gradient(160deg, #dcebf8 0%, #bfdaf3 100%);
+}
+.vd-trans-navy {
+  background: linear-gradient(140deg, #0f2547 0%, #1d4a85 100%);
+}
+.vd-trans-white {
+  background: linear-gradient(180deg, #ffffff 0%, #eef5fc 100%);
+}
+.vd-trans-red {
+  background: linear-gradient(140deg, #c43048 0%, #8f1c2e 100%);
+}
+.vd-why {
+  background: radial-gradient(900px 500px at 85% 10%, #b7d6f3 0%, transparent 60%),
+    linear-gradient(180deg, #e8f2fb 0%, #cfe3f6 100%);
+}
+.vd-adm {
+  background: radial-gradient(800px 420px at 10% 0%, #d6e8f8 0%, transparent 60%),
+    linear-gradient(180deg, #ffffff 0%, #f1f7fd 100%);
+}
+.vd-sch {
+  background: linear-gradient(200deg, #f6f8fb 0%, #dcebf8 100%);
+}
+.vd-sch-grid article:nth-child(1) {
+  background: linear-gradient(150deg, #14305a 0%, #2a6bb3 100%);
+}
+.vd-sch-grid article:nth-child(2) {
+  background: linear-gradient(150deg, #1b3f73 0%, #4a90d6 100%);
+}
+.vd-sch-grid article:nth-child(3) {
+  background: linear-gradient(150deg, #0d1f3a 0%, #1d4a85 100%);
+}
+.vd-sch-grid article:hover {
+  filter: brightness(1.12);
+}
+.vd-camp {
+  background: linear-gradient(180deg, #ffffff 0%, #eaf3fb 100%);
+}
+.vd-voices {
+  background: linear-gradient(170deg, #c4dcf3 0%, #dcebf8 55%, #f6f8fb 100%);
+}
+.vd-final {
+  background: radial-gradient(700px 360px at 80% 0%, rgba(95, 168, 232, 0.55) 0%, transparent 65%),
+    linear-gradient(120deg, #0d1f3a 0%, #14305a 50%, #1f5ca3 100%);
+}
+.vd-foot {
+  background: linear-gradient(180deg, #0d1f3a 0%, #081529 100%);
+}
+.vd-apply {
+  background: linear-gradient(180deg, #e8f2fb 0%, #f6f8fb 60%);
+}
+
+/* ---------- Admissions: a rising staircase of gradient steps ---------- */
+.vd-steps {
+  align-items: end;
+  gap: 1.1rem;
+  position: relative;
+}
+.vd-steps li {
+  border-top: 0;
+  padding: 1.6rem 1.5rem 1.8rem;
+  min-height: 15rem;
+  color: #fff;
+  clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 22px, 100% 100%, 0 100%);
+}
+.vd-steps li:nth-child(1) {
+  min-height: 13rem;
+  background: linear-gradient(160deg, #7dbbf0 0%, #3f86cf 100%);
+}
+.vd-steps li:nth-child(2) {
+  min-height: 15.5rem;
+  background: linear-gradient(160deg, #3f86cf 0%, #24609f 100%);
+}
+.vd-steps li:nth-child(3) {
+  min-height: 18rem;
+  background: linear-gradient(160deg, #24609f 0%, #14305a 100%);
+}
+.vd-steps li:nth-child(4) {
+  min-height: 20.5rem;
+  background: linear-gradient(160deg, #14305a 0%, #0d1f3a 60%, #8f1c2e 140%);
+}
+.vd-steps b {
+  display: inline-grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  font-size: 1.15rem;
+  letter-spacing: 0.04em;
+  color: var(--vd-navy);
+  -webkit-text-stroke: 0;
+  background: #fff;
+  border-radius: 50%;
+}
+.vd-steps h3 {
+  color: #fff;
+  margin-top: 1.1rem;
+}
+.vd-steps p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.97rem;
+}
+@media (max-width: 900px) {
+  .vd-steps {
+    align-items: stretch;
+  }
+  .vd-steps li,
+  .vd-steps li:nth-child(n) {
+    min-height: 0;
+  }
+}

@@ -347,7 +347,8 @@ html:has(.gw-root) { scroll-behavior: smooth; }
 /* Hero v2: heading and car on the left, cinematic words and meter on the right */
 .gw-hero-grid { position: relative; z-index: 2; width: min(1400px, 100%); display: grid; grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr); gap: 0 clamp(24px, 4vw, 70px); align-items: center; }
 .gw-hero-left { display: grid; gap: 14px; justify-items: start; min-width: 0; }
-.gw-hero-left .gw-h1 { font-size: clamp(2.5rem, 6.6vw, 6rem); line-height: 0.98; }
+.gw-hero-left .gw-h1 { font-size: clamp(2.2rem, 5.3vw, 5rem); line-height: 0.98; }
+.gw-hero-left .gw-h1 span { white-space: nowrap; }
 .gw-hero-left .gw-card { width: min(100%, calc((100svh - 350px) * 1.7778)); min-width: min(100%, 320px); }
 .gw-hero-right { display: grid; gap: clamp(18px, 3vh, 34px); align-content: center; min-width: 0; }
 .gw-hero-right .gw-hud { width: 100%; flex-direction: column; align-items: stretch; gap: 18px; }

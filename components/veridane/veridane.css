@@ -1512,3 +1512,13 @@
 .vd-fac:hover li::before {
   background: #fff;
 }
+
+/* Banner has no card in front of it. Heading kept for screen readers only. */
+.vd-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

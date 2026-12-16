@@ -15,14 +15,14 @@ export function GwCrew() {
         <h2 className="gw-title gw-reveal">
           The team that <em>comes to you.</em>
         </h2>
-        <div className="gw-crew-hero gw-reveal">
+        <div className="gw-crew-hero gw-reveal" data-gw-zoom>
           <img src="/images/glossworks/crew-group.webp" alt="The GLOSSWORKS crew in front of the van" loading="lazy" decoding="async" />
           <i className="gw-crew-sheen" aria-hidden />
         </div>
         <ul className="gw-crew-row">
           {crew.map((c, i) => (
             <li key={c.n} className="gw-crew-card gw-reveal" style={{ "--i": i } as React.CSSProperties}>
-              <div className="gw-crew-ph">
+              <div className="gw-crew-ph" data-gw-zoom>
                 <img src={`/images/glossworks/${c.img}.webp`} alt={`${c.n}, ${c.role}`} loading="lazy" decoding="async" />
               </div>
               <div className="gw-crew-tx">

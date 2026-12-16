@@ -1466,3 +1466,49 @@
     transform: none;
   }
 }
+
+/* ================= Round 4: DentiVue indigo strip, calmer programmes ================= */
+.vd-stats {
+  background: linear-gradient(180deg, #26266e 0%, #37338e 100%);
+  animation: none;
+  background-size: auto;
+}
+.vd-stats-grid > div {
+  border-left-color: #8f8ae0;
+}
+.vd-stats-grid span {
+  color: #d9d7f6;
+}
+#programmes {
+  background: linear-gradient(180deg, #f6f7fd 0%, #eceefb 100%);
+}
+.vd-fac {
+  background: #fff;
+  border: 1px solid #e0e3f6;
+  border-top: 5px solid #37338e;
+  box-shadow: 0 14px 34px -26px rgba(38, 38, 110, 0.5);
+}
+.vd-fac svg {
+  color: #37338e;
+}
+.vd-fac em {
+  color: #6a66c4;
+}
+.vd-fac li::before {
+  background: #8f8ae0;
+}
+.vd-fac:hover {
+  background: linear-gradient(180deg, #26266e 0%, #37338e 100%);
+  border-top-color: #b3263a;
+  color: #e6e5fa;
+}
+.vd-fac:hover h3,
+.vd-fac:hover svg {
+  color: #fff;
+}
+.vd-fac:hover em {
+  color: #b9b6f2;
+}
+.vd-fac:hover li::before {
+  background: #fff;
+}

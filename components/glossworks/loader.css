@@ -1,0 +1,16 @@
+.gwl { position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center; background: radial-gradient(circle at 50% 42%, #0b1630 0%, #05070b 62%); transition: opacity 0.7s ease, visibility 0.7s; animation: gwlFail 0.7s ease 4s forwards; }
+.gwl.is-out { opacity: 0; visibility: hidden; }
+@keyframes gwlFail { to { opacity: 0; visibility: hidden; } }
+.gwl-in { display: grid; justify-items: center; gap: 14px; }
+.gwl-mark { position: relative; display: grid; place-items: center; animation: gwlPop 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both; filter: drop-shadow(0 0 28px rgba(28, 107, 255, 0.55)); }
+.gwl-ring { position: absolute; inset: -14px; border-radius: 28px; border: 1px solid rgba(120, 170, 255, 0.45); animation: gwlRing 1.8s ease-out infinite; }
+@keyframes gwlPop { from { opacity: 0; transform: scale(0.6) rotate(-8deg); } to { opacity: 1; transform: none; } }
+@keyframes gwlRing { from { opacity: 0.8; transform: scale(0.9); } to { opacity: 0; transform: scale(1.35); } }
+.gwl-word { margin: 0; display: flex; font-family: var(--gw-display), sans-serif; font-weight: 800; font-size: clamp(1.5rem, 6vw, 2.2rem); letter-spacing: 0.04em; animation: gwlUp 0.8s ease 0.35s both; }
+.gwl-word b { font-weight: 800; background: linear-gradient(180deg, #fff, #9aa5b8 55%, #e9eef7); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.gwl-word i { font-style: normal; color: #3fa6ff; }
+.gwl-sub { margin: 0; font-family: var(--gw-sans), sans-serif; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.34em; text-transform: uppercase; color: #6b7894; animation: gwlUp 0.8s ease 0.5s both; }
+.gwl-bar { margin-top: 12px; width: min(220px, 60vw); height: 3px; border-radius: 3px; background: rgba(255, 255, 255, 0.1); overflow: hidden; animation: gwlUp 0.6s ease 0.6s both; }
+.gwl-bar span { display: block; height: 100%; width: 100%; transform-origin: left; transform: scaleX(0); background: linear-gradient(90deg, #1c6bff, #8fd0ff, #fff); animation: gwlFill 1.4s cubic-bezier(0.5, 0, 0.2, 1) 0.5s forwards; box-shadow: 0 0 14px #3fa6ff; }
+@keyframes gwlFill { to { transform: scaleX(1); } }
+@keyframes gwlUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }

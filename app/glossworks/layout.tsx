@@ -5,6 +5,7 @@ import { GwNav } from "@/components/glossworks/nav";
 import { GwFooter } from "@/components/glossworks/footer";
 import { GwChat } from "@/components/glossworks/chat";
 import { GwMotion } from "@/components/glossworks/motion";
+import { GwLoader } from "@/components/glossworks/loader";
 import { PHONE, TEL } from "@/components/glossworks/data";
 
 const display = Unbounded({
@@ -33,6 +34,7 @@ export const viewport: Viewport = {
 export default function GlossworksLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <div className={`gw-root ${display.variable} ${sans.variable}`}>
+      <GwLoader />
       <GwMotion />
       <GwNav />
       <main>{children}</main>

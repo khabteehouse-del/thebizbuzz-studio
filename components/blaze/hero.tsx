@@ -2,7 +2,6 @@
 
 import { useEffect, useRef } from "react";
 import type { CSSProperties } from "react";
-import { PHONE, TEL } from "./data";
 
 const DROPS = Array.from({ length: 16 }, (_, i) => ({
   left: (i * 37) % 100,
@@ -88,14 +87,6 @@ export function BzHero() {
           <p className="bz-lede">
             Driveways, houses, roofs, decks and pool cages. Washed by a local crew, priced up front, guaranteed.
           </p>
-          <div className="bz-cta">
-            <a className="bz-btn bz-btn-fire" href="#quote">
-              <span>Get a free quote</span>
-            </a>
-            <a className="bz-btn bz-btn-ghost" href={`tel:${TEL}`}>
-              <span>Call {PHONE}</span>
-            </a>
-          </div>
         </div>
 
         <div className="bz-hint" aria-hidden>

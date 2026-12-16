@@ -409,3 +409,26 @@ html:has(.gw-root) { scroll-behavior: smooth; }
   .gw-say-k { flex-basis: 100%; margin-bottom: 6px; }
   .gw-say-intro .gw-ext { font-size: clamp(1.3rem, 7vw, 2rem); }
 }
+
+/* ---------- Meet the crew ---------- */
+.gw-crew-hero { position: relative; margin-top: 38px; border-radius: 26px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 30px 80px -30px rgba(28, 107, 255, 0.45); aspect-ratio: 16 / 9; background: #070b14; }
+.gw-crew-hero img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.gw-crew-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 60%, rgba(5, 8, 15, 0.55)); pointer-events: none; }
+.gw-crew-sheen { position: absolute; top: 0; bottom: 0; width: 28%; left: -35%; background: linear-gradient(100deg, transparent, rgba(120, 190, 255, 0.22), transparent); transform: skewX(-14deg); animation: gwCrewSheen 6.5s ease-in-out infinite; pointer-events: none; z-index: 1; }
+@keyframes gwCrewSheen { 0%, 55% { left: -35%; } 100% { left: 130%; } }
+.gw-crew-row { list-style: none; margin: 22px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.gw-crew-card { position: relative; border-radius: 22px; overflow: hidden; border: 1px solid var(--line); background: linear-gradient(180deg, #0f1728, #0a101c); transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s, border-color 0.35s; }
+.gw-crew-card:hover { transform: translateY(-8px); border-color: rgba(63, 166, 255, 0.55); box-shadow: 0 26px 60px -22px rgba(28, 107, 255, 0.7), 0 0 0 1px rgba(63, 166, 255, 0.25); }
+.gw-crew-ph { aspect-ratio: 4 / 5; overflow: hidden; background: #070b14; }
+.gw-crew-ph img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 14%; display: block; transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1); }
+.gw-crew-card:hover .gw-crew-ph img { transform: scale(1.05); }
+.gw-crew-tx { display: grid; gap: 4px; padding: 16px 18px 20px; }
+.gw-crew-tx b { font-family: var(--gw-display), sans-serif; font-size: 0.98rem; font-weight: 700; }
+.gw-crew-tx span { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--blue2); }
+.gw-crew-tx small { font-size: 0.82rem; color: var(--mute); line-height: 1.5; margin-top: 4px; }
+@media (max-width: 959px) {
+  .gw-crew-hero { border-radius: 18px; aspect-ratio: 4 / 3; }
+  .gw-crew-hero img { object-position: 50% 40%; }
+  .gw-crew-row { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; margin-left: -4px; padding: 6px 4px 14px; -webkit-overflow-scrolling: touch; }
+  .gw-crew-card { flex: 0 0 68%; max-width: 280px; scroll-snap-align: start; }
+}

@@ -1,6 +1,7 @@
 import { GwHero } from "@/components/glossworks/hero";
 import { GwCar } from "@/components/glossworks/car";
 import { GwFlare } from "@/components/glossworks/flare";
+import { GwCrew } from "@/components/glossworks/crew";
 import { GwEstimator } from "@/components/glossworks/estimator";
 import { GwBookForm } from "@/components/glossworks/quote-form";
 import { GwZipCheck } from "@/components/glossworks/zip-check";
@@ -251,12 +252,14 @@ export default function GlossworksPage() {
         </div>
       </section>
 
+      <GwCrew />
+
       {/* Book */}
       <section className="gw-section gw-book" id="book">
         <div className="gw-wrap gw-book-grid">
           <div>
             <p className="gw-tag gw-reveal">
-              <i>08</i> Book
+              <i>09</i> Book
             </p>
             <h2 className="gw-title gw-reveal">
               Ready for the <em>mirror finish?</em>

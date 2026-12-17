@@ -17,6 +17,32 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "gemini-notebook-immersive-audio-overviews-december-2026",
+    title: "Gemini Notebook Adds AI Podcasts With Music, Sound Effects and Up to 10 Speakers",
+    description:
+      "What is Gemini Notebook? It is Google's AI research tool, formerly NotebookLM. New Immersive Audio Overviews add music, sound effects and multiple speakers to AI podcasts made from your own documents.",
+    date: "2026-12-17",
+    updated: "2026-12-17",
+    readTime: "3 min read",
+    tags: ["Gemini Notebook", "Gemini AI", "NotebookLM", "Generative AI", "AI Tools", "What Is Prompt Engineering in AI"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    body: [
+      "Gemini Notebook, Google's AI research tool formerly known as NotebookLM, can now turn your documents into audio with music, sound effects and a bigger cast of voices. Google announced Immersive Audio Overviews in beta on December 16, 2026. The company says people have already created more than 250 million Audio Overviews, the podcast-style summaries the tool builds from material you upload.",
+      "What is Gemini Notebook? You add your own sources to a notebook, and the generative AI works from them to produce things like audio and video overviews, slide decks, mind maps, reports, quizzes and infographics. Google's product page says NotebookLM became Gemini Notebook in July 2026. So if you were looking for NotebookLM, this is the same tool under its new name, now tied more closely to the Gemini AI brand.",
+      "What is new in Immersive Audio Overviews? According to 9to5Google, the Studio panel now offers three audio formats: Deep Dive, Brief and Immersive. The Immersive format can include music and soundscapes, up to 10 speakers, more than 80 languages and different accents. The notebook suggests formats based on your sources and shows previews, or you can describe your own with a custom prompt. Android Authority reports that Deep Dive and Brief remain unchanged.",
+      "Who can use it, and when? Google says the feature is rolling out in the coming weeks on web and mobile to eligible consumer, Workspace and Education accounts, for users aged 18 and older. It is a beta, so you may not see it yet. The announcement does not say which paid plans get it or how many Immersive overviews each person can make.",
+      "What is prompt engineering in AI, and why does it matter here? It simply means writing clear instructions so the AI gives you what you want. For a custom audio overview, say who the listener is, how long it should feel, the tone, the language and which points must not be left out. For example, ask for a calm two-person briefing for new staff that explains your returns policy step by step, with little or no music.",
+      "What should you check before sharing one? Listen to the whole thing and compare names, prices, dates and figures with your source documents, because an AI summary can sound confident and still get a detail wrong. Also think about what you upload. Google's product page says organization data is not used to train Gemini Notebook, and that data from individuals is not used for training unless they share feedback. Your own company rules on confidential files still apply.",
+      "What this means for businesses: Gemini Notebook is one of the AI tools that can turn a staff handbook, product guide or long report into something people will listen to on the way to work. Start with one low-risk document, check the audio against it and ask a colleague whether it actually helped before you make more. It is a training and research aid, not a customer service agent, so if you need calls answered and bookings taken, look at an AI receptionist for small business use instead. Whatever you use, clear and accurate source material, including the service pages on your website, gives artificial intelligence a much better chance of describing your business correctly, which is also the core of GEO and AEO.",
+    ],
+    sources: [
+      { label: "Google: Make learning more engaging with Immersive Audio Overviews in Gemini Notebook", url: "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/" },
+      { label: "9to5Google: Gemini Notebook rolling out Immersive Audio Overviews with music, up to 10 speakers", url: "https://9to5google.com/2026/12/16/gemini-notebook-immersive-audio-overviews/" },
+      { label: "Android Authority: Google adds music and sound effects to Gemini Notebook's AI podcasts", url: "https://www.androidauthority.com/immersive-audio-overviews-gemini-notebook-rollout-3747370/" },
+      { label: "Google: Gemini Notebook product page", url: "https://notebook.google/" },
+    ],
+  },
+  {
     slug: "what-are-ai-agents-ey-survey-agent-failures-december-2026",
     title: "What Are AI Agents? EY Survey Finds 99% of Firms Using Them Had a Failure or Near Miss",
     description:

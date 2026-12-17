@@ -47,6 +47,26 @@ export const demos: Demo[] = [
     tags: ["Scroll to polish animation", "Live shine meter", "Instant price estimator", "Flame before and after", "Meet the crew", "Monthly wash club", "ZIP coverage check"],
   },
   {
+    id: "apx",
+    name: "APX Athletic Club",
+    category: "Premium gym and fitness club",
+    blurb:
+      "A dark, high energy club site: a 44 day challenge timeline, sideways program scroller, expert services, membership picker and free trial booking.",
+    image: "/images/apx/hero.jpg",
+    href: "/apx",
+    tags: ["Single page", "44 day challenge", "Membership picker", "Full page motion"],
+  },
+  {
+    id: "socal-sparkle",
+    name: "SoCal Sparkle Cleaning",
+    category: "Home cleaning, Los Angeles",
+    blurb:
+      "A bright, trustworthy cleaning site: a live price estimator, how it works, before and after proof and one-tap text and call.",
+    image: "/images/socal-sparkle/hero.jpg",
+    href: "/socal-sparkle",
+    tags: ["Single page", "Price estimator", "Before and after", "Phone booking bar"],
+  },
+  {
     id: "alder-ash",
     name: "Alder & Ash",
     category: "Restaurant, modern continental",
@@ -55,16 +75,6 @@ export const demos: Demo[] = [
     image: "/images/demos/alder-ash-chef.jpg",
     href: "/demo/alder-ash",
     tags: ["Single page", "Menu explorer", "Reservations", "Smooth scroll"],
-  },
-  {
-    id: "regent-motors",
-    name: "Regent Motors",
-    category: "Luxury car dealership",
-    blurb:
-      "An ultra premium showroom site: a pinned horizontal car collection, finance calculator, test drive booking and cinematic transitions.",
-    image: "/images/regent-motors/hero.jpg",
-    href: "/regent-motors",
-    tags: ["Single page", "Horizontal showcase", "Finance calculator", "Cinematic motion"],
   },
   {
     id: "fixora",
@@ -98,24 +108,14 @@ export const demos: Demo[] = [
     tags: ["Photo wall hero", "Programmes", "Admissions", "Scholarships"],
   },
   {
-    id: "apx",
-    name: "APX Athletic Club",
-    category: "Premium gym and fitness club",
+    id: "regent-motors",
+    name: "Regent Motors",
+    category: "Luxury car dealership",
     blurb:
-      "A dark, high energy club site: a 44 day challenge timeline, sideways program scroller, expert services, membership picker and free trial booking.",
-    image: "/images/apx/hero.jpg",
-    href: "/apx",
-    tags: ["Single page", "44 day challenge", "Membership picker", "Full page motion"],
-  },
-  {
-    id: "socal-sparkle",
-    name: "SoCal Sparkle Cleaning",
-    category: "Home cleaning, Los Angeles",
-    blurb:
-      "A bright, trustworthy cleaning site: a live price estimator, how it works, before and after proof and one-tap text and call.",
-    image: "/images/socal-sparkle/hero.jpg",
-    href: "/socal-sparkle",
-    tags: ["Single page", "Price estimator", "Before and after", "Phone booking bar"],
+      "An ultra premium showroom site: a pinned horizontal car collection, finance calculator, test drive booking and cinematic transitions.",
+    image: "/images/regent-motors/hero.jpg",
+    href: "/regent-motors",
+    tags: ["Single page", "Horizontal showcase", "Finance calculator", "Cinematic motion"],
   },
   {
     id: "solara",

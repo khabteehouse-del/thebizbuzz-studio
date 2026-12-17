@@ -22,7 +22,7 @@ export default function DemosPage() {
           alt="Two women and a man pointing at a wall of glowing website designs"
           label="Demo designs"
           title="Concept sites built for your trade"
-          text="Names and details are fictional. Open one, scroll it on your phone, then tell us what you want ours to do for you."
+          text="Every design here is for sale and built for your business, with your name, photos and services. Brand names and details in the samples are fictional. Open one and scroll it on your phone."
         />
 
         <div className="mt-14 md:mt-20">

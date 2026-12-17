@@ -57,16 +57,6 @@ export const demos: Demo[] = [
     tags: ["Single page", "Menu explorer", "Reservations", "Smooth scroll"],
   },
   {
-    id: "pretty-skin",
-    name: "Pretty Skin Aesthetics",
-    category: "Aesthetics and skin clinic",
-    blurb:
-      "A soft, premium clinic site: treatments, a before and after journey, and one-tap booking on phones.",
-    image: "/images/pretty-jin/hero-desktop.webp",
-    href: "/demo/pretty-skin",
-    tags: ["Single page", "Treatment menu", "Phone booking bar", "Smooth scroll"],
-  },
-  {
     id: "socal-sparkle",
     name: "SoCal Sparkle Cleaning",
     category: "Home cleaning, Los Angeles",
@@ -85,16 +75,6 @@ export const demos: Demo[] = [
     image: "/images/regent-motors/hero.jpg",
     href: "/regent-motors",
     tags: ["Single page", "Horizontal showcase", "Finance calculator", "Cinematic motion"],
-  },
-  {
-    id: "marias-wax-bar",
-    name: "Maria's Wax Bar",
-    category: "Waxing studio and academy",
-    blurb:
-      "A bold, playful waxing site: a live price builder, treatment menu, how it works, academy and one-tap booking.",
-    image: "/images/marias-wax-bar/hero.jpg",
-    href: "/marias-wax-bar",
-    tags: ["Single page", "Price builder", "Treatment menu", "Phone booking bar"],
   },
   {
     id: "apx",
@@ -147,5 +127,25 @@ export const demos: Demo[] = [
     href: "/veridane",
     raw: true,
     tags: ["Photo wall hero", "Programmes", "Admissions", "Scholarships"],
+  },
+  {
+    id: "marias-wax-bar",
+    name: "Maria's Wax Bar",
+    category: "Waxing studio and academy",
+    blurb:
+      "A bold, playful waxing site: a live price builder, treatment menu, how it works, academy and one-tap booking.",
+    image: "/images/marias-wax-bar/hero.jpg",
+    href: "/marias-wax-bar",
+    tags: ["Single page", "Price builder", "Treatment menu", "Phone booking bar"],
+  },
+  {
+    id: "pretty-skin",
+    name: "Pretty Skin Aesthetics",
+    category: "Aesthetics and skin clinic",
+    blurb:
+      "A soft, premium clinic site: treatments, a before and after journey, and one-tap booking on phones.",
+    image: "/images/pretty-jin/hero-desktop.webp",
+    href: "/demo/pretty-skin",
+    tags: ["Single page", "Treatment menu", "Phone booking bar", "Smooth scroll"],
   },
 ];

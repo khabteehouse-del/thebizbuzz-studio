@@ -457,5 +457,5 @@ html:has(.gw-root) { scroll-behavior: smooth; }
   100% { transform: translate3d(0, 0, 0) scale(1.03); }
 }
 
-/* Hero opener: "We" and "you." in bright chrome so "We come to you." never reads as "welcome". */
-.gw-ext b .gw-hl { background: linear-gradient(180deg, #ffffff 0%, #f4f8ff 55%, #dbe9ff 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+/* Hero opener: "We" and "you." in lime so "We come to you." never reads as "welcome". */
+.gw-ext b .gw-hl { background: linear-gradient(180deg, #e4ff9a 0%, #b6ff3c 48%, #7fd400 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }

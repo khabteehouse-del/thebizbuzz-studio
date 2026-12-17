@@ -57,16 +57,6 @@ export const demos: Demo[] = [
     tags: ["Single page", "Menu explorer", "Reservations", "Smooth scroll"],
   },
   {
-    id: "socal-sparkle",
-    name: "SoCal Sparkle Cleaning",
-    category: "Home cleaning, Los Angeles",
-    blurb:
-      "A bright, trustworthy cleaning site: a live price estimator, how it works, before and after proof and one-tap text and call.",
-    image: "/images/socal-sparkle/hero.jpg",
-    href: "/socal-sparkle",
-    tags: ["Single page", "Price estimator", "Before and after", "Phone booking bar"],
-  },
-  {
     id: "regent-motors",
     name: "Regent Motors",
     category: "Luxury car dealership",
@@ -75,16 +65,6 @@ export const demos: Demo[] = [
     image: "/images/regent-motors/hero.jpg",
     href: "/regent-motors",
     tags: ["Single page", "Horizontal showcase", "Finance calculator", "Cinematic motion"],
-  },
-  {
-    id: "apx",
-    name: "APX Athletic Club",
-    category: "Premium gym and fitness club",
-    blurb:
-      "A dark, high energy club site: a 44 day challenge timeline, sideways program scroller, expert services, membership picker and free trial booking.",
-    image: "/images/apx/hero.jpg",
-    href: "/apx",
-    tags: ["Single page", "44 day challenge", "Membership picker", "Full page motion"],
   },
   {
     id: "fixora",
@@ -107,17 +87,6 @@ export const demos: Demo[] = [
     tags: ["Treatment menu", "Gallery", "Booking form", "Water ripple motion"],
   },
   {
-    id: "solara",
-    name: "SOLARA",
-    category: "Private island resort, Maldives",
-    blurb:
-      "A five-star resort site where scrolling moves the island through one day: dawn colours, a live clock and a sun dial, night falling on dining.",
-    image: "/images/demos/solara.webp",
-    href: "/solara",
-    raw: true,
-    tags: ["Seven pages", "Day-to-night scroll", "Sun dial navigation", "Reservation enquiry"],
-  },
-  {
     id: "veridane",
     name: "Veridane University",
     category: "University, UK and USA credit transfer",
@@ -127,6 +96,37 @@ export const demos: Demo[] = [
     href: "/veridane",
     raw: true,
     tags: ["Photo wall hero", "Programmes", "Admissions", "Scholarships"],
+  },
+  {
+    id: "apx",
+    name: "APX Athletic Club",
+    category: "Premium gym and fitness club",
+    blurb:
+      "A dark, high energy club site: a 44 day challenge timeline, sideways program scroller, expert services, membership picker and free trial booking.",
+    image: "/images/apx/hero.jpg",
+    href: "/apx",
+    tags: ["Single page", "44 day challenge", "Membership picker", "Full page motion"],
+  },
+  {
+    id: "socal-sparkle",
+    name: "SoCal Sparkle Cleaning",
+    category: "Home cleaning, Los Angeles",
+    blurb:
+      "A bright, trustworthy cleaning site: a live price estimator, how it works, before and after proof and one-tap text and call.",
+    image: "/images/socal-sparkle/hero.jpg",
+    href: "/socal-sparkle",
+    tags: ["Single page", "Price estimator", "Before and after", "Phone booking bar"],
+  },
+  {
+    id: "solara",
+    name: "SOLARA",
+    category: "Private island resort, Maldives",
+    blurb:
+      "A five-star resort site where scrolling moves the island through one day: dawn colours, a live clock and a sun dial, night falling on dining.",
+    image: "/images/demos/solara.webp",
+    href: "/solara",
+    raw: true,
+    tags: ["Seven pages", "Day-to-night scroll", "Sun dial navigation", "Reservation enquiry"],
   },
   {
     id: "marias-wax-bar",

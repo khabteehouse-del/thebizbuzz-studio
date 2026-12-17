@@ -25,7 +25,7 @@ export const blogPosts: BlogPost[] = [
     updated: "2026-12-17",
     readTime: "3 min read",
     tags: ["Gemini Notebook", "Gemini AI", "NotebookLM", "Generative AI", "AI Tools", "What Is Prompt Engineering in AI"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/gemini-notebook-immersive-audio-overviews-december-2026.jpg",
     body: [
       "Gemini Notebook, Google's AI research tool formerly known as NotebookLM, can now turn your documents into audio with music, sound effects and a bigger cast of voices. Google announced Immersive Audio Overviews in beta on December 16, 2026. The company says people have already created more than 250 million Audio Overviews, the podcast-style summaries the tool builds from material you upload.",
       "What is Gemini Notebook? You add your own sources to a notebook, and the generative AI works from them to produce things like audio and video overviews, slide decks, mind maps, reports, quizzes and infographics. Google's product page says NotebookLM became Gemini Notebook in July 2026. So if you were looking for NotebookLM, this is the same tool under its new name, now tied more closely to the Gemini AI brand.",

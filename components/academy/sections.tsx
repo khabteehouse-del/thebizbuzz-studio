@@ -1,5 +1,6 @@
 import Image from "next/image";
 import {
+  ACADEMY_GROUP_HREF,
   ACADEMY_OFFER_PERCENT,
   ACADEMY_PHONE_DISPLAY,
   academyFacts,
@@ -139,6 +140,60 @@ export function AcademyEnrollBand() {
             <a href={academyJoinHref} className="ac-eb-alt">
               Or enrol on WhatsApp
             </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export function AcademyJoinGroup() {
+  return (
+    <section className="ac-jg" aria-labelledby="ac-jg-title" id="join-group">
+      <div className="shell">
+        <div className="ac-jg-card">
+          <span className="ac-jg-ring ac-jg-ring--a" aria-hidden="true" />
+          <span className="ac-jg-ring ac-jg-ring--b" aria-hidden="true" />
+          <div className="ac-jg-copy">
+            <p className="ac-jg-tag">
+              <span className="ac-eb-dot" aria-hidden="true" />
+              Open for new students
+            </p>
+            <h2 className="ac-jg-title" id="ac-jg-title">
+              Join the Academy WhatsApp Group
+            </h2>
+            <p className="ac-jg-sub">
+              Get class announcements, updates and support, and be first to know
+              when classes start. Our admins approve every request.
+            </p>
+            <span className="ac-jg-hand ac-jg-hand--down ac-jg-hand--above" aria-hidden="true">
+              {"\u{1F447}"}
+            </span>
+            <a
+              href={ACADEMY_GROUP_HREF}
+              className="ac-jg-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span className="ac-eb-shine" aria-hidden="true" />
+              <ChatIcon width={22} height={22} /> Join on WhatsApp
+              <ArrowIcon />
+            </a>
+            <p className="ac-jg-note">
+              Joining shares your number with group members.
+            </p>
+          </div>
+          <div className="ac-jg-point" aria-hidden="true">
+            <span className="ac-jg-hand ac-jg-hand--right">{"\u{1F449}"}</span>
+          </div>
+          <div className="ac-jg-qr">
+            <Image
+              src="/images/academy/join-qr.png"
+              alt="QR code to join the BizBuzz AI Academy WhatsApp group"
+              width={312}
+              height={312}
+            />
+            <p className="ac-jg-scan">Scan with the WhatsApp camera</p>
           </div>
         </div>
       </div>

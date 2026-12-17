@@ -12,6 +12,8 @@ export const ACADEMY_WA_NUMBER = "923133330908";
 export const ACADEMY_PHONE_DISPLAY = "0313 3330908";
 export const ACADEMY_OFFER_PERCENT = 25;
 
+export const ACADEMY_GROUP_HREF = "https://chat.whatsapp.com/Fg4muAnCcoeAc1jnYljdSI";
+
 export function academyWhatsapp(message: string): string {
   return `https://wa.me/${ACADEMY_WA_NUMBER}?text=${encodeURIComponent(message)}`;
 }

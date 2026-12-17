@@ -9,6 +9,7 @@ import {
   AcademyFinalCta,
   AcademyGains,
   AcademyHero,
+  AcademyJoinGroup,
   AcademyEnrollBand,
   AcademyStickyEnroll,
   AcademyFacts,
@@ -95,6 +96,7 @@ export default function AcademyPage() {
 
       <AcademyHero />
       <AcademyEnrollBand />
+      <AcademyJoinGroup />
       <AcademyFacts />
       <AcademySeoSoon />
       <AcademyVoiceSoon />

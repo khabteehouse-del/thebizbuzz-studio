@@ -108,7 +108,16 @@ export function GwHero() {
                   {blk.k && <span className="gw-say-k">{blk.k}</span>}
                   {blk.lines.map((l, j) => (
                     <span key={l} className="gw-ext" data-t={l} style={{ "--d": `${j * 85}ms` } as CSSProperties}>
-                      <b>{l}</b>
+                      <b>
+                        {i === 0
+                          ? l.split(" ").map((w, k, a) => (
+                              <span key={k} className={k === 0 || k === a.length - 1 ? "gw-hl" : undefined}>
+                                {w}
+                                {k < a.length - 1 ? " " : ""}
+                              </span>
+                            ))
+                          : l}
+                      </b>
                     </span>
                   ))}
                 </div>

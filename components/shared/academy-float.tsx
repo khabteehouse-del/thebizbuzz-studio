@@ -44,10 +44,20 @@ export function AcademyFloat() {
       <Link
         href="/academy"
         className="acfloat-link"
-        aria-label="BizBuzz Academy"
+        aria-label="BizBuzz AI Academy: classes start in January, enrol now"
         tabIndex={show ? 0 : -1}
       >
+        <span className="acfloat-pill" aria-hidden="true">
+          <span className="acfloat-pill-shine" />
+          <span className="acfloat-pill-text acfloat-pill-text--a">Classes start January</span>
+          <span className="acfloat-pill-text acfloat-pill-text--b">Enrol now!</span>
+        </span>
         <span className="acfloat-orb">
+          <span className="acfloat-spark acfloat-spark--1" aria-hidden="true" />
+          <span className="acfloat-spark acfloat-spark--2" aria-hidden="true" />
+          <span className="acfloat-spark acfloat-spark--3" aria-hidden="true" />
+          <span className="acfloat-spark acfloat-spark--4" aria-hidden="true" />
+          <span className="acfloat-new" aria-hidden="true">NEW</span>
           <span className="acfloat-ring" aria-hidden="true" />
           <span className="acfloat-ring acfloat-ring--2" aria-hidden="true" />
           <span className="acfloat-disc">

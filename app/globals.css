@@ -3476,3 +3476,98 @@ section[data-offscreen] *::after {
   .wc-shot { aspect-ratio: 16 / 10; }
   .wc-name { font-size: 1.5rem; }
 }
+
+/* ---------- Academy float: flashy "enrol now" call to action ---------- */
+
+.acfloat-pill {
+  position: relative;
+  overflow: hidden;
+  display: block;
+  min-width: 12rem;
+  height: 2.1rem;
+  border-radius: 999px;
+  border: 2px solid #fff3b0;
+  background: linear-gradient(100deg, #ff3d3d 0%, #ff8a00 55%, #ffd23f 100%);
+  box-shadow: 0 8px 26px -4px rgba(255, 138, 0, 0.9);
+  animation: acfloat-pill-pulse 1.3s ease-in-out infinite;
+}
+.acfloat-pill-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 0.7rem;
+  font-size: 0.66rem;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #fff;
+  text-shadow: 0 1px 4px rgba(120, 20, 0, 0.7);
+}
+.acfloat-pill-text--a { animation: acfloat-text-a 4s ease-in-out infinite; }
+.acfloat-pill-text--b { animation: acfloat-text-b 4s ease-in-out infinite; }
+.acfloat-pill-shine {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, 0.75) 50%, transparent 65%);
+  transform: translateX(-120%);
+  animation: acfloat-sweep 1.8s ease-in-out infinite;
+  pointer-events: none;
+}
+.acfloat-new {
+  position: absolute;
+  top: -0.35rem;
+  left: -0.45rem;
+  z-index: 3;
+  padding: 0.12rem 0.4rem;
+  border-radius: 999px;
+  background: #ff2d55;
+  border: 2px solid #fff;
+  color: #fff;
+  font-size: 0.55rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  animation: acfloat-new 0.9s ease-in-out infinite;
+}
+.acfloat-spark {
+  position: absolute;
+  z-index: 3;
+  width: 0.9rem;
+  height: 0.9rem;
+  background: #fff6b8;
+  clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%);
+  filter: drop-shadow(0 0 5px #ffd23f);
+  opacity: 0;
+  pointer-events: none;
+  animation: acfloat-twinkle 1.6s ease-in-out infinite;
+}
+.acfloat-spark--1 { top: -0.5rem; right: 0.2rem; }
+.acfloat-spark--2 { top: 1.2rem; right: -0.8rem; width: 0.65rem; height: 0.65rem; animation-delay: 0.4s; }
+.acfloat-spark--3 { bottom: -0.3rem; left: 0.1rem; width: 0.75rem; height: 0.75rem; animation-delay: 0.8s; }
+.acfloat-spark--4 { bottom: 1rem; left: -0.9rem; animation-delay: 1.2s; }
+
+@keyframes acfloat-pill-pulse {
+  0%, 100% { transform: scale(1); box-shadow: 0 8px 26px -4px rgba(255, 138, 0, 0.9); }
+  50% { transform: scale(1.07); box-shadow: 0 8px 38px 0 rgba(255, 210, 63, 1); }
+}
+@keyframes acfloat-text-a {
+  0%, 42% { opacity: 1; transform: translateY(0); }
+  50%, 92% { opacity: 0; transform: translateY(-100%); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes acfloat-text-b {
+  0%, 42% { opacity: 0; transform: translateY(100%); }
+  50%, 92% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(100%); }
+}
+@keyframes acfloat-new {
+  0%, 100% { transform: scale(1) rotate(-6deg); }
+  50% { transform: scale(1.2) rotate(6deg); }
+}
+@keyframes acfloat-twinkle {
+  0%, 100% { opacity: 0; transform: scale(0.3) rotate(0deg); }
+  50% { opacity: 1; transform: scale(1.15) rotate(90deg); }
+}

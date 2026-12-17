@@ -51,7 +51,7 @@ export const blogPosts: BlogPost[] = [
     updated: "2026-12-16",
     readTime: "3 min read",
     tags: ["What Are AI Agents", "AI Agents", "Agentic AI", "Best AI Agents", "Agentic AI vs Generative AI", "AI Receptionist for Small Business"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/what-are-ai-agents-ey-survey-agent-failures-december-2026.jpg",
     body: [
       "What are AI agents, and can you trust them with real work? A new EY survey says most companies already have, and almost all of them have seen an agent go wrong. EY asked 1,754 senior leaders at organizations that use AI agents, and 99% reported at least one issue or near miss in the past 12 months that needed intervention or a fix. Axios first reported the research on December 3, 2026, and Fortune covered the full report on December 11.",
       "So what are AI agents in plain English? A generative AI chatbot answers a question when you ask it. Agentic AI is different: you give an agent a goal, and it plans the steps and acts, such as approving a refund, updating a record or starting a payment. That is why the question of agentic AI vs generative AI matters for risk. A chatbot that writes a bad sentence is an annoyance. An agent that takes a bad action can cost money.",

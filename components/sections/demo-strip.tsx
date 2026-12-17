@@ -26,8 +26,8 @@ export function DemoStrip() {
             <LineReveal text="See what your website could look like" />
           </h2>
           <p className="mt-6 max-w-xl text-base leading-relaxed text-muted">
-            Full working sites we designed for a pressure washing company, a car detailer, a gym and a car dealership. Open one on your phone,
-            scroll it, then tell us what you want yours to do.
+            Full working sites we designed for a pressure washing company, a car detailer, a gym and a car dealership. Open one on your phone and scroll it.
+            Every design here is ready to be built for your business, with your name, photos and services.
           </p>
         </Reveal>
 

@@ -79,9 +79,6 @@ export function DemoTiles({ demos }: { demos: Demo[] }) {
                 {d.featured ? (
                   <Badge3D label={d.featured} className="left-3 top-3" />
                 ) : null}
-                <span className="absolute right-3 top-3 rounded-full bg-[rgba(10,14,26,0.72)] px-2.5 py-1 text-[0.625rem] font-medium uppercase tracking-[0.14em] text-paper/85 shadow-[inset_0_0_0_1px_rgba(245,248,255,0.25)] backdrop-blur-md">
-                  Demo concept
-                </span>
                 <span className="absolute bottom-3 left-3 inline-flex items-center gap-2 rounded-full bg-paper px-4 py-2 text-[0.6875rem] font-medium uppercase tracking-[0.14em] text-ink transition-transform duration-500 [@media(hover:hover)]:group-hover:translate-x-1">
                   Open demo
                   <span aria-hidden>→</span>

@@ -459,3 +459,7 @@ html:has(.gw-root) { scroll-behavior: smooth; }
 
 /* Hero opener: "We" and "you." in bright chrome so "We come to you." never reads as "welcome". */
 .gw-ext b .gw-hl { background: linear-gradient(180deg, #ffffff 0%, #f4f8ff 55%, #dbe9ff 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+/* Back pill: always the top layer and always clickable, above the dock, chat and every pinned stage. */
+.gw-back { z-index: 9000; pointer-events: auto; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.gw-back * { pointer-events: none; }

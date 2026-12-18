@@ -17,6 +17,30 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "gemini-titanium-ai-cybersecurity-model-fairwind-beacon-december-2026",
+    title: "Gemini Titanium: Google's New AI Cybersecurity Model Found 100+ Zero-Days in 48 Hours",
+    description:
+      "What is Gemini Titanium? It is Google DeepMind's new frontier AI model for cyber defense, sold only to vetted partners. Here is what it did in testing, who can use it and what it means for AI agents and your business.",
+    date: "2026-12-18",
+    updated: "2026-12-18",
+    readTime: "3 min read",
+    tags: ["Gemini Titanium", "Gemini AI", "AI Cybersecurity", "AI Agents", "Agentic AI", "Generative AI"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    body: [
+      "Gemini Titanium is Google DeepMind's new frontier AI model built for cyber defense, and Google introduced it on December 16, 2026. Google says that during a 48-hour early test, five leading security researchers and research groups used it to find and report more than 100 zero-day flaws in critical systems across the internet. All of those findings are going through responsible disclosure, so fixes should follow.",
+      "What is Gemini Titanium? Google calls it a frontier cybersecurity model, which means it is not the everyday Gemini AI you chat with. It is tuned for seven security jobs, according to a summary of Google's announcement by OpenTools: finding flaws, proving they are real, penetration testing, patching, malware reverse engineering, security operations and red teaming other AI systems. Google's own post says it rests on decades of vulnerability research combined with the Gemini models, and it frames the launch around a surge in AI-assisted attacks.",
+      "What did it do in testing? These figures all come from Google and have not been checked independently. Google says Chrome's security team used its CodeMender patching agent to test Titanium on the Chromium codebase, where it found 5x more verified vulnerabilities than competing models in its class, including 140 previously unknown ones. Security firm Wiz tested it inside its Red Agent penetration tester and says it went from first clue to a full cloud access bypass in 15 minutes, after more than 370 earlier agent-hours had found nothing critical. This is a good example of AI agents doing long, multi-step work on their own, the idea behind agentic AI.",
+      "Who can use it? Only approved organizations. Titanium is offered through Fairwind Beacon, a new and more tightly governed tier of Google's Fairwind Program for trusted cyber defenders. Google describes it as needing extra vetting and the strongest security controls. OpenTools reports that the tier is for critical infrastructure operators, allied governments and authorized red teams and security research providers, and that pricing is $6 per million input tokens and $30 per million output tokens. Everyone else keeps using regular Gemini models with tighter cyber limits.",
+      "Why does the gating matter? The same skills that help a defender find a flaw could help an attacker. Google's post says attackers are beginning to use agents to automate cyberattacks, which is the reason it wants vetted defenders to get strong tools first. OpenTools adds that there is no independent benchmark or regulator comment yet, and that partner vendors supply much of the praise, so treat the headline numbers as claims for now.",
+      "What this means for businesses: you cannot use Gemini Titanium directly, but you will feel its effect. Expect a wave of software patches in the weeks ahead as the 100+ disclosed flaws are fixed, so switch on automatic updates for your website platform, plugins, browsers and servers and ask your IT provider how quickly patches are applied. The wider lesson is that AI tools, from generative AI assistants to AI agents that answer calls or run tasks for you, now need the same care as any system with access to customer data: limit what each one can reach, keep logs and review them. If you are weighing an AI receptionist or other agentic AI tool for your business, ask the vendor how access is controlled before you connect it to your systems.",
+    ],
+    sources: [
+      { label: "Google: Advancing frontier cyber defense with Gemini Titanium", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/" },
+      { label: "OpenTools: Google launches Gemini Titanium, a cyber defense model that found 100+ zero-days in 48 hours", url: "https://opentools.ai/news/google-gemini-titanium-cybersecurity-model-fairwind-beacon-price-who-can-use-it" },
+      { label: "Breaking The News: Google unveils cybersecurity model Titanium", url: "https://breakingthenews.net/Article/Google-unveils-AI-cybersecurity-model-Titanium/67789608" },
+    ],
+  },
+  {
     slug: "gemini-notebook-immersive-audio-overviews-december-2026",
     title: "Gemini Notebook Adds AI Podcasts With Music, Sound Effects and Up to 10 Speakers",
     description:

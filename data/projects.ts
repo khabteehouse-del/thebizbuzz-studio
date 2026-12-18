@@ -73,6 +73,28 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: "quizforge-ai",
+    kind: "product",
+    blurb:
+      "A live quiz arena for classrooms, built in about 2.5 hours as a dependable backup for live workshops.",
+    name: "QuizForge AI",
+    category: "Live quiz platform for classrooms and workshops",
+    problem:
+      "A live session cannot afford a tool that stalls. When the internet or a platform fails in front of a full room, the session loses momentum, so the workshop needed its own reliable quiz arena.",
+    solution:
+      "The host opens a session and students join by code or QR. Scoring rewards accuracy and speed and is calculated on the server, so results cannot be faked. It offers 6 categories and 50 one-tap topics, with AI-assisted question creation, and students join with a nickname only, so no personal data is stored. The design is built with scale in mind, and with the right plan it could grow into a full SaaS product. The possibilities are wide open.",
+    stack: ["Vercel", "Supabase", "Serverless API", "Gemini"],
+    image: "/images/work/quizforge.jpg",
+    live: null,
+    repo: null,
+    isNew: true,
+    stats: [
+      { label: "Build time", value: "About 2.5 hours" },
+      { label: "Deployments", value: "34 in under 3 hours" },
+      { label: "Quiz content", value: "6 categories, 50 topics" },
+    ],
+  },
+  {
     id: "fluxorx",
     kind: "product",
     blurb:
@@ -152,28 +174,6 @@ export const projects: Project[] = [
     stats: [
       { label: "Screens", value: "Leads, map, queue, dialer" },
       { label: "Sign-in", value: "One-time email code" },
-    ],
-  },
-  {
-    id: "quizforge-ai",
-    kind: "product",
-    blurb:
-      "A live quiz arena for classrooms, built in about 2.5 hours as a dependable backup for live workshops.",
-    name: "QuizForge AI",
-    category: "Live quiz platform for classrooms and workshops",
-    problem:
-      "A live session cannot afford a tool that stalls. When the internet or a platform fails in front of a full room, the session loses momentum, so the workshop needed its own reliable quiz arena.",
-    solution:
-      "The host opens a session and students join by code or QR. Scoring rewards accuracy and speed and is calculated on the server, so results cannot be faked. It offers 6 categories and 50 one-tap topics, with AI-assisted question creation, and students join with a nickname only, so no personal data is stored. The design is built with scale in mind, and with the right plan it could grow into a full SaaS product. The possibilities are wide open.",
-    stack: ["Vercel", "Supabase", "Serverless API", "Gemini"],
-    image: "/images/work/quizforge.jpg",
-    live: null,
-    repo: null,
-    isNew: true,
-    stats: [
-      { label: "Build time", value: "About 2.5 hours" },
-      { label: "Deployments", value: "34 in under 3 hours" },
-      { label: "Quiz content", value: "6 categories, 50 topics" },
     ],
   },
   {

@@ -25,7 +25,7 @@ export const blogPosts: BlogPost[] = [
     updated: "2026-12-18",
     readTime: "3 min read",
     tags: ["Gemini Titanium", "Gemini AI", "AI Cybersecurity", "AI Agents", "Agentic AI", "Generative AI"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/gemini-titanium-ai-cybersecurity-model-fairwind-beacon-december-2026.jpg",
     body: [
       "Gemini Titanium is Google DeepMind's new frontier AI model built for cyber defense, and Google introduced it on December 16, 2026. Google says that during a 48-hour early test, five leading security researchers and research groups used it to find and report more than 100 zero-day flaws in critical systems across the internet. All of those findings are going through responsible disclosure, so fixes should follow.",
       "What is Gemini Titanium? Google calls it a frontier cybersecurity model, which means it is not the everyday Gemini AI you chat with. It is tuned for seven security jobs, according to a summary of Google's announcement by OpenTools: finding flaws, proving they are real, penetration testing, patching, malware reverse engineering, security operations and red teaming other AI systems. Google's own post says it rests on decades of vulnerability research combined with the Gemini models, and it frames the launch around a surge in AI-assisted attacks.",

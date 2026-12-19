@@ -17,6 +17,32 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "chatgpt-skydive-ai-agent-controls-mac-december-2026",
+    title: "ChatGPT Skydive: OpenAI's New AI Agent Can Use Your Mac by Voice",
+    description:
+      "What is ChatGPT Skydive? It is OpenAI's new AI agent feature that sees your Mac screen and clicks, types and scrolls for you on voice commands. Here is who gets it, what it can do and what it means for your business.",
+    date: "2026-12-19",
+    updated: "2026-12-19",
+    readTime: "3 min read",
+    tags: ["ChatGPT", "AI Agents", "Agentic AI", "AI Tools", "Generative AI", "AI Coding"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    body: [
+      "ChatGPT Skydive is OpenAI's new feature that lets ChatGPT use your Mac for you, and OpenAI launched it on Monday, December 14, 2026. You type or speak a command, and the AI agent opens apps, clicks, scrolls and types on the screen to finish the job. Bloomberg's Mark Gurman called it \"the biggest new feature in the AI space since the original ChatGPT,\" according to a TIKR article on Yahoo Finance.",
+      "What is ChatGPT Skydive? In plain terms, it is an AI agent that works inside the ChatGPT app for Mac. Fast Company says commands can be typed into a floating widget or spoken, and that it can work across browsers, productivity apps, utilities and System Settings. CNET, as summarized by wpnews, reports it can control essentially everything on the Mac, including apps that have no agentic AI features of their own, by hooking into the Mac's existing assistive features and asking for a series of permissions. PC Gamer adds that it can also show you how to do something using drawings and annotations on an overlay on your screen.",
+      "How well does it work? Fast Company's tester says it recreated a grocery-shopping demo in under two minutes, filed expense reports from receipts and walked through a Photoshop effect. Speed claims vary by report. Fast Company quotes OpenAI product chief Thibault Sottiaux saying it is five to 10 times faster than the previous computer use experience, PC Gamer says OpenAI claims around 5x, and the TIKR article says more than 10x. These are OpenAI's own figures, so treat them as claims.",
+      "Who can use it? Only paid users, and only on Mac for now. Fast Company says it is limited to ChatGPT's Pro and Business Plus plans, and PC Gamer says OpenAI wants to bring it to Windows at some point. PC Gamer also reports weekly time limits: five hours a week on Pro 100 and up to 25 hours a week on Pro 500. Fast Company warns that the tool uses tokens so heavily that a few hours of use a week may use up your whole allowance.",
+      "What about privacy and safety? Giving an AI tool the run of your screen is a big step for any generative AI product. PC Gamer says OpenAI states it does not keep images, videos or audio from the Skydive app, though it may keep a transcript, and that it will try to stop misuse. The TIKR article cites Bloomberg saying a coming macOS update, 27.3, adds warnings and extra approvals before an app like Skydive can control a Mac. Fast Company notes some people may find the idea of an AI looking through their files uncomfortable.",
+      "Why does this matter beyond ChatGPT? It shows where AI tools are heading: from answering questions to doing tasks on your computer. That is the core idea behind agentic AI. The TIKR article also describes one user who cloned Apple Notes in about 50 minutes with Skydive and an AI coding tool, Claude Code, with no human supervision, which shows how AI coding and computer control are starting to join up. That is one person's report and has not been verified.",
+      "What this means for businesses: you do not need to rush out and buy a Pro plan, but you should start planning for AI agents that act on your behalf. List the repeat jobs in your week that follow clear steps, such as filing expenses, copying data between tools or booking and confirming orders, because these are the first tasks agentic AI is likely to take over. Before you let any AI agent, whether ChatGPT Skydive or another of the best AI agents, use a work computer, decide which accounts and files it may touch, keep sensitive logins off that machine and have a person review what it did. Plan for cost too, since the heavy token use means the bill and the usage cap matter. If you already use an AI receptionist or other AI tools to handle customers, treat Skydive as a preview of the same trend: more of your routine work done by software that you supervise rather than software you click through yourself.",
+    ],
+    sources: [
+      { label: "Fast Company: ChatGPT's Skydive is amazing in ways I didn't expect", url: "https://fastcompany.com/91659959/skydive-chatgpt-openai" },
+      { label: "PC Gamer: OpenAI claims its new ChatGPT feature is better at using your computer than you", url: "https://www.pcgamer.com/software/ai/openai-claims-its-new-chatgpt-feature-is-better-at-using-your-computer-than-you/" },
+      { label: "Yahoo Finance (TIKR): OpenAI's Skydive is the biggest new feature in AI since ChatGPT", url: "https://finance.yahoo.com/technology/ai/articles/openai-skydive-biggest-feature-ai-150801050.html" },
+      { label: "wpnews (from CNET): OpenAI Skydive, Mistral 5 and all the other AI releases from this week", url: "https://wpnews.pro/news/openai-skydive-mistral-5-and-all-the-other-ai-releases-from-this-week" },
+    ],
+  },
+  {
     slug: "gemini-titanium-ai-cybersecurity-model-fairwind-beacon-december-2026",
     title: "Gemini Titanium: Google's New AI Cybersecurity Model Found 100+ Zero-Days in 48 Hours",
     description:

@@ -17,6 +17,32 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "claude-code-voice-conversations-talk-to-claude-december-2026",
+    title: "Claude Code Voice Conversations: Anthropic's Claude AI Now Talks Back While It Codes",
+    description:
+      "What are Claude Code voice conversations? Anthropic's new beta lets you talk to Claude AI out loud while it works on your code. Here is who gets it, how to start and what it means for AI coding and your business.",
+    date: "2026-12-20",
+    updated: "2026-12-20",
+    readTime: "3 min read",
+    tags: ["Claude Code", "Claude AI", "AI Coding", "AI Agents", "AI Tools", "Generative AI"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    body: [
+      "Claude Code voice conversations are a new beta from Anthropic that lets you talk to Claude AI out loud while it works on your code, and the company announced the feature on December 15, 2026. According to Anthropic's changelog, you can now have a voice conversation with Claude in Claude Code on web and desktop, and Claude keeps the conversation going while it does what you ask and reports back.",
+      "What are Claude Code voice conversations? In plain terms, you speak a task, Claude listens, starts the work and answers you out loud. Crypto Briefing says Claude also narrates its progress on each action. AlphaSignal describes it as a full two-way voice chat that goes beyond an earlier push-to-talk feature that only turned your speech into text. Per AlphaSignal, Claude can ask for missing details, answer questions and summarize a plan before it starts implementing.",
+      "How do you start? Anthropic's changelog says to select Talk to Claude in a session. AlphaSignal describes it as pressing a sound-wave button, describing a task aloud and hearing Claude respond. The changelog says voice works in both cloud and local sessions.",
+      "Who can use it? Anthropic says the beta is available on the Pro, Max, Ultra and Team plans. None of the sources we read lists the Free plan. It runs on web and desktop only for now. Crypto Briefing says mobile is not part of this rollout, and AlphaSignal adds that it is not yet in the terminal or the VS Code extension and that it supports Chrome, Safari, Edge and Opera browsers. That browser list comes from AlphaSignal and is not in Anthropic's own changelog. None of the pages we read names supported languages or usage limits.",
+      "Who stays in control? Talking does not remove the safety checks. Crypto Briefing says a human still has to approve certain commands before they run, and AlphaSignal says permission prompts and plan approvals still need on-screen confirmation. The changelog does not say whether those approvals can be given by voice.",
+      "Why does it matter? Claude Code is one of the best-known AI coding tools, and Google Trends data shows people searching for it alongside Claude AI. This update moves AI coding from typing prompts toward a spoken back-and-forth with an AI agent that acts on your behalf. That fits the wider shift from generative AI that writes text to agentic AI that carries out multi-step work.",
+      "What this means for businesses: if your team or a developer you hire already uses Claude Code, voice makes it quicker to explain a task, ask a question mid-job and hear a summary without stopping other work. It is still a beta, so test it on low-risk tasks first and keep a person reviewing every change the AI coding agent makes before it goes live. Check which plan your developers are on, since the feature is limited to paid plans, and write simple rules about what an AI agent may touch, such as which files, accounts and commands need sign-off. The same idea is spreading to other AI tools, including voice AI receptionists that answer customer calls, so now is a good time to decide where talking to software could save your team time and where a human must stay in charge.",
+    ],
+    sources: [
+      { label: "Claude changelog: Voice conversations in Claude Code (beta)", url: "https://claude.com/changelog/voice-conversations-in-claude-code" },
+      { label: "Crypto Briefing: Anthropic rolls out beta voice conversations in Claude Code", url: "https://cryptobriefing.com/anthropic-claude-code-beta-voice-conversations/" },
+      { label: "AlphaSignal: Anthropic's Claude Code now talks back to developers in real time", url: "https://alphasignal.ai/news/anthropic-s-claude-code-now-talks-back-to-developers-in-real-time" },
+      { label: "SmartScope: Claude Code voice conversations, Talk to Claude", url: "https://smartscope.blog/en/blog/claude-code-voice-conversations-select-talk-claude-pro-2026/" },
+    ],
+  },
+  {
     slug: "chatgpt-skydive-ai-agent-controls-mac-december-2026",
     title: "ChatGPT Skydive: OpenAI's New AI Agent Can Use Your Mac by Voice",
     description:

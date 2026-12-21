@@ -17,6 +17,33 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "google-antigravity-free-remote-ai-agents-december-2026",
+    title: "Google Antigravity Opens Remote AI Agents to Free Users: AI Coding That Runs While Your PC Is Off",
+    description:
+      "What is Google Antigravity? It is Google's AI coding and AI agents app, and its cloud-based Remote Agents are now open to free users. Here is what changed, how it works and what it means for your business.",
+    date: "2026-12-21",
+    updated: "2026-12-21",
+    readTime: "3 min read",
+    tags: ["Google Antigravity", "Gemini AI", "AI Coding", "AI Agents", "Free AI for Coding", "Agentic AI"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    body: [
+      "Google Antigravity, Google's app for AI coding with AI agents, is opening its Remote Agents to free users, according to a December 20, 2026 report from 9to5Google. Remote Agents run in a cloud environment instead of on your own computer, so they can keep working after your computer is switched off.",
+      "What is Google Antigravity? It is a Google tool where you describe a task and AI agents plan it and carry it out, including writing code. That is the idea people call agentic AI: software that does multi-step work, not only generative AI that writes an answer. Dataconomy reported on December 7 that Antigravity had reached 5 million weekly active users, a figure shared by Antigravity lead Varun Mohan.",
+      "What changed? Remote Agents arrived in November for paid Google AI Pro and AI Ultra subscribers. 9to5Google now reports they are being made available to free, Plus and Pro trial users as well, and MLQ.ai lists Free, Google AI Plus, AI Pro and AI Ultra accounts. MLQ.ai says you need app version 2.40.0 or later, or command line version 1.5.28 or later, to connect from your own computer. Scheduled cloud automations are not part of the free opening and still need a qualifying paid or business plan.",
+      "How does it work? According to 9to5Google, you can start a remote project from a Google Drive folder or a GitHub repository, then check on it and steer it from your phone at antigravity.google/remote. Dataconomy adds that Google has also introduced a /swarm command that coordinates several cloud agents at once.",
+      "Is it really a free AI for coding? Free access does not mean unlimited use. None of the pages we read states how much a free account can do before it hits a limit, so try a small job first. The same release, version 2.42.0, also lets you ask the agent to design a custom theme for the app. MLQ.ai says themes do not yet work in the web version.",
+      "Is it safe to leave running? Check the permission settings first. A guide from Enjoy Agentic Industries, updated in November, says remote agents run commands without asking unless you change the default preset. That setting may have changed since, so look at it yourself before you connect a real project, a shared Drive folder or a live GitHub repository.",
+      "Why does it matter? Google Trends data shows searches for antigravity rising alongside Gemini AI, and people are also searching for free AI for coding. Opening cloud agents to free accounts puts it up against other AI tools for coding, such as Claude Code and the agents inside ChatGPT, and lets more people try an AI agent that keeps working in the background.",
+      "What this means for businesses: a free account is a low-cost way to test what AI agents can do, for example fixing a small bug on a copy of your website or tidying a simple internal tool. Use a test copy, not live data, and have a person review every change before it goes live. Write clear instructions with the goal, the files the agent may touch and what it must not do, which is basic prompt engineering that saves rework. Agree who on your team may connect company Drive folders or code repositories. The same move toward software that acts for you is behind tools such as the AI receptionist that answers customer calls, so set your rules for human oversight now.",
+    ],
+    sources: [
+      { label: "9to5Google: Antigravity gets custom themes as free tier gets Remote Agents", url: "https://9to5google.com/2026/12/20/google-antigravity-custom-themes-remote-agents/" },
+      { label: "MLQ.ai: Google Antigravity adds AI-made themes, opens Remote Agents to free users", url: "https://mlq.ai/news/google-antigravity-adds-ai-made-custom-themes-opens-remote-agents-to-free-users/" },
+      { label: "Dataconomy: Google resets Gemini quotas as Antigravity hits 5 million users", url: "https://dataconomy.com/2026/12/07/google-resets-gemini-quotas-as-antigravity-hits-5-million/" },
+      { label: "Enjoy Agentic Industries: Antigravity adds cloud agents and voice mode", url: "https://enjoy.dev/blog/antigravity-remote-agents-voice-mode/" },
+    ],
+  },
+  {
     slug: "claude-code-voice-conversations-talk-to-claude-december-2026",
     title: "Claude Code Voice Conversations: Anthropic's Claude AI Now Talks Back While It Codes",
     description:

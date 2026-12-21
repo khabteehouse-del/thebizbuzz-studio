@@ -25,7 +25,7 @@ export const blogPosts: BlogPost[] = [
     updated: "2026-12-21",
     readTime: "3 min read",
     tags: ["Google Antigravity", "Gemini AI", "AI Coding", "AI Agents", "Free AI for Coding", "Agentic AI"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/google-antigravity-free-remote-ai-agents-december-2026.jpg",
     body: [
       "Google Antigravity, Google's app for AI coding with AI agents, is opening its Remote Agents to free users, according to a December 20, 2026 report from 9to5Google. Remote Agents run in a cloud environment instead of on your own computer, so they can keep working after your computer is switched off.",
       "What is Google Antigravity? It is a Google tool where you describe a task and AI agents plan it and carry it out, including writing code. That is the idea people call agentic AI: software that does multi-step work, not only generative AI that writes an answer. Dataconomy reported on December 7 that Antigravity had reached 5 million weekly active users, a figure shared by Antigravity lead Varun Mohan.",
@@ -52,7 +52,7 @@ export const blogPosts: BlogPost[] = [
     updated: "2026-12-20",
     readTime: "3 min read",
     tags: ["Claude Code", "Claude AI", "AI Coding", "AI Agents", "AI Tools", "Generative AI"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/claude-code-voice-conversations-talk-to-claude-december-2026.jpg",
     body: [
       "Claude Code voice conversations are a new beta from Anthropic that lets you talk to Claude AI out loud while it works on your code, and the company announced the feature on December 15, 2026. According to Anthropic's changelog, you can now have a voice conversation with Claude in Claude Code on web and desktop, and Claude keeps the conversation going while it does what you ask and reports back.",
       "What are Claude Code voice conversations? In plain terms, you speak a task, Claude listens, starts the work and answers you out loud. Crypto Briefing says Claude also narrates its progress on each action. AlphaSignal describes it as a full two-way voice chat that goes beyond an earlier push-to-talk feature that only turned your speech into text. Per AlphaSignal, Claude can ask for missing details, answer questions and summarize a plan before it starts implementing.",
@@ -78,7 +78,7 @@ export const blogPosts: BlogPost[] = [
     updated: "2026-12-19",
     readTime: "3 min read",
     tags: ["ChatGPT", "AI Agents", "Agentic AI", "AI Tools", "Generative AI", "AI Coding"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/chatgpt-skydive-ai-agent-controls-mac-december-2026.jpg",
     body: [
       "ChatGPT Skydive is OpenAI's new feature that lets ChatGPT use your Mac for you, and OpenAI launched it on Monday, December 14, 2026. You type or speak a command, and the AI agent opens apps, clicks, scrolls and types on the screen to finish the job. Bloomberg's Mark Gurman called it \"the biggest new feature in the AI space since the original ChatGPT,\" according to a TIKR article on Yahoo Finance.",
       "What is ChatGPT Skydive? In plain terms, it is an AI agent that works inside the ChatGPT app for Mac. Fast Company says commands can be typed into a floating widget or spoken, and that it can work across browsers, productivity apps, utilities and System Settings. CNET, as summarized by wpnews, reports it can control essentially everything on the Mac, including apps that have no agentic AI features of their own, by hooking into the Mac's existing assistive features and asking for a series of permissions. PC Gamer adds that it can also show you how to do something using drawings and annotations on an overlay on your screen.",

@@ -17,6 +17,32 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "chatgpt-for-marketing-plugin-generative-ai-marketing-december-2026",
+    title: "ChatGPT for Marketing: OpenAI's New Plugin Brings Generative AI Marketing Tools Into One Chat",
+    description:
+      "What is ChatGPT for Marketing? OpenAI's new workspace and Marketing plugin help teams research, plan campaigns and create content with AI tools. Here is who gets it, how to set it up and what it means for your business.",
+    date: "2026-12-22",
+    updated: "2026-12-22",
+    readTime: "3 min read",
+    tags: ["ChatGPT for Marketing", "Generative AI Marketing", "AI Tools", "ChatGPT", "AI Agents", "Prompt Engineering"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    body: [
+      "ChatGPT for Marketing is OpenAI's new way to run generative AI marketing work inside ChatGPT. CMSWire reports that OpenAI introduced it on December 18, 2026, together with a companion Marketing plugin.",
+      "What is ChatGPT for Marketing? OpenAI's help page says it helps you draft campaign briefs, research competitors and create content using your team's brand materials. Crypto Briefing describes it as a single place to research audiences, develop advertising campaigns, create content and measure performance. The plugin's own page lists tasks such as writing copy for landing pages, ads and social posts, building an email campaign from a brief and turning past campaigns into a brand guide.",
+      "Which AI tools does it connect to? CMSWire names Adobe, Canva, Figma, HubSpot, Salesforce and Runway among the launch partners. Crypto Briefing adds research tools such as Ahrefs and Semrush, planning tools such as Asana and Airtable, and Mailchimp and Shopify for distribution. OpenAI's plugin page also mentions Google Drive, Notion and Slack. Connecting these tools lets ChatGPT work across your own files and accounts, which is a step toward AI agents that carry out parts of a job for you.",
+      "Who gets it? OpenAI's help page says it is rolling out globally to eligible ChatGPT Plus, Pro, Business, Enterprise and Edu users, on the web or macOS. CMSWire quotes Adobe saying it is available to Business and Enterprise teams, so the plan details are not fully consistent between pages. Both CMSWire and Crypto Briefing say availability varies by plan, region and workspace settings, and OpenAI says some connections need admin setup or approval. Check your own account before planning around it.",
+      "How do you set it up? According to the help page, you install the Marketing plugin, choose or create a Space, connect your tools and add your brand materials. You can start without connecting any tool. In a managed workspace, an administrator may need to make the plugin or a connected app available, and files linked from a connected service keep their original permissions.",
+      "Does it save time? Crypto Briefing reports that Taboola, an early adopter using Adspirer with ChatGPT, cut campaign creation from one to two hours to under 10 minutes. That is one company's result, not a guarantee. The help page also tells users to review the copy, sources and creative before using them, and to check quotes against the original notes. None of the pages we read give pricing or usage limits.",
+      "What this means for businesses: if you run marketing with a small team, ChatGPT for Marketing shows where generative AI marketing is heading, with one chat that can research, draft and prepare campaigns from your own brand materials. Start with a small test, such as a competitor summary or one email, and keep a person in charge of every claim, price and link before anything goes live. Good prompt engineering matters here, so write down your brand voice, your audience and what the AI must never say. Decide who may connect company accounts, since the plugin acts with the permissions of the account you connect. The same shift toward AI agents is why many firms are also testing an AI receptionist for customer calls, so set clear human oversight rules across all your AI tools now.",
+    ],
+    sources: [
+      { label: "CMSWire: OpenAI launches ChatGPT for Marketing with plugins for HubSpot, Canva and more", url: "https://www.cmswire.com/digital-marketing/openai-launches-chatgpt-for-marketing-with-plugin-for-hubspot-canva-and-more/" },
+      { label: "OpenAI Help Center: Getting started with ChatGPT for Marketing", url: "https://help.openai.com/en/articles/20001758-getting-started-with-chatgpt-for-marketing" },
+      { label: "OpenAI: Marketing plugin for ChatGPT", url: "https://openai.com/business/plugins/marketing/" },
+      { label: "Crypto Briefing: OpenAI launches ChatGPT for Marketing to automate campaign creation and management", url: "https://cryptobriefing.com/openai-introduces-chatgpt-for-marketing/" },
+    ],
+  },
+  {
     slug: "google-antigravity-free-remote-ai-agents-december-2026",
     title: "Google Antigravity Opens Remote AI Agents to Free Users: AI Coding That Runs While Your PC Is Off",
     description:

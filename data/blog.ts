@@ -25,7 +25,7 @@ export const blogPosts: BlogPost[] = [
     updated: "2026-12-22",
     readTime: "3 min read",
     tags: ["ChatGPT for Marketing", "Generative AI Marketing", "AI Tools", "ChatGPT", "AI Agents", "Prompt Engineering"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/chatgpt-for-marketing-plugin-generative-ai-marketing-december-2026.jpg",
     body: [
       "ChatGPT for Marketing is OpenAI's new way to run generative AI marketing work inside ChatGPT. CMSWire reports that OpenAI introduced it on December 18, 2026, together with a companion Marketing plugin.",
       "What is ChatGPT for Marketing? OpenAI's help page says it helps you draft campaign briefs, research competitors and create content using your team's brand materials. Crypto Briefing describes it as a single place to research audiences, develop advertising campaigns, create content and measure performance. The plugin's own page lists tasks such as writing copy for landing pages, ads and social posts, building an email campaign from a brief and turning past campaigns into a brand guide.",

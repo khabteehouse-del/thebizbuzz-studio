@@ -10,7 +10,7 @@ export const eventReel = {
   chapters: [
     { at: 0, title: "Doors open", note: "Inside NIC Karachi" },
     { at: 14.8, title: "On stage", note: "Faraz Akhtar and Amrit Hayat" },
-    { at: 26.3, title: "Live app demo", note: "Mizar on the big screen" },
+    { at: 26.3, title: "Live demo", note: "The BizBuzz website on the big screen" },
     { at: 29.5, title: "The live quiz", note: "Everyone played, everyone got scored" },
     { at: 36, title: "Careers in AI", note: "Choosing a path that fits you" },
     { at: 39.7, title: "Real stories", note: "Personal experience, not theory" },

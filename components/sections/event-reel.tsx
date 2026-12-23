@@ -142,7 +142,7 @@ export function EventReel() {
             </h2>
             <p className="er-text">
               On 21 December 2026 we took <strong>AI in Its Practical Implementation</strong> to
-              the National Incubation Center: a live app demo, a quiz the whole room played, and
+              the National Incubation Center: a live demo, a quiz the whole room played, and
               straight answers about building a career in AI.
             </p>
           </Reveal>

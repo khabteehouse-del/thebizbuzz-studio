@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Three thin horizontal bars grow in turn showing Cognition valuations of $26B in May, $48B in September and $78B in December, with roughly $30 billion added in about three months">
+<title>Cognition funding rounds: $26B in May, $48B in September, $78B on December 3, as bars growing in turn</title>
+<defs><radialGradient id="g3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 150) scale(340 125)"><stop offset="0" stop-color="#05080f" stop-opacity="0.88"/><stop offset=".65" stop-color="#05080f" stop-opacity="0.76"/><stop offset="1" stop-color="#05080f" stop-opacity="0.00"/></radialGradient></defs>
+<style>
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.7;stroke-width:3.5px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:12px;font-weight:500;letter-spacing:3px}
+.sm{fill:#fff;fill-opacity:.92;font-size:13px;font-weight:400;letter-spacing:.4px}
+.big{fill:#fff;font-size:20px;font-weight:500;letter-spacing:.5px}
+.ac{fill:#ffb4c8}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+.d,.f,.tr{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f{opacity:0}
+#sc_g3{animation-name:k_sc_g3}
+#h{animation-name:k_h}
+#hl{animation-name:k_hl}
+#m0{animation-name:k_m0}
+#b0{animation-name:k_b0}
+#v0{animation-name:k_v0}
+#m1{animation-name:k_m1}
+#b1{animation-name:k_b1}
+#v1{animation-name:k_v1}
+#m2{animation-name:k_m2}
+#b2{animation-name:k_b2}
+#v2{animation-name:k_v2}
+#dt{animation-name:k_dt}
+#f1{animation-name:k_f1}
+#f2{animation-name:k_f2}
+@keyframes k_sc_g3{0%{opacity:0}0%{opacity:0}6%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_h{0%{opacity:0}6%{opacity:0}12%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_hl{0%{stroke-dashoffset:1}8%{stroke-dashoffset:1}16%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_m0{0%{opacity:0}14%{opacity:0}19%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_b0{0%{stroke-dashoffset:1}14%{stroke-dashoffset:1}28%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_v0{0%{opacity:0}26%{opacity:0}32%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_m1{0%{opacity:0}28%{opacity:0}33%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_b1{0%{stroke-dashoffset:1}28%{stroke-dashoffset:1}42%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_v1{0%{opacity:0}40%{opacity:0}46%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_m2{0%{opacity:0}42%{opacity:0}47%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_b2{0%{stroke-dashoffset:1}42%{stroke-dashoffset:1}56%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_v2{0%{opacity:0}54%{opacity:0}60%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_dt{0%{opacity:0;transform:translate(0px,0px)}42%{opacity:0;transform:translate(0px,0px)}43%{opacity:1;transform:translate(0px,0px)}56%{opacity:1;transform:translate(270px,0px)}58%{opacity:0;transform:translate(270px,0px)}100%{opacity:0;transform:translate(270px,0px)}}
+@keyframes k_f1{0%{opacity:0}62%{opacity:0}68%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_f2{0%{opacity:0}64%{opacity:0}70%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.tr{opacity:0!important}}
+</style>
+<rect id="sc_g3" class="f" width="1672" height="941" fill="url(#g3)"/>
+<text id="h" class="f lab" x="800" y="74" style="">COGNITION FUNDING ROUNDS</text>
+<path id="hl" class="d " pathLength="1" d="M800 86H1250" stroke="#fff" stroke-width="1" stroke-opacity="0.3"/>
+<text id="m0" class="f lab" x="800" y="116" style="">MAY</text>
+<path id="b0" class="d " pathLength="1" d="M860 112H950" stroke="#fff" stroke-width="3" stroke-opacity="0.9"/>
+<text id="v0" class="f sm" x="962" y="116" style=""><tspan style="font-size:20px;font-weight:500">$26B</tspan><tspan dx="10" style="font-size:12px">$1B+ raised</tspan></text>
+<text id="m1" class="f lab" x="800" y="150" style="">SEPT</text>
+<path id="b1" class="d " pathLength="1" d="M860 146H1026" stroke="#fff" stroke-width="3" stroke-opacity="0.9"/>
+<text id="v1" class="f sm" x="1038" y="150" style=""><tspan style="font-size:20px;font-weight:500">$48B</tspan><tspan dx="10" style="font-size:12px">$2B+ raised</tspan></text>
+<text id="m2" class="f lab" x="800" y="184" style="">DEC</text>
+<path id="b2" class="d " pathLength="1" d="M860 180H1130" stroke="#ffb4c8" stroke-width="3" stroke-opacity="0.9"/>
+<text id="v2" class="f sm ac" x="1142" y="184" style=""><tspan style="font-size:20px;font-weight:500">$78B</tspan><tspan dx="10" style="font-size:12px">$3B+ raised</tspan></text>
+<circle id="dt" class="tr" cx="860" cy="180" r="3.5" fill="#ffb4c8" opacity="0"/>
+<text id="f1" class="f sm" x="800" y="218" style="font-size:12px">Roughly $30 billion added</text>
+<text id="f2" class="f sm" x="800" y="235" style="font-size:12px">in about three months</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A small comparison of Claude Duet and ChatGPT Dots: Duet is a waitlist for US Pro, Max and Ultra with over 6,000 connectors, Dots come to ChatGPT Plus at $20 a month and connect to email, calendar and Google Drive, and both ask before they act">
+<title>Claude Duet and ChatGPT Dots side by side: access, connections and what needs approval</title>
+<defs><linearGradient id="sc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05080f" stop-opacity="0.00"/><stop offset=".45" stop-color="#05080f" stop-opacity="0.80"/><stop offset="1" stop-color="#05080f" stop-opacity="0.88"/></linearGradient></defs>
+<style>
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.7;stroke-width:2.4px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:12px;font-weight:500;letter-spacing:3px}
+.sm{fill:#fff;fill-opacity:.92;font-size:13px;font-weight:500;letter-spacing:.3px}
+.ac{fill:#b8f5c6}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+.d,.f,.t,.dt{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f,.t{opacity:0}
+.dt{opacity:0}
+.w{stroke:#fff;stroke-opacity:.9}
+.c{stroke:#b8f5c6}
+@keyframes f0p5_4{0%{opacity:0}0.5%{opacity:0}4%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}.f0p5_4{animation-name:f0p5_4}@keyframes f1_6{0%{opacity:0}1%{opacity:0}6%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}.f1_6{animation-name:f1_6}@keyframes d3_22{0%{stroke-dashoffset:1}3%{stroke-dashoffset:1}22%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}.d3_22{animation-name:d3_22}@keyframes dot1{0%{opacity:0;transform:translate(0,0)}4%{opacity:0;transform:translate(0,0)}4.8%{opacity:1;transform:translate(0,0)}26.0%{opacity:1;transform:translate(930px,0px)}27.5%{opacity:0;transform:translate(930px,0px)}100%{opacity:0;transform:translate(930px,0px)}}.dot1{animation-name:dot1}@keyframes f14_20{0%{opacity:0}14%{opacity:0}20%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}.f14_20{animation-name:f14_20}@keyframes d14_30{0%{stroke-dashoffset:1}14%{stroke-dashoffset:1}30%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}.d14_30{animation-name:d14_30}@keyframes d16_34{0%{stroke-dashoffset:1}16%{stroke-dashoffset:1}34%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}.d16_34{animation-name:d16_34}@keyframes f26_32{0%{opacity:0}26%{opacity:0}32%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}.f26_32{animation-name:f26_32}@keyframes s29_36_0_6{0%{opacity:0;transform:translate(0px,6px)}29%{opacity:0;transform:translate(0px,6px)}36%{opacity:1;transform:translate(0,0)}93%{opacity:1;transform:translate(0,0)}98%{opacity:0;transform:translate(0,0)}100%{opacity:0;transform:translate(0,0)}}.s29_36_0_6{animation-name:s29_36_0_6}@keyframes s32_39_0_6{0%{opacity:0;transform:translate(0px,6px)}32%{opacity:0;transform:translate(0px,6px)}39%{opacity:1;transform:translate(0,0)}93%{opacity:1;transform:translate(0,0)}98%{opacity:0;transform:translate(0,0)}100%{opacity:0;transform:translate(0,0)}}.s32_39_0_6{animation-name:s32_39_0_6}@keyframes s35_42_0_6{0%{opacity:0;transform:translate(0px,6px)}35%{opacity:0;transform:translate(0px,6px)}42%{opacity:1;transform:translate(0,0)}93%{opacity:1;transform:translate(0,0)}98%{opacity:0;transform:translate(0,0)}100%{opacity:0;transform:translate(0,0)}}.s35_42_0_6{animation-name:s35_42_0_6}@keyframes f44_50{0%{opacity:0}44%{opacity:0}50%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}.f44_50{animation-name:f44_50}@keyframes s47_54_0_6{0%{opacity:0;transform:translate(0px,6px)}47%{opacity:0;transform:translate(0px,6px)}54%{opacity:1;transform:translate(0,0)}93%{opacity:1;transform:translate(0,0)}98%{opacity:0;transform:translate(0,0)}100%{opacity:0;transform:translate(0,0)}}.s47_54_0_6{animation-name:s47_54_0_6}@keyframes s50_57_0_6{0%{opacity:0;transform:translate(0px,6px)}50%{opacity:0;transform:translate(0px,6px)}57%{opacity:1;transform:translate(0,0)}93%{opacity:1;transform:translate(0,0)}98%{opacity:0;transform:translate(0,0)}100%{opacity:0;transform:translate(0,0)}}.s50_57_0_6{animation-name:s50_57_0_6}@keyframes s53_60_0_6{0%{opacity:0;transform:translate(0px,6px)}53%{opacity:0;transform:translate(0px,6px)}60%{opacity:1;transform:translate(0,0)}93%{opacity:1;transform:translate(0,0)}98%{opacity:0;transform:translate(0,0)}100%{opacity:0;transform:translate(0,0)}}.s53_60_0_6{animation-name:s53_60_0_6}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.t,.dt{opacity:0!important}}
+</style>
+<g class="f f0p5_4"><rect x="0" y="740" width="1672" height="201" fill="url(#sc)"/></g>
+<g class="f f1_6"><text class="lab" x="330" y="800" style="fill:#b8f5c6;">BOTH ASK BEFORE THEY ACT</text></g>
+<path class="d w d3_22" pathLength="1" d="M330 812H1260" style="stroke-width:1;stroke-opacity:0.5"/>
+<circle class="t dt dot1" cx="330" cy="812" r="2.8" fill="#b8f5c6"/>
+<g class="f f14_20"><text class="sm" x="500" y="832" style="font-size:11px;letter-spacing:2.2px;">ACCESS</text></g>
+<g class="f f14_20"><text class="sm" x="770" y="832" style="font-size:11px;letter-spacing:2.2px;">CONNECTS</text></g>
+<g class="f f14_20"><text class="sm" x="1010" y="832" style="font-size:11px;letter-spacing:2.2px;">ASKS BEFORE</text></g>
+<path class="d w d14_30" pathLength="1" d="M330 844H1260" style="stroke-width:1;stroke-opacity:0.35"/>
+<path class="d w d16_34" pathLength="1" d="M486 818V896" style="stroke-width:1;stroke-opacity:0.3"/>
+<g class="f f26_32"><text class="lab" x="330" y="868" style="fill:#fff;font-size:12px;letter-spacing:2.4px;">CLAUDE DUET</text></g>
+<g class="f s29_36_0_6"><text class="sm" x="500" y="868" style="font-size:13px;">US Pro, Max, Ultra waitlist</text></g>
+<g class="f s32_39_0_6"><text class="sm" x="770" y="868" style="font-size:13px;">over 6,000 connectors</text></g>
+<g class="f s35_42_0_6"><text class="sm" x="1010" y="868" style="font-size:13px;">send, pay, sign, delete</text></g>
+<g class="f f44_50"><text class="lab" x="330" y="896" style="fill:#b8f5c6;font-size:12px;letter-spacing:2.4px;">CHATGPT DOTS</text></g>
+<g class="f s47_54_0_6"><text class="sm" x="500" y="896" style="font-size:13px;">ChatGPT Plus, $20 a month</text></g>
+<g class="f s50_57_0_6"><text class="sm" x="770" y="896" style="font-size:13px;">email, calendar, Google Drive</text></g>
+<g class="f s53_60_0_6"><text class="sm" x="1010" y="896" style="font-size:13px;">emails and purchases</text></g>
+</svg>

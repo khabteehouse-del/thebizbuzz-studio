@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A 48-hour timeline with more than 100 zero-day flaws found by five security researchers and groups, and a before and after from 370+ agent-hours with nothing critical to 15 minutes">
+<title>Animation: Gemini Titanium results in testing, a 48-hour early test with 100+ zero-day flaws and the Wiz test from 370+ agent-hours to 15 minutes</title>
+<defs><radialGradient id="s5a" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(470 110) scale(300 90)"><stop offset="0" stop-color="#05080f" stop-opacity="0.4"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient><radialGradient id="s5b" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1310 190) scale(230 170)"><stop offset="0" stop-color="#05080f" stop-opacity="0.45"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
+<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.62;stroke-width:3.4px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:12px;font-weight:500;letter-spacing:3px}
+.sm{fill:#fff;fill-opacity:.92;font-size:13px;font-weight:400;letter-spacing:.3px}
+.big{fill:#9fe8ff;font-size:20px;font-weight:500;letter-spacing:.5px}
+.ac{fill:#9fe8ff}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f,.t{opacity:0;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.w{stroke:#fff;stroke-opacity:.9}
+.c{stroke:#9fe8ff}
+#f1{animation-name:f1}
+#f2{animation-name:f2}
+#f3{animation-name:f3}
+#d4{animation-name:d4}
+#d5{animation-name:d5}
+#d6{animation-name:d6}
+#d7{animation-name:d7}
+#d8{animation-name:d8}
+#d9{animation-name:d9}
+#t10{animation-name:t10}
+#f11{animation-name:f11}
+#f12{animation-name:f12}
+#f13{animation-name:f13}
+#f14{animation-name:f14}
+#f15{animation-name:f15}
+#f16{animation-name:f16}
+#f17{animation-name:f17}
+#f18{animation-name:f18}
+#d19{animation-name:d19}
+#d20{animation-name:d20}
+#t21{animation-name:t21}
+#f22{animation-name:f22}
+#f23{animation-name:f23}
+#f24{animation-name:f24}
+#f25{animation-name:f25}
+@keyframes f1{0%{opacity:0}2%{opacity:0}10%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes f2{0%{opacity:0}10%{opacity:0}20%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes f3{0%{opacity:0}12%{opacity:0}22%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes d4{0%{stroke-dashoffset:1}16%{stroke-dashoffset:1}50%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes d5{0%{stroke-dashoffset:1}18%{stroke-dashoffset:1}26%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes d6{0%{stroke-dashoffset:1}24%{stroke-dashoffset:1}32%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes d7{0%{stroke-dashoffset:1}30%{stroke-dashoffset:1}38%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes d8{0%{stroke-dashoffset:1}36%{stroke-dashoffset:1}44%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes d9{0%{stroke-dashoffset:1}42%{stroke-dashoffset:1}50%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes t10{0%{opacity:0;transform:translate(0,0)}22%{opacity:0;transform:translate(0,0)}23%{opacity:1;transform:translate(0,0)}52%{opacity:1;transform:translate(464px,0px)}54%{opacity:0;transform:translate(464px,0px)}100%{opacity:0;transform:translate(464px,0px)}}@keyframes f11{0%{opacity:0}30%{opacity:0}38%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes f12{0%{opacity:0}46%{opacity:0}54%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes f13{0%{opacity:0}34%{opacity:0}42%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes f14{0%{opacity:0}36%{opacity:0}44%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes f15{0%{opacity:0}30%{opacity:0}38%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes f16{0%{opacity:0}36%{opacity:0}44%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes f17{0%{opacity:0}38%{opacity:0}46%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes f18{0%{opacity:0}40%{opacity:0}48%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes d19{0%{stroke-dashoffset:1}46%{stroke-dashoffset:1}58%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes d20{0%{stroke-dashoffset:1}54%{stroke-dashoffset:1}60%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes t21{0%{opacity:0;transform:translate(0,0)}48%{opacity:0;transform:translate(0,0)}49%{opacity:1;transform:translate(0,0)}60%{opacity:1;transform:translate(0px,46px)}62%{opacity:0;transform:translate(0px,46px)}100%{opacity:0;transform:translate(0px,46px)}}@keyframes f22{0%{opacity:0}58%{opacity:0}66%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes f23{0%{opacity:0}60%{opacity:0}68%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes f24{0%{opacity:0}62%{opacity:0}70%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes f25{0%{opacity:0}68%{opacity:0}76%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.t{opacity:0!important}}</style>
+<rect width="1672" height="941" fill="url(#s5a)"/><rect width="1672" height="941" fill="url(#s5b)"/><g id="f1" class="f"><text class="lab" x="236" y="76" text-anchor="start" style="">48-HOUR EARLY TEST</text></g>
+<g id="f2" class="f"><text class="big" x="236" y="106" text-anchor="start" style="">100+</text></g>
+<g id="f3" class="f"><text class="sm" x="292" y="106" text-anchor="start" style="font-size:12.5px">zero-day flaws found and reported</text></g>
+<path id="d4" class="d w" pathLength="1" d="M236 130H700" style="stroke-width:1.3;stroke-opacity:0.8"/>
+<path id="d5" class="d w" pathLength="1" d="M236 124V136" style="stroke-width:1.2"/>
+<path id="d6" class="d w" pathLength="1" d="M352 124V136" style="stroke-width:1.2"/>
+<path id="d7" class="d w" pathLength="1" d="M468 124V136" style="stroke-width:1.2"/>
+<path id="d8" class="d w" pathLength="1" d="M584 124V136" style="stroke-width:1.2"/>
+<path id="d9" class="d w" pathLength="1" d="M700 124V136" style="stroke-width:1.2"/>
+<circle id="t10" class="t" cx="236" cy="130" r="3.6" fill="#9fe8ff"/>
+<g id="f11" class="f"><text class="sm" x="236" y="153" text-anchor="start" style="font-size:11px;letter-spacing:2px">HOUR 0</text></g>
+<g id="f12" class="f"><text class="sm" x="700" y="153" text-anchor="end" style="font-size:11px;letter-spacing:2px">HOUR 48</text></g>
+<g id="f13" class="f"><text class="sm" x="236" y="176" text-anchor="start" style="font-size:12px;fill-opacity:.8">Five security researchers</text></g>
+<g id="f14" class="f"><text class="sm" x="236" y="192" text-anchor="start" style="font-size:12px;fill-opacity:.8">and research groups</text></g>
+<g id="f15" class="f"><text class="lab" x="1180" y="86" text-anchor="start" style="">WIZ RED AGENT TEST</text></g>
+<g id="f16" class="f"><text class="big" x="1180" y="122" text-anchor="start" style="">370+</text></g>
+<g id="f17" class="f"><text class="sm" x="1240" y="122" text-anchor="start" style="font-size:12.5px">earlier agent-hours</text></g>
+<g id="f18" class="f"><text class="sm" x="1180" y="141" text-anchor="start" style="font-size:12px;fill-opacity:.8">found nothing critical</text></g>
+<path id="d19" class="d c" pathLength="1" d="M1190 158V206" style="stroke-width:1.4"/>
+<path id="d20" class="d c" pathLength="1" d="M1183 199L1190 207L1197 199" style="stroke-width:1.4"/>
+<circle id="t21" class="t" cx="1190" cy="158" r="3.2" fill="#9fe8ff"/>
+<g id="f22" class="f"><text class="big" x="1180" y="246" text-anchor="start" style="">15 minutes</text></g>
+<g id="f23" class="f"><text class="sm" x="1292" y="246" text-anchor="start" style="font-size:12.5px">from first clue</text></g>
+<g id="f24" class="f"><text class="sm" x="1180" y="265" text-anchor="start" style="font-size:12px;fill-opacity:.8">to a full cloud access bypass</text></g>
+<g id="f25" class="f"><text class="sm" x="1180" y="306" text-anchor="start" style="font-size:11.5px;fill-opacity:.7">Google's figures, not checked independently.</text></g>
+</svg>

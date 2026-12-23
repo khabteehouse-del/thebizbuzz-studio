@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A fund of funds with $50 million fans out to venture capital funds, which then back startups">
+<title>World Bank plan for Pakistan: a $50 million Fund of Funds invests in venture capital funds, which back startups; concept stage</title>
+<defs><radialGradient id="scrim" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(480 350) scale(480 300)"><stop offset="0" stop-color="#05080f" stop-opacity=".42"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
+<style>
+:root{--t:12s}
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.4;stroke-width:3px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:12.5px;font-weight:500;letter-spacing:3px}
+.acc{fill:#ffc1a1;font-size:12.5px;font-weight:500;letter-spacing:3px}
+.sm{fill:#fff;fill-opacity:.92;font-size:13.5px;font-weight:400;letter-spacing:.4px}
+.dim{fill:#fff;fill-opacity:.7;font-size:12.5px;letter-spacing:.4px}
+.big{fill:#ffc1a1;font-size:20px;font-weight:500;letter-spacing:1px}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f{opacity:0;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.dt{opacity:0;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+#e1{animation-name:ke1}
+#e2{animation-name:ke2}
+#e3{animation-name:ke3}
+#e4{animation-name:ke4}
+#e5{animation-name:ke5}
+#e6{animation-name:ke6}
+#e7{animation-name:ke7}
+#e8{animation-name:ke8;offset-path:path('M366 360C470 360 500 250 606 250');offset-rotate:0deg}
+#e9{animation-name:ke9}
+#e10{animation-name:ke10}
+#e11{animation-name:ke11}
+#e12{animation-name:ke12}
+#e13{animation-name:ke13}
+#e14{animation-name:ke14}
+#e15{animation-name:ke15;offset-path:path('M366 360C470 360 500 360 646 360');offset-rotate:0deg}
+#e16{animation-name:ke16}
+#e17{animation-name:ke17}
+#e18{animation-name:ke18}
+#e19{animation-name:ke19}
+#e20{animation-name:ke20}
+#e21{animation-name:ke21}
+#e22{animation-name:ke22;offset-path:path('M366 360C470 360 500 470 606 470');offset-rotate:0deg}
+#e23{animation-name:ke23}
+#e24{animation-name:ke24}
+#e25{animation-name:ke25}
+#e26{animation-name:ke26}
+#e27{animation-name:ke27}
+#e28{animation-name:ke28}
+#e29{animation-name:ke29}
+#e30{animation-name:ke30}
+#e31{animation-name:ke31}
+#e32{animation-name:ke32}
+@keyframes ke1{0%{stroke-dashoffset:1}1%{stroke-dashoffset:1}10%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke2{0%{stroke-dashoffset:1}6%{stroke-dashoffset:1}14%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke3{0%{opacity:0}10%{opacity:0}18%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke4{0%{opacity:0}14%{opacity:0}22%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke5{0%{opacity:0}16%{opacity:0}24%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke6{0%{stroke-dashoffset:1}20%{stroke-dashoffset:1}32%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke7{0%{stroke-dashoffset:1}28%{stroke-dashoffset:1}34%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke8{0%{opacity:0;offset-distance:0%}28%{opacity:0;offset-distance:0%}28.8%{opacity:1}41.2%{opacity:1}42%{opacity:0;offset-distance:100%}100%{opacity:0;offset-distance:100%}}@keyframes ke9{0%{stroke-dashoffset:1}40%{stroke-dashoffset:1}50%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke10{0%{stroke-dashoffset:1}48%{stroke-dashoffset:1}53%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke11{0%{stroke-dashoffset:1}42%{stroke-dashoffset:1}52%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke12{0%{stroke-dashoffset:1}50%{stroke-dashoffset:1}55%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke13{0%{stroke-dashoffset:1}25%{stroke-dashoffset:1}37%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke14{0%{stroke-dashoffset:1}33%{stroke-dashoffset:1}39%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke15{0%{opacity:0;offset-distance:0%}33%{opacity:0;offset-distance:0%}33.8%{opacity:1}46.2%{opacity:1}47%{opacity:0;offset-distance:100%}100%{opacity:0;offset-distance:100%}}@keyframes ke16{0%{stroke-dashoffset:1}44%{stroke-dashoffset:1}54%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke17{0%{stroke-dashoffset:1}52%{stroke-dashoffset:1}57%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke18{0%{stroke-dashoffset:1}46%{stroke-dashoffset:1}56%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke19{0%{stroke-dashoffset:1}54%{stroke-dashoffset:1}59%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke20{0%{stroke-dashoffset:1}30%{stroke-dashoffset:1}42%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke21{0%{stroke-dashoffset:1}38%{stroke-dashoffset:1}44%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke22{0%{opacity:0;offset-distance:0%}38%{opacity:0;offset-distance:0%}38.8%{opacity:1}51.2%{opacity:1}52%{opacity:0;offset-distance:100%}100%{opacity:0;offset-distance:100%}}@keyframes ke23{0%{stroke-dashoffset:1}48%{stroke-dashoffset:1}58%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke24{0%{stroke-dashoffset:1}56%{stroke-dashoffset:1}61%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke25{0%{stroke-dashoffset:1}50%{stroke-dashoffset:1}60%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke26{0%{stroke-dashoffset:1}58%{stroke-dashoffset:1}63%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke27{0%{opacity:0}24%{opacity:0}32%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke28{0%{opacity:0}44%{opacity:0}52%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke29{0%{stroke-dashoffset:1}62%{stroke-dashoffset:1}72%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke30{0%{opacity:0}64%{opacity:0}72%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke31{0%{opacity:0}66%{opacity:0}74%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke32{0%{opacity:0}68%{opacity:0}76%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}#e8,#e15,#e22{opacity:0!important}}
+</style>
+<rect width="1672" height="941" fill="url(#scrim)"/>
+<circle id="e1" class="d" pathLength="1" cx="320" cy="360" r="46" stroke="#ffc1a1" stroke-opacity="1" stroke-width="1.6"/>
+<circle id="e2" class="d" pathLength="1" cx="320" cy="360" r="34" stroke="#fff" stroke-opacity="0.35" stroke-width="1"/>
+<text id="e3" class="f lab" x="320" y="440" text-anchor="middle" >FUND OF FUNDS</text>
+<text id="e4" class="f big" x="320" y="470" text-anchor="middle" >$50 million</text>
+<text id="e5" class="f dim" x="320" y="494" text-anchor="middle" >Government would capitalise it</text>
+<path id="e6" class="d" pathLength="1" d="M366 360C470 360 500 250 606 250" stroke="#fff" stroke-opacity="0.85" stroke-width="1.2" />
+<circle id="e7" class="d" pathLength="1" cx="620" cy="250" r="14" stroke="#ffc1a1" stroke-opacity="1" stroke-width="1.5"/>
+<circle id="e8" class="dt" cx="0" cy="0" r="3.6" fill="#ffc1a1"/>
+<path id="e9" class="d" pathLength="1" d="M634 250C700 250 730 226 770 226" stroke="#fff" stroke-opacity="0.6" stroke-width="1" />
+<circle id="e10" class="d" pathLength="1" cx="778" cy="226" r="6" stroke="#fff" stroke-opacity="0.9" stroke-width="1.2"/>
+<path id="e11" class="d" pathLength="1" d="M634 250C700 250 730 274 770 274" stroke="#fff" stroke-opacity="0.6" stroke-width="1" />
+<circle id="e12" class="d" pathLength="1" cx="778" cy="274" r="6" stroke="#fff" stroke-opacity="0.9" stroke-width="1.2"/>
+<path id="e13" class="d" pathLength="1" d="M366 360C470 360 500 360 646 360" stroke="#fff" stroke-opacity="0.85" stroke-width="1.2" />
+<circle id="e14" class="d" pathLength="1" cx="660" cy="360" r="14" stroke="#ffc1a1" stroke-opacity="1" stroke-width="1.5"/>
+<circle id="e15" class="dt" cx="0" cy="0" r="3.6" fill="#ffc1a1"/>
+<path id="e16" class="d" pathLength="1" d="M674 360C740 360 770 336 810 336" stroke="#fff" stroke-opacity="0.6" stroke-width="1" />
+<circle id="e17" class="d" pathLength="1" cx="818" cy="336" r="6" stroke="#fff" stroke-opacity="0.9" stroke-width="1.2"/>
+<path id="e18" class="d" pathLength="1" d="M674 360C740 360 770 384 810 384" stroke="#fff" stroke-opacity="0.6" stroke-width="1" />
+<circle id="e19" class="d" pathLength="1" cx="818" cy="384" r="6" stroke="#fff" stroke-opacity="0.9" stroke-width="1.2"/>
+<path id="e20" class="d" pathLength="1" d="M366 360C470 360 500 470 606 470" stroke="#fff" stroke-opacity="0.85" stroke-width="1.2" />
+<circle id="e21" class="d" pathLength="1" cx="620" cy="470" r="14" stroke="#ffc1a1" stroke-opacity="1" stroke-width="1.5"/>
+<circle id="e22" class="dt" cx="0" cy="0" r="3.6" fill="#ffc1a1"/>
+<path id="e23" class="d" pathLength="1" d="M634 470C700 470 730 446 770 446" stroke="#fff" stroke-opacity="0.6" stroke-width="1" />
+<circle id="e24" class="d" pathLength="1" cx="778" cy="446" r="6" stroke="#fff" stroke-opacity="0.9" stroke-width="1.2"/>
+<path id="e25" class="d" pathLength="1" d="M634 470C700 470 730 494 770 494" stroke="#fff" stroke-opacity="0.6" stroke-width="1" />
+<circle id="e26" class="d" pathLength="1" cx="778" cy="494" r="6" stroke="#fff" stroke-opacity="0.9" stroke-width="1.2"/>
+<text id="e27" class="f lab" x="640" y="196" text-anchor="middle" >VENTURE CAPITAL FUNDS</text>
+<text id="e28" class="f acc" x="778" y="196" >BACK STARTUPS</text>
+<path id="e29" class="d" pathLength="1" d="M240 580H560" stroke="#fff" stroke-opacity="0.35" stroke-width="1" />
+<text id="e30" class="f acc" x="240" y="608" >CONCEPT STAGE, NOT FUNDED YET</text>
+<text id="e31" class="f sm" x="240" y="630" >Board approval expected early 2027</text>
+<text id="e32" class="f dim" x="240" y="652" >Money flows through venture funds, not straight to startups</text>
+</svg>

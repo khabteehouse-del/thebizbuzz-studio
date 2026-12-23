@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Studio panel with Deep Dive, Brief and Immersive audio formats; Immersive highlighted with up to 10 speakers, more than 80 languages, music and soundscapes">
+<title>Gemini Notebook Studio panel: three audio formats, Immersive adds up to 10 speakers and more than 80 languages</title>
+<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1100 830) scale(520 110)"><stop offset="0" stop-color="#05080f" stop-opacity="0.45"/><stop offset=".7" stop-color="#05080f" stop-opacity="0.38"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
+<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.5;stroke-width:3.5px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:12.5px;font-weight:600;letter-spacing:3px}
+.sm{fill:#fff;fill-opacity:.95;font-size:13px;font-weight:500;letter-spacing:.4px}
+.acc{fill:#ffd28a;font-size:13px;font-weight:600;letter-spacing:2.4px}
+.big{fill:#ffd28a;font-size:20px;font-weight:500;letter-spacing:.5px}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f{opacity:0;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.mv{transform-box:fill-box}
+#f1{animation-name:kf1}
+#f2{animation-name:kf2}
+#d3{animation-name:kd3;stroke-width:1.1;stroke:#fff;stroke-opacity:0.75}
+#f4{animation-name:kf4}
+#d5{animation-name:kd5;stroke-width:1.1;stroke:#fff;stroke-opacity:0.75}
+#f6{animation-name:kf6}
+#d7{animation-name:kd7;stroke-width:1.5;stroke:#ffd28a;stroke-opacity:1}
+#f8{animation-name:kf8}
+#d9{animation-name:kd9;stroke-width:1.3;stroke:#ffd28a;stroke-opacity:0.95}
+#f10{animation-name:kf10}
+#f11{animation-name:kf11}
+#d12{animation-name:kd12;stroke-width:1.3;stroke:#ffd28a;stroke-opacity:0.95}
+#d13{animation-name:kd13;stroke-width:1.3;stroke:#ffd28a;stroke-opacity:0.95}
+#d14{animation-name:kd14;stroke-width:1.3;stroke:#ffd28a;stroke-opacity:0.95}
+#d15{animation-name:kd15;stroke-width:1.3;stroke:#ffd28a;stroke-opacity:0.95}
+#d16{animation-name:kd16;stroke-width:1.3;stroke:#ffd28a;stroke-opacity:0.95}
+#d17{animation-name:kd17;stroke-width:1.3;stroke:#ffd28a;stroke-opacity:0.95}
+#d18{animation-name:kd18;stroke-width:1.3;stroke:#ffd28a;stroke-opacity:0.95}
+#d19{animation-name:kd19;stroke-width:1.3;stroke:#ffd28a;stroke-opacity:0.95}
+#d20{animation-name:kd20;stroke-width:1.3;stroke:#ffd28a;stroke-opacity:0.95}
+#d21{animation-name:kd21;stroke-width:1.3;stroke:#ffd28a;stroke-opacity:0.95}
+#f22{animation-name:kf22}
+@keyframes kf1{0%{opacity:0}1%{opacity:0}8%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf2{0%{opacity:0}3%{opacity:0}10%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd3{0%{stroke-dashoffset:1}6%{stroke-dashoffset:1}16%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf4{0%{opacity:0}14%{opacity:0}22%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd5{0%{stroke-dashoffset:1}9%{stroke-dashoffset:1}19%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf6{0%{opacity:0}17%{opacity:0}25%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd7{0%{stroke-dashoffset:1}12%{stroke-dashoffset:1}22%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf8{0%{opacity:0}20%{opacity:0}28%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd9{0%{stroke-dashoffset:1}30%{stroke-dashoffset:1}42%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf10{0%{opacity:0}34%{opacity:0}44%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf11{0%{opacity:0}44%{opacity:0}52%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd12{0%{stroke-dashoffset:1}46.0%{stroke-dashoffset:1}52.0%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kd13{0%{stroke-dashoffset:1}47.6%{stroke-dashoffset:1}53.6%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kd14{0%{stroke-dashoffset:1}49.2%{stroke-dashoffset:1}55.2%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kd15{0%{stroke-dashoffset:1}50.8%{stroke-dashoffset:1}56.8%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kd16{0%{stroke-dashoffset:1}52.4%{stroke-dashoffset:1}58.4%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kd17{0%{stroke-dashoffset:1}54.0%{stroke-dashoffset:1}60.0%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kd18{0%{stroke-dashoffset:1}55.6%{stroke-dashoffset:1}61.6%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kd19{0%{stroke-dashoffset:1}57.2%{stroke-dashoffset:1}63.2%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kd20{0%{stroke-dashoffset:1}58.8%{stroke-dashoffset:1}64.8%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kd21{0%{stroke-dashoffset:1}60.4%{stroke-dashoffset:1}66.4%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf22{0%{opacity:0}58%{opacity:0}66%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.mv,.tr{opacity:0!important}}</style>
+
+<g id="f1" class="f " ><ellipse cx="1100" cy="830" rx="520" ry="110" fill="url(#sc)"/></g>
+<g id="f2" class="f " ><text x="700" y="792" class="lab" text-anchor="start" >STUDIO: AUDIO OVERVIEW</text></g>
+<path id="d3" class="d" pathLength="1" d="M717 806H833A17 17 0 0 1 850 823V823A17 17 0 0 1 833 840H717A17 17 0 0 1 700 823V823A17 17 0 0 1 717 806Z" />
+<g id="f4" class="f " ><text x="775.0" y="828" class="sm" text-anchor="middle" style="letter-spacing:2px;font-size:12px">DEEP DIVE</text></g>
+<path id="d5" class="d" pathLength="1" d="M883 806H959A17 17 0 0 1 976 823V823A17 17 0 0 1 959 840H883A17 17 0 0 1 866 823V823A17 17 0 0 1 883 806Z" />
+<g id="f6" class="f " ><text x="921.0" y="828" class="sm" text-anchor="middle" style="letter-spacing:2px;font-size:12px">BRIEF</text></g>
+<path id="d7" class="d" pathLength="1" d="M1009 806H1145A17 17 0 0 1 1162 823V823A17 17 0 0 1 1145 840H1009A17 17 0 0 1 992 823V823A17 17 0 0 1 1009 806Z" />
+<g id="f8" class="f " ><text x="1077.0" y="828" class="acc" text-anchor="middle" style="letter-spacing:2px;font-size:12px">IMMERSIVE</text></g>
+<path id="d9" class="d" pathLength="1" d="M1184 816.3 L1190 830.6 L1196 820.3 L1202 818.8 L1208 830.9 L1214 817.4 L1220 822.1 L1226 829.8 L1232 819.2 L1238 824.3 L1244 825.2 L1250 819.0 L1256 825.8" />
+<g id="f10" class="f " ><text x="1274" y="827" class="sm" text-anchor="start" style="font-size:12px;letter-spacing:2px">MUSIC AND SOUNDSCAPES</text></g>
+<g id="f11" class="f " ><text x="700" y="872" class="lab" text-anchor="start" >UP TO 10 SPEAKERS</text></g>
+<path id="d12" class="d" pathLength="1" d="M905 862A6 6 0 1 1 904.99 862" />
+<path id="d13" class="d" pathLength="1" d="M927 862A6 6 0 1 1 926.99 862" />
+<path id="d14" class="d" pathLength="1" d="M949 862A6 6 0 1 1 948.99 862" />
+<path id="d15" class="d" pathLength="1" d="M971 862A6 6 0 1 1 970.99 862" />
+<path id="d16" class="d" pathLength="1" d="M993 862A6 6 0 1 1 992.99 862" />
+<path id="d17" class="d" pathLength="1" d="M1015 862A6 6 0 1 1 1014.99 862" />
+<path id="d18" class="d" pathLength="1" d="M1037 862A6 6 0 1 1 1036.99 862" />
+<path id="d19" class="d" pathLength="1" d="M1059 862A6 6 0 1 1 1058.99 862" />
+<path id="d20" class="d" pathLength="1" d="M1081 862A6 6 0 1 1 1080.99 862" />
+<path id="d21" class="d" pathLength="1" d="M1103 862A6 6 0 1 1 1102.99 862" />
+<g id="f22" class="f " ><text x="1160" y="872" class="lab" text-anchor="start" >MORE THAN 80 LANGUAGES</text></g>
+</svg>

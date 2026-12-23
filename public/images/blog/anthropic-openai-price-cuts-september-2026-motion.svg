@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A hairline fork shows a tiered approach: complex, judgment-heavy tasks go to a top-tier model and simple, high-volume tasks go to a lighter one, beside the names Claude Opus 5.5, GPT-6 Sol and Luna">
+<title>Anthropic and OpenAI cut flagship prices in the same week</title>
+<defs><radialGradient id="sc0" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(400 380) scale(330 300)"><stop offset="0" stop-color="#05080f" stop-opacity="0.42"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
+<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.4;stroke-width:3px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:12px;font-weight:500;letter-spacing:3px}.sm{fill:#fff;fill-opacity:.92;font-size:13px;letter-spacing:.4px}.big{fill:#fff;font-size:20px;font-weight:500;letter-spacing:.3px}.ac{fill:#e6f2a0}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f{opacity:0;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+#e2{animation-name:e2}
+#e3{animation-name:e3}
+#e4{animation-name:e4}
+#e5{animation-name:e5}
+#e6{animation-name:e6}
+#e7{animation-name:e7}
+#e8{animation-name:e8}
+#e9{animation-name:e9}
+#e10{animation-name:e10}
+#e11{animation-name:e11}
+#e12{offset-path:path("M259 430C310 430 316 356 372 356H398");offset-rotate:0deg;animation:e12 12s cubic-bezier(.65,0,.35,1) infinite}
+#e13{offset-path:path("M259 430C310 430 316 504 372 504H398");offset-rotate:0deg;animation:e13 12s cubic-bezier(.65,0,.35,1) infinite}
+#e14{animation-name:e14}
+#e15{animation-name:e15}
+#e16{animation-name:e16}
+#e17{animation-name:e17}
+#e18{animation-name:e18}
+#e19{animation-name:e19}
+#e20{animation-name:e20}
+@keyframes e2{0%{opacity:0}0.5%{opacity:0}6%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes e3{0%{opacity:0}1%{opacity:0}6%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes e4{0%{opacity:0}3%{opacity:0}9%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes e5{0%{opacity:0}5%{opacity:0}11%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes e6{0%{stroke-dashoffset:1}8%{stroke-dashoffset:1}14%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes e7{0%{opacity:0}12%{opacity:0}18%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes e8{0%{stroke-dashoffset:1}16%{stroke-dashoffset:1}22%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes e9{0%{opacity:0}20%{opacity:0}24%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes e10{0%{stroke-dashoffset:1}22%{stroke-dashoffset:1}38%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes e11{0%{stroke-dashoffset:1}26%{stroke-dashoffset:1}42%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes e12{0%{opacity:0;offset-distance:0%}34%{opacity:0;offset-distance:0%}35%{opacity:1;offset-distance:0%}51%{opacity:1;offset-distance:100%}52%{opacity:0;offset-distance:100%}100%{opacity:0;offset-distance:100%}}@keyframes e13{0%{opacity:0;offset-distance:0%}38%{opacity:0;offset-distance:0%}39%{opacity:1;offset-distance:0%}55%{opacity:1;offset-distance:100%}56%{opacity:0;offset-distance:100%}100%{opacity:0;offset-distance:100%}}@keyframes e14{0%{stroke-dashoffset:1}40%{stroke-dashoffset:1}46%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes e15{0%{opacity:0}42%{opacity:0}48%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes e16{0%{opacity:0}46%{opacity:0}52%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes e17{0%{stroke-dashoffset:1}46%{stroke-dashoffset:1}52%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes e18{0%{opacity:0}48%{opacity:0}54%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes e19{0%{opacity:0}52%{opacity:0}58%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes e20{0%{opacity:0}60%{opacity:0}68%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.dot,.tr{opacity:0!important}}</style>
+<g id="e2" class="f "><rect width="1672" height="941" fill="url(#sc0)"/></g>
+<text id="e3" class="f lab" x="232" y="170" text-anchor="start" >SAME WEEK, BOTH CUT PRICES</text>
+<text id="e4" class="f sm" x="232" y="200" text-anchor="start" >Anthropic: Claude Opus 5.5</text>
+<text id="e5" class="f sm" x="232" y="222" text-anchor="start" >OpenAI: GPT-6 Sol and Luna</text>
+<path id="e6" class="d" pathLength="1" d="M232 246H560" stroke="#fff" stroke-opacity="0.4" stroke-width="1" />
+<text id="e7" class="f lab" x="232" y="284" text-anchor="start" style="font-size:11.5px">A TIERED APPROACH</text>
+<circle id="e8" class="d" pathLength="1" cx="246" cy="430" r="13" fill="none" stroke="#fff" stroke-opacity="0.9" stroke-width="1.4"/>
+<text id="e9" class="f sm" x="246" y="434" text-anchor="middle" style="font-size:10px;letter-spacing:1px">IN</text>
+<path id="e10" class="d" pathLength="1" d="M259 430C310 430 316 356 372 356H398" stroke="#e6f2a0" stroke-opacity="0.95" stroke-width="1.6" />
+<path id="e11" class="d" pathLength="1" d="M259 430C310 430 316 504 372 504H398" stroke="#fff" stroke-opacity="0.85" stroke-width="1.4" />
+<circle id="e12" class="dot" r="3.4" cx="0" cy="0" fill="#e6f2a0"/>
+<circle id="e13" class="dot" r="3.4" cx="0" cy="0" fill="#e6f2a0"/>
+<circle id="e14" class="d" pathLength="1" cx="404" cy="356" r="4.5" fill="none" stroke="#e6f2a0" stroke-opacity="1" stroke-width="1.5"/>
+<text id="e15" class="f sm" x="420" y="350" text-anchor="start" >Complex, judgment-heavy</text>
+<text id="e16" class="f lab" x="420" y="372" text-anchor="start" style="font-size:11.5px;letter-spacing:2.6px;fill:#e6f2a0">TOP-TIER MODEL</text>
+<circle id="e17" class="d" pathLength="1" cx="404" cy="504" r="4.5" fill="none" stroke="#fff" stroke-opacity="1" stroke-width="1.5"/>
+<text id="e18" class="f sm" x="420" y="498" text-anchor="start" >Simple, high-volume</text>
+<text id="e19" class="f lab" x="420" y="520" text-anchor="start" style="font-size:11.5px;letter-spacing:2.6px">LIGHTER MODEL</text>
+<text id="e20" class="f sm" x="232" y="576" text-anchor="start" style="font-size:12px;fill-opacity:.8">Cheaper flagships make this viable</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A vertical chain of four guardrails, grounded in your own data, citation verification, bounded retries and escalation to a human, ends in a bracket around the AI node">
+<title>What AI-integrated actually means: guardrails around the model</title>
+<defs><radialGradient id="sc0" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(450 340) scale(260 260)"><stop offset="0" stop-color="#05080f" stop-opacity="0.80"/><stop offset="1" stop-color="#05080f" stop-opacity="0.00"/></radialGradient></defs>
+<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.7;stroke-width:3px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:12px;font-weight:500;letter-spacing:3px}.sm{fill:#fff;fill-opacity:.92;font-size:13px;letter-spacing:.4px}.big{fill:#fff;font-size:20px;font-weight:500;letter-spacing:.3px}.ac{fill:#e6f2a0}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f{opacity:0;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+#e2{animation-name:e2}
+#e3{animation-name:e3}
+#e4{animation-name:e4}
+#e5{offset-path:path("M402 214V424");offset-rotate:0deg;animation:e5 12s cubic-bezier(.65,0,.35,1) infinite}
+#e6{animation-name:e6}
+#e7{animation-name:e7}
+#e8{animation-name:e8}
+#e9{animation-name:e9}
+#e10{animation-name:e10}
+#e11{animation-name:e11}
+#e12{animation-name:e12}
+#e13{animation-name:e13}
+#e14{animation-name:e14}
+#e15{animation-name:e15}
+#e16{animation-name:e16}
+#e17{animation-name:e17}
+#e18{animation-name:e18}
+#e19{animation-name:e19}
+@keyframes e2{0%{opacity:0}0.5%{opacity:0}6%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes e3{0%{opacity:0}1%{opacity:0}6%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes e4{0%{stroke-dashoffset:1}10%{stroke-dashoffset:1}52%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes e5{0%{opacity:0;offset-distance:0%}12%{opacity:0;offset-distance:0%}13%{opacity:1;offset-distance:0%}53%{opacity:1;offset-distance:100%}54%{opacity:0;offset-distance:100%}100%{opacity:0;offset-distance:100%}}@keyframes e6{0%{stroke-dashoffset:1}8%{stroke-dashoffset:1}14%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes e7{0%{opacity:0}10%{opacity:0}17%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes e8{0%{stroke-dashoffset:1}20%{stroke-dashoffset:1}26%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes e9{0%{opacity:0}22%{opacity:0}29%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes e10{0%{stroke-dashoffset:1}32%{stroke-dashoffset:1}38%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes e11{0%{opacity:0}34%{opacity:0}41%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes e12{0%{stroke-dashoffset:1}44%{stroke-dashoffset:1}50%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes e13{0%{opacity:0}46%{opacity:0}53%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes e14{0%{opacity:0}56%{opacity:0}64%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes e15{0%{stroke-dashoffset:1}58%{stroke-dashoffset:1}66%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes e16{0%{stroke-dashoffset:1}60%{stroke-dashoffset:1}68%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes e17{0%{stroke-dashoffset:1}62%{stroke-dashoffset:1}70%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes e18{0%{stroke-dashoffset:1}64%{stroke-dashoffset:1}72%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes e19{0%{opacity:0}64%{opacity:0}72%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.dot,.tr{opacity:0!important}}</style>
+<g id="e2" class="f "><rect width="1672" height="941" fill="url(#sc0)"/></g>
+<text id="e3" class="f lab" x="392" y="168" text-anchor="start" style="font-size:11px;letter-spacing:2.6px">GUARDRAILS THAT MATTER</text>
+<path id="e4" class="d" pathLength="1" d="M402 214V424" stroke="#fff" stroke-opacity="0.55" stroke-width="1" />
+<circle id="e5" class="dot" r="3.4" cx="0" cy="0" fill="#e6f2a0"/>
+<circle id="e6" class="d" pathLength="1" cx="402" cy="214" r="5.5" fill="none" stroke="#e6f2a0" stroke-opacity="1" stroke-width="1.5"/>
+<text id="e7" class="f sm" x="424" y="218.5" text-anchor="start" style="font-size:13px">Grounded in your own data</text>
+<circle id="e8" class="d" pathLength="1" cx="402" cy="284" r="5.5" fill="none" stroke="#e6f2a0" stroke-opacity="1" stroke-width="1.5"/>
+<text id="e9" class="f sm" x="424" y="288.5" text-anchor="start" style="font-size:13px">Citation verification</text>
+<circle id="e10" class="d" pathLength="1" cx="402" cy="354" r="5.5" fill="none" stroke="#e6f2a0" stroke-opacity="1" stroke-width="1.5"/>
+<text id="e11" class="f sm" x="424" y="358.5" text-anchor="start" style="font-size:13px">Bounded retries</text>
+<circle id="e12" class="d" pathLength="1" cx="402" cy="424" r="5.5" fill="none" stroke="#e6f2a0" stroke-opacity="1" stroke-width="1.5"/>
+<text id="e13" class="f sm" x="424" y="428.5" text-anchor="start" style="font-size:13px">Escalation to a human</text>
+<text id="e14" class="f sm ac" x="392" y="488" text-anchor="start" style="font-size:12.5px">Not a chatbot bolted on</text>
+<path id="e15" class="d" pathLength="1" d="M956 440V408H988" stroke="#e6f2a0" stroke-opacity="1" stroke-width="1.6" />
+<path id="e16" class="d" pathLength="1" d="M1048 408H1080V440" stroke="#e6f2a0" stroke-opacity="1" stroke-width="1.6" />
+<path id="e17" class="d" pathLength="1" d="M956 500V532H988" stroke="#e6f2a0" stroke-opacity="1" stroke-width="1.6" />
+<path id="e18" class="d" pathLength="1" d="M1048 532H1080V500" stroke="#e6f2a0" stroke-opacity="1" stroke-width="1.6" />
+<text id="e19" class="f lab" x="1018" y="560" text-anchor="middle" style="font-size:10.5px;letter-spacing:2.2px">VERIFIED BEFORE IT REACHES A USER</text>
+</svg>

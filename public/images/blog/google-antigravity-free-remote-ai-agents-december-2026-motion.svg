@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Route from a Drive folder or GitHub repository to a cloud Remote Agent to a phone, plus 5 million weekly active users">
+<title>Animation: a Google Antigravity Remote Agent runs in the cloud, started from Drive or GitHub and steered from a phone</title>
+<defs><radialGradient id="s2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1300 190) scale(260 200)"><stop offset="0" stop-color="#05080f" stop-opacity="0.88"/><stop offset="1" stop-color="#05080f" stop-opacity="0.00"/></radialGradient></defs>
+<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.7;stroke-width:3.4px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:12px;font-weight:500;letter-spacing:3px}
+.sm{fill:#fff;fill-opacity:.92;font-size:13px;font-weight:400;letter-spacing:.3px}
+.big{fill:#9fe8ff;font-size:20px;font-weight:500;letter-spacing:.5px}
+.ac{fill:#9fe8ff}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f,.t{opacity:0;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.w{stroke:#fff;stroke-opacity:.9}
+.c{stroke:#9fe8ff}
+#f1{animation-name:f1}
+#d2{animation-name:d2}
+#f3{animation-name:f3}
+#d4{animation-name:d4}
+#f5{animation-name:f5}
+#d6{animation-name:d6}
+#f7{animation-name:f7}
+#f8{animation-name:f8}
+#f9{animation-name:f9}
+#f10{animation-name:f10}
+#f11{animation-name:f11}
+#f12{animation-name:f12}
+#f13{animation-name:f13}
+#d14{animation-name:d14}
+#d15{animation-name:d15}
+#t16{animation-name:t16}
+#d17{animation-name:d17}
+#f18{animation-name:f18}
+#f19{animation-name:f19}
+#f20{animation-name:f20}
+#f21{animation-name:f21}
+@keyframes f1{0%{opacity:0}2%{opacity:0}10%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes d2{0%{stroke-dashoffset:1}6%{stroke-dashoffset:1}15%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes f3{0%{opacity:0}10%{opacity:0}16%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes d4{0%{stroke-dashoffset:1}20%{stroke-dashoffset:1}29%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes f5{0%{opacity:0}24%{opacity:0}30%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes d6{0%{stroke-dashoffset:1}34%{stroke-dashoffset:1}43%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes f7{0%{opacity:0}38%{opacity:0}44%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes f8{0%{opacity:0}12%{opacity:0}20%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes f9{0%{opacity:0}13%{opacity:0}21%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes f10{0%{opacity:0}26%{opacity:0}34%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes f11{0%{opacity:0}27%{opacity:0}35%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes f12{0%{opacity:0}40%{opacity:0}48%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes f13{0%{opacity:0}41%{opacity:0}49%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes d14{0%{stroke-dashoffset:1}16%{stroke-dashoffset:1}24%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes d15{0%{stroke-dashoffset:1}30%{stroke-dashoffset:1}38%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes t16{0%{opacity:0;transform:translate(0,0)}18%{opacity:0;transform:translate(0,0)}19%{opacity:1;transform:translate(0,0)}46%{opacity:1;transform:translate(134px,0px)}48%{opacity:0;transform:translate(134px,0px)}100%{opacity:0;transform:translate(134px,0px)}}@keyframes d17{0%{stroke-dashoffset:1}44%{stroke-dashoffset:1}56%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes f18{0%{opacity:0}50%{opacity:0}60%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes f19{0%{opacity:0}52%{opacity:0}62%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes f20{0%{opacity:0}62%{opacity:0}70%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes f21{0%{opacity:0}64%{opacity:0}72%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.t{opacity:0!important}}</style>
+<rect width="1672" height="941" fill="url(#s2)"/><g id="f1" class="f"><text class="lab" x="1150" y="92" text-anchor="start" style="font-size:11px;letter-spacing:2.2px">REMOTE AGENTS, NOW OPEN TO FREE USERS</text></g>
+<rect id="d2" class="d w" pathLength="1" x="1150" y="118" width="80" height="40" rx="12" style="stroke-width:1.4"/>
+<g id="f3" class="f"><text class="lab" x="1190" y="142.5" text-anchor="middle" style="font-size:11px;letter-spacing:2.4px">START</text></g>
+<rect id="d4" class="d w" pathLength="1" x="1258" y="118" width="80" height="40" rx="12" style="stroke-width:1.4"/>
+<g id="f5" class="f"><text class="lab" x="1298" y="142.5" text-anchor="middle" style="font-size:11px;letter-spacing:2.4px">CLOUD</text></g>
+<rect id="d6" class="d w" pathLength="1" x="1366" y="118" width="80" height="40" rx="12" style="stroke-width:1.4"/>
+<g id="f7" class="f"><text class="lab" x="1406" y="142.5" text-anchor="middle" style="font-size:11px;letter-spacing:2.4px">PHONE</text></g>
+<g id="f8" class="f"><text class="sm" x="1190" y="184" text-anchor="middle" style="font-size:12px">Drive folder</text></g>
+<g id="f9" class="f"><text class="sm" x="1190" y="201" text-anchor="middle" style="font-size:12px;fill:#fff">or GitHub repo</text></g>
+<g id="f10" class="f"><text class="sm" x="1298" y="184" text-anchor="middle" style="font-size:12px">Remote Agent</text></g>
+<g id="f11" class="f"><text class="sm" x="1298" y="201" text-anchor="middle" style="font-size:12px;fill:#9fe8ff">keeps working</text></g>
+<g id="f12" class="f"><text class="sm" x="1406" y="184" text-anchor="middle" style="font-size:12px">Check and steer</text></g>
+<g id="f13" class="f"><text class="sm" x="1406" y="201" text-anchor="middle" style="font-size:12px;fill:#fff">from your phone</text></g>
+<path id="d14" class="d c" pathLength="1" d="M1232 138H1256" style="stroke-width:1.4"/>
+<path id="d15" class="d c" pathLength="1" d="M1340 138H1364" style="stroke-width:1.4"/>
+<circle id="t16" class="t" cx="1232" cy="138" r="3.2" fill="#9fe8ff"/>
+<path id="d17" class="d w" pathLength="1" d="M1150 232H1446" style="stroke-width:1;stroke-opacity:0.3"/>
+<g id="f18" class="f"><text class="sm" x="1150" y="258" text-anchor="start" style="font-size:12.5px">Cloud agents can keep working after</text></g>
+<g id="f19" class="f"><text class="sm" x="1150" y="275" text-anchor="start" style="font-size:12.5px">your computer is switched off.</text></g>
+<g id="f20" class="f"><text class="big" x="1150" y="316" text-anchor="start" style="">5 million</text></g>
+<g id="f21" class="f"><text class="sm" x="1243" y="316" text-anchor="start" style="font-size:12.5px">weekly active users</text></g>
+</svg>

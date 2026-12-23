@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Panel listing what Google says is not needed for AI search: llms.txt files, chopping content into chunks, rewriting pages for AI and special schema markup, because optimizing for generative AI search is still SEO">
+<title>Google's guide: GEO and AEO are still SEO, and llms.txt, chunking and special markup are not needed</title>
+<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(390 230) scale(360 260)"><stop offset="0" stop-color="#05080f" stop-opacity="0.84"/><stop offset="1" stop-color="#05080f" stop-opacity="0.00"/></radialGradient></defs>
+<style>:root{--t:12s}
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.7;stroke-width:3px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:12px;font-weight:500;letter-spacing:2.6px}
+.sm{fill:#fff;fill-opacity:.92;font-size:13px;font-weight:400;letter-spacing:.4px}
+.ac{fill:#c9b8ff}
+.big{fill:#fff;font-size:20px;font-weight:500;letter-spacing:.3px}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f{opacity:0;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.tr{opacity:0;animation-duration:var(--t);animation-iteration-count:infinite}
+.w{stroke:#fff;stroke-opacity:.9}
+.c{stroke:#c9b8ff}
+#e1{animation-name:ke1}
+#e2{animation-name:ke2}
+#e3{animation-name:ke3}
+#e4{animation-name:ke4}
+#e5{animation-name:ke5}
+#e6{animation-name:ke6}
+#e7{animation-name:ke7}
+#e8{animation-name:ke8}
+#e9{animation-name:ke9}
+#e10{animation-name:ke10}
+#e11{animation-name:ke11}
+#e12{animation-name:ke12}
+#e13{animation-name:ke13}
+#e14{animation-name:ke14}
+#e15{animation-name:ke15}
+@keyframes ke1{0%{opacity:0}2%{opacity:0}8%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes ke2{0%{stroke-dashoffset:1}3%{stroke-dashoffset:1}14%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes ke3{0%{opacity:0}8%{opacity:0}13%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes ke4{0%{opacity:0}12%{opacity:0}19%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes ke5{0%{stroke-dashoffset:1}16%{stroke-dashoffset:1}22%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes ke6{0%{opacity:0}20%{opacity:0}26%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes ke7{0%{opacity:0}26%{opacity:0}31%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes ke8{0%{stroke-dashoffset:1}30%{stroke-dashoffset:1}36%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes ke9{0%{opacity:0}32%{opacity:0}37%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes ke10{0%{stroke-dashoffset:1}36%{stroke-dashoffset:1}42%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes ke11{0%{opacity:0}38%{opacity:0}43%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes ke12{0%{stroke-dashoffset:1}42%{stroke-dashoffset:1}48%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes ke13{0%{opacity:0}44%{opacity:0}49%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes ke14{0%{stroke-dashoffset:1}48%{stroke-dashoffset:1}54%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes ke15{0%{opacity:0}58%{opacity:0}66%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important;transform:none!important}.tr{opacity:0!important}}</style>
+<g>
+<rect id="e1" class="f" x="30" y="-30" width="720" height="520" fill="url(#sc)"/>
+<rect id="e2" class="d w" pathLength="1" x="228" y="80" width="322" height="300" rx="14" style="stroke-width:1.1;stroke-opacity:0.55"/>
+<text id="e3" class="f lab" x="252" y="112" style="font-size:11.5px">GOOGLE'S AI SEARCH GUIDE</text>
+<text id="e4" class="f big" x="252" y="148">GEO and AEO are <tspan fill="#c9b8ff">still SEO</tspan></text>
+<path id="e5" class="d w" pathLength="1" d="M252 166H526" style="stroke-width:1;stroke-opacity:0.35"/>
+<text id="e6" class="f lab ac" x="252" y="196" style="font-size:11.5px">NOT NEEDED, SAYS GOOGLE</text>
+<text id="e7" class="f sm" x="252" y="230" style="font-size:14px">llms.txt files</text>
+<path id="e8" class="d c" pathLength="1" d="M248 225H356" style="stroke-width:1.6"/>
+<text id="e9" class="f sm" x="252" y="260" style="font-size:14px">Chopping content into chunks</text>
+<path id="e10" class="d c" pathLength="1" d="M248 255H461" style="stroke-width:1.6"/>
+<text id="e11" class="f sm" x="252" y="290" style="font-size:14px">Rewriting pages for AI</text>
+<path id="e12" class="d c" pathLength="1" d="M248 285H416" style="stroke-width:1.6"/>
+<text id="e13" class="f sm" x="252" y="320" style="font-size:14px">Special schema.org markup</text>
+<path id="e14" class="d c" pathLength="1" d="M248 315H441" style="stroke-width:1.6"/>
+<text id="e15" class="f sm" x="252" y="364" style="font-size:12.5px;fill-opacity:.85">Still needed: crawlable, indexable pages</text>
+</g>
+</svg>

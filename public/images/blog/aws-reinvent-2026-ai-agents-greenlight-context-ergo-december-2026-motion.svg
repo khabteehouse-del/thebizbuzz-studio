@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A thin route from an AI agent through an AWS Greenlight rule gate to an approval step, illustrating a refund over 200 dollars as an example">
+<title>AWS Greenlight: a plain-English rule, for example approval for refunds over $200, is checked outside the AI model so the agent cannot argue past it</title>
+<defs><radialGradient id="g4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(860 820) scale(640 170)"><stop offset="0" stop-color="#05080f" stop-opacity="0.88"/><stop offset=".65" stop-color="#05080f" stop-opacity="0.76"/><stop offset="1" stop-color="#05080f" stop-opacity="0.00"/></radialGradient></defs>
+<style>
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.7;stroke-width:3.5px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:12px;font-weight:500;letter-spacing:3px}
+.sm{fill:#fff;fill-opacity:.92;font-size:13px;font-weight:400;letter-spacing:.4px}
+.big{fill:#fff;font-size:20px;font-weight:500;letter-spacing:.5px}
+.ac{fill:#ffb4c8}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+.d,.f,.tr{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f{opacity:0}
+#sc_g4{animation-name:k_sc_g4}
+#t1{animation-name:k_t1}
+#t2{animation-name:k_t2}
+#n0{animation-name:k_n0}
+#n2{animation-name:k_n2}
+#g0{animation-name:k_g0}
+#g1{animation-name:k_g1}
+#dt{animation-name:k_dt}
+#c0{animation-name:k_c0}
+#c0b{animation-name:k_c0b}
+#c1{animation-name:k_c1}
+#c1a{animation-name:k_c1a}
+#c1b{animation-name:k_c1b}
+#c2{animation-name:k_c2}
+#c2a{animation-name:k_c2a}
+#c2b{animation-name:k_c2b}
+@keyframes k_sc_g4{0%{opacity:0}0%{opacity:0}6%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_t1{0%{stroke-dashoffset:1}8%{stroke-dashoffset:1}28%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_t2{0%{stroke-dashoffset:1}36%{stroke-dashoffset:1}54%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_n0{0%{stroke-dashoffset:1}6%{stroke-dashoffset:1}11%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_n2{0%{stroke-dashoffset:1}52%{stroke-dashoffset:1}57%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_g0{0%{stroke-dashoffset:1}26%{stroke-dashoffset:1}32%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_g1{0%{stroke-dashoffset:1}27%{stroke-dashoffset:1}33%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_dt{0%{opacity:0;transform:translate(0px,0px)}13%{opacity:0;transform:translate(0px,0px)}14%{opacity:1;transform:translate(0px,0px)}30%{opacity:1;transform:translate(620px,-40px)}38%{opacity:1;transform:translate(620px,-40px)}54%{opacity:1;transform:translate(960px,-62.6px)}56%{opacity:0;transform:translate(960px,-62.6px)}100%{opacity:0;transform:translate(960px,-62.6px)}}
+@keyframes k_c0{0%{opacity:0}6%{opacity:0}12%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_c0b{0%{opacity:0}8%{opacity:0}14%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_c1{0%{opacity:0}28%{opacity:0}34%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_c1a{0%{opacity:0}30%{opacity:0}36%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_c1b{0%{opacity:0}32%{opacity:0}38%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_c2{0%{opacity:0}54%{opacity:0}60%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_c2a{0%{opacity:0}56%{opacity:0}62%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_c2b{0%{opacity:0}58%{opacity:0}64%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.tr{opacity:0!important}}
+</style>
+<rect id="sc_g4" class="f" width="1672" height="941" fill="url(#g4)"/>
+<path id="t1" class="d " pathLength="1" d="M340 872L960 832" stroke="#fff" stroke-width="1.2" stroke-opacity="0.9"/>
+<path id="t2" class="d " pathLength="1" d="M960 832L1300 809.4" stroke="#fff" stroke-width="1.2" stroke-opacity="0.9"/>
+<circle id="n0" class="d" pathLength="1" cx="340" cy="872" r="5" stroke="#fff" stroke-width="1.2" stroke-opacity="0.9" transform="rotate(-90 340 872)"/>
+<circle id="n2" class="d" pathLength="1" cx="1300" cy="809.4" r="6" stroke="#ffb4c8" stroke-width="2" stroke-opacity="0.9" transform="rotate(-90 1300 809.4)"/>
+<path id="g0" class="d " pathLength="1" d="M950 814V850" stroke="#ffb4c8" stroke-width="2" stroke-opacity="0.9"/>
+<path id="g1" class="d " pathLength="1" d="M970 814V850" stroke="#ffb4c8" stroke-width="2" stroke-opacity="0.9"/>
+<circle id="dt" class="tr" cx="340" cy="872" r="3.4" fill="#ffb4c8" opacity="0"/>
+<text id="c0" class="f lab" x="340" y="806" style="">AI AGENT, EXAMPLE</text>
+<text id="c0b" class="f sm" x="340" y="824" style="font-size:12px">Refund over $200</text>
+<text id="c1" class="f lab ac" x="960" y="764" text-anchor="middle" style="">AWS GREENLIGHT, PREVIEW</text>
+<text id="c1a" class="f sm" x="960" y="784" text-anchor="middle" style="font-size:12px">Plain-English rules, checked</text>
+<text id="c1b" class="f sm" x="960" y="800" text-anchor="middle" style="font-size:12px">outside the AI model</text>
+<text id="c2" class="f lab" x="1300" y="742" text-anchor="middle" style="">APPROVAL REQUIRED</text>
+<text id="c2a" class="f sm" x="1300" y="762" text-anchor="middle" style="font-size:12px">The agent cannot argue its</text>
+<text id="c2b" class="f sm" x="1300" y="778" text-anchor="middle" style="font-size:12px">way past the rule</text>
+</svg>

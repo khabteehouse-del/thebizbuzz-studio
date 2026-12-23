@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Two thin ring gauges: 99% had an issue or near miss with AI agents in 12 months, only 6% have an agentic chain of control; 41% let agents approve material decisions">
+<title>EY survey of 1,754 leaders: 99% of firms using AI agents had an issue or near miss, 6% have an agentic chain of control</title>
+<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(930 180) scale(420 205)"><stop offset="0" stop-color="#05080f" stop-opacity="0.88"/><stop offset=".7" stop-color="#05080f" stop-opacity="0.76"/><stop offset="1" stop-color="#05080f" stop-opacity="0.00"/></radialGradient></defs>
+<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.7;stroke-width:3.5px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:12.5px;font-weight:600;letter-spacing:3px}
+.sm{fill:#fff;fill-opacity:.95;font-size:13px;font-weight:500;letter-spacing:.4px}
+.acc{fill:#ffd28a;font-size:13px;font-weight:600;letter-spacing:2.4px}
+.big{fill:#ffd28a;font-size:20px;font-weight:500;letter-spacing:.5px}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f{opacity:0;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.mv{transform-box:fill-box}
+#f1{animation-name:kf1}
+#f2{animation-name:kf2}
+#d3{animation-name:kd3;stroke-width:0.8;stroke:#fff;stroke-opacity:0.6}
+#d4{animation-name:kd4;stroke-width:2.6;stroke:#ffd28a;stroke-opacity:1}
+#f5{animation-name:kf5}
+#f6{animation-name:kf6}
+#f7{animation-name:kf7}
+#d8{animation-name:kd8;stroke-width:0.8;stroke:#fff;stroke-opacity:0.6}
+#d9{animation-name:kd9;stroke-width:2.6;stroke:#ffd28a;stroke-opacity:1}
+#f10{animation-name:kf10}
+#f11{animation-name:kf11}
+#f12{animation-name:kf12}
+#d13{animation-name:kd13;stroke-width:1;stroke:#fff;stroke-opacity:0.4}
+#f14{animation-name:kf14}
+@keyframes kf1{0%{opacity:0}1%{opacity:0}8%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf2{0%{opacity:0}1%{opacity:0}8%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd3{0%{stroke-dashoffset:1}10%{stroke-dashoffset:1}18%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kd4{0%{stroke-dashoffset:1}14%{stroke-dashoffset:1}32%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf5{0%{opacity:0}22%{opacity:0}30%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf6{0%{opacity:0}24%{opacity:0}32%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf7{0%{opacity:0}26%{opacity:0}34%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd8{0%{stroke-dashoffset:1}30%{stroke-dashoffset:1}38%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kd9{0%{stroke-dashoffset:1}34%{stroke-dashoffset:1}52%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf10{0%{opacity:0}42%{opacity:0}50%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf11{0%{opacity:0}44%{opacity:0}52%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf12{0%{opacity:0}46%{opacity:0}54%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd13{0%{stroke-dashoffset:1}24%{stroke-dashoffset:1}32%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf14{0%{opacity:0}56%{opacity:0}66%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.mv,.tr{opacity:0!important}}</style>
+
+<g id="f1" class="f " ><ellipse cx="930" cy="180" rx="420" ry="205" fill="url(#sc)"/></g>
+<g id="f2" class="f " ><text x="930" y="70" class="lab" text-anchor="middle" >EY SURVEY OF 1,754 LEADERS</text></g>
+<path id="d3" class="d" pathLength="1" d="M790 95A60 60 0 1 1 789.99 95" />
+<path id="d4" class="d" pathLength="1" d="M790 95A60 60 0 1 1 786.23 95.12" />
+<g id="f5" class="f " ><text x="790" y="171" class="big" style="font-size:30px" text-anchor="middle">99%</text></g>
+<g id="f6" class="f " ><text x="790" y="250" class="lab" text-anchor="middle" style="font-size:13px;letter-spacing:2.4px">ISSUE OR NEAR MISS</text></g>
+<g id="f7" class="f " ><text x="790" y="270" class="sm" text-anchor="middle" style="font-size:13px;letter-spacing:1.6px">IN THE PAST 12 MONTHS</text></g>
+<path id="d8" class="d" pathLength="1" d="M1070 95A60 60 0 1 1 1069.99 95" />
+<path id="d9" class="d" pathLength="1" d="M1070 95A60 60 0 0 1 1092.09 99.21" />
+<g id="f10" class="f " ><text x="1070" y="171" class="big" style="font-size:30px" text-anchor="middle">6%</text></g>
+<g id="f11" class="f " ><text x="1070" y="250" class="lab" text-anchor="middle" style="font-size:13px;letter-spacing:2.4px">AGENTIC CHAIN</text></g>
+<g id="f12" class="f " ><text x="1070" y="270" class="sm" text-anchor="middle" style="font-size:13px;letter-spacing:1.6px">OF CONTROL</text></g>
+<path id="d13" class="d" pathLength="1" d="M930 125V200" />
+<g id="f14" class="f " ><text x="930" y="296" class="acc" text-anchor="middle" style="font-size:13px;letter-spacing:2.2px">41% LET AGENTS MAKE OR APPROVE MATERIAL DECISIONS</text></g>
+</svg>

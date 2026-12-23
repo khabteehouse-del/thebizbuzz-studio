@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A copied command is cleaned of personal information, analysed by Safe Browsing, and a warning appears if the verdict is dangerous">
+<title>Chrome Enhanced Protection checks a copied ClickFix command: personal information removed, sent to Safe Browsing, warning if dangerous</title>
+<defs><radialGradient id="scrim" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(440 400) scale(420 320)"><stop offset="0" stop-color="#05080f" stop-opacity=".42"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
+<style>
+:root{--t:12s}
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.4;stroke-width:3px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:12.5px;font-weight:500;letter-spacing:3px}
+.acc{fill:#ffc1a1;font-size:12.5px;font-weight:500;letter-spacing:3px}
+.sm{fill:#fff;fill-opacity:.92;font-size:13.5px;font-weight:400;letter-spacing:.4px}
+.dim{fill:#fff;fill-opacity:.7;font-size:12.5px;letter-spacing:.4px}
+.big{fill:#ffc1a1;font-size:20px;font-weight:500;letter-spacing:1px}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f{opacity:0;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.dt{opacity:0;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+#e1{animation-name:ke1}
+#e2{animation-name:ke2}
+#e3{animation-name:ke3}
+#e4{animation-name:ke4}
+#e5{animation-name:ke5}
+#e6{animation-name:ke6}
+#e7{animation-name:ke7}
+#e8{animation-name:ke8}
+#e9{animation-name:ke9}
+#e10{animation-name:ke10}
+#e11{animation-name:ke11}
+#e12{animation-name:ke12}
+#e13{animation-name:ke13}
+#e14{animation-name:ke14}
+#e15{animation-name:ke15}
+#e16{animation-name:ke16}
+#e17{animation-name:ke17}
+#e18{animation-name:ke18}
+#e19{animation-name:ke19;offset-path:path('M262 386V434');offset-rotate:0deg}
+#e20{animation-name:ke20}
+#e21{animation-name:ke21}
+#e22{animation-name:ke22}
+@keyframes ke1{0%{opacity:0}1%{opacity:0}8%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke2{0%{stroke-dashoffset:1}2%{stroke-dashoffset:1}14%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke3{0%{stroke-dashoffset:1}10%{stroke-dashoffset:1}18%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke4{0%{stroke-dashoffset:1}13%{stroke-dashoffset:1}21%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke5{0%{stroke-dashoffset:1}16%{stroke-dashoffset:1}24%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke6{0%{opacity:0}16%{opacity:0}20%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke7{0%{stroke-dashoffset:1}18%{stroke-dashoffset:1}26%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke8{0%{stroke-dashoffset:1}26%{stroke-dashoffset:1}31%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke9{0%{stroke-dashoffset:1}30%{stroke-dashoffset:1}35%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke10{0%{opacity:0}29%{opacity:0}35%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke11{0%{stroke-dashoffset:1}33%{stroke-dashoffset:1}39%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke12{0%{stroke-dashoffset:1}39%{stroke-dashoffset:1}44%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke13{0%{stroke-dashoffset:1}43%{stroke-dashoffset:1}48%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke14{0%{opacity:0}42%{opacity:0}48%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke15{0%{stroke-dashoffset:1}46%{stroke-dashoffset:1}52%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke16{0%{stroke-dashoffset:1}52%{stroke-dashoffset:1}57%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke17{0%{stroke-dashoffset:1}56%{stroke-dashoffset:1}61%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke18{0%{opacity:0}55%{opacity:0}61%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke19{0%{opacity:0;offset-distance:0%}39%{opacity:0;offset-distance:0%}39.8%{opacity:1}45.2%{opacity:1}46%{opacity:0;offset-distance:100%}100%{opacity:0;offset-distance:100%}}@keyframes ke20{0%{stroke-dashoffset:1}64%{stroke-dashoffset:1}72%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke21{0%{opacity:0}66%{opacity:0}74%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke22{0%{opacity:0}68%{opacity:0}76%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}#e19{opacity:0!important}}
+</style>
+<rect width="1672" height="941" fill="url(#scrim)"/>
+<text id="e1" class="f lab" x="240" y="214" >CLICKFIX: COMMAND COPIED</text>
+<rect id="e2" class="d" pathLength="1" x="240" y="232" width="380" height="44" rx="10" stroke="#ffc1a1" stroke-opacity="0.95" stroke-width="1.3"/>
+<path id="e3" class="d" pathLength="1" d="M262 254H360" stroke="#fff" stroke-opacity="0.55" stroke-width="1.6" />
+<path id="e4" class="d" pathLength="1" d="M372 254H444" stroke="#fff" stroke-opacity="0.55" stroke-width="1.6" />
+<path id="e5" class="d" pathLength="1" d="M458 254H560" stroke="#fff" stroke-opacity="0.55" stroke-width="1.6" />
+<rect id="e6" class="f" x="242" y="233" width="60" height="42" rx="8" fill="#ffc1a1" fill-opacity=".14"/>
+<path id="e7" class="d" pathLength="1" d="M430 276V330" stroke="#fff" stroke-opacity="0.45" stroke-width="1" />
+<circle id="e8" class="d" pathLength="1" cx="262" cy="372" r="13" stroke="#fff" stroke-opacity="0.9" stroke-width="1.2"/>
+<path id="e9" class="d" pathLength="1" d="M256 372L261 377L270 366" stroke="#ffc1a1" stroke-opacity="1" stroke-width="1.7" />
+<text id="e10" class="f sm" x="292" y="377" >Personal info removed</text>
+<path id="e11" class="d" pathLength="1" d="M262 386V420" stroke="#fff" stroke-opacity="0.4" stroke-width="1" />
+<circle id="e12" class="d" pathLength="1" cx="262" cy="434" r="13" stroke="#fff" stroke-opacity="0.9" stroke-width="1.2"/>
+<path id="e13" class="d" pathLength="1" d="M256 434L261 439L270 428" stroke="#ffc1a1" stroke-opacity="1" stroke-width="1.7" />
+<text id="e14" class="f sm" x="292" y="439" >Sent to Safe Browsing</text>
+<path id="e15" class="d" pathLength="1" d="M262 448V482" stroke="#fff" stroke-opacity="0.4" stroke-width="1" />
+<circle id="e16" class="d" pathLength="1" cx="262" cy="496" r="13" stroke="#fff" stroke-opacity="0.9" stroke-width="1.2"/>
+<path id="e17" class="d" pathLength="1" d="M256 496L261 501L270 490" stroke="#ffc1a1" stroke-opacity="1" stroke-width="1.7" />
+<text id="e18" class="f sm" x="292" y="501" >Warning if verdict is dangerous</text>
+<circle id="e19" class="dt" cx="0" cy="0" r="3.6" fill="#ffc1a1"/>
+<path id="e20" class="d" pathLength="1" d="M240 590H620" stroke="#fff" stroke-opacity="0.35" stroke-width="1" />
+<text id="e21" class="f acc" x="240" y="618" >ENHANCED PROTECTION USERS ONLY</text>
+<text id="e22" class="f dim" x="240" y="640" >Page text sent only for high-confidence scam signs</text>
+</svg>

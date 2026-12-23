@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Blocked for outside agents: Chase login, sending money or paying bills, and shopping with Chase card numbers since November 13. Still works: seeing balance and transactions through a read-only data link such as Plaid">
+<title>JPMorgan and outside AI agents: what is blocked and what still works</title>
+<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(880 235) scale(330 190)"><stop offset="0" stop-color="#05080f" stop-opacity="0.88"/><stop offset=".7" stop-color="#05080f" stop-opacity="0.76"/><stop offset="1" stop-color="#05080f" stop-opacity="0.00"/></radialGradient></defs>
+<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.7;stroke-width:3.5px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:12.5px;font-weight:600;letter-spacing:3px}
+.sm{fill:#fff;fill-opacity:.95;font-size:13px;font-weight:500;letter-spacing:.4px}
+.acc{fill:#ffd28a;font-size:13px;font-weight:600;letter-spacing:2.4px}
+.big{fill:#ffd28a;font-size:20px;font-weight:500;letter-spacing:.5px}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f{opacity:0;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.mv{transform-box:fill-box}
+#f1{animation-name:kf1}
+#f2{animation-name:kf2}
+#d3{animation-name:kd3;stroke-width:1;stroke:#fff;stroke-opacity:0.6}
+#f4{animation-name:kf4}
+#d5{animation-name:kd5;stroke-width:1.6;stroke:#ffd28a;stroke-opacity:1}
+#f6{animation-name:kf6}
+#d7{animation-name:kd7;stroke-width:1.6;stroke:#ffd28a;stroke-opacity:1}
+#f8{animation-name:kf8}
+#d9{animation-name:kd9;stroke-width:1.6;stroke:#ffd28a;stroke-opacity:1}
+#f10{animation-name:kf10}
+#f11{animation-name:kf11}
+#d12{animation-name:kd12;stroke-width:1;stroke:#fff;stroke-opacity:0.4}
+#f13{animation-name:kf13}
+#d14{animation-name:kd14;stroke-width:1.8;stroke:#ffd28a;stroke-opacity:1}
+#f15{animation-name:kf15}
+#f16{animation-name:kf16}
+#f17{animation-name:kf17}
+@keyframes kf1{0%{opacity:0}1%{opacity:0}8%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf2{0%{opacity:0}1%{opacity:0}8%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd3{0%{stroke-dashoffset:1}4%{stroke-dashoffset:1}14%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf4{0%{opacity:0}8%{opacity:0}16%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd5{0%{stroke-dashoffset:1}14%{stroke-dashoffset:1}19%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf6{0%{opacity:0}16%{opacity:0}22%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd7{0%{stroke-dashoffset:1}21%{stroke-dashoffset:1}26%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf8{0%{opacity:0}23%{opacity:0}29%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd9{0%{stroke-dashoffset:1}28%{stroke-dashoffset:1}33%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf10{0%{opacity:0}30%{opacity:0}36%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf11{0%{opacity:0}33%{opacity:0}39%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd12{0%{stroke-dashoffset:1}30%{stroke-dashoffset:1}40%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf13{0%{opacity:0}32%{opacity:0}40%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd14{0%{stroke-dashoffset:1}42%{stroke-dashoffset:1}47%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf15{0%{opacity:0}44%{opacity:0}50%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf16{0%{opacity:0}47%{opacity:0}53%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf17{0%{opacity:0}49%{opacity:0}55%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.mv,.tr{opacity:0!important}}</style>
+
+<g id="f1" class="f " ><ellipse cx="880" cy="235" rx="330" ry="190" fill="url(#sc)"/></g>
+<g id="f2" class="f " ><text x="880" y="80" class="lab" text-anchor="middle" >JPMORGAN AND OUTSIDE AI AGENTS</text></g>
+<path id="d3" class="d" pathLength="1" d="M700 98H1060" />
+<g id="f4" class="f " ><text x="706" y="134" class="acc" text-anchor="start" >BLOCKED</text></g>
+<path id="d5" class="d" pathLength="1" d="M706 158l10 10M716 158l-10 10" />
+<g id="f6" class="f " ><text x="734" y="168" class="sm" text-anchor="start" >Chase login</text></g>
+<path id="d7" class="d" pathLength="1" d="M706 194l10 10M716 194l-10 10" />
+<g id="f8" class="f " ><text x="734" y="204" class="sm" text-anchor="start" >Send money or pay bills</text></g>
+<path id="d9" class="d" pathLength="1" d="M706 230l10 10M716 230l-10 10" />
+<g id="f10" class="f " ><text x="734" y="240" class="sm" text-anchor="start" >Shop with Chase card numbers</text></g>
+<g id="f11" class="f " ><text x="734" y="260" class="sm" text-anchor="start" style="font-size:11px;letter-spacing:2px;fill-opacity:.85">SINCE NOVEMBER 13</text></g>
+<path id="d12" class="d" pathLength="1" d="M706 290H1050" />
+<g id="f13" class="f " ><text x="706" y="324" class="acc" text-anchor="start" >STILL WORKS</text></g>
+<path id="d14" class="d" pathLength="1" d="M706 356l5 6l10 -12" />
+<g id="f15" class="f " ><text x="734" y="358" class="sm" text-anchor="start" >See balance and transactions</text></g>
+<g id="f16" class="f " ><text x="734" y="378" class="sm" text-anchor="start" style="font-size:11px;letter-spacing:2px;fill-opacity:.85">VIA APPROVED DATA LINK, E.G. PLAID</text></g>
+<g id="f17" class="f " ><text x="734" y="396" class="sm" text-anchor="start" style="font-size:11px;letter-spacing:2px;fill-opacity:.85">READ-ONLY</text></g>
+</svg>

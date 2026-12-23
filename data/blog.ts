@@ -51,6 +51,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "3 min read",
     tags: ["ChatGPT for Marketing", "Generative AI Marketing", "AI Tools", "ChatGPT", "AI Agents", "Prompt Engineering"],
     image: "/images/blog/chatgpt-for-marketing-plugin-generative-ai-marketing-december-2026.jpg",
+    heroMotion: "/images/blog/chatgpt-for-marketing-plugin-generative-ai-marketing-december-2026-motion.svg",
     body: [
       "ChatGPT for Marketing is OpenAI's new way to run generative AI marketing work inside ChatGPT. CMSWire reports that OpenAI introduced it on December 18, 2026, together with a companion Marketing plugin.",
       "What is ChatGPT for Marketing? OpenAI's help page says it helps you draft campaign briefs, research competitors and create content using your team's brand materials. Crypto Briefing describes it as a single place to research audiences, develop advertising campaigns, create content and measure performance. The plugin's own page lists tasks such as writing copy for landing pages, ads and social posts, building an email campaign from a brief and turning past campaigns into a brand guide.",
@@ -77,6 +78,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "3 min read",
     tags: ["Google Antigravity", "Gemini AI", "AI Coding", "AI Agents", "Free AI for Coding", "Agentic AI"],
     image: "/images/blog/google-antigravity-free-remote-ai-agents-december-2026.jpg",
+    heroMotion: "/images/blog/google-antigravity-free-remote-ai-agents-december-2026-motion.svg",
     body: [
       "Google Antigravity, Google's app for AI coding with AI agents, is opening its Remote Agents to free users, according to a December 20, 2026 report from 9to5Google. Remote Agents run in a cloud environment instead of on your own computer, so they can keep working after your computer is switched off.",
       "What is Google Antigravity? It is a Google tool where you describe a task and AI agents plan it and carry it out, including writing code. That is the idea people call agentic AI: software that does multi-step work, not only generative AI that writes an answer. Dataconomy reported on December 7 that Antigravity had reached 5 million weekly active users, a figure shared by Antigravity lead Varun Mohan.",
@@ -104,6 +106,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "3 min read",
     tags: ["Claude Code", "Claude AI", "AI Coding", "AI Agents", "AI Tools", "Generative AI"],
     image: "/images/blog/claude-code-voice-conversations-talk-to-claude-december-2026.jpg",
+    heroMotion: "/images/blog/claude-code-voice-conversations-talk-to-claude-december-2026-motion.svg",
     body: [
       "Claude Code voice conversations are a new beta from Anthropic that lets you talk to Claude AI out loud while it works on your code, and the company announced the feature on December 15, 2026. According to Anthropic's changelog, you can now have a voice conversation with Claude in Claude Code on web and desktop, and Claude keeps the conversation going while it does what you ask and reports back.",
       "What are Claude Code voice conversations? In plain terms, you speak a task, Claude listens, starts the work and answers you out loud. Crypto Briefing says Claude also narrates its progress on each action. AlphaSignal describes it as a full two-way voice chat that goes beyond an earlier push-to-talk feature that only turned your speech into text. Per AlphaSignal, Claude can ask for missing details, answer questions and summarize a plan before it starts implementing.",
@@ -130,6 +133,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "3 min read",
     tags: ["ChatGPT", "AI Agents", "Agentic AI", "AI Tools", "Generative AI", "AI Coding"],
     image: "/images/blog/chatgpt-skydive-ai-agent-controls-mac-december-2026.jpg",
+    heroMotion: "/images/blog/chatgpt-skydive-ai-agent-controls-mac-december-2026-motion.svg",
     body: [
       "ChatGPT Skydive is OpenAI's new feature that lets ChatGPT use your Mac for you, and OpenAI launched it on Monday, December 14, 2026. You type or speak a command, and the AI agent opens apps, clicks, scrolls and types on the screen to finish the job. Bloomberg's Mark Gurman called it \"the biggest new feature in the AI space since the original ChatGPT,\" according to a TIKR article on Yahoo Finance.",
       "What is ChatGPT Skydive? In plain terms, it is an AI agent that works inside the ChatGPT app for Mac. Fast Company says commands can be typed into a floating widget or spoken, and that it can work across browsers, productivity apps, utilities and System Settings. CNET, as summarized by wpnews, reports it can control essentially everything on the Mac, including apps that have no agentic AI features of their own, by hooking into the Mac's existing assistive features and asking for a series of permissions. PC Gamer adds that it can also show you how to do something using drawings and annotations on an overlay on your screen.",
@@ -156,6 +160,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "3 min read",
     tags: ["Gemini Titanium", "Gemini AI", "AI Cybersecurity", "AI Agents", "Agentic AI", "Generative AI"],
     image: "/images/blog/gemini-titanium-ai-cybersecurity-model-fairwind-beacon-december-2026.jpg",
+    heroMotion: "/images/blog/gemini-titanium-ai-cybersecurity-model-fairwind-beacon-december-2026-motion.svg",
     body: [
       "Gemini Titanium is Google DeepMind's new frontier AI model built for cyber defense, and Google introduced it on December 16, 2026. Google says that during a 48-hour early test, five leading security researchers and research groups used it to find and report more than 100 zero-day flaws in critical systems across the internet. All of those findings are going through responsible disclosure, so fixes should follow.",
       "What is Gemini Titanium? Google calls it a frontier cybersecurity model, which means it is not the everyday Gemini AI you chat with. It is tuned for seven security jobs, according to a summary of Google's announcement by OpenTools: finding flaws, proving they are real, penetration testing, patching, malware reverse engineering, security operations and red teaming other AI systems. Google's own post says it rests on decades of vulnerability research combined with the Gemini models, and it frames the launch around a surge in AI-assisted attacks.",
@@ -180,6 +185,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "3 min read",
     tags: ["Gemini Notebook", "Gemini AI", "NotebookLM", "Generative AI", "AI Tools", "What Is Prompt Engineering in AI"],
     image: "/images/blog/gemini-notebook-immersive-audio-overviews-december-2026.jpg",
+    heroMotion: "/images/blog/gemini-notebook-immersive-audio-overviews-december-2026-motion.svg",
     body: [
       "Gemini Notebook, Google's AI research tool formerly known as NotebookLM, can now turn your documents into audio with music, sound effects and a bigger cast of voices. Google announced Immersive Audio Overviews in beta on December 16, 2026. The company says people have already created more than 250 million Audio Overviews, the podcast-style summaries the tool builds from material you upload.",
       "What is Gemini Notebook? You add your own sources to a notebook, and the generative AI works from them to produce things like audio and video overviews, slide decks, mind maps, reports, quizzes and infographics. Google's product page says NotebookLM became Gemini Notebook in July 2026. So if you were looking for NotebookLM, this is the same tool under its new name, now tied more closely to the Gemini AI brand.",
@@ -206,6 +212,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "3 min read",
     tags: ["What Are AI Agents", "AI Agents", "Agentic AI", "Best AI Agents", "Agentic AI vs Generative AI", "AI Receptionist for Small Business"],
     image: "/images/blog/what-are-ai-agents-ey-survey-agent-failures-december-2026.jpg",
+    heroMotion: "/images/blog/what-are-ai-agents-ey-survey-agent-failures-december-2026-motion.svg",
     body: [
       "What are AI agents, and can you trust them with real work? A new EY survey says most companies already have, and almost all of them have seen an agent go wrong. EY asked 1,754 senior leaders at organizations that use AI agents, and 99% reported at least one issue or near miss in the past 12 months that needed intervention or a fix. Axios first reported the research on December 3, 2026, and Fortune covered the full report on December 11.",
       "So what are AI agents in plain English? A generative AI chatbot answers a question when you ask it. Agentic AI is different: you give an agent a goal, and it plans the steps and acts, such as approving a refund, updating a record or starting a payment. That is why the question of agentic AI vs generative AI matters for risk. A chatbot that writes a bad sentence is an annoyance. An agent that takes a bad action can cost money.",
@@ -231,6 +238,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "3 min read",
     tags: ["AI Agents", "JPMorgan AI Agents", "What Are AI Agents", "Autonomous AI Agents", "Agentic AI", "AI Banking Risks"],
     image: "/images/blog/ai-agents-blocked-jpmorgan-banks-december-2026.jpg",
+    heroMotion: "/images/blog/ai-agents-blocked-jpmorgan-banks-december-2026-motion.svg",
     featuredUntil: "2026-12-31",
     body: [
       "AI agents are hitting a locked door at some of the biggest banks, led by JPMorgan Chase. The bank does not let outside agents sign in with a customer's Chase username and password and act on the account. Its chief executive, Jamie Dimon, explained the worry on the bank's October earnings call, as reported by BeInCrypto: \"You don't want rogue agents.\"",
@@ -261,6 +269,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "3 min read",
     tags: ["Muse AI", "AI Agents", "What Are AI Agents", "AI Receptionist for Small Business", "WhatsApp AI", "Agentic AI"],
     image: "/images/blog/muse-ai-meta-personal-agent-whatsapp-rules-december-2026.jpg",
+    heroMotion: "/images/blog/muse-ai-meta-personal-agent-whatsapp-rules-december-2026-motion.svg",
     body: [
       "Muse AI is Meta's personal AI agent, and searches for it have climbed sharply just as Meta tightens who else can run an AI assistant on WhatsApp. From today, Monday, December 14, 2026, general-purpose AI assistants are being removed from the WhatsApp Business API, the channel companies use to message customers. Meta's statement, as quoted by 24/7 Wall St, is plain: \"General purpose AI assistants are not permitted to use the WhatsApp Business API.\"",
       "What can Muse AI do? According to 9to5Mac, it can book travel, manage email, fill out forms, chase refunds and build small tools such as family planners or savings trackers. Android Headlines reports that it is rolling out in Messenger chats, already works in Instagram DMs, WhatsApp and Apple CarPlay, and that Meta says more than 10 million people use it, with online shopping the most popular use. Muse launched in the US on September 8, reached the UK in late November and opened to adults in the EU on December 7. None of the reports we read mentions Pakistan or the UAE.",
@@ -290,6 +299,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "3 min read",
     tags: ["Astra AI", "GPT-6.3 Astra", "ChatGPT", "AI Coding", "AI Agents", "Agentic AI vs Generative AI"],
     image: "/images/blog/astra-ai-gpt-6-3-chatgpt-openai-december-2026.jpg",
+    heroMotion: "/images/blog/astra-ai-gpt-6-3-chatgpt-openai-december-2026-motion.svg",
     body: [
       "Astra AI just got a major upgrade: OpenAI launched GPT-6.3 Astra, its new flagship model, on Friday, December 11, 2026. MacRumors reports that it is rolling out in ChatGPT and Codex to Plus, Pro, Business, Edu and Enterprise users, and OfficeChai says developers can also call it in the API as gpt-6.3-astra. None of the reports we read mentions the free ChatGPT plan. The release came less than a month after GPT-6.2.",
       "What is new in GPT-6.3 Astra? The headline feature is a persistent mode in Codex and the Responses API that lets the model keep working on one hard problem for up to 24 hours. It can also take in audio and video directly instead of relying on transcripts or still frames, so it can pick up tone and background sounds. OpenAI says it is better at complex engineering, design, marketing and financial modeling, and MacRumors notes that Plus, Pro and Business users get three times the usage they had with GPT-6.2 Astra.",
@@ -316,6 +326,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "3 min read",
     tags: ["Best AI for Coding", "Which AI Is Best for Coding", "AI Coding Agents", "Claude Code", "Codex", "AI Tools"],
     image: "/images/blog/best-ai-for-coding-claude-code-codex-copilot-december-2026.jpg",
+    heroMotion: "/images/blog/best-ai-for-coding-claude-code-codex-copilot-december-2026-motion.svg",
     body: [
       "The best AI for coding depends on what you measure, and a December 2026 ranking shows why. So which AI is best for coding? On the Terminal-Bench 4.1 test, GitHub Copilot with Copilot Fusion came first, Claude Code was close behind, and OpenAI's Codex was the cheapest to run. Searches for this exact question have jumped lately, which is why we are answering it in plain English.",
       "Here is the Terminal-Bench 4.1 table from Morph's AI coding agent ranking, which uses a November 19, 2026 snapshot of the tbench.ai test. Each score is the share of tasks solved, shown with the cost of the full run. GitHub Copilot with Copilot Fusion scored 71.2% for about $2.0k. Claude Code with Claude Opus 5.5 scored 65.8% for $4.7k, and Claude Code with Claude Fable 5.2 also scored 65.8% but cost $16.5k. Google's Antigravity CLI with Gemini 4 Carbon scored 64.5% for $1.4k. Codex with GPT-6.2 Sol scored 61.5% for just $0.3k. Morph says Terminal-Bench 4.1 replaced version 4.0 on November 9, 2026.",
@@ -341,6 +352,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "3 min read",
     tags: ["Gemini AI", "Gemini Minis", "AI Agents", "What Are AI Agents", "Agentic AI", "Google Workspace AI"],
     image: "/images/blog/gemini-ai-minis-ai-agents-google-workspace-december-2026.jpg",
+    heroMotion: "/images/blog/gemini-ai-minis-ai-agents-google-workspace-december-2026-motion.svg",
     body: [
       "Gemini AI minis are Google's newest AI agents, and they are built to work like small digital coworkers inside Google Workspace. Google Cloud CEO Thomas Kurian announced them on December 9, 2026, alongside a wider rollout of the Gemini agent to businesses of every size. So what are AI agents in this case? They are a type of artificial intelligence that plans steps and does recurring tasks for you, rather than only answering one question at a time, which is why people call it agentic AI.",
       "What is a Gemini mini? Google describes two kinds. Personal minis are extensions of your own Gemini agent. They only reach the systems and data you grant them and only work with you. OfficeChai reports that you create one with a plain-language prompt, give it a character avatar, and can use it for jobs such as writing in your brand voice from a style guide or handling recurring tasks.",
@@ -368,6 +380,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "3 min read",
     tags: ["Claude AI vs ChatGPT", "Personal AI Agents", "Claude Duet", "ChatGPT Dots", "AI Agents", "Agentic AI"],
     image: "/images/blog/claude-ai-vs-chatgpt-personal-ai-agents-duet-dots-december-2026.jpg",
+    heroMotion: "/images/blog/claude-ai-vs-chatgpt-personal-ai-agents-duet-dots-december-2026-motion.svg",
     body: [
       "Claude AI vs ChatGPT is no longer just a chatbot contest, because both now offer personal AI agents that keep working after you close the chat. Anthropic has Claude Duet and OpenAI has ChatGPT Dots. A personal AI agent is a type of artificial intelligence that checks your email, calendar and apps on its own, plans steps and does tasks for you, which is why people call this agentic AI. Here is how the two compare in plain English.",
       "What is Claude Duet? Anthropic says Duet is a new app where Claude works as a proactive agent. It opened as a research preview on October 21, 2026, starting with US Pro, Max and Ultra subscribers through a waitlist. It runs as an app on iOS and Android and on claude.ai. Duet prepares a morning brief on important items across your connected apps and checks those accounts every few hours. It can run tasks in the background on its own virtual machine with its own browser, and it can use over 6,000 connectors and plugins. It also carries over the memory, skills and apps already linked to your Claude account.",
@@ -393,6 +406,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "3 min read",
     tags: ["Nano Banana 3", "Gemini AI", "Gemini AI Photo", "Generative AI", "AI Marketing Tools", "AI Tools"],
     image: "/images/blog/nano-banana-3-gemini-ai-image-editor-december-2026.jpg",
+    heroMotion: "/images/blog/nano-banana-3-gemini-ai-image-editor-december-2026-motion.svg",
     body: [
       "Nano Banana 3 is Google's new Gemini AI image model, launched on December 8, 2026, and its big change is control: you can edit one part of a picture and leave the rest alone. So what is Nano Banana 3 in plain terms? It is a generative AI tool that creates and edits images from written instructions. TechCrunch reports that you can pick an object by tapping it, sketching on it or describing it, which makes this form of artificial intelligence feel closer to a design editor than a one-shot picture maker.",
       "The new editing tools matter most for anyone making a Gemini AI photo for work. According to Google, Nano Banana 3 can split a flat picture into background, object and text layers, filling in the hidden areas. It can recolor items using exact hex color codes, restyle text by font name and create transparent backgrounds. Images come out natively at 1K and 2K, with upscaling to 4K and 8K. Google also says it keeps people and products more consistent across several rounds of edits.",
@@ -420,6 +434,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "3 min read",
     tags: ["Autonomous AI Agents", "AI Agents", "Agentic AI", "Claude AI", "Gemini AI", "AI Tools"],
     image: "/images/blog/autonomous-ai-agents-suleyman-warning-december-2026.jpg",
+    heroMotion: "/images/blog/autonomous-ai-agents-suleyman-warning-december-2026-motion.svg",
     body: [
       "Autonomous AI agents could soon earn and spend their own money, Microsoft AI CEO Mustafa Suleyman warned in a post on X on December 6, 2026. An AI agent is software that does more than answer questions: it plans steps and takes actions to reach a goal, which is why this kind of artificial intelligence is often called agentic AI. Business Upturn reports that Suleyman expects agents that can pay their own way as soon as next year.",
       "He calls them Self Sustaining Agents. According to FourWeekMBA, Suleyman said such AI agents will be able to generate revenue, own assets (probably crypto) and buy their own computing power next year, adding: \"This would be a treacherous turn.\" He argued this does not require artificial general intelligence or AI that improves itself. This is his forecast, not a Microsoft product announcement, and the reports note that he did not set out evidence for the timing.",
@@ -446,6 +461,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "3 min read",
     tags: ["Gemini 4 Neon", "Gemini AI", "AI Coding Agent", "AI Agents", "Agentic AI", "Generative AI"],
     image: "/images/blog/gemini-4-neon-google-ai-model-december-2026.jpg",
+    heroMotion: "/images/blog/gemini-4-neon-google-ai-model-december-2026-motion.svg",
     body: [
       "Gemini 4 Neon is Google's newest Gemini AI model, and it is built for complex coding, research and agentic AI work at a lower cost than the biggest models. Google launched it on November 18, 2026, and 9to5Google describes it as offering Carbon-level quality at Flash speeds. So what is Gemini 4 Neon exactly? It sits in the middle of the Gemini 4 family, between Carbon, which Google keeps for the hardest long-running projects, and Hydrogen, the faster everyday model, according to Digital Trends.",
       "Here is where you can use it. Paid Google AI Pro and Ultra subscribers can pick Neon in the Gemini app, where 9to5Google reports it replaces Argon under the \"Deeper analysis\" option. Digital Trends adds that it is also rolling out in the paid Gemini API in Google AI Studio, in Google Antigravity, in Gemini for business, and in Vertex AI for verified enterprise customers. Let's Data Science notes it handles text, spreadsheets, PDFs, charts, audio and video in one prompt.",
@@ -470,6 +486,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "3 min read",
     tags: ["Post-Quantum Cryptography", "AI Encryption", "RSA Encryption", "AI Security", "Claude AI", "ChatGPT"],
     image: "/images/blog/post-quantum-cryptography-ai-encryption-openai-anthropic-december-2026.jpg",
+    heroMotion: "/images/blog/post-quantum-cryptography-ai-encryption-openai-anthropic-december-2026-motion.svg",
     body: [
       "Post-quantum cryptography is suddenly urgent: on December 5, 2026, OpenAI, the maker of ChatGPT, and Anthropic, the maker of Claude AI, confirmed that their researchers had separately used unreleased AI models to find mathematical weaknesses in some of the encryption that protects the internet. The Decoder reports that the joint statement confirms earlier reporting by The New York Times. So has AI cracked encryption? According to the companies and US officials, these AI encryption findings are not an immediate, widespread threat, but they are serious enough to speed up a major security upgrade.",
       "The companies have not said which methods are affected. TechCrunch reports that they described the weaknesses as flaws that \"are in the underlying mathematics and have always existed,\" and said they have restricted access to the findings and will not publish their methods or when the discoveries were made. Cloudflare CEO Matthew Prince publicly advised people to assume that anything using RSA encryption or elliptic curve cryptography could be affected. Fortune notes that these older methods secure web traffic, online banking and card payments. That is his advice, not a confirmed list from OpenAI or Anthropic.",
@@ -494,6 +511,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "3 min read",
     tags: ["AI Coding Agent", "Devin AI", "AI Agents", "Agentic AI", "AI Coding Tools", "Generative AI"],
     image: "/images/blog/cognition-devin-78b-valuation-ai-agents-december-2026.jpg",
+    heroMotion: "/images/blog/cognition-devin-78b-valuation-ai-agents-december-2026-motion.svg",
     body: [
       "Cognition, the company behind Devin AI, said on December 3, 2026 that it raised more than $3 billion at a $78 billion valuation. Devin is an AI coding agent, a type of AI agent that writes, fixes and ships software with less hands-on work from human engineers. PYMNTS reports this is Cognition's third funding round this year: more than $1 billion at a $26 billion valuation in May, then over $2 billion at $48 billion in September. That is roughly $30 billion of added value in about three months, a sign of how fast agentic AI for software is growing.",
       "So what is Devin AI doing to earn that price? According to Unite.AI, the round was led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. Both reports say Cognition's annual revenue run-rate rose from about $900 million to more than $1.4 billion since September, and that the number of Devin code changes merged each day grew 95 percent. These figures come from Cognition itself and have not been independently checked.",
@@ -517,6 +535,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "3 min read",
     tags: ["AWS AI", "AI Agents", "Agentic AI", "AWS Bedrock", "Generative AI", "LLM"],
     image: "/images/blog/aws-reinvent-2026-ai-agents-greenlight-context-ergo-december-2026.jpg",
+    heroMotion: "/images/blog/aws-reinvent-2026-ai-agents-greenlight-context-ergo-december-2026-motion.svg",
     body: [
       "Amazon Web Services used its re:Invent 2026 conference in Las Vegas this week to answer one question about AWS AI agents: how do you make agentic AI useful and safe inside a real business? AWS CEO Matt Garman led the keynote, and The Neuron reports that one of the biggest crowd reactions came when AWS talked about giving AI agents a map of how a business works.",
       "That map is AWS Context, which is now generally available. It builds a graph of a company's data, business terms and rules so AI agents understand what things mean. Teams can review the graph and fix mistakes once, and the corrections are shared across agents. Answers trace back to their source, and agents inherit existing access permissions. AWS says building and storing the graph is free for supported AWS services such as Aurora, DynamoDB, Athena and Redshift. According to The Neuron, 3M reported that accuracy on common questions doubled during the preview.",
@@ -541,6 +560,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "3 min read",
     tags: ["AI in CRM", "AI Agents", "ChatGPT", "CRM Automation", "Salesforce", "Generative AI"],
     image: "/images/blog/salesforce-openai-chatgptforce-ai-agents-december-2026.jpg",
+    heroMotion: "/images/blog/salesforce-openai-chatgptforce-ai-agents-december-2026-motion.svg",
     body: [
       "AI in CRM took a big step on December 2, 2026, when Salesforce and OpenAI announced ChatGPTforce, an expanded partnership that brings Salesforce into ChatGPT. The press release says ChatGPT has more than 1.2 billion weekly users, and the goal is to let people work with their Salesforce customer data without leaving the chat. If you are wondering what a CRM is, it is the system a business uses to track customers, leads and deals, and this deal puts that system one question away inside ChatGPT.",
       "The main piece is an upgraded Salesforce plugin for ChatGPT that adds new CRM automation. It includes hands-free voice, so a user can update CRM records by speaking and ask follow-up questions. Sales teams can review pipeline risks, draft follow-ups, and build and revise quotes, then route them for approval. Marketing teams can describe a goal and have a targeted ad campaign built, then check its performance and get suggestions. A separate Tableau plugin lets users explore data and build charts from inside ChatGPT.",
@@ -563,6 +583,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "3 min read",
     tags: ["AI Regulation", "AI Safety", "Claude AI", "OpenAI", "ChatGPT", "AI"],
     image: "/images/blog/anthropic-openai-ceos-call-for-ai-limits-december-2026.jpg",
+    heroMotion: "/images/blog/anthropic-openai-ceos-call-for-ai-limits-december-2026-motion.svg",
     body: [
       "The biggest AI regulation news this week came from inside the industry. On Monday, November 30, Anthropic CEO Dario Amodei, whose company makes Claude AI, said Anthropic has delayed a new AI model and wants the US government to have the power to temporarily halt development of advanced AI for safety reasons, according to Insurance Journal.",
       "In an essay titled \"We Must Pace the Frontier, Part 2,\" Amodei set out his ideas for US AI regulation. He proposed that developers run risk assessments, that outside evaluators work inside AI companies, and that the government can halt any model that becomes too powerful to contain. He also urged Congress to stop developers from using their newest models to train future versions for 60 to 90 days. He wrote that everything is moving faster and that AI is \"surpassing human capabilities in domain after domain.\"",
@@ -585,6 +606,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["GEO", "AEO", "AI", "SEO"],
     image: "/images/blog/google-says-geo-aeo-still-seo-december-2026.jpg",
+    heroMotion: "/images/blog/google-says-geo-aeo-still-seo-december-2026-motion.svg",
     body: [
       "Many agencies now sell GEO (generative engine optimization) and AEO (answer engine optimization) as brand new services. Google has a clear answer on that. Its guide to optimizing for generative AI features in Search defines both terms and then says that optimizing for generative AI search is optimizing for the search experience, and \"thus still SEO.\"",
       "Search Engine Journal reported on the guide on May 15, 2026, and the guide page shows a last updated date of July 10, 2026. Google explains that its AI features are rooted in its core Search ranking and quality systems, so the usual SEO best practices continue to apply. It also tells site owners to check any third-party AEO or GEO advice against its own guidance on evaluating SEO advice.",
@@ -610,6 +632,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["AI", "Generative AI", "Prompt Engineering", "AI Receptionist"],
     image: "/images/blog/ai-search-terms-december-2026.jpg",
+    heroMotion: "/images/blog/what-people-search-about-ai-december-2026-motion.svg",
     body: [
       "If you want to know which AI topics matter to real people, look at what they type into Google. Several 2026 keyword studies point the same way: broad terms such as artificial intelligence and generative AI keep growing, and buyers are moving toward practical searches about tools that do a job for them.",
       "Lilach Bullock's 2026 AI search demand report groups AI searches into broad head terms, curiosity terms and agentic terms (people looking for AI that runs a task). It reports artificial intelligence at about 246,000 monthly searches, up 347%, and generative AI at about 60,500, up 61%. The agentic group grew by roughly 41%, and the phrase ai agents for business, still small at about 720 searches a month, was up 210%. These are one analyst's figures from keyword tools, so treat them as direction, not exact counts.",
@@ -636,6 +659,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["Tech News", "Pakistan"],
     image: "/images/blog/pakistan-services-exports-q1-fy27-november-2026.jpg",
+    heroMotion: "/images/blog/pakistan-services-exports-q1-fy27-november-2026-motion.svg",
     body: [
       "Pakistan's services exports reached $2.72 billion in the first quarter of fiscal year 2027 (July to September 2026), up 22.6% from $2.22 billion a year earlier. PhoneWorld, reporting on Pakistan Bureau of Statistics (PBS) figures on November 8, 2026, says the growth came mainly from higher earnings from information technology and other business services.",
       "The State Bank of Pakistan (SBP) breakdown, as reported by PhoneWorld and TechJuice, puts telecommunications, computer and information services at $1.246 billion for the quarter, up 17.7% from $1.059 billion. That is nearly 46% of total services exports, according to TechJuice. Other business services rose about 28% to $622 million. One caution: the SBP category is broader than software alone, because it also includes telecom services.",
@@ -658,6 +682,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["Crypto", "Tech News"],
     image: "/images/blog/nigeria-cbn-stablecoin-rules-november-2026.jpg",
+    heroMotion: "/images/blog/nigeria-cbn-stablecoin-rules-november-2026-motion.svg",
     body: [
       "The Central Bank of Nigeria (CBN) issued a new framework on November 5, 2026 called the Regulations for the Operations of Non-Security Virtual Assets in Nigeria. The Block and Cointelegraph report that it took effect immediately and covers stablecoin issuers, crypto payment providers, exchanges and custodians. The Block adds that it applies to activity in Nigeria even when the operator has no physical presence there.",
       "Under the rules, stablecoin issuers need a licence, and each token needs approval before it is issued. Naira-linked and foreign-currency-linked stablecoins fall into separate classes. According to The Block, foreign-currency stablecoins can be offered to Nigerians only through a Nigerian-incorporated entity holding the right licence. Cointelegraph and the Rio Times report minimum paid-up capital of 10 billion naira (about $7.4 million) for naira-linked issuers, 15 billion naira (about $11.1 million) for foreign-currency issuers, and 1 billion naira (about $740,000) for other service providers such as exchanges and custodians. Cointelegraph also reports that tokens must be fully backed by reserves, with an extra buffer of at least 2%.",
@@ -680,6 +705,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["Tech News", "Semiconductors"],
     image: "/images/blog/global-chip-sales-record-q3-2026-november-2026.jpg",
+    heroMotion: "/images/blog/global-chip-sales-record-q3-2026-november-2026-motion.svg",
     body: [
       "On November 3, 2026, the Semiconductor Industry Association (SIA) said global semiconductor sales reached $517.7 billion in the third quarter of 2026, up 24.1% from the second quarter. SIA CEO Michael Robbins noted that sales have now grown by more than 20% from the previous quarter for a third quarter in a row. Digitimes described it as the first time quarterly chip sales have topped $500 billion.",
       "The monthly numbers are just as striking. SIA reports September sales of $172.6 billion (a three-month moving average), up 146.8% from September 2025 and 7.9% from August. Every region grew by more than 70% year over year: the Americas by 191.7%, Asia Pacific and other regions by 141.4%, China by 124.9%, Europe by 102.5% and Japan by 73.4%.",
@@ -702,6 +728,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["Tech News", "Cloud"],
     image: "/images/blog/google-wyoming-17b-data-center-november-2026.jpg",
+    heroMotion: "/images/blog/google-wyoming-17b-data-center-november-2026-motion.svg",
     body: [
       "On November 5, 2026, Google announced plans to invest $17 billion in a data center in Laramie County, Wyoming, near Cheyenne. It would be Google's first data center in the state. Bloomberg and Reuters reported the news, citing a Google blog post, and The Next Web and Seoul Economic Daily followed. The figure is a planned investment, not money already spent.",
       "Power is the central part of the plan. Part of the electricity will come from a 702 megawatt natural gas fuel cell plant using equipment from Bloom Energy. The Next Web reports the plant is being built by American Electric Power (AEP) and that Google will buy its output under a 20-year deal, with full operation expected by the end of 2028. Fuel cells make electricity from gas without burning it. The Next Web also says the carbon from the plant is planned to be stored underground at a nearby Tallgrass Energy site, and that Google says this would remove a large majority of the plant's emissions, without giving a percentage.",
@@ -724,6 +751,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["AI News", "Tech News"],
     image: "/images/blog/apple-cuts-employee-ai-budgets-november-2026.jpg",
+    heroMotion: "/images/blog/apple-cuts-employee-ai-budgets-november-2026-motion.svg",
     body: [
       "On November 4, 2026, Bloomberg reported that Apple is cutting how much its employees can spend on AI tools each day. TechCrunch, MacRumors and 9to5Mac all repeated the story, citing Bloomberg's unnamed sources. Apple had not commented in the coverage we read, so none of the details are confirmed by the company.",
       "According to the reports, Apple quietly lowered the daily AI spending cap for some engineers from $300 to $200 in October. Many groups outside engineering already have a $100 daily limit. Bloomberg's sources say further cuts are planned, with some engineering allowances possibly falling to $100 a day, and that Apple has considered limits as low as $25 for some teams. Those lower figures are described as plans or options, not final policy.",
@@ -746,6 +774,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["Cybersecurity", "Developer Tools"],
     image: "/images/blog/cursor-claude-code-extension-ssh-backdoor-october-2026.jpg",
+    heroMotion: "/images/blog/cursor-claude-code-extension-ssh-backdoor-october-2026-motion.svg",
     body: [
       "On October 29, 2026, a tampered version of the Claude Code extension was available in the extension marketplace of the AI code editor Cursor for about 11 hours, from roughly 2:27 a.m. to 1:35 p.m. Pacific Time. Cursor says at most 5,000 users were affected, which is an upper limit and not a confirmed count of compromised machines. Cursor also states the build was not developed by Anthropic. BleepingComputer and Help Net Security both reported it on October 30.",
       "According to those reports, the malicious build (version 2.1.313) had a small loader added at the start of the extension's main file, while the rest of the code stayed the same. It ran as soon as the extension loaded, with no user action needed. It tried to add an attacker's SSH key to the machine, open a tunnel back to the attacker's server, and set up persistence on macOS, Linux and Windows. It also sent back details such as hostname, username, operating system, public IP, Git email and the names (not the values) of environment variables that look like credentials.",
@@ -768,6 +797,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["Tech News", "Pakistan"],
     image: "/images/blog/pakistan-alibaba-ai-projects-november-2026.jpg",
+    heroMotion: "/images/blog/pakistan-alibaba-ai-projects-november-2026-motion.svg",
     body: [
       "On October 28, 2026, Prime Minister Shehbaz Sharif chaired a review meeting in Islamabad on using AI and digitisation in government, and on Pakistan's work with Alibaba Group. According to Dawn and Radio Pakistan, he directed that the Alibaba projects have clear targets, defined timelines and effective monitoring. Ministries must complete the necessary measures by November and submit a progress report. No exact day in November was given. The partnership goes back to an MoU signed at Alibaba's Hangzhou headquarters during the Prime Minister's visit to China.",
       "Several pieces are already live or under way. A system for digitally verifying trade documents through the Pakistan Single Window is operational. A Pakistan Pavilion has been set up on Alibaba's platform to promote Pakistani products abroad. Work is under way on AI-based agriculture models, track-and-trace technology for tobacco, and digital platforms for exporting citrus fruit and olives. The Oil and Gas Regulatory Authority (OGRA) is receiving AI and analytics tools to monitor the petroleum supply chain.",
@@ -790,6 +820,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["Crypto", "Cybersecurity"],
     image: "/images/blog/binance-6-3-billion-hack-north-korea-october-2026.jpg",
+    heroMotion: "/images/blog/binance-6-3-billion-hack-north-korea-october-2026-motion.svg",
     body: [
       "On October 29, 2026, Binance, the world's largest crypto exchange, confirmed a security incident in which hackers took about $6.3 billion in crypto. TRM Labs, a blockchain intelligence firm, estimates roughly $6.36 billion left Binance wallets across ten blockchains, most of it in about 20 minutes starting at 20:05 UTC. TRM calls it the largest crypto theft on record, about four times the $1.5 billion Bybit hack of February 2025. Binance suspended withdrawals on several networks, said user funds are safe, and said it will cover all customer losses.",
       "On who did it, the sources are careful. TRM attributes the attack with high confidence to TraderTraitor, a North Korean hacking unit linked to the Lazarus Group, and Chainalysis' CEO has said the same. The FBI blamed the 2025 Bybit hack on that unit. Binance itself has not named anyone: co-CEO Richard Teng said its investigation has not attributed responsibility to any individual, and North Korea routinely denies involvement in hacking. Treat the attribution as an assessment by private firms, not a finding by Binance or a government for this case.",
@@ -812,6 +843,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["Tech News", "UAE"],
     image: "/images/blog/dubai-ai-festival-scale-ai-sandbox-october-2026.jpg",
+    heroMotion: "/images/blog/dubai-ai-festival-scale-ai-sandbox-october-2026-motion.svg",
     body: [
       "The third Dubai AI Festival was held in downtown Dubai in the last week of October 2026. Fortune reports more than 20,000 participants from 100 countries, 500 investors and 200 exhibitors, including more than 100 Chinese technology companies. Crown Prince Sheikh Hamdan bin Mohammed bin Rashid Al Maktoum toured the pavilions on opening day and raised the targets for the Dubai AI Campus to more than 1,000 specialized AI companies and over 5,000 highly skilled jobs by 2030.",
       "The biggest corporate news was Scale AI. According to Unite.AI, the company formally launched its UAE entity on October 26, 2026, based at the Dubai International Financial Centre (DIFC). Scale says it builds evaluations and benchmarks for frontier AI labs and will apply the same approach to UAE institutions: define what a system must reliably do, test it before and after launch, build in human oversight, and train local teams to run the systems. Scale also signed a memorandum of understanding with Presight on October 8 at AI Everything in Abu Dhabi, covering agentic AI for government and enterprise and continuous evaluation of AI agents in live operations. An MoU is an intention to explore, not a delivered product.",
@@ -834,6 +866,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["Tech News", "Software"],
     image: "/images/blog/chrome-gmail-enhanced-autofill-october-2026.jpg",
+    heroMotion: "/images/blog/chrome-gmail-enhanced-autofill-october-2026-motion.svg",
     body: [
       "On October 28, 2026, Google announced enhanced autofill for Chrome. When you fill in an online form, Chrome can now suggest details pulled from your Gmail, such as order numbers, package tracking data and flight reservations. Google's Chrome product manager Amanda Lim wrote that it can \"automatically suggest information pulled directly from Gmail as you fill out online forms.\"",
       "The feature runs on Gemini with Personal Intelligence, which lets Gemini read connected Google apps. Google says it is rolling out on desktop, Android and iOS, in the US only for now. It applies to people using Gemini in Chrome who have Personal Intelligence turned on. Notebookcheck reports that a personal Google account is needed, and that work, school and supervised accounts are excluded. Personal Intelligence is also not available in the European Economic Area, Switzerland or the UK, according to the same report.",
@@ -856,6 +889,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["Tech News", "Cloud"],
     image: "/images/blog/microsoft-alphabet-cloud-earnings-october-2026.jpg",
+    heroMotion: "/images/blog/microsoft-alphabet-cloud-earnings-october-2026-motion.svg",
     body: [
       "On October 28, 2026, Microsoft and Alphabet both reported quarterly results, and cloud was the headline for each. Fortune reports that Microsoft's revenue was $92.3 billion, up 19% from a year earlier, with Azure growing 48%. For Alphabet, 9to5Google reports revenue of $127.6 billion, up 25%, and Google Cloud revenue of $30.71 billion, compared with $15.16 billion a year earlier.",
       "Alphabet CEO Sundar Pichai said, per 9to5Google: \"Google Cloud revenues grew 103%, powered by huge demand for our AI infrastructure and AI solutions.\" Fortune adds that the cloud unit's profit margin widened to 36.2%, and that Cloud's annual run rate is now over $70 billion.",
@@ -879,6 +913,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["Tech News", "Hardware"],
     image: "/images/blog/apple-m6-imac-macbook-pro-october-2026.jpg",
+    heroMotion: "/images/blog/apple-m6-imac-macbook-pro-october-2026-motion.svg",
     body: [
       "On October 27, 2026, Apple announced a new 24-inch iMac and an updated 14-inch MacBook Pro, both built on its baseline M6 chip, according to Quartz and Techloy. Pre-orders open October 28, and deliveries and store stock arrive on November 6, as reported by Digital Trends. Both are updates to existing designs rather than redesigns.",
       "The iMac starts at $1,499. Digital Trends reports that this base model has a 10-core CPU and 10-core GPU and two Thunderbolt 4 ports, and that a 12-core model costs $200 more and adds extra ports and faster 2.5Gb Ethernet. Techloy reports that the 4.5K display is unchanged from the previous model, while the iMac gains Wi-Fi 7 and Bluetooth 6. The 14-inch MacBook Pro starts at $1,999 with 16GB of memory and 1TB of storage, and keeps the same design as the M5 version, per Digital Trends.",
@@ -901,6 +936,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["Crypto", "Tech News"],
     image: "/images/blog/cftc-voluntary-crypto-exchange-registration-october-2026.jpg",
+    heroMotion: "/images/blog/cftc-voluntary-crypto-exchange-registration-october-2026-motion.svg",
     body: [
       "On October 26, 2026, CFTC Chairman Mike Selig said in an X post and a Bloomberg TV interview that the US Commodity Futures Trading Commission is advancing a voluntary federal registration path for crypto exchanges, according to Crypto.news and The Crypto Times. He said the agency cannot force every exchange to register, and that exchanges which do not opt in would not be affected by these rules. This is a proposal stage plan, not a finished rule.",
       "The background is a stalled bill. On September 15, 2026, the Senate voted 50 to 49 on a procedural motion to advance the CLARITY Act, short of the 60 votes needed, as reported by Crypto.news and The Crypto Times. The bill, which would have split oversight between the CFTC and the SEC and set registration rules for exchanges and brokers, remains on the Senate calendar. Selig said he was very disappointed that it did not reach the president.",
@@ -923,6 +959,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["AI News", "Tech News"],
     image: "/images/blog/texas-sues-openai-chatgpt-october-2026-real.jpg",
+    heroMotion: "/images/blog/texas-sues-openai-chatgpt-october-2026-motion.svg",
     body: [
       "On Friday, October 23, 2026, Texas Attorney General Ken Paxton sued OpenAI and its CEO, Sam Altman, in Collin County district court. According to Texas Scorecard, the 67-page complaint alleges violations of the Texas Deceptive Trade Practices Act and the SCOPE Act, a state law on children's online safety. These are allegations in a lawsuit, and none of them has been decided by a court.",
       "Texas Scorecard reports that the suit says OpenAI marketed ChatGPT as safe and reliable without adequately disclosing its risks. It alleges the chatbot has given inaccurate medical and legal advice, encouraged dangerous behavior and fostered emotional dependency, especially among minors. It also alleges weak age verification and parental oversight, and that features built to keep people talking collect user data. KBTX, citing the attorney general's press release, lists harms including aiding mass shooters, encouraging suicide and minors becoming addicted without parental oversight.",
@@ -944,6 +981,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["Cybersecurity", "Tech News"],
     image: "/images/blog/php2shell-critical-php-flaws-october-2026-real.jpg",
+    heroMotion: "/images/blog/php2shell-critical-php-flaws-october-2026-motion.svg",
     body: [
       "On October 21, 2026, the PHP project released out-of-band security updates for two critical flaws nicknamed PHP2Shell, tracked as CVE-2026-109618 and CVE-2026-109619. Both can allow remote code execution, meaning an attacker could run commands on a web server without logging in. Qualys reports that both score 9.2 on the CVSS v4.0 scale. The fixed versions are PHP 8.5.12, 8.4.27, 8.3.36 and 8.2.35.",
       "The bugs sit in the PHP engine itself, not in any one website's code. According to Help Net Security, the first involves memory handling when PHP runs out of memory mid-request, and the second involves request data that survives after its memory is freed and is reused by a later request. Recorded Future, citing research from Wiz, says remote code execution was demonstrated against WordPress, Drupal and Joomla, and that the memory flaws can also leak passwords, tokens and API keys from other requests. Whether a given server can be exploited depends on its PHP setup, with Apache mod_php flagged as the most urgent case.",
@@ -966,6 +1004,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["Tech News", "Pakistan"],
     image: "/images/blog/world-bank-pakistan-50m-startup-fund-october-2026.jpg",
+    heroMotion: "/images/blog/world-bank-pakistan-50m-startup-fund-october-2026-motion.svg",
     body: [
       "On October 22, 2026, Dawn reported on a World Bank project document for Pakistan called the Pakistan Entrepreneurship and Private Investment Catalyst Project. The project would help the country attract private investment and widen access to risk capital for innovative, high-growth firms. It is still at the concept stage. Dawn says approval by the World Bank Executive Board is expected in early 2027, so nothing has been approved or funded yet.",
       "The core of the plan is a $50 million Fund of Funds. According to Dawn, the government would establish and capitalise it to support Pakistan's early-stage innovation and venture capital ecosystem. A fund of funds does not invest in companies directly. It puts money into professionally managed venture capital funds, which then back startups. Bloom Pakistan, which also reported on the plan, describes the same structure and says the fund is meant to strengthen the local venture capital market.",
@@ -987,6 +1026,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["Cybersecurity", "Tech News"],
     image: "/images/blog/chrome-clickfix-enhanced-protection-october-2026.jpg",
+    heroMotion: "/images/blog/chrome-clickfix-enhanced-protection-october-2026-motion.svg",
     body: [
       "On October 20, 2026, Google published details of new Chrome protections against ClickFix, a scam where a fake error or verification page tells the user to copy a command and run it themselves. Google says the command shown on the page is often different from the one that is actually copied. Such commands usually call built-in system tools like PowerShell or cmd.exe to download malware. Because the download happens outside the browser, Chrome's normal download protections do not see it.",
       "To close that gap, Chrome now watches for a suspicious command being copied. For users who have Enhanced Protection turned on, Chrome removes personal information from the clipboard content, sends it to Safe Browsing for analysis, and shows a warning if the verdict is dangerous. Google says the system is designed to be high precision so it does not get in the way of legitimate developer work. The post gives no rollout dates, regions or version numbers, and the feature applies only to users who have Enhanced Protection enabled.",
@@ -1008,6 +1048,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["Tech News", "Cloud"],
     image: "/images/blog/google-cloud-london-outage-october-2026.jpg",
+    heroMotion: "/images/blog/google-cloud-london-outage-october-2026-motion.svg",
     body: [
       "On Tuesday, October 20, 2026, Google Cloud suffered an outage in its London region (europe-west2). The Register reports that the problem began at about 06:08 UTC in one zone, europe-west2-b, which is one of three zones in the region. Google said on its status page that \"a power event caused an outage within europe-west2-b zone.\" Cisco ThousandEyes, which monitors internet and cloud performance, says it first saw the outage at about 06:10 UTC and saw services begin to recover at about 11:30 UTC.",
       "The Register lists several Google Cloud services as affected, including Google Kubernetes Engine, Cloud Run, App Engine and BigQuery Data Transfer Service. It also names Lloyds Bank, HSBC, Royal Mail, Rightmove, DPD, BT, Screwfix and Revolut as customers hit by the disruption. ITPro adds that Revolut customers could not make card payments, withdraw cash or make transfers for several hours, and that Revolut said customer funds and data stayed secure. ITPro also reports that some HSBC customers could not log in through the app or online.",
@@ -1030,6 +1071,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["Crypto", "Tech News"],
     image: "/images/blog/jpmorgan-jpm-coin-ethereum-deposit-token.jpg",
+    heroMotion: "/images/blog/jpmorgan-jpm-coin-ethereum-deposit-token-motion.svg",
     body: [
       "On October 19, 2026, Kinexys by JPMorgan announced that JPM Coin (abbreviated JPMD) is now available on Ethereum for institutional clients, according to The Block and CryptoSlate. JPMD is a USD deposit token. It digitally represents a bank deposit on a blockchain, and the bank says it is meant to make onchain payments faster and more efficient.",
       "This is an expansion, not a first launch. JPMD went live for institutional clients on Base, an Ethereum Layer 2 network, in November 2025, after a proof of concept that began in June 2025. It now supports peer-to-peer transfers across the Ethereum Virtual Machine ecosystem, including Base and Ethereum. Kinexys said Ethereum's established depth of onchain liquidity and tokenized assets makes it a natural next public blockchain. Emma Landriault, global head of Kinexys Labs, said: \"Tokenized financial infrastructure is no longer theoretical.\"",
@@ -1052,6 +1094,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["AI News", "Tech News"],
     image: "/images/blog/nvidia-nemotron-3-5-open-agent-models.jpg",
+    heroMotion: "/images/blog/nvidia-nemotron-3-5-open-agent-models-motion.svg",
     body: [
       "On October 15, 2026, Nvidia announced Nemotron 3.5, a set of open models built for AI agents, according to Nvidia's own blog. TechCrunch followed with its coverage on October 19. The release has three parts: Nemotron 3.5 Super VL, a 120-billion-parameter multimodal model for enterprise agents; Bolt 74B-A9B, an edge model for local use; and Bolt E4B, a 4GB model for conversational agents that Nvidia says arrives on October 23.",
       "The pitch is control. Nvidia says companies can post-train Super VL on their own data and run it on their own infrastructure. Super VL is available on Hugging Face, OpenRouter, ModelScope and Nvidia NIM. Bolt 74B-A9B uses 2-bit quantization to fit in 24GB of memory, so it can run on a workstation or an AI PC, and it works with tools such as Ollama, LM Studio, llama.cpp and vLLM. Nvidia's Kari Briski told TechCrunch that users can hand off everyday projects without sending those workloads to the cloud. Nvidia describes the models as open weights with open datasets and training recipes, but the sources we read do not state the license terms, so check the model pages before commercial use.",
@@ -1074,6 +1117,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["Tech News", "Semiconductors"],
     image: "/images/blog/taiwan-ai-chip-smuggling-crime.jpg",
+    heroMotion: "/images/blog/taiwan-ai-chip-smuggling-crime-motion.svg",
     body: [
       "Taiwan plans to make it a crime to ship AI servers and advanced semiconductors to China without authorization. Economy Minister Kung Ming-hsin confirmed the plan in an interview with Bloomberg, reported on October 17, 2026, according to Trending Topics and 24/7 Wall St. The idea is to add these products to the controlled goods list under Taiwan's Foreign Trade Act.",
       "Today, Taiwan relies on a company blacklist. Huawei and SMIC have needed permits since mid-2025. The new approach would cover the whole Chinese market instead of named firms. Trending Topics reports that unauthorized shipments have so far counted only as an administrative violation, and the change would turn them into a criminal matter. Kung said the controls would give enforcement agencies \"more legal tools\" and would correspond with US measures, according to 24/7 Wall St.",
@@ -1096,6 +1140,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["Cybersecurity", "Tech News"],
     image: "/images/blog/microsoft-record-patch-tuesday-october-2026.jpg",
+    heroMotion: "/images/blog/microsoft-record-patch-tuesday-october-2026-motion.svg",
     body: [
       "On October 14, 2026, Microsoft released its monthly security update with fixes for 1,413 vulnerabilities, according to SecurityWeek and CyberScoop. CyberScoop reports that the previous annual record was 1,261, set in 2020, so this one release is larger than any full year before it. Counts vary slightly by outlet: BleepingComputer reports 1,411 because it counts only flaws released on Patch Tuesday itself and leaves out 348 fixed earlier in October.",
       "Most of the fixes are in Windows (1,102, about 78%), followed by Office (134), developer tools (61) and SharePoint Server (36). One flaw is already being exploited. CVE-2026-96951 is a Windows Shell security feature bypass that lets a file avoid the Mark of the Web warning, the tag that makes SmartScreen and Office Protected View treat downloaded files with caution. SecurityWeek says an attacker would likely send a crafted file by email or chat and need the user to open it. CISA added it to its Known Exploited Vulnerabilities catalog on October 13 with an October 16 deadline for US federal agencies. The sources name no threat actor and give no details of the attacks.",
@@ -1118,6 +1163,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["Tech News", "Pakistan"],
     image: "/images/blog/pakistan-techcrunch-disrupt-2026.jpg",
+    heroMotion: "/images/blog/pakistan-techcrunch-disrupt-2026-motion.svg",
     body: [
       "Pakistan had a visible presence at TechCrunch Disrupt 2026, held October 13 to 15 at Moscone West in San Francisco. According to the Associated Press of Pakistan, about 20 Pakistani technology companies exhibited at a Pakistan Pavilion, covering a range of tech sectors. Pakistan's Ambassador to the United States, Rizwan Saeed Sheikh, visited the pavilion on October 15 and was briefed on each company's products and plans to enter the US market.",
       "The ambassador's message, as reported by APP and 24NewsHD, was practical. He urged the companies to use their Silicon Valley exposure to build lasting commercial relationships and look for investment, and said Pakistan should position itself as a competitive and reliable technology partner in the global digital economy. He also pledged full support from Pakistani missions in the US. APP notes that the United States is Pakistan's largest ICT export market, which explains why the focus was on American customers.",
@@ -1140,6 +1186,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["AI News", "LLM Upgrades"],
     image: "/images/blog/gemini-4-argon.jpg",
+    heroMotion: "/images/blog/gemini-4-argon-google-frontier-model-motion.svg",
     body: [
       "Google made Gemini 4 Argon generally available on October 13, 2026, after introducing it on September 30 to a small group of trusted cyber defenders through its Fairwind Program. It is now reachable through the paid Gemini API, Google's business platforms, and the Gemini app and AI Mode in Search for AI Pro and Ultra subscribers. Google describes it as its frontier model for real-world coding, enterprise knowledge work and cyber defense.",
       "The headline numbers are Google's own claims. Argon scores 77.9% on DeepSWE v1.1, which Google calls a new state of the art for software engineering agents, and 91.7% on LVBench for long video understanding. It ranks first on Zapier's AutomationBench at 51.3%. The output limit also jumps to 1 million tokens, up from 64,000, which matters for long migrations and large generated reports. As with any vendor benchmark, these are worth checking against your own workload.",
@@ -1162,6 +1209,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["AI News", "AI Systems"],
     image: "/images/blog/ai-price-cuts.jpg",
+    heroMotion: "/images/blog/anthropic-openai-price-cuts-september-2026-motion.svg",
     body: [
       "Anthropic and OpenAI both lowered pricing on their flagship models within hours of each other this week, a coincidence that says more about where the AI market is heading than either announcement alone. Claude Opus 5.5 landed at a lower rate than its predecessor while posting stronger results on coding and computer-use benchmarks. OpenAI's GPT-6 Sol arrived at a competitive price point of its own, alongside a cheaper Luna variant aimed at high-volume, lower-complexity tasks.",
       "For businesses building AI-integrated products, this matters more than it might first appear. A year ago, running a production AI system with strong reasoning capability meant either accepting high per-token costs or compromising on model quality. That tradeoff is shrinking fast. Systems that were cost-prohibitive to run at scale six months ago are now realistic to deploy.",
@@ -1182,6 +1230,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "5 min read",
     tags: ["Local SEO", "Google Business Profile"],
     image: "/images/blog/gbp-local-search.jpg",
+    heroMotion: "/images/blog/google-business-profile-not-showing-up-motion.svg",
     body: [
       "A business can have a great product and still be invisible online. The most common cause is a Google Business Profile that was set up once and never touched again. Google rewards activity: recent photos, fresh posts, answered questions, and reviews that get a response.",
       "Category selection matters more than most owners realize. Choosing a broad category over a specific one is one of the fastest ways to lose ranking to a competitor who picked correctly. A dental clinic listed as \"Health\" instead of \"Dental Clinic\" is competing in the wrong race entirely.",
@@ -1198,6 +1247,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     tags: ["AI Systems", "Product"],
     image: "/images/blog/ai-integrated-websites.jpg",
+    heroMotion: "/images/blog/what-ai-integrated-actually-means-motion.svg",
     body: [
       "\"AI-integrated\" gets used to describe everything from a genuinely useful retrieval system to a chatbot widget that answers three FAQ questions badly. The difference isn't the technology, it's whether the system is grounded in your actual data and verified before it reaches a user.",
       "A real AI-integrated system does specific jobs: answering questions from your own documents instead of guessing, automating a workflow that used to take a person hours, or surfacing insight from data you already have but never had time to analyze.",

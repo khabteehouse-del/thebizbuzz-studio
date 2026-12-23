@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A bracket frames the M6 chip, with a line to Apple's own claims, not independently tested: up to 5x on-device AI, 1.5x Excel, 2x graphics, plus pre-order and delivery dates and starting prices">
+<title>M6 chip bracket with Apple's own performance claims</title>
+<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(420 400) scale(380 330)"><stop offset="0" stop-color="#05080f" stop-opacity="0.42"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
+<style>
+:root{--t:12s}
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.4;stroke-width:3px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:13px;font-weight:500;letter-spacing:3.2px}
+.sm{fill:#fff;fill-opacity:.9;font-size:13px;letter-spacing:.4px}
+.big{fill:#fff;font-size:20px;font-weight:300;letter-spacing:.6px}
+.acc{fill:#8fd3ff}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f,.tr{animation-duration:var(--t);animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.65,0,.35,1)}
+.f{opacity:0}
+.w{stroke:#fff;stroke-opacity:.9}.c{stroke:#8fd3ff}
+.tr{animation-duration:var(--t)}
+#a1{animation-name:ka1}
+#a2{animation-name:ka2}
+#a3{animation-name:ka3;stroke-width:1.5}
+#a4{animation-name:ka4;stroke-width:1.5}
+#a5{animation-name:ka5;stroke-width:1.5}
+#a6{animation-name:ka6;stroke-width:1.5}
+#a7{animation-name:ka7;stroke-width:1}
+#a8{offset-path:path("M560 160H1225");offset-rotate:0deg;opacity:0;animation-name:ka8;animation-timing-function:cubic-bezier(.65,0,.35,1)}
+#a9{animation-name:ka9}
+#a10{animation-name:ka10}
+#a11{animation-name:ka11}
+#a12{animation-name:ka12;stroke-width:0.8}
+#a13{animation-name:ka13}
+#a14{animation-name:ka14}
+#a15{animation-name:ka15;stroke-width:0.8}
+#a16{animation-name:ka16}
+#a17{animation-name:ka17}
+#a18{animation-name:ka18;stroke-width:0.8}
+#a19{animation-name:ka19}
+#a20{animation-name:ka20}
+#a21{animation-name:ka21;stroke-width:0.8}
+#a22{animation-name:ka22}
+#a23{animation-name:ka23}
+#a24{animation-name:ka24;stroke-width:0.8}
+#a25{animation-name:ka25}
+#a26{animation-name:ka26}
+#a27{animation-name:ka27}
+#a28{animation-name:ka28}
+#a29{animation-name:ka29}
+#a30{animation-name:ka30}
+#a31{animation-name:ka31}
+#a32{animation-name:ka32}
+#a33{animation-name:ka33;stroke-width:1}
+#a34{animation-name:ka34;stroke-width:1.3}
+#a35{animation-name:ka35;stroke-width:1.3}
+#a36{animation-name:ka36;stroke-width:1.3}
+#a37{animation-name:ka37}
+@keyframes ka1{0%{opacity:0}0%{opacity:0}6%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka2{0%{opacity:0}2%{opacity:0}8%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka3{0%{stroke-dashoffset:1}3%{stroke-dashoffset:1}12%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka4{0%{stroke-dashoffset:1}3%{stroke-dashoffset:1}12%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka5{0%{stroke-dashoffset:1}3%{stroke-dashoffset:1}12%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka6{0%{stroke-dashoffset:1}3%{stroke-dashoffset:1}12%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka7{0%{stroke-dashoffset:1}8%{stroke-dashoffset:1}26%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka8{0%{opacity:0;offset-distance:0%}12%{opacity:0;offset-distance:0%}13.5%{opacity:1}26.5%{opacity:1}28%{opacity:0;offset-distance:100%}100%{opacity:0;offset-distance:100%}}@keyframes ka9{0%{opacity:0}14%{opacity:0}20%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka10{0%{opacity:0}16%{opacity:0}22%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka11{0%{opacity:0}18%{opacity:0}24%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka12{0%{stroke-dashoffset:1}22%{stroke-dashoffset:1}31%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka13{0%{opacity:0}24%{opacity:0}31%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka14{0%{opacity:0}26%{opacity:0}33%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka15{0%{stroke-dashoffset:1}29%{stroke-dashoffset:1}38%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka16{0%{opacity:0}31%{opacity:0}38%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka17{0%{opacity:0}33%{opacity:0}40%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka18{0%{stroke-dashoffset:1}36%{stroke-dashoffset:1}45%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka19{0%{opacity:0}38%{opacity:0}45%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka20{0%{opacity:0}40%{opacity:0}47%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka21{0%{stroke-dashoffset:1}43%{stroke-dashoffset:1}52%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka22{0%{opacity:0}45%{opacity:0}52%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka23{0%{opacity:0}47%{opacity:0}54%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka24{0%{stroke-dashoffset:1}50%{stroke-dashoffset:1}59%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka25{0%{opacity:0}52%{opacity:0}59%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka26{0%{opacity:0}54%{opacity:0}61%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka27{0%{opacity:0}58%{opacity:0}64%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka28{0%{opacity:0}59%{opacity:0}65%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka29{0%{opacity:0}62%{opacity:0}68%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka30{0%{opacity:0}63%{opacity:0}69%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka31{0%{opacity:0}66%{opacity:0}72%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka32{0%{opacity:0}67%{opacity:0}73%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka33{0%{stroke-dashoffset:1}58%{stroke-dashoffset:1}72%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka34{0%{stroke-dashoffset:1}58%{stroke-dashoffset:1}62%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka35{0%{stroke-dashoffset:1}62%{stroke-dashoffset:1}66%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka36{0%{stroke-dashoffset:1}66%{stroke-dashoffset:1}70%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka37{0%{opacity:0}72%{opacity:0}78%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}#a1{opacity:1!important}#a2{opacity:1!important}#a3{stroke-dashoffset:0!important}#a4{stroke-dashoffset:0!important}#a5{stroke-dashoffset:0!important}#a6{stroke-dashoffset:0!important}#a7{stroke-dashoffset:0!important}#a8{display:none!important}#a9{opacity:1!important}#a10{opacity:1!important}#a11{opacity:1!important}#a12{stroke-dashoffset:0!important}#a13{opacity:1!important}#a14{opacity:1!important}#a15{stroke-dashoffset:0!important}#a16{opacity:1!important}#a17{opacity:1!important}#a18{stroke-dashoffset:0!important}#a19{opacity:1!important}#a20{opacity:1!important}#a21{stroke-dashoffset:0!important}#a22{opacity:1!important}#a23{opacity:1!important}#a24{stroke-dashoffset:0!important}#a25{opacity:1!important}#a26{opacity:1!important}#a27{opacity:1!important}#a28{opacity:1!important}#a29{opacity:1!important}#a30{opacity:1!important}#a31{opacity:1!important}#a32{opacity:1!important}#a33{stroke-dashoffset:0!important}#a34{stroke-dashoffset:0!important}#a35{stroke-dashoffset:0!important}#a36{stroke-dashoffset:0!important}#a37{opacity:1!important}}
+</style>
+<g id="a1" class="f"><rect x="40" y="100" width="800" height="700" fill="url(#sc)"/></g>
+<g id="a2" class="f"><text x="240" y="150" class="lab">NEW M6 IMAC AND 14-INCH MACBOOK PRO</text></g>
+<path id="a3" class="d c" pathLength="1" d="M1225 107 V85 H1247"/>
+<path id="a4" class="d c" pathLength="1" d="M1365 107 V85 H1343"/>
+<path id="a5" class="d c" pathLength="1" d="M1225 213 V235 H1247"/>
+<path id="a6" class="d c" pathLength="1" d="M1365 213 V235 H1343"/>
+<path id="a7" class="d w" pathLength="1" d="M560 160H1225"/>
+<circle id="a8" class="tr" r="3.5" fill="#8fd3ff" cx="0" cy="0"/>
+<g id="a9" class="f"><text x="1295" y="262" class="lab acc" text-anchor="middle">M6</text></g>
+<g id="a10" class="f"><text x="240" y="222" class="lab">APPLE'S OWN CLAIMS</text></g>
+<g id="a11" class="f"><text x="240" y="244" class="sm">Not independently tested</text></g>
+<path id="a12" class="d w" pathLength="1" d="M240 272 H600"/>
+<g id="a13" class="f"><text x="240" y="300" class="big acc">5x</text></g>
+<g id="a14" class="f"><text x="316" y="298" class="sm">up to, on-device AI vs M4 iMac</text></g>
+<path id="a15" class="d w" pathLength="1" d="M240 318 H600"/>
+<g id="a16" class="f"><text x="240" y="346" class="big acc">1.5x</text></g>
+<g id="a17" class="f"><text x="316" y="344" class="sm">up to, Microsoft Excel, iMac</text></g>
+<path id="a18" class="d w" pathLength="1" d="M240 364 H600"/>
+<g id="a19" class="f"><text x="240" y="392" class="big acc">2x</text></g>
+<g id="a20" class="f"><text x="316" y="390" class="sm">up to, graphics in some apps</text></g>
+<path id="a21" class="d w" pathLength="1" d="M240 410 H600"/>
+<g id="a22" class="f"><text x="240" y="438" class="big acc">30%</text></g>
+<g id="a23" class="f"><text x="316" y="436" class="sm">up to, graphics, MacBook Pro vs M5</text></g>
+<path id="a24" class="d w" pathLength="1" d="M240 456 H600"/>
+<g id="a25" class="f"><text x="240" y="484" class="big acc">25%</text></g>
+<g id="a26" class="f"><text x="316" y="482" class="sm">up to, AI workloads vs M5</text></g>
+<g id="a27" class="f"><text x="240" y="560" class="lab acc">27 OCT</text></g>
+<g id="a28" class="f"><text x="240" y="584" class="sm">announced</text></g>
+<g id="a29" class="f"><text x="380" y="560" class="lab acc">28 OCT</text></g>
+<g id="a30" class="f"><text x="380" y="584" class="sm">pre-orders open</text></g>
+<g id="a31" class="f"><text x="540" y="560" class="lab acc">6 NOV</text></g>
+<g id="a32" class="f"><text x="540" y="584" class="sm">deliveries</text></g>
+<path id="a33" class="d c" pathLength="1" d="M240 530H590"/>
+<circle id="a34" class="d c" pathLength="1" cx="240" cy="530" r="4"/>
+<circle id="a35" class="d c" pathLength="1" cx="380" cy="530" r="4"/>
+<circle id="a36" class="d c" pathLength="1" cx="540" cy="530" r="4"/>
+<g id="a37" class="f"><text x="240" y="640" class="sm">iMac from $1,499 · MacBook Pro 14-inch from $1,999</text></g>
+</svg>

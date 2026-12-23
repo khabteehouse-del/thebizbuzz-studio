@@ -5,6 +5,7 @@ import { AcademyStrip } from "@/components/sections/academy-strip";
 import { Hero } from "@/components/sections/hero";
 import { site } from "@/data/site";
 import { Intro } from "@/components/sections/intro";
+import { EventReel } from "@/components/sections/event-reel";
 import { Tracks } from "@/components/sections/tracks";
 import { Pillars } from "@/components/sections/pillars";
 import { ToolsStrip } from "@/components/sections/tools-strip";
@@ -86,6 +87,7 @@ export default function Home() {
       />
       <Hero />
       <Tracks />
+      <EventReel />
       <Intro />
       <Pillars />
       <MizarFlagship />

@@ -33,6 +33,8 @@ export const site = {
       "https://wa.me/923133330908?text=Hi%20BizBuzz%2C%20I%27d%20like%20early%20access%20to%20Mizar.",
     aiHref:
       "https://wa.me/923133330908?text=Hi%20BizBuzz%2C%20I%27d%20like%20to%20talk%20about%20an%20enterprise%20AI%20solution.",
+    eventHref:
+      "https://wa.me/923133330908?text=Hi%20BizBuzz%2C%20we%27d%20like%20you%20to%20host%20an%20AI%20session%20for%20us.",
   },
 } as const;
 

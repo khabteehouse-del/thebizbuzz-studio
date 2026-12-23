@@ -8,6 +8,8 @@ export type BlogPost = {
   readTime: string;
   tags: string[];
   image?: string;
+  /* Optional animated version of the hero (SVG). Shown on the post page; image stays the still for cards and social previews. */
+  heroMotion?: string;
   /* Show as the large featured tile on /blog until this date (YYYY-MM-DD, inclusive). */
   featuredUntil?: string;
   body: string[];
@@ -25,7 +27,8 @@ export const blogPosts: BlogPost[] = [
     updated: "2026-12-23",
     readTime: "3 min read",
     tags: ["AI Agents", "Agentic AI", "GEO", "AEO", "AI Tools", "Generative AI"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/ai-agents-website-ai-crawler-ready-google-cloud-december-2026.jpg",
+    heroMotion: "/images/blog/ai-agents-website-ai-crawler-ready-google-cloud-december-2026-motion.svg",
     body: [
       "AI agents are now a type of visitor your website has to plan for, and a Google Cloud blog post shows how seriously the biggest platforms take that idea. Search Engine Roundtable reports that the post, titled \"Is your website AI-crawler ready? How to optimize content so bots can read it\", was written by Vinod Muralidhar and Mike Hansen of Google Cloud and was later removed.",
       "What did the post recommend? PPC Land, which covered it on December 20, 2026, says the post was published on December 16 and told site owners to check how their key pages respond to known AI bots, publish a first llms.txt file, and compare the size of a page's HTML with a plain Markdown version. Its example was roughly 150 KB of HTML against roughly 2 KB of Markdown for a template-heavy product page, which PPC Land describes as an illustration rather than a measurement across sites. The post also said content meant for people should stay untouched, and that Googlebot and other traditional search crawlers should keep receiving normal HTML.",

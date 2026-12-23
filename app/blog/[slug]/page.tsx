@@ -116,7 +116,7 @@ export default async function BlogPostPage({ params }: Props) {
         {post.image && (
           <div className="relative mt-10 aspect-[16/9] overflow-hidden rounded-sm border border-line">
             <Image
-              src={post.image}
+              src={post.heroMotion ?? post.image}
               alt={post.title}
               fill
               unoptimized

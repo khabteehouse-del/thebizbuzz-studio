@@ -55,7 +55,7 @@ export function BlogList({
           {featured.image && (
             <div className="relative aspect-[16/9] md:aspect-auto md:min-h-[22rem]">
               <Image
-                src={featured.image}
+                src={featured.heroMotion ?? featured.image}
                 alt={featured.title}
                 fill
                 unoptimized
@@ -118,7 +118,7 @@ export function BlogList({
             {post.image && (
               <div className="relative mb-6 aspect-[16/9] overflow-hidden rounded-sm border border-line">
                 <Image
-                  src={post.image}
+                  src={post.heroMotion ?? post.image}
                   alt={post.title}
                   fill
                   unoptimized

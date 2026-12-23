@@ -59,7 +59,7 @@ export function BlogStrip() {
             {featured.image && (
               <div className="relative aspect-[16/9] overflow-hidden">
                 <Image
-                  src={featured.image}
+                  src={featured.heroMotion ?? featured.image}
                   alt=""
                   fill
                   unoptimized
@@ -100,7 +100,7 @@ export function BlogStrip() {
               {post.image && (
                 <div className={`relative shrink-0 overflow-hidden rounded-md border border-line ${lead ? "aspect-[4/3] w-32 sm:aspect-[16/10] sm:w-40 lg:w-44" : "aspect-[16/10] w-24 sm:w-28"}`}>
                   <Image
-                    src={post.image}
+                    src={post.heroMotion ?? post.image}
                     alt=""
                     fill
                     unoptimized

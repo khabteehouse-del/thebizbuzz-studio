@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A line with three nodes">
+<title>Dubai AI Festival timeline shown as a line with three nodes</title>
+<style>
+:root{--t:12s}
+.d,.sw{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.d{stroke-dasharray:1;stroke-dashoffset:1}
+.sw{stroke-dasharray:.18 1}
+.f,.d,.sw,.p{animation-duration:var(--t);animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.65,0,.35,1)}
+.f,.p{opacity:0}
+.sw{opacity:0}
+#a1{animation-name:ka1}
+#a2{animation-name:ka2}
+#a3{animation-name:ka3}
+#a4{animation-name:ka4}
+#a5{animation-name:ka5;transform-box:fill-box;transform-origin:center}
+@keyframes ka1{0%{stroke-dashoffset:1}3%{stroke-dashoffset:1}40%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka2{0%{stroke-dashoffset:1}8%{stroke-dashoffset:1}20%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka3{0%{stroke-dashoffset:1}22%{stroke-dashoffset:1}34%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka4{0%{stroke-dashoffset:1}36%{stroke-dashoffset:1}48%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka5{0%{opacity:0;transform:scale(.6)}50%{opacity:0;transform:scale(.6)}53%{opacity:.9}66%{opacity:0;transform:scale(1.5)}100%{opacity:0;transform:scale(1.5)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}#a1{stroke-dashoffset:0!important}#a2{stroke-dashoffset:0!important}#a3{stroke-dashoffset:0!important}#a4{stroke-dashoffset:0!important}#a5{opacity:0!important}}
+</style>
+<path id="a1" class="d" pathLength="1" d="M250 200H780" stroke="#fff" stroke-width="5" stroke-opacity="0.8"/>
+<path id="a2" class="d" pathLength="1" d="M260 200m-30 0a30 30 0 1 0 60 0a30 30 0 1 0 -60 0" stroke="#8fd3ff" stroke-width="7"/>
+<path id="a3" class="d" pathLength="1" d="M520 200m-30 0a30 30 0 1 0 60 0a30 30 0 1 0 -60 0" stroke="#8fd3ff" stroke-width="7"/>
+<path id="a4" class="d" pathLength="1" d="M780 200m-30 0a30 30 0 1 0 60 0a30 30 0 1 0 -60 0" stroke="#8fd3ff" stroke-width="7"/>
+<g><circle id="a5" class="p" cx="780" cy="200" r="34" fill="none" stroke="#8fd3ff" stroke-width="6"/></g>
+</svg>

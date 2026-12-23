@@ -1,49 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Three thin bars for the Terminal-Bench 4.1 coding test: GPT-6.3 Astra 67.3%, Claude Fable 5.2 and Claude Opus 5.5 65.8%, Gemini 4 Neon 61.2%; estimated cost per task $4.40 against $49.98 for Fable">
-<title>GPT-6.3 Astra on Terminal-Bench 4.1: 67.3% against 65.8% and 61.2%, vendor figures</title>
-<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1080 185) scale(330 150)"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset=".7" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
-<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
-.lab{fill:#fff;font-size:12.5px;font-weight:600;letter-spacing:3px}
-.sm{fill:#fff;fill-opacity:.95;font-size:13px;font-weight:500;letter-spacing:.4px}
-.acc{fill:#ffd28a;font-size:13px;font-weight:600;letter-spacing:2.4px}
-.big{fill:#ffd28a;font-size:20px;font-weight:500;letter-spacing:.5px}
-.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
-.f{opacity:0;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
-.mv{transform-box:fill-box}
-#f1{animation-name:kf1}
-#f2{animation-name:kf2}
-#f3{animation-name:kf3}
-#d4{animation-name:kd4;stroke-width:1;stroke:#fff;stroke-opacity:0.3}
-#d5{animation-name:kd5;stroke-width:2.6;stroke:#ffd28a;stroke-opacity:1}
-#f6{animation-name:kf6}
-#f7{animation-name:kf7}
-#d8{animation-name:kd8;stroke-width:1;stroke:#fff;stroke-opacity:0.3}
-#d9{animation-name:kd9;stroke-width:1.8;stroke:#fff;stroke-opacity:1}
-#f10{animation-name:kf10}
-#f11{animation-name:kf11}
-#d12{animation-name:kd12;stroke-width:1;stroke:#fff;stroke-opacity:0.3}
-#d13{animation-name:kd13;stroke-width:1.8;stroke:#fff;stroke-opacity:1}
-#f14{animation-name:kf14}
-#d15{animation-name:kd15;stroke-width:1;stroke:#fff;stroke-opacity:0.4}
-#f16{animation-name:kf16}
-#f17{animation-name:kf17}
-@keyframes kf1{0%{opacity:0}1%{opacity:0}8%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf2{0%{opacity:0}2%{opacity:0}10%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf3{0%{opacity:0}8%{opacity:0}14%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd4{0%{stroke-dashoffset:1}8%{stroke-dashoffset:1}11%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kd5{0%{stroke-dashoffset:1}10%{stroke-dashoffset:1}30%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf6{0%{opacity:0}26%{opacity:0}32%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf7{0%{opacity:0}16%{opacity:0}22%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd8{0%{stroke-dashoffset:1}16%{stroke-dashoffset:1}19%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kd9{0%{stroke-dashoffset:1}18%{stroke-dashoffset:1}41%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf10{0%{opacity:0}37%{opacity:0}43%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf11{0%{opacity:0}24%{opacity:0}30%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd12{0%{stroke-dashoffset:1}24%{stroke-dashoffset:1}27%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kd13{0%{stroke-dashoffset:1}26%{stroke-dashoffset:1}52%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf14{0%{opacity:0}48%{opacity:0}54%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd15{0%{stroke-dashoffset:1}40%{stroke-dashoffset:1}50%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf16{0%{opacity:0}50%{opacity:0}58%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf17{0%{opacity:0}58%{opacity:0}66%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.mv,.tr{opacity:0!important}}</style>
-
-<g id="f1" class="f " ><ellipse cx="1080" cy="185" rx="330" ry="150" fill="url(#sc)"/></g>
-<g id="f2" class="f " ><text x="860" y="72" class="lab" text-anchor="start" >TERMINAL-BENCH 4.1 CODING TEST</text></g>
-<g id="f3" class="f " ><text x="860" y="116" class="sm" text-anchor="start" >GPT-6.3 Astra</text></g>
-<path id="d4" class="d" pathLength="1" d="M860 132H1260" />
-<path id="d5" class="d" pathLength="1" d="M860 132H1244.6" />
-<g id="f6" class="f " ><text x="1274" y="137" class="acc" text-anchor="start" >67.3%</text></g>
-<g id="f7" class="f " ><text x="860" y="170" class="sm" text-anchor="start" >Claude Fable 5.2 / Opus 5.5</text></g>
-<path id="d8" class="d" pathLength="1" d="M860 186H1260" />
-<path id="d9" class="d" pathLength="1" d="M860 186H1236.0" />
-<g id="f10" class="f " ><text x="1274" y="191" class="sm" text-anchor="start" >65.8%</text></g>
-<g id="f11" class="f " ><text x="860" y="224" class="sm" text-anchor="start" >Gemini 4 Neon</text></g>
-<path id="d12" class="d" pathLength="1" d="M860 240H1260" />
-<path id="d13" class="d" pathLength="1" d="M860 240H1209.7" />
-<g id="f14" class="f " ><text x="1274" y="245" class="sm" text-anchor="start" >61.2%</text></g>
-<path id="d15" class="d" pathLength="1" d="M860 268H1260" />
-<g id="f16" class="f " ><text x="860" y="292" class="acc" text-anchor="start" style="font-size:11.5px;letter-spacing:1.8px">EST. COST PER TASK: $4.40 VS $49.98 FOR FABLE</text></g>
-<g id="f17" class="f " ><text x="860" y="312" class="sm" text-anchor="start" style="font-size:11px;letter-spacing:1.8px;fill-opacity:.8">VENDOR FIGURES, NOT YET CONFIRMED INDEPENDENTLY</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Terminal-Bench 4.1 coding test: GPT-6.3 Astra 67.3%, Claude Fable 5.2 and Claude Opus 5.5 65.8%, Gemini 4 Neon 61.2%, vendor figures">
+<title>GPT-6.3 Astra scored 67.3% on the Terminal-Bench 4.1 coding test, against 65.8% for Claude Fable 5.2 and Claude Opus 5.5 and 61.2% for Gemini 4 Neon (vendor figures)</title>
+<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round;fill:#fff}.lab{font-size:26px;font-weight:600;letter-spacing:3px}.b{font-size:30px;font-weight:500;letter-spacing:.2px}.ac{fill:#ffd28a}.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dashoffset:1;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}.f{opacity:0;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}@keyframes kf2_7{0%{opacity:0}2%{opacity:0}7%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd12_24_1_0{0%{stroke-dashoffset:1}12%{stroke-dashoffset:1}24%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf6_11{0%{opacity:0}6%{opacity:0}11%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd18_30_1_0{0%{stroke-dashoffset:1}18%{stroke-dashoffset:1}30%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf10_15{0%{opacity:0}10%{opacity:0}15%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd24_36_1_0{0%{stroke-dashoffset:1}24%{stroke-dashoffset:1}36%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf14_19{0%{opacity:0}14%{opacity:0}19%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf20_26{0%{opacity:0}20%{opacity:0}26%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.tr{opacity:0!important}}</style>
+<g class="f" style="animation-name:kf2_7"><rect x="1020" y="60" width="572" height="392" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text x="1044" y="104" class="lab" text-anchor="start">TERMINAL-BENCH 4.1</text></g>
+<g class="f" style="animation-name:kf6_11"><text x="1044" y="160" class="b" text-anchor="start">GPT-6.3 Astra</text><text x="1568" y="164" class="b ac" text-anchor="end" style="font-size:48px;font-weight:600;letter-spacing:-.5px">67.3%</text><path d="M1044 182H1568" stroke="#fff" stroke-opacity=".22" stroke-width="2"/><path class="d" pathLength="1" d="M1044 182H1396.7" style="animation-name:kd12_24_1_0;stroke:#ffd28a;stroke-width:3;stroke-opacity:1;stroke-dasharray:1" /></g>
+<g class="f" style="animation-name:kf10_15"><text x="1044" y="236" class="b" text-anchor="start">Claude Fable 5.2</text><text x="1044" y="272" class="b" text-anchor="start">and Opus 5.5</text><text x="1568" y="262" class="b" text-anchor="end" style="font-size:48px;font-weight:600;letter-spacing:-.5px">65.8%</text><path d="M1044 294H1568" stroke="#fff" stroke-opacity=".22" stroke-width="2"/><path class="d" pathLength="1" d="M1044 294H1388.8" style="animation-name:kd18_30_1_0;stroke:#fff;stroke-width:3;stroke-opacity:0.9;stroke-dasharray:1" /></g>
+<g class="f" style="animation-name:kf14_19"><text x="1044" y="352" class="b" text-anchor="start">Gemini 4 Neon</text><text x="1568" y="356" class="b" text-anchor="end" style="font-size:48px;font-weight:600;letter-spacing:-.5px">61.2%</text><path d="M1044 374H1568" stroke="#fff" stroke-opacity=".22" stroke-width="2"/><path class="d" pathLength="1" d="M1044 374H1364.7" style="animation-name:kd24_36_1_0;stroke:#fff;stroke-width:3;stroke-opacity:0.9;stroke-dasharray:1" /></g>
+<g class="f" style="animation-name:kf20_26"><text x="1044" y="426" class="lab" text-anchor="start" style="fill-opacity:.8">VENDOR FIGURES</text></g>
 </svg>

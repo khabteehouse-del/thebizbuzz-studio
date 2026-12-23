@@ -1,87 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A thin timeline with three milestones and a bracket around the padlock on the screen, from the post on post-quantum cryptography">
-<title>Post-quantum cryptography timeline: December 2 agencies say no immediate widespread threat, December 5 OpenAI and Anthropic confirm AI models found weak spots, first half of 2027 migration</title>
-<defs><radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(940 850) scale(600 170)"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset=".65" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A card says OpenAI and Anthropic plan to move to post-quantum cryptography in the first half of 2027, with a bracket drawn around the padlock on the screen">
+<title>Post-quantum cryptography: OpenAI and Anthropic plan to move in the first half of 2027</title>
 <style>
-text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
-.lab{fill:#fff;font-size:12px;font-weight:500;letter-spacing:3px}
-.sm{fill:#fff;fill-opacity:.92;font-size:13px;font-weight:400;letter-spacing:.4px}
-.big{fill:#fff;font-size:20px;font-weight:500;letter-spacing:.5px}
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif}
+.t{paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:26px;font-weight:600;letter-spacing:3.1px}
+.sm{fill:#fff;fill-opacity:.95;font-size:30px;font-weight:500;letter-spacing:.2px}
 .ac{fill:#ffb4c8}
 .d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
 .d,.f,.tr{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
-.f{opacity:0}
-#sc_g2{animation-name:k_sc_g2}
+.f,.tr{opacity:0}
+.pu,.tr{transform-box:fill-box;transform-origin:center}
+#h{animation-name:k_h}
+#ln{animation-name:k_ln}
+#hero{animation-name:k_hero}
+#sub{animation-name:k_sub}
+#card{animation-name:k_card}
 #br0{animation-name:k_br0}
 #br1{animation-name:k_br1}
 #br2{animation-name:k_br2}
 #br3{animation-name:k_br3}
-#ah{animation-name:k_ah}
-#a1{animation-name:k_a1}
-#a2{animation-name:k_a2}
-#a3{animation-name:k_a3}
-#t1{animation-name:k_t1}
-#t2{animation-name:k_t2}
-#n0{animation-name:k_n0}
-#n1{animation-name:k_n1}
-#n2{animation-name:k_n2}
-#dt{animation-name:k_dt}
-#d1{animation-name:k_d1}
-#p1a{animation-name:k_p1a}
-#p1b{animation-name:k_p1b}
-#d2{animation-name:k_d2}
-#p2a{animation-name:k_p2a}
-#p2b{animation-name:k_p2b}
-#d3{animation-name:k_d3}
-#p3a{animation-name:k_p3a}
-#p3b{animation-name:k_p3b}
-@keyframes k_sc_g2{0%{opacity:0}0%{opacity:0}6%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes k_br0{0%{stroke-dashoffset:1}2%{stroke-dashoffset:1}12%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes k_br1{0%{stroke-dashoffset:1}2%{stroke-dashoffset:1}12%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes k_br2{0%{stroke-dashoffset:1}2%{stroke-dashoffset:1}12%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes k_br3{0%{stroke-dashoffset:1}2%{stroke-dashoffset:1}12%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes k_ah{0%{opacity:0}18%{opacity:0}24%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes k_a1{0%{opacity:0}22%{opacity:0}28%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes k_a2{0%{opacity:0}24%{opacity:0}30%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes k_a3{0%{opacity:0}26%{opacity:0}32%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes k_t1{0%{stroke-dashoffset:1}6%{stroke-dashoffset:1}26%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes k_t2{0%{stroke-dashoffset:1}30%{stroke-dashoffset:1}50%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes k_n0{0%{stroke-dashoffset:1}4%{stroke-dashoffset:1}9%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes k_n1{0%{stroke-dashoffset:1}26%{stroke-dashoffset:1}31%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes k_n2{0%{stroke-dashoffset:1}48%{stroke-dashoffset:1}53%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes k_dt{0%{opacity:0;transform:translate(0px,0px)}8%{opacity:0;transform:translate(0px,0px)}9%{opacity:1;transform:translate(0px,0px)}26%{opacity:1;transform:translate(320px,0px)}30%{opacity:1;transform:translate(320px,0px)}50%{opacity:1;transform:translate(640px,0px)}52%{opacity:0;transform:translate(640px,0px)}100%{opacity:0;transform:translate(640px,0px)}}
-@keyframes k_d1{0%{opacity:0}6%{opacity:0}12%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes k_p1a{0%{opacity:0}8%{opacity:0}14%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes k_p1b{0%{opacity:0}10%{opacity:0}16%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes k_d2{0%{opacity:0}28%{opacity:0}34%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes k_p2a{0%{opacity:0}30%{opacity:0}36%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes k_p2b{0%{opacity:0}32%{opacity:0}38%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes k_d3{0%{opacity:0}50%{opacity:0}56%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes k_p3a{0%{opacity:0}52%{opacity:0}58%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes k_p3b{0%{opacity:0}54%{opacity:0}60%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_h{0%{opacity:0}4%{opacity:0}9%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_ln{0%{stroke-dashoffset:1}10%{stroke-dashoffset:1}22%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_hero{0%{opacity:0}24%{opacity:0}34%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_sub{0%{opacity:0}40%{opacity:0}48%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_card{0%{opacity:0}4%{opacity:0}8%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_br0{0%{stroke-dashoffset:1}50%{stroke-dashoffset:1}62%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_br1{0%{stroke-dashoffset:1}52%{stroke-dashoffset:1}64%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_br2{0%{stroke-dashoffset:1}54%{stroke-dashoffset:1}66%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_br3{0%{stroke-dashoffset:1}56%{stroke-dashoffset:1}68%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.tr{opacity:0!important}}
 </style>
-<rect id="sc_g2" class="f" width="1672" height="941" fill="url(#g2)"/>
-<path id="br0" class="d " pathLength="1" d="M1385 592V570H1407" stroke="#ffb4c8" stroke-width="1.4" stroke-opacity="0.9"/>
-<path id="br1" class="d " pathLength="1" d="M1518 570H1540V592" stroke="#ffb4c8" stroke-width="1.4" stroke-opacity="0.9"/>
-<path id="br2" class="d " pathLength="1" d="M1385 808V830H1407" stroke="#ffb4c8" stroke-width="1.4" stroke-opacity="0.9"/>
-<path id="br3" class="d " pathLength="1" d="M1518 830H1540V808" stroke="#ffb4c8" stroke-width="1.4" stroke-opacity="0.9"/>
-<text id="ah" class="f lab" x="1330" y="505" style="font-size:11.5px;letter-spacing:2.6px">CLOUDFLARE CEO ADVICE</text>
-<text id="a1" class="f sm" x="1330" y="523" style="font-size:12px">Assume RSA or elliptic curve</text>
-<text id="a2" class="f sm" x="1330" y="539" style="font-size:12px">encryption could be affected</text>
-<text id="a3" class="f sm" x="1330" y="555" style="font-size:12px;fill:#ffb4c8">Advice, not a confirmed list</text>
-<path id="t1" class="d " pathLength="1" d="M540 866H860" stroke="#fff" stroke-width="1.2" stroke-opacity="0.9"/>
-<path id="t2" class="d " pathLength="1" d="M860 866H1180" stroke="#fff" stroke-width="1.2" stroke-opacity="0.9"/>
-<circle id="n0" class="d" pathLength="1" cx="540" cy="866" r="5" stroke="#fff" stroke-width="1.4" stroke-opacity="0.9" transform="rotate(-90 540 866)"/>
-<circle id="n1" class="d" pathLength="1" cx="860" cy="866" r="5" stroke="#fff" stroke-width="1.4" stroke-opacity="0.9" transform="rotate(-90 860 866)"/>
-<circle id="n2" class="d" pathLength="1" cx="1180" cy="866" r="5" stroke="#ffb4c8" stroke-width="1.4" stroke-opacity="0.9" transform="rotate(-90 1180 866)"/>
-<circle id="dt" class="tr" cx="540" cy="866" r="3.2" fill="#ffb4c8" opacity="0"/>
-<text id="d1" class="f lab" x="540" y="800" style="">DEC 2</text>
-<text id="p1a" class="f sm" x="540" y="820" style="font-size:12px">ONCD, NSA, CISA say no</text>
-<text id="p1b" class="f sm" x="540" y="837" style="font-size:12px">immediate, widespread threat</text>
-<text id="d2" class="f lab" x="860" y="800" style="">DEC 5</text>
-<text id="p2a" class="f sm" x="860" y="820" style="font-size:12px">OpenAI and Anthropic confirm</text>
-<text id="p2b" class="f sm" x="860" y="837" style="font-size:12px">AI models found weak spots</text>
-<text id="d3" class="f lab ac" x="1180" y="800" style="">FIRST HALF OF 2027</text>
-<text id="p3a" class="f sm" x="1180" y="820" style="font-size:12px">Both move to post-quantum</text>
-<text id="p3b" class="f sm" x="1180" y="837" style="font-size:12px">cryptography, pulled forward</text>
+<g id="card" class="f"><rect x="80" y="668" width="580" height="212" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text id="h" class="f t lab" x="108" y="716">POST-QUANTUM MOVE</text><path id="ln" class="d" pathLength="1" d="M108 736H632" stroke="#fff" stroke-width="2" stroke-opacity="0.3" fill="none"/><text id="hero" class="f t " x="108" y="806" style="fill:#ffb4c8;font-size:52px;font-weight:600">First half of 2027</text><text id="sub" class="f t sm" x="108" y="852">OpenAI and Anthropic</text></g>
+<path id="br0" class="d" pathLength="1" d="M1384 600V566H1418" stroke="#ffb4c8" stroke-width="3" stroke-opacity="0.95" fill="none"/>
+<path id="br1" class="d" pathLength="1" d="M1520 566H1554V600" stroke="#ffb4c8" stroke-width="3" stroke-opacity="0.95" fill="none"/>
+<path id="br2" class="d" pathLength="1" d="M1384 800V834H1418" stroke="#ffb4c8" stroke-width="3" stroke-opacity="0.95" fill="none"/>
+<path id="br3" class="d" pathLength="1" d="M1520 834H1554V800" stroke="#ffb4c8" stroke-width="3" stroke-opacity="0.95" fill="none"/>
 </svg>

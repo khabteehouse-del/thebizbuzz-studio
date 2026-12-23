@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Three rows each struck through by an accent line">
+<title>Google's AI search guide: GEO and AEO are still SEO, and llms.txt files, content chunking and rewriting pages for AI are not needed</title>
+<style>:root{--t:12s}
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:26px;font-weight:500;letter-spacing:3.1px}
+.b{fill:#fff;font-size:30px;font-weight:500}
+.ac{fill:#c9b8ff}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f{opacity:0;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.tr{opacity:0;animation-duration:var(--t);animation-iteration-count:infinite}
+@keyframes f3_93{0%{opacity:0}3%{opacity:0}7%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes d5_6_93{0%{stroke-dashoffset:1}5%{stroke-dashoffset:1}11%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes d13_8_93{0%{stroke-dashoffset:1}13%{stroke-dashoffset:1}21%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes f13_93{0%{opacity:0}13%{opacity:0}17%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes d15_6_93{0%{stroke-dashoffset:1}15%{stroke-dashoffset:1}21%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes d23_8_93{0%{stroke-dashoffset:1}23%{stroke-dashoffset:1}31%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes f23_93{0%{opacity:0}23%{opacity:0}27%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes d25_6_93{0%{stroke-dashoffset:1}25%{stroke-dashoffset:1}31%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes d33_8_93{0%{stroke-dashoffset:1}33%{stroke-dashoffset:1}41%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.tr{opacity:0!important}}</style>
+<g class="f" style="animation-name:f3_93"><rect x="232" y="70" width="330" height="370" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><circle cx="284" cy="150" r="26" fill="none" stroke="#fff" stroke-opacity="0.9" stroke-width="8" class="f" style="animation-name:f3_93"/><path d="M350 150H520" class="d" pathLength="1" style="animation-name:d5_6_93;stroke:#fff;stroke-opacity:0.75;stroke-width:8;"/><path d="M254 150H540" class="d" pathLength="1" style="animation-name:d13_8_93;stroke:#c9b8ff;stroke-opacity:1;stroke-width:8;"/><circle cx="284" cy="260" r="26" fill="none" stroke="#fff" stroke-opacity="0.9" stroke-width="8" class="f" style="animation-name:f13_93"/><path d="M350 260H520" class="d" pathLength="1" style="animation-name:d15_6_93;stroke:#fff;stroke-opacity:0.75;stroke-width:8;"/><path d="M254 260H540" class="d" pathLength="1" style="animation-name:d23_8_93;stroke:#c9b8ff;stroke-opacity:1;stroke-width:8;"/><circle cx="284" cy="370" r="26" fill="none" stroke="#fff" stroke-opacity="0.9" stroke-width="8" class="f" style="animation-name:f23_93"/><path d="M350 370H520" class="d" pathLength="1" style="animation-name:d25_6_93;stroke:#fff;stroke-opacity:0.75;stroke-width:8;"/><path d="M254 370H540" class="d" pathLength="1" style="animation-name:d33_8_93;stroke:#c9b8ff;stroke-opacity:1;stroke-width:8;"/></g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A glowing ring at the envelope and three bars filling the form fields">
+<title>Gmail details flowing into a web form, Chrome enhanced autofill</title>
+<style>
+:root{--t:12s}
+.d,.sw{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.d{stroke-dasharray:1;stroke-dashoffset:1}
+.sw{stroke-dasharray:.18 1}
+.f,.d,.sw,.p{animation-duration:var(--t);animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.65,0,.35,1)}
+.f,.p{opacity:0}
+.sw{opacity:0}
+#a1{animation-name:ka1;transform-box:fill-box;transform-origin:center}
+#a2{animation-name:ka2}
+#a3{animation-name:ka3}
+#a4{animation-name:ka4}
+#a5{animation-name:ka5}
+@keyframes ka1{0%{opacity:0;transform:scale(.6)}4%{opacity:0;transform:scale(.6)}7%{opacity:.9}20%{opacity:0;transform:scale(1.5)}100%{opacity:0;transform:scale(1.5)}}@keyframes ka2{0%{stroke-dashoffset:.18;opacity:0}8%{stroke-dashoffset:.18;opacity:0}10%{opacity:1}30%{stroke-dashoffset:-1;opacity:1}31%{opacity:0}100%{stroke-dashoffset:-1;opacity:0}}@keyframes ka3{0%{stroke-dashoffset:1}14%{stroke-dashoffset:1}30%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka4{0%{stroke-dashoffset:1}30%{stroke-dashoffset:1}46%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka5{0%{stroke-dashoffset:1}46%{stroke-dashoffset:1}62%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}#a1{opacity:0!important}#a2{opacity:0!important}#a3{stroke-dashoffset:0!important}#a4{stroke-dashoffset:0!important}#a5{stroke-dashoffset:0!important}}
+</style>
+<g><circle id="a1" class="p" cx="827" cy="214" r="60" fill="none" stroke="#8fd3ff" stroke-width="6"/></g>
+<path id="a2" class="sw" pathLength="1" d="M890 250C990 300 1040 285 1100 302" stroke="#8fd3ff" stroke-width="7"/>
+<path id="a3" class="d" pathLength="1" d="M1110 302H1380" stroke="#8fd3ff" stroke-width="8"/>
+<path id="a4" class="d" pathLength="1" d="M1110 374H1380" stroke="#8fd3ff" stroke-width="8"/>
+<path id="a5" class="d" pathLength="1" d="M1110 447H1380" stroke="#8fd3ff" stroke-width="8"/>
+</svg>

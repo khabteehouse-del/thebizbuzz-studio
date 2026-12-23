@@ -1,87 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Lollipop race of search growth: artificial intelligence up 347 percent, ai agents for business up 210 percent, generative engine optimization up 84 percent in the US, generative AI up 61 percent"><style>.gp0{animation:gp0 12s linear infinite}@keyframes gp0{0.00%{opacity:0.00}2.08%{opacity:0.00}4.17%{opacity:0.21}6.25%{opacity:0.91}8.33%{opacity:1.00}10.42%{opacity:1.00}12.50%{opacity:1.00}14.58%{opacity:1.00}16.67%{opacity:1.00}18.75%{opacity:1.00}20.83%{opacity:1.00}22.92%{opacity:1.00}25.00%{opacity:1.00}27.08%{opacity:1.00}29.17%{opacity:1.00}31.25%{opacity:1.00}33.33%{opacity:1.00}35.42%{opacity:1.00}37.50%{opacity:1.00}39.58%{opacity:1.00}41.67%{opacity:1.00}43.75%{opacity:1.00}45.83%{opacity:1.00}47.92%{opacity:1.00}50.00%{opacity:1.00}52.08%{opacity:1.00}54.17%{opacity:1.00}56.25%{opacity:1.00}58.33%{opacity:1.00}60.42%{opacity:1.00}62.50%{opacity:1.00}64.58%{opacity:1.00}66.67%{opacity:1.00}68.75%{opacity:1.00}70.83%{opacity:1.00}72.92%{opacity:1.00}75.00%{opacity:1.00}77.08%{opacity:1.00}79.17%{opacity:1.00}81.25%{opacity:1.00}83.33%{opacity:1.00}85.42%{opacity:1.00}87.50%{opacity:1.00}89.58%{opacity:1.00}91.67%{opacity:1.00}93.75%{opacity:1.00}95.83%{opacity:0.98}97.92%{opacity:0.32}100.00%{opacity:0.00}}@media (prefers-reduced-motion:reduce){.gpanel{animation:none!important;opacity:1!important}}</style><rect class="gpanel gp0" x="718" y="729" width="541" height="178" rx="12" fill="#05080f" fill-opacity=".55" stroke="#fff" stroke-opacity=".22" stroke-width="1"/>
-<title>AI search terms growing fastest: artificial intelligence +347%, ai agents for business +210%, GEO +84%, generative AI +61%</title>
-<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 830) scale(330 110)"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A card with three growth bars: artificial intelligence plus 347 percent, AI agents for business plus 210 percent, GEO plus 84 percent">
+<title>AI search terms growing fastest: artificial intelligence up 347%, ai agents for business up 210%, generative engine optimization (GEO) up 84% in the US</title>
 <style>:root{--t:12s}
 text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
-.lab{fill:#fff;font-size:12px;font-weight:500;letter-spacing:2.6px}
-.sm{fill:#fff;fill-opacity:.92;font-size:13px;font-weight:400;letter-spacing:.4px}
+.lab{fill:#fff;font-size:26px;font-weight:500;letter-spacing:3.1px}
+.b{fill:#fff;font-size:30px;font-weight:500}
 .ac{fill:#c9b8ff}
-.big{fill:#fff;font-size:20px;font-weight:500;letter-spacing:.3px}
 .d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
 .f{opacity:0;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
 .tr{opacity:0;animation-duration:var(--t);animation-iteration-count:infinite}
-.w{stroke:#fff;stroke-opacity:.9}
-.c{stroke:#c9b8ff}
-#e1{animation-name:ke1}
-#e2{animation-name:ke2}
-#e3{animation-name:ke3}
-#e4{animation-name:ke4}
-#e5{animation-name:ke5;animation-timing-function:cubic-bezier(.65,0,.35,1)}
-#e6{animation-name:ke6}
-#e7{animation-name:ke7}
-#e8{animation-name:ke8}
-#e9{animation-name:ke9}
-#e10{animation-name:ke10;animation-timing-function:cubic-bezier(.65,0,.35,1)}
-#e11{animation-name:ke11}
-#e12{animation-name:ke12}
-#e13{animation-name:ke13}
-#e14{animation-name:ke14}
-#e15{animation-name:ke15;animation-timing-function:cubic-bezier(.65,0,.35,1)}
-#e16{animation-name:ke16}
-#e17{animation-name:ke17}
-#e18{animation-name:ke18}
-#e19{animation-name:ke19}
-#e20{animation-name:ke20;animation-timing-function:cubic-bezier(.65,0,.35,1)}
-#e21{animation-name:ke21}
-#e22{animation-name:ke22}
-#e23{animation-name:ke23}
-@keyframes ke1{0%{opacity:0}2%{opacity:0}8%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke2{0%{opacity:0}4%{opacity:0}10%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke3{0%{opacity:0}10%{opacity:0}14%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke4{0%{stroke-dashoffset:1}10%{stroke-dashoffset:1}26%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes ke5{0%{opacity:0;transform:translate(0,0)}10%{opacity:0;transform:translate(0,0)}11%{opacity:1;transform:translate(0,0)}26%{opacity:1;transform:translate(208px,0px)}29%{opacity:0;transform:translate(208px,0px)}100%{opacity:0;transform:translate(208px,0px)}}
-@keyframes ke6{0%{opacity:0}26%{opacity:0}29%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke7{0%{opacity:0}26%{opacity:0}30%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke8{0%{opacity:0}16%{opacity:0}20%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke9{0%{stroke-dashoffset:1}16%{stroke-dashoffset:1}32%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes ke10{0%{opacity:0;transform:translate(0,0)}16%{opacity:0;transform:translate(0,0)}17%{opacity:1;transform:translate(0,0)}32%{opacity:1;transform:translate(126px,0px)}35%{opacity:0;transform:translate(126px,0px)}100%{opacity:0;transform:translate(126px,0px)}}
-@keyframes ke11{0%{opacity:0}32%{opacity:0}35%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke12{0%{opacity:0}32%{opacity:0}36%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke13{0%{opacity:0}22%{opacity:0}26%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke14{0%{stroke-dashoffset:1}22%{stroke-dashoffset:1}38%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes ke15{0%{opacity:0;transform:translate(0,0)}22%{opacity:0;transform:translate(0,0)}23%{opacity:1;transform:translate(0,0)}38%{opacity:1;transform:translate(50px,0px)}41%{opacity:0;transform:translate(50px,0px)}100%{opacity:0;transform:translate(50px,0px)}}
-@keyframes ke16{0%{opacity:0}38%{opacity:0}41%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke17{0%{opacity:0}38%{opacity:0}42%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke18{0%{opacity:0}28%{opacity:0}32%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke19{0%{stroke-dashoffset:1}28%{stroke-dashoffset:1}44%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes ke20{0%{opacity:0;transform:translate(0,0)}28%{opacity:0;transform:translate(0,0)}29%{opacity:1;transform:translate(0,0)}44%{opacity:1;transform:translate(37px,0px)}47%{opacity:0;transform:translate(37px,0px)}100%{opacity:0;transform:translate(37px,0px)}}
-@keyframes ke21{0%{opacity:0}44%{opacity:0}47%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke22{0%{opacity:0}44%{opacity:0}48%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke23{0%{opacity:0}48%{opacity:0}56%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important;transform:none!important}.tr{opacity:0!important}}</style>
-<g>
-<rect id="e1" class="f" x="630" y="720" width="660" height="220" fill="url(#sc)"/>
-<text id="e2" class="f lab" x="740" y="762" style="font-size:11.5px">AI SEARCH TERMS: GROWTH</text>
-<text id="e3" class="f sm" x="740" y="790" style="font-size:12px;letter-spacing:1.6px;font-weight:500">ARTIFICIAL INTELLIGENCE</text>
-<path id="e4" class="d c" pathLength="1" d="M960 786H1168" style="stroke-width:2.6"/>
-<circle id="e5" class="tr" cx="960" cy="786" r="4.2" fill="#c9b8ff" />
-<circle id="e6" class="f" cx="1168" cy="786" r="4.6" fill="#c9b8ff" stroke="#05080f" stroke-opacity=".45" stroke-width="1.5"/>
-<text id="e7" class="f sm" x="1182" y="791" style="font-size:15px;font-weight:600">+347%</text>
-<text id="e8" class="f sm" x="740" y="814" style="font-size:12px;letter-spacing:1.6px;font-weight:500">AI AGENTS FOR BUSINESS</text>
-<path id="e9" class="d w" pathLength="1" d="M960 810H1086" style="stroke-width:1.6;stroke-opacity:0.75"/>
-<circle id="e10" class="tr" cx="960" cy="810" r="4.2" fill="#fff" />
-<circle id="e11" class="f" cx="1086" cy="810" r="4.6" fill="#fff" stroke="#05080f" stroke-opacity=".45" stroke-width="1.5"/>
-<text id="e12" class="f sm" x="1100" y="815" style="font-size:15px;font-weight:600">+210%</text>
-<text id="e13" class="f sm" x="740" y="838" style="font-size:12px;letter-spacing:1.6px;font-weight:500">GEO (US)</text>
-<path id="e14" class="d w" pathLength="1" d="M960 834H1010" style="stroke-width:1.6;stroke-opacity:0.75"/>
-<circle id="e15" class="tr" cx="960" cy="834" r="4.2" fill="#fff" />
-<circle id="e16" class="f" cx="1010" cy="834" r="4.6" fill="#fff" stroke="#05080f" stroke-opacity=".45" stroke-width="1.5"/>
-<text id="e17" class="f sm" x="1024" y="839" style="font-size:15px;font-weight:600">+84%</text>
-<text id="e18" class="f sm" x="740" y="862" style="font-size:12px;letter-spacing:1.6px;font-weight:500">GENERATIVE AI</text>
-<path id="e19" class="d w" pathLength="1" d="M960 858H997" style="stroke-width:1.6;stroke-opacity:0.75"/>
-<circle id="e20" class="tr" cx="960" cy="858" r="4.2" fill="#fff" />
-<circle id="e21" class="f" cx="997" cy="858" r="4.6" fill="#fff" stroke="#05080f" stroke-opacity=".45" stroke-width="1.5"/>
-<text id="e22" class="f sm" x="1011" y="863" style="font-size:15px;font-weight:600">+61%</text>
-<text id="e23" class="f sm" x="740" y="882" style="font-size:11.5px;fill-opacity:.75">Keyword-tool figures: direction, not exact counts.</text>
-</g>
+@keyframes f10_93{0%{opacity:0}10%{opacity:0}14%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes f12_93{0%{opacity:0}12%{opacity:0}16%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes d13_14_93{0%{stroke-dashoffset:1}13%{stroke-dashoffset:1}27%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes f22_93{0%{opacity:0}22%{opacity:0}26%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes f24_93{0%{opacity:0}24%{opacity:0}28%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes d25_14_93{0%{stroke-dashoffset:1}25%{stroke-dashoffset:1}39%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes f34_93{0%{opacity:0}34%{opacity:0}38%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes f36_93{0%{opacity:0}36%{opacity:0}40%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes d37_14_93{0%{stroke-dashoffset:1}37%{stroke-dashoffset:1}51%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes f3_93{0%{opacity:0}3%{opacity:0}7%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.tr{opacity:0!important}}</style>
+<g class="f" style="animation-name:f3_93"><rect x="1044" y="600" width="548" height="280" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text x="1068" y="644" class="lab" >AI SEARCH GROWTH</text><text x="1068" y="702" class="f b" style="animation-name:f10_93" >Artificial intelligence</text><text x="1568" y="702" class="f " style="font-size:48px;font-weight:600;fill:#c9b8ff;animation-name:f12_93" text-anchor="end" >+347%</text><path d="M1068 718H1568" class="d" pathLength="1" style="animation-name:d13_14_93;stroke:#c9b8ff;stroke-opacity:1;stroke-width:3;"/><text x="1068" y="768" class="f b" style="animation-name:f22_93" >AI agents for business</text><text x="1568" y="768" class="f " style="font-size:48px;font-weight:600;fill:#fff;animation-name:f24_93" text-anchor="end" >+210%</text><path d="M1068 784H1371" class="d" pathLength="1" style="animation-name:d25_14_93;stroke:#fff;stroke-opacity:0.8;stroke-width:3;"/><text x="1068" y="834" class="f b" style="animation-name:f34_93" >GEO searches (US)</text><text x="1568" y="834" class="f " style="font-size:48px;font-weight:600;fill:#fff;animation-name:f36_93" text-anchor="end" >+84%</text><path d="M1068 850H1189" class="d" pathLength="1" style="animation-name:d37_14_93;stroke:#fff;stroke-opacity:0.8;stroke-width:3;"/></g>
 </svg>

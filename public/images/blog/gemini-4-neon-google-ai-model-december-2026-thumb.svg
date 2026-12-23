@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Two thick bars, a short one and a long accent one, with a dot racing along the long bar">
+<title>Gemini 4 Neon: a short bar for the basic test setup and a long bar inside Google Antigravity</title>
+<style>
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif}
+.t{paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:26px;font-weight:600;letter-spacing:3.1px}
+.sm{fill:#fff;fill-opacity:.95;font-size:30px;font-weight:500;letter-spacing:.2px}
+.ac{fill:#ffb4c8}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+.d,.f,.tr{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f,.tr{opacity:0}
+.pu,.tr{transform-box:fill-box;transform-origin:center}
+#ba{animation-name:k_ba}
+#bb{animation-name:k_bb}
+#dt{animation-name:k_dt}
+#en{animation-name:k_en}
+#pl{animation-name:k_pl}
+@keyframes k_ba{0%{stroke-dashoffset:1}6%{stroke-dashoffset:1}22%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_bb{0%{stroke-dashoffset:1}26%{stroke-dashoffset:1}62%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_dt{0%{opacity:0;transform:translate(0px,0px)}26%{opacity:0;transform:translate(0px,0px)}26.8%{opacity:1;transform:translate(0px,0px)}62%{opacity:1;transform:translate(980px,0px)}63.2%{opacity:0;transform:translate(980px,0px)}100%{opacity:0;transform:translate(980px,0px)}}
+@keyframes k_en{0%{stroke-dashoffset:1}62%{stroke-dashoffset:1}68%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_pl{0%{opacity:0;transform:scale(1)}64%{opacity:.9;transform:scale(1)}72%{opacity:0;transform:scale(2.2)}72%{opacity:.9;transform:scale(1)}72.01%{opacity:0;transform:scale(1)}80%{opacity:0;transform:scale(2.2)}80%{opacity:.9;transform:scale(1)}80.01%{opacity:0;transform:scale(1)}88%{opacity:0;transform:scale(2.2)}88.01%{opacity:0;transform:scale(1)}100%{opacity:0;transform:scale(1)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.tr{opacity:0!important}}
+</style>
+<path d="M420 720H1400M420 810H1400" stroke="#fff" stroke-opacity=".3" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path id="ba" class="d" pathLength="1" d="M420 720H741.641" stroke="#fff" stroke-width="8" stroke-opacity="0.95" fill="none"/>
+<path id="bb" class="d" pathLength="1" d="M420 810H1400" stroke="#ffb4c8" stroke-width="8" stroke-opacity="1" fill="none"/>
+<circle id="dt" class="tr" cx="420" cy="810" r="14" fill="#ffb4c8"/>
+<circle id="en" class="d" pathLength="1" cx="1400" cy="810" r="26" stroke="#ffb4c8" stroke-width="6" stroke-opacity="1" fill="none"/>
+<circle id="pl" class="tr pu" cx="1400" cy="810" r="26" fill="none" stroke="#ffb4c8" stroke-width="5"/>
+</svg>

@@ -1,63 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Two thin rings show Azure growing 48% and Google Cloud revenue growing 103%, with quarterly capital expenditure of $51.4 billion at Alphabet and $45.2 billion at Microsoft">
-<title>Cloud growth rings: Azure 48 percent, Google Cloud 103 percent</title>
-<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(440 440) scale(400 330)"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Azure grew 48 percent and Google Cloud revenue grew 103 percent, reported October 28, 2026">
+<title>Cloud growth: Azure up 48 percent, Google Cloud revenue up 103 percent</title>
 <style>
 :root{--t:12s}
 text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
-.lab{fill:#fff;font-size:13px;font-weight:500;letter-spacing:3.2px}
-.sm{fill:#fff;fill-opacity:.9;font-size:13px;letter-spacing:.4px}
-.big{fill:#fff;font-size:20px;font-weight:300;letter-spacing:.6px}
+.lab{fill:#fff;font-size:26px;font-weight:500;letter-spacing:3.1px}
+.val{fill:#fff;font-size:30px;font-weight:400;letter-spacing:.2px}
+.key{fill:#fff;font-size:48px;font-weight:300;letter-spacing:.3px}
+.hero{fill:#fff;font-size:90px;font-weight:300;letter-spacing:-.5px}
 .acc{fill:#8fd3ff}
-.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
-.f,.tr{animation-duration:var(--t);animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.65,0,.35,1)}
-.f{opacity:0}
-.w{stroke:#fff;stroke-opacity:.9}.c{stroke:#8fd3ff}
-.tr{animation-duration:var(--t)}
+.d,.sw{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.d{stroke-dasharray:1;stroke-dashoffset:1}
+.sw{stroke-dasharray:.18 1}
+.f,.d,.sw,.p{animation-duration:var(--t);animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.65,0,.35,1)}
+.f,.p{opacity:0}
+.sw{opacity:0}
 #a1{animation-name:ka1}
 #a2{animation-name:ka2}
 #a3{animation-name:ka3}
-#a4{animation-name:ka4;stroke-width:2}
+#a4{animation-name:ka4}
 #a5{animation-name:ka5}
-#a6{animation-name:ka6}
-#a7{animation-name:ka7}
-#a8{animation-name:ka8}
-#a9{animation-name:ka9}
-#a10{animation-name:ka10;stroke-width:2}
-#a11{animation-name:ka11}
-#a12{animation-name:ka12}
-#a13{animation-name:ka13}
-#a14{animation-name:ka14}
-#a15{animation-name:ka15;stroke-width:1.6}
-#a16{animation-name:ka16}
-#a17{animation-name:ka17}
-#a18{animation-name:ka18}
-#a19{animation-name:ka19;stroke-width:2.4}
-#a20{animation-name:ka20}
-#a21{animation-name:ka21}
-#a22{animation-name:ka22;stroke-width:2.4}
-@keyframes ka1{0%{opacity:0}0%{opacity:0}6%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka2{0%{opacity:0}2%{opacity:0}8%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka3{0%{opacity:0}2%{opacity:0}9%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka4{0%{stroke-dashoffset:1}6%{stroke-dashoffset:1}34%{stroke-dashoffset:0.52}93%{stroke-dashoffset:0.52}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka5{0%{opacity:0}26%{opacity:0}34%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka6{0%{opacity:0}28%{opacity:0}36%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka7{0%{opacity:0}30%{opacity:0}38%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka8{0%{opacity:0}31%{opacity:0}39%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka9{0%{opacity:0}12%{opacity:0}19%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka10{0%{stroke-dashoffset:1}16%{stroke-dashoffset:1}44%{stroke-dashoffset:0.0}93%{stroke-dashoffset:0.0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka11{0%{opacity:0}36%{opacity:0}44%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka12{0%{opacity:0}38%{opacity:0}46%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka13{0%{opacity:0}40%{opacity:0}48%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka14{0%{opacity:0}41%{opacity:0}49%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka15{0%{stroke-dashoffset:1}44%{stroke-dashoffset:1}50%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka16{0%{opacity:0}50%{opacity:0}56%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka17{0%{opacity:0}54%{opacity:0}59%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka18{0%{opacity:0}55%{opacity:0}60%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka19{0%{stroke-dashoffset:1}54%{stroke-dashoffset:1}68%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka20{0%{opacity:0}60%{opacity:0}65%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka21{0%{opacity:0}61%{opacity:0}66%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka22{0%{stroke-dashoffset:1}60%{stroke-dashoffset:1}74%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}#a1{opacity:1!important}#a2{opacity:1!important}#a3{opacity:1!important}#a4{stroke-dashoffset:0.52!important}#a5{opacity:1!important}#a6{opacity:1!important}#a7{opacity:1!important}#a8{opacity:1!important}#a9{opacity:1!important}#a10{stroke-dashoffset:0.0!important}#a11{opacity:1!important}#a12{opacity:1!important}#a13{opacity:1!important}#a14{opacity:1!important}#a15{stroke-dashoffset:0!important}#a16{opacity:1!important}#a17{opacity:1!important}#a18{opacity:1!important}#a19{stroke-dashoffset:0!important}#a20{opacity:1!important}#a21{opacity:1!important}#a22{stroke-dashoffset:0!important}}
+@keyframes ka1{0%{opacity:0}0%{opacity:0}6%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka2{0%{opacity:0}14%{opacity:0}22%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka3{0%{stroke-dashoffset:1}19%{stroke-dashoffset:1}44%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka4{0%{opacity:0}40%{opacity:0}48%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka5{0%{stroke-dashoffset:1}45%{stroke-dashoffset:1}70%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}#a1{opacity:1!important}#a2{opacity:1!important}#a3{stroke-dashoffset:0!important}#a4{opacity:1!important}#a5{stroke-dashoffset:0!important}}
 </style>
-<g id="a1" class="f"><rect x="40" y="150" width="800" height="680" fill="url(#sc)"/></g>
-<g id="a2" class="f"><text x="240" y="252" class="lab">QUARTERLY RESULTS, 28 OCT 2026</text></g>
-<g id="a3" class="f"><circle cx="330" cy="400" r="70" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="1"/></g>
-<circle id="a4" class="d c" pathLength="1" cx="330" cy="400" r="70" transform="rotate(-90 330 400)"/>
-<g id="a5" class="f"><text x="330" y="408" class="big" text-anchor="middle">+48%</text></g>
-<g id="a6" class="f"><text x="330" y="508" class="lab" text-anchor="middle">AZURE</text></g>
-<g id="a7" class="f"><text x="330" y="532" class="sm" text-anchor="middle">Microsoft revenue</text></g>
-<g id="a8" class="f"><text x="330" y="552" class="sm" text-anchor="middle">$92.3 billion</text></g>
-<g id="a9" class="f"><circle cx="600" cy="400" r="70" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="1"/></g>
-<circle id="a10" class="d c" pathLength="1" cx="600" cy="400" r="70" transform="rotate(-90 600 400)"/>
-<g id="a11" class="f"><text x="600" y="408" class="big" text-anchor="middle">+103%</text></g>
-<g id="a12" class="f"><text x="600" y="508" class="lab" text-anchor="middle">GOOGLE CLOUD</text></g>
-<g id="a13" class="f"><text x="600" y="532" class="sm" text-anchor="middle">Cloud revenue $30.71 billion,</text></g>
-<g id="a14" class="f"><text x="600" y="552" class="sm" text-anchor="middle">from $15.16 billion</text></g>
-<path id="a15" class="d w" pathLength="1" d="M600 322 V312"/>
-<g id="a16" class="f"><text x="240" y="628" class="lab">QUARTERLY CAPITAL EXPENDITURE</text></g>
-<g id="a17" class="f"><text x="240" y="660" class="sm">Alphabet</text></g>
-<g id="a18" class="f"><text x="330" y="660" class="sm acc">$51.4 billion, record</text></g>
-<path id="a19" class="d c" pathLength="1" d="M240 674 H580"/>
-<g id="a20" class="f"><text x="240" y="710" class="sm">Microsoft</text></g>
-<g id="a21" class="f"><text x="330" y="710" class="sm">$45.2 billion</text></g>
-<path id="a22" class="d w" pathLength="1" d="M240 724 H539"/>
+<g id="a1" class="f"><rect x="80" y="170" width="560" height="80" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text x="104" y="221" class="lab">REPORTED OCT 28, 2026</text></g>
+<g id="a2" class="f"><rect x="80" y="264" width="560" height="180" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text x="104" y="310" class="lab">AZURE</text><text x="104" y="392" class="hero">48%<tspan class="val" dx="14">growth</tspan></text></g>
+<path id="a3" class="d" pathLength="1" d="M104 418H320" stroke="#fff" stroke-width="3"/>
+<g id="a4" class="f"><rect x="80" y="458" width="560" height="180" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text x="104" y="504" class="lab">GOOGLE CLOUD REVENUE</text><text x="104" y="586" class="hero">103%<tspan class="val" dx="14">growth</tspan></text></g>
+<path id="a5" class="d" pathLength="1" d="M104 612H567" stroke="#8fd3ff" stroke-width="3"/>
 </svg>

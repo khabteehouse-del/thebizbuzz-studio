@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="One path splits into a thick path to a big ring and a thin path to a small ring">
+<title>Work split between a top-tier model and a lighter model</title>
+<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;fill:#fff;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
+.f,.d{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}.f{opacity:0}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+#e1{animation-name:e1}
+#e2{animation-name:e2}
+#e3{animation-name:e3}
+#e4{offset-path:path("M254 480C380 480 380 300 474 300");offset-rotate:0deg;animation-name:e4}
+#e5{offset-path:path("M254 480C380 480 380 660 480 660");offset-rotate:0deg;animation-name:e5}
+#e6{animation-name:e6}
+#e7{animation-name:e7}
+#e8{animation-name:e8}
+#e9{animation-name:e9}
+@keyframes e1{0%{stroke-dashoffset:1}2%{stroke-dashoffset:1}9%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes e2{0%{stroke-dashoffset:1}8%{stroke-dashoffset:1}30%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes e3{0%{stroke-dashoffset:1}10%{stroke-dashoffset:1}32%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes e4{0%{opacity:0;offset-distance:0%}10%{opacity:0;offset-distance:0%}10.5%{opacity:1;offset-distance:0%}32%{opacity:1;offset-distance:100%}33%{opacity:0;offset-distance:100%}100%{opacity:0;offset-distance:100%}}@keyframes e5{0%{opacity:0;offset-distance:0%}12%{opacity:0;offset-distance:0%}12.5%{opacity:1;offset-distance:0%}34%{opacity:1;offset-distance:100%}35%{opacity:0;offset-distance:100%}100%{opacity:0;offset-distance:100%}}@keyframes e6{0%{stroke-dashoffset:1}28%{stroke-dashoffset:1}46%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes e7{0%{stroke-dashoffset:1}32%{stroke-dashoffset:1}46%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes e8{0%{opacity:0;transform:scale(1)}46%{opacity:0;transform:scale(1)}51.2%{opacity:0.8}72%{opacity:0;transform:scale(1.8)}100%{opacity:0;transform:scale(1.8)}}@keyframes e9{0%{opacity:0;transform:scale(1)}48%{opacity:0;transform:scale(1)}52.4%{opacity:0.6}70%{opacity:0;transform:scale(1.8)}100%{opacity:0;transform:scale(1.8)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.dot,.tr{opacity:0!important}}</style>
+<circle id="e1" class="d" pathLength="1" cx="240" cy="480" r="16" stroke="#e6f2a0" stroke-width="7"/><path id="e2" class="d" pathLength="1" d="M254 480C380 480 380 300 474 300" stroke="#fff" stroke-opacity=".95" stroke-width="10"/><path id="e3" class="d" pathLength="1" d="M254 480C380 480 380 660 480 660" stroke="#fff" stroke-opacity=".95" stroke-width="5"/><circle id="e4" class="f dot" r="16" cx="0" cy="0" fill="#e6f2a0"/><circle id="e5" class="f dot" r="9" cx="0" cy="0" fill="#e6f2a0"/><circle id="e6" class="d" pathLength="1" cx="534" cy="300" r="60" stroke="#e6f2a0" stroke-width="10"/><circle id="e7" class="d" pathLength="1" cx="510" cy="660" r="30" stroke="#fff" stroke-width="5"/><circle id="e8" class="f tr" style="transform-box:fill-box;transform-origin:center" cx="534" cy="300" r="60" fill="none" stroke="#e6f2a0" stroke-width="6"/><circle id="e9" class="f tr" style="transform-box:fill-box;transform-origin:center" cx="510" cy="660" r="30" fill="none" stroke="#fff" stroke-width="4"/>
+</svg>

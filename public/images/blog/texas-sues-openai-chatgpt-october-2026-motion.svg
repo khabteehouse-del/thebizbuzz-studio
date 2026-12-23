@@ -1,61 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Two reports describe different remedies sought in the Texas suit against OpenAI and Sam Altman">
-<title>Texas v. OpenAI: the two remedies reported by KBTX and Texas Scorecard, noted as allegations not decided by a court</title>
-<defs><radialGradient id="scrim" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(430 420) scale(420 320)"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Texas sues OpenAI: 67-page complaint filed October 23, 2026, Collin County court, not decided by a court">
+<title>Texas sues OpenAI: a 67-page complaint filed October 23, 2026 in Collin County, with no court decision yet</title>
 <style>
-:root{--t:12s}
 text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
-.lab{fill:#fff;font-size:12.5px;font-weight:500;letter-spacing:3px}
-.acc{fill:#ffc1a1;font-size:12.5px;font-weight:500;letter-spacing:3px}
-.sm{fill:#fff;fill-opacity:.92;font-size:13.5px;font-weight:400;letter-spacing:.4px}
-.dim{fill:#fff;fill-opacity:.7;font-size:12.5px;letter-spacing:.4px}
-.big{fill:#ffc1a1;font-size:20px;font-weight:500;letter-spacing:1px}
-.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
-.f{opacity:0;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
-.dt{opacity:0;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
-#e1{animation-name:ke1}
-#e2{animation-name:ke2}
-#e3{animation-name:ke3}
-#e4{animation-name:ke4}
-#e5{animation-name:ke5}
-#e6{animation-name:ke6}
-#e7{animation-name:ke7}
-#e8{animation-name:ke8}
-#e9{animation-name:ke9}
-#e10{animation-name:ke10}
-#e11{animation-name:ke11}
-#e12{animation-name:ke12}
-#e13{animation-name:ke13}
-#e14{animation-name:ke14}
-#e15{animation-name:ke15}
-#e16{animation-name:ke16}
-#e17{animation-name:ke17}
-#e18{animation-name:ke18}
-#e19{animation-name:ke19}
-#e20{animation-name:ke20}
-#e21{animation-name:ke21;offset-path:path('M250 262V560');offset-rotate:0deg}
-@keyframes ke1{0%{opacity:0}1%{opacity:0}8%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke2{0%{opacity:0}3%{opacity:0}10%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke3{0%{stroke-dashoffset:1}4%{stroke-dashoffset:1}40%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke4{0%{stroke-dashoffset:1}12%{stroke-dashoffset:1}18%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke5{0%{opacity:0}14%{opacity:0}20%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke6{0%{stroke-dashoffset:1}16%{stroke-dashoffset:1}28%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke7{0%{opacity:0}20%{opacity:0}28%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke8{0%{opacity:0}24%{opacity:0}32%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke9{0%{stroke-dashoffset:1}34%{stroke-dashoffset:1}40%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke10{0%{opacity:0}36%{opacity:0}42%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke11{0%{stroke-dashoffset:1}38%{stroke-dashoffset:1}50%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke12{0%{opacity:0}42%{opacity:0}50%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke13{0%{opacity:0}46%{opacity:0}54%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke14{0%{opacity:0}50%{opacity:0}58%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke15{0%{stroke-dashoffset:1}44%{stroke-dashoffset:1}58%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke16{0%{opacity:0}52%{opacity:0}60%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke17{0%{opacity:0}54%{opacity:0}62%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke18{0%{stroke-dashoffset:1}62%{stroke-dashoffset:1}70%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ke19{0%{opacity:0}64%{opacity:0}72%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke20{0%{opacity:0}66%{opacity:0}74%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ke21{0%{opacity:0;offset-distance:0%}6%{opacity:0;offset-distance:0%}6.8%{opacity:1}43.2%{opacity:1}44%{opacity:0;offset-distance:100%}100%{opacity:0;offset-distance:100%}}
-@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}#e21{opacity:0!important}}
+.lab{fill:#fff;font-size:26px;font-weight:500;letter-spacing:3px}
+.acc{fill:#ffc1a1;font-size:26px;font-weight:500;letter-spacing:3px}
+.sm{fill:#fff;font-size:30px;font-weight:400;letter-spacing:.3px}
+.num{fill:#ffc1a1;font-size:48px;font-weight:600}
+.hero{fill:#ffc1a1;font-size:90px;font-weight:600}
+.big{fill:#ffc1a1;font-size:150px;font-weight:600}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 2;stroke-dashoffset:1.03}
+.f,.d,.mv{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f{opacity:0}
+.mv{opacity:0}
+#a1{animation-name:ka1}
+#a2{animation-name:ka2}
+#a3{animation-name:ka3}
+#a4{animation-name:ka4}
+#a5{animation-name:ka5}
+#a6{animation-name:ka6}
+#a7{animation-name:ka7}
+#a8{animation-name:ka8}
+#a9{animation-name:ka9}
+#a10{animation-name:ka10}
+#a11{animation-name:ka11}
+@keyframes ka1{0%{opacity:0}2%{opacity:0}8%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka2{0%{opacity:0}3%{opacity:0}7%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka3{0%{opacity:0}10%{opacity:0}16%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka4{0%{opacity:0}12%{opacity:0}17%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka5{0%{opacity:0}30%{opacity:0}35%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka6{0%{opacity:0}40%{opacity:0}45%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka7{0%{opacity:0}50%{opacity:0}55%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka8{0%{stroke-dashoffset:1.03}14%{stroke-dashoffset:1.03}24%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka9{0%{stroke-dashoffset:1.03}16%{stroke-dashoffset:1.03}26%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka10{0%{stroke-dashoffset:1.03}22%{stroke-dashoffset:1.03}26%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka11{0%{stroke-dashoffset:1.03}24%{stroke-dashoffset:1.03}32%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.mv{opacity:0!important}.p{opacity:0!important}}
 </style>
-<rect width="1672" height="941" fill="url(#scrim)"/>
-<text id="e1" class="f lab" x="240" y="214" >TWO REPORTS, TWO REMEDIES</text>
-<text id="e2" class="f dim" x="240" y="236" >Allegations, not decided by a court</text>
-<path id="e3" class="d" pathLength="1" d="M250 262V560" stroke="#fff" stroke-opacity="0.45" stroke-width="1" />
-<circle id="e4" class="d" pathLength="1" cx="250" cy="300" r="6" stroke="#ffc1a1" stroke-opacity="1" stroke-width="1.5"/>
-<text id="e5" class="f acc" x="276" y="304" >KBTX: SUIT SEEKS</text>
-<path id="e6" class="d" pathLength="1" d="M276 316H600" stroke="#ffc1a1" stroke-opacity="0.5" stroke-width="1" />
-<text id="e7" class="f sm" x="276" y="342" >Injunction keeping minors off ChatGPT</text>
-<text id="e8" class="f sm" x="276" y="366" >Evaluator to approve new AI models</text>
-<circle id="e9" class="d" pathLength="1" cx="250" cy="430" r="6" stroke="#ffc1a1" stroke-opacity="1" stroke-width="1.5"/>
-<text id="e10" class="f acc" x="276" y="434" >TEXAS SCORECARD: SEEKS</text>
-<path id="e11" class="d" pathLength="1" d="M276 446H600" stroke="#ffc1a1" stroke-opacity="0.5" stroke-width="1" />
-<text id="e12" class="f sm" x="276" y="472" >Monetary penalties</text>
-<text id="e13" class="f sm" x="276" y="496" >Court-ordered practice changes</text>
-<text id="e14" class="f sm" x="276" y="520" >Altman held personally liable</text>
-<path id="e15" class="d" pathLength="1" d="M640 290Q664 290 664 314V400Q664 424 688 424Q664 424 664 448V520Q664 544 640 544" stroke="#fff" stroke-opacity="0.8" stroke-width="1.2" />
-<text id="e16" class="f lab" x="704" y="420" style="font-size:11.5px;letter-spacing:2.4px">NO OPENAI RESPONSE</text>
-<text id="e17" class="f lab" x="704" y="440" style="font-size:11.5px;letter-spacing:2.4px">IN EITHER REPORT</text>
-<path id="e18" class="d" pathLength="1" d="M240 620H520" stroke="#fff" stroke-opacity="0.35" stroke-width="1" />
-<text id="e19" class="f lab" x="240" y="648" style="font-size:11.5px;letter-spacing:2.4px">67-PAGE COMPLAINT, COLLIN COUNTY</text>
-<text id="e20" class="f dim" x="240" y="670" >Deceptive Trade Practices Act, SCOPE Act</text>
-<circle id="e21" class="dt" cx="0" cy="0" r="3" fill="#ffc1a1"/>
+<g id="a1" class="f"><rect x="100" y="190" width="660" height="430" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text id="a2" class="f acc" x="148" y="264">TEXAS SUES OPENAI</text><text id="a3" class="f hero" x="148" y="372">67</text><text id="a4" class="f sm" x="262" y="372">page complaint</text><text id="a5" class="f sm" x="148" y="468">Filed October 23, 2026</text><text id="a6" class="f sm" x="148" y="518">Collin County court</text><text id="a7" class="f sm" x="148" y="568">Not decided by a court</text></g>
+<path id="a8" class="d" pathLength="1" d="M148 410H712" stroke="#ffc1a1" stroke-width="2" stroke-opacity="0.7" />
+<path id="a9" class="d" pathLength="1" d="M636 292H690L712 314V396H636Z" stroke="#ffc1a1" stroke-width="3" stroke-opacity="0.9" />
+<path id="a10" class="d" pathLength="1" d="M690 292V314H712" stroke="#ffc1a1" stroke-width="3" stroke-opacity="0.9" />
+<path id="a11" class="d" pathLength="1" d="M652 340H696M652 360H696M652 380H684" stroke="#ffc1a1" stroke-width="3" stroke-opacity="0.7" />
 </svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Animated document with the number 67">
+<title>A document page drawn on screen beside the number 67</title>
+<style>
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:26px;font-weight:500;letter-spacing:3px}
+.acc{fill:#ffc1a1;font-size:26px;font-weight:500;letter-spacing:3px}
+.sm{fill:#fff;font-size:30px;font-weight:400;letter-spacing:.3px}
+.num{fill:#ffc1a1;font-size:48px;font-weight:600}
+.hero{fill:#ffc1a1;font-size:90px;font-weight:600}
+.big{fill:#ffc1a1;font-size:150px;font-weight:600}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 2;stroke-dashoffset:1.03}
+.f,.d,.mv{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f{opacity:0}
+.mv{opacity:0}
+#a1{animation-name:ka1}
+#a2{animation-name:ka2}
+#a3{animation-name:ka3}
+#a4{animation-name:ka4}
+#a5{animation-name:ka5}
+#a6{animation-name:ka6}
+#a7{animation-name:ka7}
+#a8{animation-name:ka8}
+@keyframes ka1{0%{stroke-dashoffset:1.03}2%{stroke-dashoffset:1.03}20%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka2{0%{stroke-dashoffset:1.03}16%{stroke-dashoffset:1.03}21%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka3{0%{stroke-dashoffset:1.03}22%{stroke-dashoffset:1.03}30%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka4{0%{stroke-dashoffset:1.03}28%{stroke-dashoffset:1.03}36%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka5{0%{stroke-dashoffset:1.03}34%{stroke-dashoffset:1.03}42%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka6{0%{stroke-dashoffset:1.03}40%{stroke-dashoffset:1.03}48%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka7{0%{opacity:0}46%{opacity:0}54%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka8{0%{stroke-dashoffset:1.03}50%{stroke-dashoffset:1.03}64%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.mv{opacity:0!important}.p{opacity:0!important}}
+</style>
+<path id="a1" class="d" pathLength="1" d="M250 200H480L560 280V740H250Z" stroke="#ffc1a1" stroke-width="6" stroke-opacity="1" />
+<path id="a2" class="d" pathLength="1" d="M480 200V280H560" stroke="#ffc1a1" stroke-width="6" stroke-opacity="1" />
+<path id="a3" class="d" pathLength="1" d="M310 380H500" stroke="#fff" stroke-width="6" stroke-opacity="0.7" />
+<path id="a4" class="d" pathLength="1" d="M310 450H500" stroke="#fff" stroke-width="6" stroke-opacity="0.7" />
+<path id="a5" class="d" pathLength="1" d="M310 520H500" stroke="#fff" stroke-width="6" stroke-opacity="0.7" />
+<path id="a6" class="d" pathLength="1" d="M310 590H430" stroke="#fff" stroke-width="6" stroke-opacity="0.7" />
+<g id="a7" class="f"><rect x="630" y="350" width="300" height="250" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text class="big" x="780" y="525" text-anchor="middle">67</text></g>
+<circle id="a8" class="d" pathLength="1" cx="890" cy="475" r="200" stroke="#ffc1a1" stroke-width="4" stroke-opacity="0.35" style="display:none"/>
+</svg>

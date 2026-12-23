@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Three rows: two with accent check marks and one dashed row with a pulsing ring">
+<title>ChatGPTforce: two features live and one coming, as a checklist of rows</title>
+<style>
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif}
+.t{paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:26px;font-weight:600;letter-spacing:3.1px}
+.sm{fill:#fff;fill-opacity:.95;font-size:30px;font-weight:500;letter-spacing:.2px}
+.ac{fill:#ffb4c8}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+.d,.f,.tr{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f,.tr{opacity:0}
+.pu,.tr{transform-box:fill-box;transform-origin:center}
+#c0{animation-name:k_c0}
+#k0{animation-name:k_k0}
+#r0{animation-name:k_r0}
+#c1{animation-name:k_c1}
+#k1{animation-name:k_k1}
+#r1{animation-name:k_r1}
+#c2{animation-name:k_c2}
+#r2{animation-name:k_r2}
+#pl{animation-name:k_pl}
+@keyframes k_c0{0%{stroke-dashoffset:1}8%{stroke-dashoffset:1}16%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_k0{0%{stroke-dashoffset:1}14%{stroke-dashoffset:1}20%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_r0{0%{stroke-dashoffset:1}12%{stroke-dashoffset:1}26%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_c1{0%{stroke-dashoffset:1}26%{stroke-dashoffset:1}34%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_k1{0%{stroke-dashoffset:1}32%{stroke-dashoffset:1}38%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_r1{0%{stroke-dashoffset:1}30%{stroke-dashoffset:1}44%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_c2{0%{stroke-dashoffset:1}44%{stroke-dashoffset:1}52%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_r2{0%{stroke-dashoffset:1}48%{stroke-dashoffset:1}62%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_pl{0%{opacity:0;transform:scale(1)}62%{opacity:.9;transform:scale(1)}70%{opacity:0;transform:scale(2)}70%{opacity:.9;transform:scale(1)}70.01%{opacity:0;transform:scale(1)}78%{opacity:0;transform:scale(2)}78%{opacity:.9;transform:scale(1)}78.01%{opacity:0;transform:scale(1)}86%{opacity:0;transform:scale(2)}86.01%{opacity:0;transform:scale(1)}100%{opacity:0;transform:scale(1)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.tr{opacity:0!important}}
+</style>
+<circle id="c0" class="d" pathLength="1" cx="320" cy="640" r="26" stroke="#ffb4c8" stroke-width="6" stroke-opacity="1" fill="none"/>
+<path id="k0" class="d" pathLength="1" d="M308 640L316 649L334 628" stroke="#ffb4c8" stroke-width="6" stroke-opacity="1" fill="none"/>
+<path id="r0" class="d" pathLength="1" d="M376 640H1000" stroke="#fff" stroke-width="6" stroke-opacity="0.9" fill="none"/>
+<circle id="c1" class="d" pathLength="1" cx="320" cy="730" r="26" stroke="#ffb4c8" stroke-width="6" stroke-opacity="1" fill="none"/>
+<path id="k1" class="d" pathLength="1" d="M308 730L316 739L334 718" stroke="#ffb4c8" stroke-width="6" stroke-opacity="1" fill="none"/>
+<path id="r1" class="d" pathLength="1" d="M376 730H1000" stroke="#fff" stroke-width="6" stroke-opacity="0.9" fill="none"/>
+<circle id="c2" class="d" pathLength="1" cx="320" cy="820" r="26" stroke="#fff" stroke-width="6" stroke-opacity="1" fill="none"/>
+<path id="r2" class="d" pathLength="1" d="M376 820h70m50 0h70m50 0h70m50 0h70m50 0h70m50 0h70" stroke="#fff" stroke-width="6" stroke-opacity="0.7" fill="none"/>
+<circle id="pl" class="tr pu" cx="320" cy="820" r="26" fill="none" stroke="#fff" stroke-width="5"/>
+</svg>

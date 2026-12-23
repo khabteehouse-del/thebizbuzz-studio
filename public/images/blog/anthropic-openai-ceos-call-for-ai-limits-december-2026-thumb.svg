@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A dot travels along a line from one ring to another under an accent bracket">
+<title>Anthropic delays its next model: pretraining moves from a planned November start to January, at least six weeks</title>
+<style>:root{--t:12s}
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:26px;font-weight:500;letter-spacing:3.1px}
+.b{fill:#fff;font-size:30px;font-weight:500}
+.ac{fill:#c9b8ff}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f{opacity:0;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.tr{opacity:0;animation-duration:var(--t);animation-iteration-count:infinite}
+@keyframes d6_26_93{0%{stroke-dashoffset:1}6%{stroke-dashoffset:1}32%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes f4_93{0%{opacity:0}4%{opacity:0}8%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes mt1{0%{opacity:0;transform:translate(0,0)}8%{opacity:0;transform:translate(0,0)}10%{opacity:1;transform:translate(0,0)}42%{opacity:1;transform:translate(790px,0px)}44%{opacity:0;transform:translate(790px,0px)}100%{opacity:0;transform:translate(790px,0px)}}
+@keyframes d44_18_93{0%{stroke-dashoffset:1}44%{stroke-dashoffset:1}62%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes f40_93{0%{opacity:0}40%{opacity:0}44%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes pt1{0%{opacity:0;transform:scale(1)}46%{opacity:0;transform:scale(1)}47%{opacity:.9;transform:scale(1)}60%{opacity:0;transform:scale(2.0)}100%{opacity:0;transform:scale(2.0)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.tr{opacity:0!important}}</style>
+<path d="M440 806H1230" class="d" pathLength="1" style="animation-name:d6_26_93;stroke:#fff;stroke-opacity:0.9;stroke-width:8;"/>
+<circle cx="440" cy="806" r="32" fill="none" stroke="#fff" stroke-opacity="0.9" stroke-width="8" class="f" style="animation-name:f4_93"/>
+<circle cx="440" cy="806" r="13" fill="#c9b8ff" class="tr" style="animation-name:mt1;animation-timing-function:cubic-bezier(.65,0,.35,1)"/>
+<path d="M440 744Q835 620 1230 744" class="d" pathLength="1" style="animation-name:d44_18_93;stroke:#c9b8ff;stroke-opacity:1;stroke-width:8;"/>
+<circle cx="1230" cy="806" r="32" fill="none" stroke="#c9b8ff" stroke-opacity="1" stroke-width="8" class="f" style="animation-name:f40_93"/>
+<circle cx="1230" cy="806" r="30" fill="none" stroke="#c9b8ff" stroke-width="5" class="tr" style="animation-name:pt1;transform-box:fill-box;transform-origin:center;animation-timing-function:ease-out"/>
+</svg>

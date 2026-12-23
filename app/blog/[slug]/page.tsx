@@ -114,27 +114,37 @@ export default async function BlogPostPage({ params }: Props) {
         </div>
 
         {post.image && (
-          <div className="relative mt-10 aspect-[16/9] overflow-hidden rounded-sm border border-line">
+          <div className="relative mt-10 aspect-[16/9] overflow-hidden rounded-sm border border-line md:-mx-8 xl:-mx-32">
             <>
               <Image
                 src={post.image}
                 alt={post.title}
                 fill
                 unoptimized
-                sizes="(min-width: 768px) 768px, 92vw"
+                sizes="(min-width: 1280px) 1024px, (min-width: 768px) 832px, 92vw"
                 className="object-cover"
                 priority
               />
               {post.heroMotion && (
-              <Image
+<>
+<Image
                 src={post.heroMotion}
                 alt=""
                 fill
                 unoptimized
-                sizes="(min-width: 768px) 768px, 92vw"
-                className="object-cover"
+                sizes="(min-width: 1280px) 1024px, (min-width: 768px) 832px, 92vw"
+                className="hidden object-cover md:block"
               />
-              )}
+<Image
+                src={post.heroThumb ?? post.heroMotion}
+                alt=""
+                fill
+                unoptimized
+                sizes="(min-width: 1280px) 1024px, (min-width: 768px) 832px, 92vw"
+                className="object-cover md:hidden"
+              />
+</>
+)}
             </>
           </div>
         )}

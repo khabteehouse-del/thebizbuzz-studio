@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A thick timeline with two small nodes and a final accent node that pulses, for the move in the first half of 2027">
+<title>Post-quantum cryptography: a timeline from December 2026 to the first half of 2027</title>
+<style>
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif}
+.t{paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:26px;font-weight:600;letter-spacing:3.1px}
+.sm{fill:#fff;fill-opacity:.95;font-size:30px;font-weight:500;letter-spacing:.2px}
+.ac{fill:#ffb4c8}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+.d,.f,.tr{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f,.tr{opacity:0}
+.pu,.tr{transform-box:fill-box;transform-origin:center}
+#tl{animation-name:k_tl}
+#n1{animation-name:k_n1}
+#n2{animation-name:k_n2}
+#pg{animation-name:k_pg}
+#dt{animation-name:k_dt}
+#n3{animation-name:k_n3}
+#pl{animation-name:k_pl}
+@keyframes k_tl{0%{stroke-dashoffset:1}6%{stroke-dashoffset:1}56%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_n1{0%{stroke-dashoffset:1}6%{stroke-dashoffset:1}12%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_n2{0%{stroke-dashoffset:1}28%{stroke-dashoffset:1}34%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_pg{0%{stroke-dashoffset:1}8%{stroke-dashoffset:1}56%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_dt{0%{opacity:0;transform:translate(0px,0px)}8%{opacity:0;transform:translate(0px,0px)}8.8%{opacity:1;transform:translate(0px,0px)}56%{opacity:1;transform:translate(1020px,0px)}57.2%{opacity:0;transform:translate(1020px,0px)}100%{opacity:0;transform:translate(1020px,0px)}}
+@keyframes k_n3{0%{stroke-dashoffset:1}56%{stroke-dashoffset:1}64%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_pl{0%{opacity:0;transform:scale(1)}62%{opacity:.9;transform:scale(1)}70%{opacity:0;transform:scale(2.4)}70%{opacity:.9;transform:scale(1)}70.01%{opacity:0;transform:scale(1)}78%{opacity:0;transform:scale(2.4)}78%{opacity:.9;transform:scale(1)}78.01%{opacity:0;transform:scale(1)}86%{opacity:0;transform:scale(2.4)}86.01%{opacity:0;transform:scale(1)}100%{opacity:0;transform:scale(1)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.tr{opacity:0!important}}
+</style>
+<path id="tl" class="d" pathLength="1" d="M320 800H1340" stroke="#fff" stroke-width="6" stroke-opacity="0.9" fill="none"/>
+<circle id="n1" class="d" pathLength="1" cx="320" cy="800" r="18" stroke="#fff" stroke-width="6" stroke-opacity="1" fill="none"/>
+<circle id="n2" class="d" pathLength="1" cx="760" cy="800" r="18" stroke="#fff" stroke-width="6" stroke-opacity="1" fill="none"/>
+<path id="pg" class="d" pathLength="1" d="M338 800H1300" stroke="#ffb4c8" stroke-width="8" stroke-opacity="1" fill="none"/>
+<circle id="dt" class="tr" cx="320" cy="800" r="12" fill="#ffb4c8"/>
+<circle id="n3" class="d" pathLength="1" cx="1340" cy="800" r="32" stroke="#ffb4c8" stroke-width="6" stroke-opacity="1" fill="none"/>
+<circle id="pl" class="tr pu" cx="1340" cy="800" r="32" fill="none" stroke="#ffb4c8" stroke-width="5"/>
+</svg>

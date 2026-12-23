@@ -1,63 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A thin timeline: 8 October Scale AI and Presight sign an MoU, 26 October Scale AI launches its UAE entity at DIFC, 28 October the Dubai Future Foundation opens an AI Sandbox, with Dubai AI Campus targets for 2030">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Timeline of three October 2026 UAE announcements: Scale AI and Presight MoU on October 8, Scale AI UAE entity on October 26, Dubai AI Sandbox on October 28">
 <title>Dubai AI Festival timeline: Scale AI and the AI Sandbox</title>
-<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(520 230) scale(520 230)"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient><radialGradient id="sc2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(460 380) scale(320 110)"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
 <style>
 :root{--t:12s}
 text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
-.lab{fill:#fff;font-size:13px;font-weight:500;letter-spacing:3.2px}
-.sm{fill:#fff;fill-opacity:.9;font-size:13px;letter-spacing:.4px}
-.big{fill:#fff;font-size:20px;font-weight:300;letter-spacing:.6px}
+.lab{fill:#fff;font-size:26px;font-weight:500;letter-spacing:3.1px}
+.val{fill:#fff;font-size:30px;font-weight:400;letter-spacing:.2px}
+.key{fill:#fff;font-size:48px;font-weight:300;letter-spacing:.3px}
+.hero{fill:#fff;font-size:90px;font-weight:300;letter-spacing:-.5px}
 .acc{fill:#8fd3ff}
-.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
-.f,.tr{animation-duration:var(--t);animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.65,0,.35,1)}
-.f{opacity:0}
-.w{stroke:#fff;stroke-opacity:.9}.c{stroke:#8fd3ff}
-.tr{animation-duration:var(--t)}
+.d,.sw{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.d{stroke-dasharray:1;stroke-dashoffset:1}
+.sw{stroke-dasharray:.18 1}
+.f,.d,.sw,.p{animation-duration:var(--t);animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.65,0,.35,1)}
+.f,.p{opacity:0}
+.sw{opacity:0}
 #a1{animation-name:ka1}
 #a2{animation-name:ka2}
-#a3{animation-name:ka3;stroke-width:1.2}
-#a4{animation-name:ka4;stroke-width:1.4}
-#a5{animation-name:ka5}
-#a6{animation-name:ka6}
-#a7{animation-name:ka7}
-#a8{animation-name:ka8;stroke-width:1.4}
-#a9{animation-name:ka9}
-#a10{animation-name:ka10}
-#a11{animation-name:ka11}
-#a12{animation-name:ka12;stroke-width:1.4}
-#a13{animation-name:ka13}
-#a14{animation-name:ka14}
-#a15{animation-name:ka15}
-#a16{offset-path:path("M260 190H820");offset-rotate:0deg;opacity:0;animation-name:ka16;animation-timing-function:cubic-bezier(.65,0,.35,1)}
-#a17{animation-name:ka17}
-#a18{animation-name:ka18;stroke-width:1}
-#a19{animation-name:ka19}
-#a20{animation-name:ka20}
-#a21{animation-name:ka21}
-#a22{animation-name:ka22}
-@keyframes ka1{0%{opacity:0}0%{opacity:0}6%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka2{0%{opacity:0}2%{opacity:0}8%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka3{0%{stroke-dashoffset:1}3%{stroke-dashoffset:1}40%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka4{0%{stroke-dashoffset:1}10%{stroke-dashoffset:1}17%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka5{0%{opacity:0}14%{opacity:0}19%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka6{0%{opacity:0}16%{opacity:0}22%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka7{0%{opacity:0}17%{opacity:0}23%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka8{0%{stroke-dashoffset:1}22%{stroke-dashoffset:1}29%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka9{0%{opacity:0}26%{opacity:0}31%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka10{0%{opacity:0}28%{opacity:0}34%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka11{0%{opacity:0}29%{opacity:0}35%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka12{0%{stroke-dashoffset:1}34%{stroke-dashoffset:1}41%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka13{0%{opacity:0}38%{opacity:0}43%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka14{0%{opacity:0}40%{opacity:0}46%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka15{0%{opacity:0}41%{opacity:0}47%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka16{0%{opacity:0;offset-distance:0%}4%{opacity:0;offset-distance:0%}5.5%{opacity:1}40.5%{opacity:1}42%{opacity:0;offset-distance:100%}100%{opacity:0;offset-distance:100%}}@keyframes ka17{0%{opacity:0}46%{opacity:0}52%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka18{0%{stroke-dashoffset:1}47%{stroke-dashoffset:1}56%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka19{0%{opacity:0}52%{opacity:0}58%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka20{0%{opacity:0}54%{opacity:0}60%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka21{0%{opacity:0}56%{opacity:0}62%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka22{0%{opacity:0}58%{opacity:0}64%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}#a1{opacity:1!important}#a2{opacity:1!important}#a3{stroke-dashoffset:0!important}#a4{stroke-dashoffset:0!important}#a5{opacity:1!important}#a6{opacity:1!important}#a7{opacity:1!important}#a8{stroke-dashoffset:0!important}#a9{opacity:1!important}#a10{opacity:1!important}#a11{opacity:1!important}#a12{stroke-dashoffset:0!important}#a13{opacity:1!important}#a14{opacity:1!important}#a15{opacity:1!important}#a16{display:none!important}#a17{opacity:1!important}#a18{stroke-dashoffset:0!important}#a19{opacity:1!important}#a20{opacity:1!important}#a21{opacity:1!important}#a22{opacity:1!important}}
+#a3{animation-name:ka3}
+#a4{animation-name:ka4}
+@keyframes ka1{0%{opacity:0}0%{opacity:0}6%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka2{0%{opacity:0}12%{opacity:0}19%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka3{0%{opacity:0}29%{opacity:0}36%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka4{0%{opacity:0}46%{opacity:0}53%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}#a1{opacity:1!important}#a2{opacity:1!important}#a3{opacity:1!important}#a4{opacity:1!important}}
 </style>
-<g id="a1" class="f"><rect x="0" y="0" width="1100" height="500" fill="url(#sc)"/><rect x="100" y="250" width="720" height="260" fill="url(#sc2)"/></g>
-<g id="a2" class="f"><text x="260" y="98" class="lab">DUBAI AI FESTIVAL, OCTOBER 2026</text></g>
-<path id="a3" class="d w" pathLength="1" d="M260 190H900"/>
-<circle id="a4" class="d c" pathLength="1" cx="260" cy="190" r="7"/>
-<g id="a5" class="f"><text x="253" y="160" class="lab acc">8 OCT</text></g>
-<g id="a6" class="f"><text x="253" y="224" class="sm">Scale AI and Presight</text></g>
-<g id="a7" class="f"><text x="253" y="244" class="sm">sign an MoU</text></g>
-<circle id="a8" class="d c" pathLength="1" cx="540" cy="190" r="7"/>
-<g id="a9" class="f"><text x="533" y="160" class="lab acc">26 OCT</text></g>
-<g id="a10" class="f"><text x="533" y="224" class="sm">Scale AI launches</text></g>
-<g id="a11" class="f"><text x="533" y="244" class="sm">UAE entity at DIFC</text></g>
-<circle id="a12" class="d c" pathLength="1" cx="820" cy="190" r="7"/>
-<g id="a13" class="f"><text x="813" y="160" class="lab acc">28 OCT</text></g>
-<g id="a14" class="f"><text x="813" y="224" class="sm">Dubai Future Foundation</text></g>
-<g id="a15" class="f"><text x="813" y="244" class="sm">opens an AI Sandbox</text></g>
-<circle id="a16" class="tr" r="3.5" fill="#8fd3ff" cx="0" cy="0"/>
-<g id="a17" class="f"><text x="260" y="330" class="lab">DUBAI AI CAMPUS TARGETS, BY 2030</text></g>
-<path id="a18" class="d w" pathLength="1" d="M260 346H700"/>
-<g id="a19" class="f"><text x="260" y="392" class="big acc">1,000+</text></g>
-<g id="a20" class="f"><text x="260" y="414" class="sm">specialized AI companies</text></g>
-<g id="a21" class="f"><text x="520" y="392" class="big acc">5,000+</text></g>
-<g id="a22" class="f"><text x="520" y="414" class="sm">highly skilled jobs</text></g>
+<g id="a1" class="f"><rect x="80" y="70" width="660" height="80" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text x="104" y="121" class="lab">UAE AI NEWS, OCT 2026</text></g>
+<g id="a2" class="f"><rect x="80" y="164" width="660" height="100" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text x="104" y="230" class="key">8 OCT</text><circle cx="312" cy="214" r="7" fill="#8fd3ff"/><text x="344" y="208" class="val">Scale AI and Presight</text><text x="344" y="246" class="val">sign an MoU</text></g>
+<g id="a3" class="f"><rect x="80" y="278" width="660" height="100" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text x="104" y="344" class="key">26 OCT</text><circle cx="312" cy="328" r="7" fill="#8fd3ff"/><text x="344" y="322" class="val">Scale AI launches</text><text x="344" y="360" class="val">UAE entity at DIFC</text></g>
+<g id="a4" class="f"><rect x="80" y="392" width="660" height="100" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text x="104" y="458" class="key">28 OCT</text><circle cx="312" cy="442" r="7" fill="#8fd3ff"/><text x="344" y="436" class="val">Dubai Future Foundation</text><text x="344" y="474" class="val">opens AI Sandbox</text></g>
 </svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Animated shield with a check mark">
+<title>A line travelling into a shield outline that closes with a check mark</title>
+<style>
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:26px;font-weight:500;letter-spacing:3px}
+.acc{fill:#ffc1a1;font-size:26px;font-weight:500;letter-spacing:3px}
+.sm{fill:#fff;font-size:30px;font-weight:400;letter-spacing:.3px}
+.num{fill:#ffc1a1;font-size:48px;font-weight:600}
+.hero{fill:#ffc1a1;font-size:90px;font-weight:600}
+.big{fill:#ffc1a1;font-size:150px;font-weight:600}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 2;stroke-dashoffset:1.03}
+.f,.d,.mv{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f{opacity:0}
+.mv{opacity:0}
+#a1{animation-name:ka1}
+#a2{animation-name:ka2}
+#a3{animation-name:ka3}
+#a4{animation-name:ka4;offset-path:path('M260 470H520');offset-rotate:0deg}
+#a5{animation-name:ka5;transform-box:fill-box;transform-origin:center}
+@keyframes ka1{0%{stroke-dashoffset:1.03}2%{stroke-dashoffset:1.03}20%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka2{0%{stroke-dashoffset:1.03}14%{stroke-dashoffset:1.03}40%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka3{0%{stroke-dashoffset:1.03}46%{stroke-dashoffset:1.03}60%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka4{0%{opacity:0;offset-distance:0%}8%{opacity:0;offset-distance:0%}8.8%{opacity:1}43.2%{opacity:1}44%{opacity:0;offset-distance:100%}100%{opacity:0;offset-distance:100%}}@keyframes ka5{0%{opacity:0;transform:scale(1)}60%{opacity:0;transform:scale(1)}62%{opacity:.6}74%{opacity:0;transform:scale(1.25)}100%{opacity:0;transform:scale(1.25)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.mv{opacity:0!important}.p{opacity:0!important}}
+</style>
+<path id="a1" class="d" pathLength="1" d="M260 470H520" stroke="#fff" stroke-width="5" stroke-opacity="0.6" />
+<path id="a2" class="d" pathLength="1" d="M670 250L870 300V500C870 620 790 700 670 750C550 700 470 620 470 500V300Z" stroke="#ffc1a1" stroke-width="7" stroke-opacity="1" />
+<path id="a3" class="d" pathLength="1" d="M580 480L650 550L770 410" stroke="#ffc1a1" stroke-width="8" stroke-opacity="1" />
+<circle id="a4" class="mv" cx="0" cy="0" r="12" fill="#ffc1a1"/>
+<circle id="a5" class="mv p" cx="760" cy="500" r="260" fill="none" stroke="#ffc1a1" stroke-width="4" style="display:none"/>
+</svg>

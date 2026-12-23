@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A short bar and a bar five times as tall">
+<title>Bars: one short and one five times as tall, for the 5x claim</title>
+<style>
+:root{--t:12s}
+.d,.sw{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.d{stroke-dasharray:1;stroke-dashoffset:1}
+.sw{stroke-dasharray:.18 1}
+.f,.d,.sw,.p{animation-duration:var(--t);animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.65,0,.35,1)}
+.f,.p{opacity:0}
+.sw{opacity:0}
+#a1{animation-name:ka1}
+#a2{animation-name:ka2}
+#a3{animation-name:ka3}
+#a4{animation-name:ka4;transform-box:fill-box;transform-origin:center}
+@keyframes ka1{0%{stroke-dashoffset:1}2%{stroke-dashoffset:1}10%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka2{0%{stroke-dashoffset:1}8%{stroke-dashoffset:1}26%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka3{0%{stroke-dashoffset:1}20%{stroke-dashoffset:1}58%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka4{0%{opacity:0;transform:scale(.6)}58%{opacity:0;transform:scale(.6)}61%{opacity:.9}74%{opacity:0;transform:scale(1.5)}100%{opacity:0;transform:scale(1.5)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}#a1{stroke-dashoffset:0!important}#a2{stroke-dashoffset:0!important}#a3{stroke-dashoffset:0!important}#a4{opacity:0!important}}
+</style>
+<path id="a1" class="d" pathLength="1" d="M240 840H620" stroke="#fff" stroke-width="5" stroke-opacity="0.5"/>
+<path id="a2" class="d" pathLength="1" d="M320 840V740" stroke="#fff" stroke-width="8"/>
+<path id="a3" class="d" pathLength="1" d="M470 840V340" stroke="#8fd3ff" stroke-width="8"/>
+<g><circle id="a4" class="p" cx="470" cy="340" r="30" fill="none" stroke="#8fd3ff" stroke-width="6"/></g>
+</svg>

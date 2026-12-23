@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Animated fund of funds flow">
+<title>One large circle feeding three funds that each feed smaller dots, a fund of funds</title>
+<style>
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:26px;font-weight:500;letter-spacing:3px}
+.acc{fill:#ffc1a1;font-size:26px;font-weight:500;letter-spacing:3px}
+.sm{fill:#fff;font-size:30px;font-weight:400;letter-spacing:.3px}
+.num{fill:#ffc1a1;font-size:48px;font-weight:600}
+.hero{fill:#ffc1a1;font-size:90px;font-weight:600}
+.big{fill:#ffc1a1;font-size:150px;font-weight:600}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 2;stroke-dashoffset:1.03}
+.f,.d,.mv{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f{opacity:0}
+.mv{opacity:0}
+#a1{animation-name:ka1}
+#a2{animation-name:ka2}
+#a3{animation-name:ka3}
+#a4{animation-name:ka4}
+#a5{animation-name:ka5}
+#a6{animation-name:ka6}
+#a7{animation-name:ka7}
+#a8{animation-name:ka8}
+#a9{animation-name:ka9}
+#a10{animation-name:ka10}
+#a11{animation-name:ka11}
+#a12{animation-name:ka12}
+#a13{animation-name:ka13}
+#a14{animation-name:ka14}
+#a15{animation-name:ka15}
+#a16{animation-name:ka16}
+#a17{animation-name:ka17}
+#a18{animation-name:ka18}
+#a19{animation-name:ka19}
+#a20{animation-name:ka20;offset-path:path('M400 470C470 470 490 290 560 290H590');offset-rotate:0deg}
+#a21{animation-name:ka21;offset-path:path('M400 470C470 470 490 470 560 470H590');offset-rotate:0deg}
+#a22{animation-name:ka22;offset-path:path('M400 470C470 470 490 650 560 650H590');offset-rotate:0deg}
+@keyframes ka1{0%{stroke-dashoffset:1.03}2%{stroke-dashoffset:1.03}14%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka2{0%{stroke-dashoffset:1.03}14%{stroke-dashoffset:1.03}26%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka3{0%{stroke-dashoffset:1.03}24%{stroke-dashoffset:1.03}32%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka4{0%{stroke-dashoffset:1.03}36%{stroke-dashoffset:1.03}44%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka5{0%{stroke-dashoffset:1.03}46%{stroke-dashoffset:1.03}52%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka6{0%{stroke-dashoffset:1.03}38%{stroke-dashoffset:1.03}46%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka7{0%{stroke-dashoffset:1.03}48%{stroke-dashoffset:1.03}54%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka8{0%{stroke-dashoffset:1.03}18%{stroke-dashoffset:1.03}30%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka9{0%{stroke-dashoffset:1.03}28%{stroke-dashoffset:1.03}36%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka10{0%{stroke-dashoffset:1.03}39%{stroke-dashoffset:1.03}47%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka11{0%{stroke-dashoffset:1.03}49%{stroke-dashoffset:1.03}55%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka12{0%{stroke-dashoffset:1.03}41%{stroke-dashoffset:1.03}49%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka13{0%{stroke-dashoffset:1.03}51%{stroke-dashoffset:1.03}57%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka14{0%{stroke-dashoffset:1.03}22%{stroke-dashoffset:1.03}34%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka15{0%{stroke-dashoffset:1.03}32%{stroke-dashoffset:1.03}40%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka16{0%{stroke-dashoffset:1.03}42%{stroke-dashoffset:1.03}50%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka17{0%{stroke-dashoffset:1.03}52%{stroke-dashoffset:1.03}58%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka18{0%{stroke-dashoffset:1.03}44%{stroke-dashoffset:1.03}52%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka19{0%{stroke-dashoffset:1.03}54%{stroke-dashoffset:1.03}60%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1.03}100%{stroke-dashoffset:1.03}}@keyframes ka20{0%{opacity:0;offset-distance:0%}18%{opacity:0;offset-distance:0%}18.8%{opacity:1}69.2%{opacity:1}70%{opacity:0;offset-distance:100%}100%{opacity:0;offset-distance:100%}}@keyframes ka21{0%{opacity:0;offset-distance:0%}26%{opacity:0;offset-distance:0%}26.8%{opacity:1}69.2%{opacity:1}70%{opacity:0;offset-distance:100%}100%{opacity:0;offset-distance:100%}}@keyframes ka22{0%{opacity:0;offset-distance:0%}34%{opacity:0;offset-distance:0%}34.8%{opacity:1}69.2%{opacity:1}70%{opacity:0;offset-distance:100%}100%{opacity:0;offset-distance:100%}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.mv{opacity:0!important}.p{opacity:0!important}}
+</style>
+<circle id="a1" class="d" pathLength="1" cx="330" cy="470" r="70" stroke="#ffc1a1" stroke-width="7" stroke-opacity="1" />
+<path id="a2" class="d" pathLength="1" d="M400 470C470 470 490 290 560 290" stroke="#ffc1a1" stroke-width="5" stroke-opacity="0.8" />
+<circle id="a3" class="d" pathLength="1" cx="590" cy="290" r="30" stroke="#fff" stroke-width="7" stroke-opacity="1" />
+<path id="a4" class="d" pathLength="1" d="M620 290C660 290 670 254 710 254" stroke="#fff" stroke-width="5" stroke-opacity="0.6" />
+<circle id="a5" class="d" pathLength="1" cx="728" cy="254" r="14" stroke="#ffc1a1" stroke-width="6" stroke-opacity="1" />
+<path id="a6" class="d" pathLength="1" d="M620 290C660 290 670 326 710 326" stroke="#fff" stroke-width="5" stroke-opacity="0.6" />
+<circle id="a7" class="d" pathLength="1" cx="728" cy="326" r="14" stroke="#ffc1a1" stroke-width="6" stroke-opacity="1" />
+<path id="a8" class="d" pathLength="1" d="M400 470C470 470 490 470 560 470" stroke="#ffc1a1" stroke-width="5" stroke-opacity="0.8" />
+<circle id="a9" class="d" pathLength="1" cx="590" cy="470" r="30" stroke="#fff" stroke-width="7" stroke-opacity="1" />
+<path id="a10" class="d" pathLength="1" d="M620 470C660 470 670 434 710 434" stroke="#fff" stroke-width="5" stroke-opacity="0.6" />
+<circle id="a11" class="d" pathLength="1" cx="728" cy="434" r="14" stroke="#ffc1a1" stroke-width="6" stroke-opacity="1" />
+<path id="a12" class="d" pathLength="1" d="M620 470C660 470 670 506 710 506" stroke="#fff" stroke-width="5" stroke-opacity="0.6" />
+<circle id="a13" class="d" pathLength="1" cx="728" cy="506" r="14" stroke="#ffc1a1" stroke-width="6" stroke-opacity="1" />
+<path id="a14" class="d" pathLength="1" d="M400 470C470 470 490 650 560 650" stroke="#ffc1a1" stroke-width="5" stroke-opacity="0.8" />
+<circle id="a15" class="d" pathLength="1" cx="590" cy="650" r="30" stroke="#fff" stroke-width="7" stroke-opacity="1" />
+<path id="a16" class="d" pathLength="1" d="M620 650C660 650 670 614 710 614" stroke="#fff" stroke-width="5" stroke-opacity="0.6" />
+<circle id="a17" class="d" pathLength="1" cx="728" cy="614" r="14" stroke="#ffc1a1" stroke-width="6" stroke-opacity="1" />
+<path id="a18" class="d" pathLength="1" d="M620 650C660 650 670 686 710 686" stroke="#fff" stroke-width="5" stroke-opacity="0.6" />
+<circle id="a19" class="d" pathLength="1" cx="728" cy="686" r="14" stroke="#ffc1a1" stroke-width="6" stroke-opacity="1" />
+<circle id="a20" class="mv" cx="0" cy="0" r="10" fill="#ffc1a1"/>
+<circle id="a21" class="mv" cx="0" cy="0" r="10" fill="#ffc1a1"/>
+<circle id="a22" class="mv" cx="0" cy="0" r="10" fill="#ffc1a1"/>
+</svg>

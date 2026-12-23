@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Four horizontal bars of different lengths growing from a common baseline">
+<title>AI search terms growing fastest: artificial intelligence up 347%, ai agents for business up 210%, generative engine optimization (GEO) up 84% in the US</title>
+<style>:root{--t:12s}
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:26px;font-weight:500;letter-spacing:3.1px}
+.b{fill:#fff;font-size:30px;font-weight:500}
+.ac{fill:#c9b8ff}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f{opacity:0;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.tr{opacity:0;animation-duration:var(--t);animation-iteration-count:infinite}
+@keyframes g3_16{0%{transform:scaleX(0)}3%{transform:scaleX(0)}19%{transform:scaleX(1)}93%{transform:scaleX(1)}98%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+@keyframes g12_16{0%{transform:scaleX(0)}12%{transform:scaleX(0)}28%{transform:scaleX(1)}93%{transform:scaleX(1)}98%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+@keyframes g21_16{0%{transform:scaleX(0)}21%{transform:scaleX(0)}37%{transform:scaleX(1)}93%{transform:scaleX(1)}98%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+@keyframes g30_16{0%{transform:scaleX(0)}30%{transform:scaleX(0)}46%{transform:scaleX(1)}93%{transform:scaleX(1)}98%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+@keyframes pt3{0%{opacity:0;transform:scale(1)}42%{opacity:0;transform:scale(1)}43%{opacity:.9;transform:scale(1)}62%{opacity:0;transform:scale(2.0)}100%{opacity:0;transform:scale(2.0)}}
+@keyframes f3_93{0%{opacity:0}3%{opacity:0}7%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.tr{opacity:0!important}}</style>
+<g class="f" style="animation-name:f3_93"><rect x="1050" y="636" width="402" height="244" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><rect x="1086" y="664" width="330" height="26" rx="13" fill="#c9b8ff" fill-opacity="1" style="transform-box:fill-box;transform-origin:left center;animation:g3_16 var(--t) cubic-bezier(.65,0,.35,1) infinite"/><rect x="1086" y="716" width="200" height="26" rx="13" fill="#fff" fill-opacity="0.9" style="transform-box:fill-box;transform-origin:left center;animation:g12_16 var(--t) cubic-bezier(.65,0,.35,1) infinite"/><rect x="1086" y="768" width="80" height="26" rx="13" fill="#fff" fill-opacity="0.9" style="transform-box:fill-box;transform-origin:left center;animation:g21_16 var(--t) cubic-bezier(.65,0,.35,1) infinite"/><rect x="1086" y="820" width="58" height="26" rx="13" fill="#fff" fill-opacity="0.9" style="transform-box:fill-box;transform-origin:left center;animation:g30_16 var(--t) cubic-bezier(.65,0,.35,1) infinite"/><circle cx="1416" cy="677" r="16" fill="none" stroke="#c9b8ff" stroke-width="5" class="tr" style="animation-name:pt3;transform-box:fill-box;transform-origin:center;animation-timing-function:ease-out"/></g>
+</svg>

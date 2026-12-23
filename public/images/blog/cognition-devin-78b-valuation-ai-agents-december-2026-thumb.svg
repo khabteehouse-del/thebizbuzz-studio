@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Three rising bars, the last in accent colour, with the headline number $78B">
+<title>Cognition: three rising bars ending at $78B</title>
+<style>
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif}
+.t{paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:26px;font-weight:600;letter-spacing:3.1px}
+.sm{fill:#fff;fill-opacity:.95;font-size:30px;font-weight:500;letter-spacing:.2px}
+.ac{fill:#ffb4c8}
+.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+.d,.f,.tr{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
+.f,.tr{opacity:0}
+.pu,.tr{transform-box:fill-box;transform-origin:center}
+#b0{animation-name:k_b0}
+#b1{animation-name:k_b1}
+#b2{animation-name:k_b2}
+#num{animation-name:k_num}
+#dt{animation-name:k_dt}
+@keyframes k_b0{0%{stroke-dashoffset:1}8%{stroke-dashoffset:1}26%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_b1{0%{stroke-dashoffset:1}24%{stroke-dashoffset:1}42%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_b2{0%{stroke-dashoffset:1}40%{stroke-dashoffset:1}58%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_num{0%{opacity:0}58%{opacity:0}68%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_dt{0%{opacity:0;transform:translate(0px,0px)}8%{opacity:0;transform:translate(0px,0px)}8.8%{opacity:1;transform:translate(0px,0px)}58%{opacity:1;transform:translate(260px,-440px)}59.2%{opacity:0;transform:translate(260px,-440px)}100%{opacity:0;transform:translate(260px,-440px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.tr{opacity:0!important}}
+</style>
+<rect id="b0" class="d" pathLength="1" x="995" y="713" width="90" height="147" rx="10" stroke="#fff" stroke-width="6" stroke-opacity="1" fill="#fff" fill-opacity="0.12"/>
+<rect id="b1" class="d" pathLength="1" x="1125" y="590" width="90" height="270" rx="10" stroke="#fff" stroke-width="6" stroke-opacity="1" fill="#fff" fill-opacity="0.12"/>
+<rect id="b2" class="d" pathLength="1" x="1255" y="420" width="90" height="440" rx="10" stroke="#ffb4c8" stroke-width="6" stroke-opacity="1" fill="#ffb4c8" fill-opacity="0.12"/>
+
+<g id="num" class="f"><rect x="1030" y="190" width="390" height="170" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text class="t" x="1225" y="327" text-anchor="middle" style="fill:#ffb4c8;font-size:130px;font-weight:700">$78B</text></g>
+<circle id="dt" class="tr" cx="1040" cy="860" r="12" fill="#ffb4c8"/>
+</svg>

@@ -1,57 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Three thin bars compare about $6.36 billion stolen, about $2.7 billion frozen and about $2.4 billion still held by the attacker, per TRM Labs">
-<title>Stolen versus frozen: Binance hack figures from TRM Labs</title>
-<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(420 470) scale(330 300)"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Three bars compare about $6.36 billion stolen, about $2.7 billion frozen and about $2.4 billion still held by the attacker, per TRM Labs">
+<title>Binance hack: stolen, frozen and still held, TRM Labs estimates</title>
 <style>
 :root{--t:12s}
 text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
-.lab{fill:#fff;font-size:13px;font-weight:500;letter-spacing:3.2px}
-.sm{fill:#fff;fill-opacity:.9;font-size:13px;letter-spacing:.4px}
-.big{fill:#fff;font-size:20px;font-weight:300;letter-spacing:.6px}
+.lab{fill:#fff;font-size:26px;font-weight:500;letter-spacing:3.1px}
+.val{fill:#fff;font-size:30px;font-weight:400;letter-spacing:.2px}
+.key{fill:#fff;font-size:48px;font-weight:300;letter-spacing:.3px}
+.hero{fill:#fff;font-size:90px;font-weight:300;letter-spacing:-.5px}
 .acc{fill:#8fd3ff}
-.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
-.f,.tr{animation-duration:var(--t);animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.65,0,.35,1)}
-.f{opacity:0}
-.w{stroke:#fff;stroke-opacity:.9}.c{stroke:#8fd3ff}
-.tr{animation-duration:var(--t)}
+.d,.sw{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.d{stroke-dasharray:1;stroke-dashoffset:1}
+.sw{stroke-dasharray:.18 1}
+.f,.d,.sw,.p{animation-duration:var(--t);animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.65,0,.35,1)}
+.f,.p{opacity:0}
+.sw{opacity:0}
 #a1{animation-name:ka1}
 #a2{animation-name:ka2}
-#a3{animation-name:ka3;stroke-width:1}
+#a3{animation-name:ka3}
 #a4{animation-name:ka4}
 #a5{animation-name:ka5}
-#a6{animation-name:ka6;stroke-width:2.4}
-#a7{animation-name:ka7;stroke-width:1}
-#a8{animation-name:ka8}
-#a9{animation-name:ka9}
-#a10{animation-name:ka10;stroke-width:2.4}
-#a11{animation-name:ka11;stroke-width:1}
-#a12{animation-name:ka12}
-#a13{animation-name:ka13}
-#a14{animation-name:ka14;stroke-width:2.4}
-#a15{animation-name:ka15;stroke-width:1}
-#a16{animation-name:ka16}
-#a17{animation-name:ka17}
-#a18{animation-name:ka18;stroke-width:1}
-#a19{animation-name:ka19}
-@keyframes ka1{0%{opacity:0}0%{opacity:0}6%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka2{0%{opacity:0}2%{opacity:0}8%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka3{0%{stroke-dashoffset:1}2%{stroke-dashoffset:1}9%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka4{0%{opacity:0}9%{opacity:0}16%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka5{0%{opacity:0}12%{opacity:0}19%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka6{0%{stroke-dashoffset:1}13%{stroke-dashoffset:1}30%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka7{0%{stroke-dashoffset:1}13%{stroke-dashoffset:1}20%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka8{0%{opacity:0}29%{opacity:0}36%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka9{0%{opacity:0}32%{opacity:0}39%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka10{0%{stroke-dashoffset:1}33%{stroke-dashoffset:1}50%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka11{0%{stroke-dashoffset:1}33%{stroke-dashoffset:1}40%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka12{0%{opacity:0}49%{opacity:0}56%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka13{0%{opacity:0}52%{opacity:0}59%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka14{0%{stroke-dashoffset:1}53%{stroke-dashoffset:1}68%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka15{0%{stroke-dashoffset:1}53%{stroke-dashoffset:1}60%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka16{0%{opacity:0}42%{opacity:0}50%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka17{0%{opacity:0}44%{opacity:0}52%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka18{0%{stroke-dashoffset:1}66%{stroke-dashoffset:1}72%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka19{0%{opacity:0}68%{opacity:0}74%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}#a1{opacity:1!important}#a2{opacity:1!important}#a3{stroke-dashoffset:0!important}#a4{opacity:1!important}#a5{opacity:1!important}#a6{stroke-dashoffset:0!important}#a7{stroke-dashoffset:0!important}#a8{opacity:1!important}#a9{opacity:1!important}#a10{stroke-dashoffset:0!important}#a11{stroke-dashoffset:0!important}#a12{opacity:1!important}#a13{opacity:1!important}#a14{stroke-dashoffset:0!important}#a15{stroke-dashoffset:0!important}#a16{opacity:1!important}#a17{opacity:1!important}#a18{stroke-dashoffset:0!important}#a19{opacity:1!important}}
+#a6{animation-name:ka6}
+#a7{animation-name:ka7}
+@keyframes ka1{0%{opacity:0}0%{opacity:0}6%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka2{0%{opacity:0}12%{opacity:0}19%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka3{0%{stroke-dashoffset:1}16%{stroke-dashoffset:1}32%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka4{0%{opacity:0}32%{opacity:0}39%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka5{0%{stroke-dashoffset:1}36%{stroke-dashoffset:1}52%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes ka6{0%{opacity:0}52%{opacity:0}59%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes ka7{0%{stroke-dashoffset:1}56%{stroke-dashoffset:1}72%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}#a1{opacity:1!important}#a2{opacity:1!important}#a3{stroke-dashoffset:0!important}#a4{opacity:1!important}#a5{stroke-dashoffset:0!important}#a6{opacity:1!important}#a7{stroke-dashoffset:0!important}}
 </style>
-<g id="a1" class="f"><rect x="60" y="150" width="720" height="620" fill="url(#sc)"/></g>
-<g id="a2" class="f"><text x="240" y="268" class="lab">TRM LABS ESTIMATES, 29 OCT 2026</text></g>
-<path id="a3" class="d w" pathLength="1" d="M240 284H560"/>
-<g id="a4" class="f"><text x="240" y="330" class="lab">TOTAL STOLEN, TEN CHAINS</text></g>
-<g id="a5" class="f"><text x="240" y="358" class="big">about $6.36 billion</text></g>
-<path id="a6" class="d c" pathLength="1" d="M240 376 H580"/>
-<path id="a7" class="d w" pathLength="1" d="M240 370 V382 M580 370 V382"/>
-<g id="a8" class="f"><text x="240" y="430" class="lab">FROZEN, EARLY OCT 30 UTC</text></g>
-<g id="a9" class="f"><text x="240" y="458" class="big">about $2.7 billion</text></g>
-<path id="a10" class="d w" pathLength="1" d="M240 476 H384"/>
-<path id="a11" class="d w" pathLength="1" d="M240 470 V482 M384 470 V482"/>
-<g id="a12" class="f"><text x="240" y="548" class="lab">STILL HELD BY ATTACKER</text></g>
-<g id="a13" class="f"><text x="240" y="576" class="big">about $2.4 billion</text></g>
-<path id="a14" class="d c" pathLength="1" d="M240 594 H368"/>
-<path id="a15" class="d w" pathLength="1" d="M240 588 V600 M368 588 V600"/>
-<g id="a16" class="f"><text x="405" y="478" class="sm">1.77 billion USDT (Tether)</text></g>
-<g id="a17" class="f"><text x="405" y="497" class="sm">825 million USDC (Circle)</text></g>
-<path id="a18" class="d w" pathLength="1" d="M240 640H560"/>
-<g id="a19" class="f"><text x="240" y="666" class="sm">Most taken in about 20 minutes from 20:05 UTC</text></g>
+<g id="a1" class="f"><rect x="80" y="110" width="500" height="80" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text x="104" y="161" class="lab">TRM LABS ESTIMATES</text></g>
+<g id="a2" class="f"><rect x="80" y="204" width="500" height="140" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text x="104" y="248" class="lab">STOLEN</text><text x="104" y="304" class="key"><tspan class="val" style="font-size:30px;font-weight:400">about </tspan>$6.36 billion</text></g>
+<path id="a3" class="d" pathLength="1" d="M104 324H524" stroke="#fff" stroke-width="3"/>
+<g id="a4" class="f"><rect x="80" y="358" width="500" height="140" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text x="104" y="402" class="lab">FROZEN</text><text x="104" y="458" class="key"><tspan class="val" style="font-size:30px;font-weight:400">about </tspan>$2.7 billion</text></g>
+<path id="a5" class="d" pathLength="1" d="M104 478H282" stroke="#8fd3ff" stroke-width="3"/>
+<g id="a6" class="f"><rect x="80" y="512" width="500" height="140" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text x="104" y="556" class="lab">HELD BY ATTACKER</text><text x="104" y="612" class="key"><tspan class="val" style="font-size:30px;font-weight:400">about </tspan>$2.4 billion</text></g>
+<path id="a7" class="d" pathLength="1" d="M104 632H262" stroke="#8fd3ff" stroke-width="3"/>
 </svg>

@@ -1,87 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A thin checklist of ChatGPTforce features: four listed as live and voice in Slackbot coming in early 2027"><style>.gp0{animation:gp0 12s linear infinite}@keyframes gp0{0.00%{opacity:0.00}2.08%{opacity:0.00}4.17%{opacity:0.00}6.25%{opacity:0.23}8.33%{opacity:0.92}10.42%{opacity:1.00}12.50%{opacity:1.00}14.58%{opacity:1.00}16.67%{opacity:1.00}18.75%{opacity:1.00}20.83%{opacity:1.00}22.92%{opacity:1.00}25.00%{opacity:1.00}27.08%{opacity:1.00}29.17%{opacity:1.00}31.25%{opacity:1.00}33.33%{opacity:1.00}35.42%{opacity:1.00}37.50%{opacity:1.00}39.58%{opacity:1.00}41.67%{opacity:1.00}43.75%{opacity:1.00}45.83%{opacity:1.00}47.92%{opacity:1.00}50.00%{opacity:1.00}52.08%{opacity:1.00}54.17%{opacity:1.00}56.25%{opacity:1.00}58.33%{opacity:1.00}60.42%{opacity:1.00}62.50%{opacity:1.00}64.58%{opacity:1.00}66.67%{opacity:1.00}68.75%{opacity:1.00}70.83%{opacity:1.00}72.92%{opacity:1.00}75.00%{opacity:1.00}77.08%{opacity:1.00}79.17%{opacity:1.00}81.25%{opacity:1.00}83.33%{opacity:1.00}85.42%{opacity:1.00}87.50%{opacity:1.00}89.58%{opacity:1.00}91.67%{opacity:1.00}93.75%{opacity:1.00}95.83%{opacity:0.83}97.92%{opacity:0.00}100.00%{opacity:0.00}}@media (prefers-reduced-motion:reduce){.gpanel{animation:none!important;opacity:1!important}}</style><rect class="gpanel gp0" x="558" y="46" width="402" height="195" rx="12" fill="#05080f" fill-opacity=".55" stroke="#fff" stroke-opacity=".22" stroke-width="1"/>
-<title>ChatGPTforce availability checklist: Salesforce plugin, Tableau plugin, MuleSoft bridge and advertiser features are live; voice in Slackbot is coming in early 2027</title>
-<defs><radialGradient id="g5" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(830 165) scale(330 125)"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset=".65" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A short checklist: Salesforce plugin live, Tableau plugin live, voice in Slackbot early 2027">
+<title>ChatGPTforce, December 2: Salesforce plugin and Tableau plugin are live, voice in Slackbot is coming in early 2027</title>
 <style>
-text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
-.lab{fill:#fff;font-size:12px;font-weight:500;letter-spacing:3px}
-.sm{fill:#fff;fill-opacity:.92;font-size:13px;font-weight:400;letter-spacing:.4px}
-.big{fill:#fff;font-size:20px;font-weight:500;letter-spacing:.5px}
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif}
+.t{paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
+.lab{fill:#fff;font-size:26px;font-weight:600;letter-spacing:3.1px}
+.sm{fill:#fff;fill-opacity:.95;font-size:30px;font-weight:500;letter-spacing:.2px}
 .ac{fill:#ffb4c8}
 .d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
 .d,.f,.tr{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
-.f{opacity:0}
-#sc_g5{animation-name:k_sc_g5}
+.f,.tr{opacity:0}
+.pu,.tr{transform-box:fill-box;transform-origin:center}
 #h{animation-name:k_h}
-#hl{animation-name:k_hl}
-#rail{animation-name:k_rail}
-#dt{animation-name:k_dt}
-#c0{animation-name:k_c0}
-#k0{animation-name:k_k0}
+#ck0{animation-name:k_ck0}
 #l0{animation-name:k_l0}
 #s0{animation-name:k_s0}
-#c1{animation-name:k_c1}
-#k1{animation-name:k_k1}
+#ck1{animation-name:k_ck1}
 #l1{animation-name:k_l1}
 #s1{animation-name:k_s1}
-#c2{animation-name:k_c2}
-#k2{animation-name:k_k2}
+#ck2{animation-name:k_ck2}
 #l2{animation-name:k_l2}
 #s2{animation-name:k_s2}
-#c3{animation-name:k_c3}
-#k3{animation-name:k_k3}
-#l3{animation-name:k_l3}
-#s3{animation-name:k_s3}
-#c4{animation-name:k_c4}
-#l4{animation-name:k_l4}
-#s4{animation-name:k_s4}
-@keyframes k_sc_g5{0%{opacity:0}0%{opacity:0}6%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes k_h{0%{opacity:0}6%{opacity:0}12%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes k_hl{0%{stroke-dashoffset:1}8%{stroke-dashoffset:1}16%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes k_rail{0%{stroke-dashoffset:1}12%{stroke-dashoffset:1}62%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes k_dt{0%{opacity:0;transform:translate(0px,0px)}12%{opacity:0;transform:translate(0px,0px)}13%{opacity:1;transform:translate(0px,0px)}62%{opacity:1;transform:translate(0px,88px)}64%{opacity:0;transform:translate(0px,88px)}100%{opacity:0;transform:translate(0px,88px)}}
-@keyframes k_c0{0%{stroke-dashoffset:1}12%{stroke-dashoffset:1}17%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes k_k0{0%{stroke-dashoffset:1}15%{stroke-dashoffset:1}19%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes k_l0{0%{opacity:0}14%{opacity:0}19%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes k_s0{0%{opacity:0}18%{opacity:0}22%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes k_c1{0%{stroke-dashoffset:1}24%{stroke-dashoffset:1}29%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes k_k1{0%{stroke-dashoffset:1}27%{stroke-dashoffset:1}31%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes k_l1{0%{opacity:0}26%{opacity:0}31%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes k_s1{0%{opacity:0}30%{opacity:0}34%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes k_c2{0%{stroke-dashoffset:1}36%{stroke-dashoffset:1}41%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes k_k2{0%{stroke-dashoffset:1}39%{stroke-dashoffset:1}43%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes k_l2{0%{opacity:0}38%{opacity:0}43%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes k_s2{0%{opacity:0}42%{opacity:0}46%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes k_c3{0%{stroke-dashoffset:1}48%{stroke-dashoffset:1}53%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes k_k3{0%{stroke-dashoffset:1}51%{stroke-dashoffset:1}55%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes k_l3{0%{opacity:0}50%{opacity:0}55%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes k_s3{0%{opacity:0}54%{opacity:0}58%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes k_c4{0%{stroke-dashoffset:1}60%{stroke-dashoffset:1}65%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes k_l4{0%{opacity:0}62%{opacity:0}67%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes k_s4{0%{opacity:0}66%{opacity:0}70%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+#pl{animation-name:k_pl}
+#card{animation-name:k_card}
+@keyframes k_h{0%{opacity:0}4%{opacity:0}9%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_ck0{0%{stroke-dashoffset:1}14%{stroke-dashoffset:1}20%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_l0{0%{opacity:0}16%{opacity:0}23%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_s0{0%{opacity:0}20%{opacity:0}27%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_ck1{0%{stroke-dashoffset:1}30%{stroke-dashoffset:1}36%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_l1{0%{opacity:0}32%{opacity:0}39%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_s1{0%{opacity:0}36%{opacity:0}43%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_ck2{0%{stroke-dashoffset:1}46%{stroke-dashoffset:1}52%{stroke-dashoffset:0}92%{stroke-dashoffset:0}97%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes k_l2{0%{opacity:0}48%{opacity:0}55%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_s2{0%{opacity:0}52%{opacity:0}59%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes k_pl{0%{opacity:0;transform:scale(1)}60%{opacity:.9;transform:scale(1)}68%{opacity:0;transform:scale(1.9)}68%{opacity:.9;transform:scale(1)}68.01%{opacity:0;transform:scale(1)}76%{opacity:0;transform:scale(1.9)}76%{opacity:.9;transform:scale(1)}76.01%{opacity:0;transform:scale(1)}84%{opacity:0;transform:scale(1.9)}84.01%{opacity:0;transform:scale(1)}100%{opacity:0;transform:scale(1)}}
+@keyframes k_card{0%{opacity:0}4%{opacity:0}8%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.tr{opacity:0!important}}
 </style>
-<rect id="sc_g5" class="f" width="1672" height="941" fill="url(#g5)"/>
-<text id="h" class="f lab" x="580" y="80" style="">CHATGPTFORCE, DEC 2, 2026</text>
-<path id="hl" class="d " pathLength="1" d="M580 92H1080" stroke="#fff" stroke-width="1" stroke-opacity="0.3"/>
-<path id="rail" class="d " pathLength="1" d="M592 120V208" stroke="#fff" stroke-width="1" stroke-opacity="0.3"/>
-<circle id="dt" class="tr" cx="592" cy="120" r="2.8" fill="#ffb4c8" opacity="0"/>
-<circle id="c0" class="d" pathLength="1" cx="592" cy="112" r="7" stroke="#fff" stroke-width="1.3" stroke-opacity="0.9" transform="rotate(-90 592 112)"/>
-<path id="k0" class="d " pathLength="1" d="M588.6 112L591.2 114.8L596.2 109.2" stroke="#ffb4c8" stroke-width="2" stroke-opacity="0.9"/>
-<text id="l0" class="f sm" x="612" y="116" style="">Salesforce plugin</text>
-<text id="s0" class="f lab ac" x="840" y="116" style="font-size:11.5px">LIVE</text>
-<circle id="c1" class="d" pathLength="1" cx="592" cy="137" r="7" stroke="#fff" stroke-width="1.3" stroke-opacity="0.9" transform="rotate(-90 592 137)"/>
-<path id="k1" class="d " pathLength="1" d="M588.6 137L591.2 139.8L596.2 134.2" stroke="#ffb4c8" stroke-width="2" stroke-opacity="0.9"/>
-<text id="l1" class="f sm" x="612" y="141" style="">Tableau plugin</text>
-<text id="s1" class="f lab ac" x="840" y="141" style="font-size:11.5px">LIVE</text>
-<circle id="c2" class="d" pathLength="1" cx="592" cy="162" r="7" stroke="#fff" stroke-width="1.3" stroke-opacity="0.9" transform="rotate(-90 592 162)"/>
-<path id="k2" class="d " pathLength="1" d="M588.6 162L591.2 164.8L596.2 159.2" stroke="#ffb4c8" stroke-width="2" stroke-opacity="0.9"/>
-<text id="l2" class="f sm" x="612" y="166" style="">MuleSoft MCP Bridge</text>
-<text id="s2" class="f lab ac" x="840" y="166" style="font-size:11.5px">LIVE</text>
-<circle id="c3" class="d" pathLength="1" cx="592" cy="187" r="7" stroke="#fff" stroke-width="1.3" stroke-opacity="0.9" transform="rotate(-90 592 187)"/>
-<path id="k3" class="d " pathLength="1" d="M588.6 187L591.2 189.8L596.2 184.2" stroke="#ffb4c8" stroke-width="2" stroke-opacity="0.9"/>
-<text id="l3" class="f sm" x="612" y="191" style="">Advertiser features</text>
-<text id="s3" class="f lab ac" x="840" y="191" style="font-size:11.5px">LIVE</text>
-<circle id="c4" class="d" pathLength="1" cx="592" cy="212" r="7" stroke="#ffb4c8" stroke-width="1.3" stroke-opacity="0.9" transform="rotate(-90 592 212)"/>
-<text id="l4" class="f sm" x="612" y="216" style="">Voice in Slackbot</text>
-<text id="s4" class="f lab ac" x="840" y="216" style="font-size:11.5px">EARLY 2027</text>
+<g id="card" class="f"><rect x="548" y="60" width="592" height="246" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text id="h" class="f t lab" x="576" y="108">CHATGPTFORCE, DEC 2</text><path id="ck0" class="d" pathLength="1" d="M576 154L584 163L600 142" stroke="#ffb4c8" stroke-width="3" stroke-opacity="1" fill="none"/><text id="l0" class="f t sm" x="624" y="166">Salesforce plugin</text><text id="s0" class="f t lab ac" x="1114" y="166" text-anchor="end">LIVE</text><path id="ck1" class="d" pathLength="1" d="M576 206L584 215L600 194" stroke="#ffb4c8" stroke-width="3" stroke-opacity="1" fill="none"/><text id="l1" class="f t sm" x="624" y="218">Tableau plugin</text><text id="s1" class="f t lab ac" x="1114" y="218" text-anchor="end">LIVE</text><circle id="ck2" class="d" pathLength="1" cx="589" cy="258" r="12" stroke="#fff" stroke-width="3" stroke-opacity="0.9" fill="none"/><text id="l2" class="f t sm" x="624" y="270">Voice in Slackbot</text><text id="s2" class="f t lab" x="1114" y="270" text-anchor="end" style="letter-spacing:2.4px">EARLY 2027</text><circle id="pl" class="tr pu" cx="589" cy="258" r="12" fill="none" stroke="#fff" stroke-width="3"/></g>
 </svg>

@@ -1,49 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Blocked for outside agents: Chase login, sending money or paying bills, and shopping with Chase card numbers since November 13. Still works: seeing balance and transactions through a read-only data link such as Plaid"><style>.gp0{animation:gp0 12s linear infinite}@keyframes gp0{0.00%{opacity:0.00}2.08%{opacity:0.37}4.17%{opacity:0.93}6.25%{opacity:1.00}8.33%{opacity:1.00}10.42%{opacity:1.00}12.50%{opacity:1.00}14.58%{opacity:1.00}16.67%{opacity:1.00}18.75%{opacity:1.00}20.83%{opacity:1.00}22.92%{opacity:1.00}25.00%{opacity:1.00}27.08%{opacity:1.00}29.17%{opacity:1.00}31.25%{opacity:1.00}33.33%{opacity:1.00}35.42%{opacity:1.00}37.50%{opacity:1.00}39.58%{opacity:1.00}41.67%{opacity:1.00}43.75%{opacity:1.00}45.83%{opacity:1.00}47.92%{opacity:1.00}50.00%{opacity:1.00}52.08%{opacity:1.00}54.17%{opacity:1.00}56.25%{opacity:1.00}58.33%{opacity:1.00}60.42%{opacity:1.00}62.50%{opacity:1.00}64.58%{opacity:1.00}66.67%{opacity:1.00}68.75%{opacity:1.00}70.83%{opacity:1.00}72.92%{opacity:1.00}75.00%{opacity:1.00}77.08%{opacity:1.00}79.17%{opacity:1.00}81.25%{opacity:1.00}83.33%{opacity:1.00}85.42%{opacity:1.00}87.50%{opacity:1.00}89.58%{opacity:1.00}91.67%{opacity:1.00}93.75%{opacity:1.00}95.83%{opacity:0.98}97.92%{opacity:0.32}100.00%{opacity:0.00}}@media (prefers-reduced-motion:reduce){.gpanel{animation:none!important;opacity:1!important}}</style><rect class="gpanel gp0" x="684" y="46" width="379" height="375" rx="12" fill="#05080f" fill-opacity=".55" stroke="#fff" stroke-opacity=".22" stroke-width="1"/>
-<title>JPMorgan and outside AI agents: what is blocked and what still works</title>
-<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(880 235) scale(330 190)"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset=".7" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
-<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
-.lab{fill:#fff;font-size:12.5px;font-weight:600;letter-spacing:3px}
-.sm{fill:#fff;fill-opacity:.95;font-size:13px;font-weight:500;letter-spacing:.4px}
-.acc{fill:#ffd28a;font-size:13px;font-weight:600;letter-spacing:2.4px}
-.big{fill:#ffd28a;font-size:20px;font-weight:500;letter-spacing:.5px}
-.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
-.f{opacity:0;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
-.mv{transform-box:fill-box}
-#f1{animation-name:kf1}
-#f2{animation-name:kf2}
-#d3{animation-name:kd3;stroke-width:1;stroke:#fff;stroke-opacity:0.6}
-#f4{animation-name:kf4}
-#d5{animation-name:kd5;stroke-width:1.6;stroke:#ffd28a;stroke-opacity:1}
-#f6{animation-name:kf6}
-#d7{animation-name:kd7;stroke-width:1.6;stroke:#ffd28a;stroke-opacity:1}
-#f8{animation-name:kf8}
-#d9{animation-name:kd9;stroke-width:1.6;stroke:#ffd28a;stroke-opacity:1}
-#f10{animation-name:kf10}
-#f11{animation-name:kf11}
-#d12{animation-name:kd12;stroke-width:1;stroke:#fff;stroke-opacity:0.4}
-#f13{animation-name:kf13}
-#d14{animation-name:kd14;stroke-width:1.8;stroke:#ffd28a;stroke-opacity:1}
-#f15{animation-name:kf15}
-#f16{animation-name:kf16}
-#f17{animation-name:kf17}
-@keyframes kf1{0%{opacity:0}1%{opacity:0}8%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf2{0%{opacity:0}1%{opacity:0}8%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd3{0%{stroke-dashoffset:1}4%{stroke-dashoffset:1}14%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf4{0%{opacity:0}8%{opacity:0}16%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd5{0%{stroke-dashoffset:1}14%{stroke-dashoffset:1}19%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf6{0%{opacity:0}16%{opacity:0}22%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd7{0%{stroke-dashoffset:1}21%{stroke-dashoffset:1}26%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf8{0%{opacity:0}23%{opacity:0}29%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd9{0%{stroke-dashoffset:1}28%{stroke-dashoffset:1}33%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf10{0%{opacity:0}30%{opacity:0}36%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf11{0%{opacity:0}33%{opacity:0}39%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd12{0%{stroke-dashoffset:1}30%{stroke-dashoffset:1}40%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf13{0%{opacity:0}32%{opacity:0}40%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd14{0%{stroke-dashoffset:1}42%{stroke-dashoffset:1}47%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf15{0%{opacity:0}44%{opacity:0}50%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf16{0%{opacity:0}47%{opacity:0}53%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf17{0%{opacity:0}49%{opacity:0}55%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.mv,.tr{opacity:0!important}}</style>
-
-<g id="f1" class="f " ><ellipse cx="880" cy="235" rx="330" ry="190" fill="url(#sc)"/></g>
-<g id="f2" class="f " ><text x="880" y="80" class="lab" text-anchor="middle" >JPMORGAN AND OUTSIDE AI AGENTS</text></g>
-<path id="d3" class="d" pathLength="1" d="M700 98H1060" />
-<g id="f4" class="f " ><text x="706" y="134" class="acc" text-anchor="start" >BLOCKED</text></g>
-<path id="d5" class="d" pathLength="1" d="M706 158l10 10M716 158l-10 10" />
-<g id="f6" class="f " ><text x="734" y="168" class="sm" text-anchor="start" >Chase login</text></g>
-<path id="d7" class="d" pathLength="1" d="M706 194l10 10M716 194l-10 10" />
-<g id="f8" class="f " ><text x="734" y="204" class="sm" text-anchor="start" >Send money or pay bills</text></g>
-<path id="d9" class="d" pathLength="1" d="M706 230l10 10M716 230l-10 10" />
-<g id="f10" class="f " ><text x="734" y="240" class="sm" text-anchor="start" >Shop with Chase card numbers</text></g>
-<g id="f11" class="f " ><text x="734" y="260" class="sm" text-anchor="start" style="font-size:11px;letter-spacing:2px;fill-opacity:.85">SINCE NOVEMBER 13</text></g>
-<path id="d12" class="d" pathLength="1" d="M706 290H1050" />
-<g id="f13" class="f " ><text x="706" y="324" class="acc" text-anchor="start" >STILL WORKS</text></g>
-<path id="d14" class="d" pathLength="1" d="M706 356l5 6l10 -12" />
-<g id="f15" class="f " ><text x="734" y="358" class="sm" text-anchor="start" >See balance and transactions</text></g>
-<g id="f16" class="f " ><text x="734" y="378" class="sm" text-anchor="start" style="font-size:11px;letter-spacing:2px;fill-opacity:.85">VIA APPROVED DATA LINK, E.G. PLAID</text></g>
-<g id="f17" class="f " ><text x="734" y="396" class="sm" text-anchor="start" style="font-size:11px;letter-spacing:2px;fill-opacity:.85">READ-ONLY</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Outside AI agents at Chase are blocked from login, sending money or paying bills and card shopping; balance and transactions stay readable">
+<title>JPMorgan Chase and outside AI agents: login, payments and card shopping blocked, balance and transactions still readable</title>
+<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round;fill:#fff}.lab{font-size:26px;font-weight:600;letter-spacing:3px}.b{font-size:30px;font-weight:500;letter-spacing:.2px}.ac{fill:#ffd28a}.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dashoffset:1;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}.f{opacity:0;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}@keyframes kf2_7{0%{opacity:0}2%{opacity:0}7%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf6_10{0%{opacity:0}6%{opacity:0}10%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf9_13{0%{opacity:0}9%{opacity:0}13%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf12_16{0%{opacity:0}12%{opacity:0}16%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf24_30{0%{opacity:0}24%{opacity:0}30%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.tr{opacity:0!important}}</style>
+<g class="f" style="animation-name:kf2_7"><rect x="625" y="60" width="480" height="204" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text x="649" y="104" class="lab" text-anchor="start">OUTSIDE AGENTS BLOCKED</text></g>
+<g class="f" style="animation-name:kf6_10"><path d="M652 131L670 149M670 131L652 149" fill="none" stroke="#ffd28a" stroke-width="3" stroke-linecap="round"/><text x="691" y="150" class="b" text-anchor="start">Chase login</text></g>
+<g class="f" style="animation-name:kf9_13"><path d="M652 173L670 191M670 173L652 191" fill="none" stroke="#ffd28a" stroke-width="3" stroke-linecap="round"/><text x="691" y="192" class="b" text-anchor="start">Send money, pay bills</text></g>
+<g class="f" style="animation-name:kf12_16"><path d="M652 215L670 233M670 215L652 233" fill="none" stroke="#ffd28a" stroke-width="3" stroke-linecap="round"/><text x="691" y="234" class="b" text-anchor="start">Chase card shopping</text></g>
+<g class="f" style="animation-name:kf24_30"><rect x="625" y="278" width="480" height="115" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text x="649" y="321" class="lab" text-anchor="start" style="letter-spacing:2.4px">STILL WORKS, READ-ONLY</text><path d="M651 355L659 363L673 345" fill="none" stroke="#ffd28a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="691" y="363" class="b" text-anchor="start">Balance and transactions</text></g>
 </svg>

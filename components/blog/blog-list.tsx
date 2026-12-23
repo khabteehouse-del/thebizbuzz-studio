@@ -64,9 +64,9 @@ export function BlogList({
                   sizes="(min-width: 768px) 60vw, 100vw"
                   className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
                 />
-                {featured.heroMotion && (
+                {featured.heroThumb && (
                 <Image
-                  src={featured.heroMotion}
+                  src={featured.heroThumb}
                   alt=""
                   fill
                   unoptimized
@@ -138,9 +138,9 @@ export function BlogList({
                     sizes="(min-width: 768px) 46vw, 92vw"
                     className="object-cover transition-transform duration-700 group-hover:scale-[1.04]"
                   />
-                  {post.heroMotion && (
+                  {post.heroThumb && (
                   <Image
-                    src={post.heroMotion}
+                    src={post.heroThumb}
                     alt=""
                     fill
                     unoptimized

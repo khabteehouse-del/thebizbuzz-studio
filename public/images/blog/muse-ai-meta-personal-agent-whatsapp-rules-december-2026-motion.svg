@@ -1,53 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Timeline of four dates: September 8 Muse launched in the US, late November reached the UK, December 7 opened to adults in the EU, December 14 general-purpose AI assistants removed from the WhatsApp Business API"><style>.gp0{animation:gp0 12s linear infinite}@keyframes gp0{0.00%{opacity:0.00}2.08%{opacity:0.00}4.17%{opacity:0.59}6.25%{opacity:0.95}8.33%{opacity:1.00}10.42%{opacity:1.00}12.50%{opacity:1.00}14.58%{opacity:1.00}16.67%{opacity:1.00}18.75%{opacity:1.00}20.83%{opacity:1.00}22.92%{opacity:1.00}25.00%{opacity:1.00}27.08%{opacity:1.00}29.17%{opacity:1.00}31.25%{opacity:1.00}33.33%{opacity:1.00}35.42%{opacity:1.00}37.50%{opacity:1.00}39.58%{opacity:1.00}41.67%{opacity:1.00}43.75%{opacity:1.00}45.83%{opacity:1.00}47.92%{opacity:1.00}50.00%{opacity:1.00}52.08%{opacity:1.00}54.17%{opacity:1.00}56.25%{opacity:1.00}58.33%{opacity:1.00}60.42%{opacity:1.00}62.50%{opacity:1.00}64.58%{opacity:1.00}66.67%{opacity:1.00}68.75%{opacity:1.00}70.83%{opacity:1.00}72.92%{opacity:1.00}75.00%{opacity:1.00}77.08%{opacity:1.00}79.17%{opacity:1.00}81.25%{opacity:1.00}83.33%{opacity:1.00}85.42%{opacity:1.00}87.50%{opacity:1.00}89.58%{opacity:1.00}91.67%{opacity:1.00}93.75%{opacity:1.00}95.83%{opacity:0.98}97.92%{opacity:0.32}100.00%{opacity:0.00}}@media (prefers-reduced-motion:reduce){.gpanel{animation:none!important;opacity:1!important}}</style><rect class="gpanel gp0" x="1036" y="24" width="493" height="148" rx="12" fill="#05080f" fill-opacity=".55" stroke="#fff" stroke-opacity=".22" stroke-width="1"/>
-<title>Muse AI timeline: US launch September 8, UK late November, EU adults December 7, WhatsApp Business API rule December 14, 2026</title>
-<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1265 100) scale(300 125)"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset=".7" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
-<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
-.lab{fill:#fff;font-size:12.5px;font-weight:600;letter-spacing:3px}
-.sm{fill:#fff;fill-opacity:.95;font-size:13px;font-weight:500;letter-spacing:.4px}
-.acc{fill:#ffd28a;font-size:13px;font-weight:600;letter-spacing:2.4px}
-.big{fill:#ffd28a;font-size:20px;font-weight:500;letter-spacing:.5px}
-.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
-.f{opacity:0;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
-.mv{transform-box:fill-box}
-#f1{animation-name:kf1}
-#f2{animation-name:kf2}
-#d3{animation-name:kd3;stroke-width:1.3;stroke:#fff;stroke-opacity:0.85}
-#d4{animation-name:kd4;stroke-width:1.6;stroke:#ffd28a;stroke-opacity:1}
-#f5{animation-name:kf5}
-#f6{animation-name:kf6}
-#d7{animation-name:kd7;stroke-width:1.6;stroke:#ffd28a;stroke-opacity:1}
-#f8{animation-name:kf8}
-#f9{animation-name:kf9}
-#d10{animation-name:kd10;stroke-width:1.6;stroke:#ffd28a;stroke-opacity:1}
-#f11{animation-name:kf11}
-#f12{animation-name:kf12}
-#f13{animation-name:kf13}
-#d14{animation-name:kd14;stroke-width:1.6;stroke:#ffd28a;stroke-opacity:1}
-#f15{animation-name:kf15}
-#f16{animation-name:kf16}
-#f17{animation-name:kf17}
-#f18{animation-name:kf18}
-#m19{opacity:0;animation:km19 12s cubic-bezier(.65,0,.35,1) infinite}
-@keyframes kf1{0%{opacity:0}1%{opacity:0}8%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf2{0%{opacity:0}2%{opacity:0}10%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd3{0%{stroke-dashoffset:1}4%{stroke-dashoffset:1}62%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kd4{0%{stroke-dashoffset:1}12%{stroke-dashoffset:1}18%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf5{0%{opacity:0}12%{opacity:0}18%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf6{0%{opacity:0}14%{opacity:0}20%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd7{0%{stroke-dashoffset:1}27%{stroke-dashoffset:1}33%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf8{0%{opacity:0}27%{opacity:0}33%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf9{0%{opacity:0}29%{opacity:0}35%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd10{0%{stroke-dashoffset:1}42%{stroke-dashoffset:1}48%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf11{0%{opacity:0}42%{opacity:0}48%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf12{0%{opacity:0}44%{opacity:0}50%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf13{0%{opacity:0}45%{opacity:0}51%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kd14{0%{stroke-dashoffset:1}57%{stroke-dashoffset:1}63%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf15{0%{opacity:0}57%{opacity:0}63%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf16{0%{opacity:0}59%{opacity:0}65%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf17{0%{opacity:0}60%{opacity:0}66%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf18{0%{opacity:0}61%{opacity:0}65%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes km19{0%{opacity:0;transform:translate(0,0)}8%{opacity:0;transform:translate(0,0)}10%{opacity:1;transform:translate(0,0)}64%{opacity:1;transform:translate(345px,0px)}67%{opacity:0;transform:translate(345px,0px)}100%{opacity:0;transform:translate(345px,0px)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.mv,.tr{opacity:0!important}}</style>
-
-<g id="f1" class="f " ><ellipse cx="1265" cy="100" rx="300" ry="125" fill="url(#sc)"/></g>
-<g id="f2" class="f " ><text x="1090" y="58" class="lab" text-anchor="start" >MUSE AI: ROLLOUT, 2026</text></g>
-<path id="d3" class="d" pathLength="1" d="M1090 104H1435" />
-<path id="d4" class="d" pathLength="1" d="M1090 98A6 6 0 1 1 1089.99 98" />
-<g id="f5" class="f " ><text x="1090" y="86" class="acc" text-anchor="middle" style="font-size:12px;letter-spacing:2px">SEP 8</text></g>
-<g id="f6" class="f " ><text x="1090" y="130" class="sm" text-anchor="middle" style="font-size:12.5px">US launch</text></g>
-<path id="d7" class="d" pathLength="1" d="M1205 98A6 6 0 1 1 1204.99 98" />
-<g id="f8" class="f " ><text x="1205" y="86" class="acc" text-anchor="middle" style="font-size:12px;letter-spacing:2px">LATE NOV</text></g>
-<g id="f9" class="f " ><text x="1205" y="130" class="sm" text-anchor="middle" style="font-size:12.5px">Reaches the UK</text></g>
-<path id="d10" class="d" pathLength="1" d="M1320 98A6 6 0 1 1 1319.99 98" />
-<g id="f11" class="f " ><text x="1320" y="86" class="acc" text-anchor="middle" style="font-size:12px;letter-spacing:2px">DEC 7</text></g>
-<g id="f12" class="f " ><text x="1320" y="130" class="sm" text-anchor="middle" style="font-size:12.5px">Opens to</text></g>
-<g id="f13" class="f " ><text x="1320" y="147" class="sm" text-anchor="middle" style="font-size:12.5px">EU adults</text></g>
-<path id="d14" class="d" pathLength="1" d="M1435 98A6 6 0 1 1 1434.99 98" />
-<g id="f15" class="f " ><text x="1435" y="86" class="acc" text-anchor="middle" style="font-size:12px;letter-spacing:2px">DEC 14</text></g>
-<g id="f16" class="f " ><text x="1435" y="130" class="sm" text-anchor="middle" style="font-size:12.5px">WhatsApp API:</text></g>
-<g id="f17" class="f " ><text x="1435" y="147" class="sm" text-anchor="middle" style="font-size:12.5px">no general-purpose AI</text></g>
-<g id="f18" class="f " ><circle cx="1435" cy="104" r="2.6" fill="#ffd28a"/></g>
-<g id="m19" class="mv"><circle cx="1090" cy="104" r="3.4" fill="#ffd28a"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Meta removes general-purpose AI assistants from the WhatsApp Business API from December 14, 2026">
+<title>From December 14, 2026 general-purpose AI assistants are removed from the WhatsApp Business API</title>
+<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round;fill:#fff}.lab{font-size:26px;font-weight:600;letter-spacing:3px}.b{font-size:30px;font-weight:500;letter-spacing:.2px}.ac{fill:#ffd28a}.d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dashoffset:1;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}.f{opacity:0;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}@keyframes kd4_12_1_0{0%{stroke-dashoffset:1}4%{stroke-dashoffset:1}12%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes kf2_7{0%{opacity:0}2%{opacity:0}7%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf6_10{0%{opacity:0}6%{opacity:0}10%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes kf9_14{0%{opacity:0}9%{opacity:0}14%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.tr{opacity:0!important}}</style>
+<g class="f" style="animation-name:kf2_7"><rect x="740" y="70" width="410" height="278" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text x="764" y="113" class="lab" text-anchor="start">META AND WHATSAPP</text><path class="d" pathLength="1" d="M764 128H990" style="animation-name:kd4_12_1_0;stroke:#ffd28a;stroke-width:2.5;stroke-opacity:1;stroke-dasharray:1" /></g>
+<g class="f" style="animation-name:kf6_10"><text x="764" y="206" class="b ac" text-anchor="start" style="font-size:84px;font-weight:600;letter-spacing:-.5px">Dec 14</text></g>
+<g class="f" style="animation-name:kf9_14"><text x="764" y="252" class="b" text-anchor="start">General-purpose AI</text><text x="764" y="288" class="b" text-anchor="start">assistants removed from</text><text x="764" y="324" class="b" text-anchor="start">WhatsApp Business API</text></g>
 </svg>

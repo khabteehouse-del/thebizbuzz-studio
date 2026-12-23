@@ -67,9 +67,9 @@ export function BlogStrip() {
                     sizes="(min-width: 768px) 50vw, 100vw"
                     className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
                   />
-                  {featured.heroMotion && (
+                  {featured.heroThumb && (
                   <Image
-                    src={featured.heroMotion}
+                    src={featured.heroThumb}
                     alt=""
                     fill
                     unoptimized
@@ -120,9 +120,9 @@ export function BlogStrip() {
                       sizes={lead ? "(min-width: 1024px) 176px, 160px" : "112px"}
                       className="object-cover transition-transform duration-500 group-hover:scale-[1.06]"
                     />
-                    {post.heroMotion && (
+                    {post.heroThumb && (
                     <Image
-                      src={post.heroMotion}
+                      src={post.heroThumb}
                       alt=""
                       fill
                       unoptimized

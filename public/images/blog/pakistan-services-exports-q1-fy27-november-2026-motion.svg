@@ -1,75 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Paired bars against a year earlier: total services exports $2.22 billion to $2.72 billion, up 22.6 percent, and telecommunications, computer and information services $1.059 billion to $1.246 billion, up 17.7 percent"><style>.gp0{animation:gp0 12s linear infinite}@keyframes gp0{0.00%{opacity:0.00}2.08%{opacity:0.00}4.17%{opacity:0.83}6.25%{opacity:1.00}8.33%{opacity:1.00}10.42%{opacity:1.00}12.50%{opacity:1.00}14.58%{opacity:1.00}16.67%{opacity:1.00}18.75%{opacity:1.00}20.83%{opacity:1.00}22.92%{opacity:1.00}25.00%{opacity:1.00}27.08%{opacity:1.00}29.17%{opacity:1.00}31.25%{opacity:1.00}33.33%{opacity:1.00}35.42%{opacity:1.00}37.50%{opacity:1.00}39.58%{opacity:1.00}41.67%{opacity:1.00}43.75%{opacity:1.00}45.83%{opacity:1.00}47.92%{opacity:1.00}50.00%{opacity:1.00}52.08%{opacity:1.00}54.17%{opacity:1.00}56.25%{opacity:1.00}58.33%{opacity:1.00}60.42%{opacity:1.00}62.50%{opacity:1.00}64.58%{opacity:1.00}66.67%{opacity:1.00}68.75%{opacity:1.00}70.83%{opacity:1.00}72.92%{opacity:1.00}75.00%{opacity:1.00}77.08%{opacity:1.00}79.17%{opacity:1.00}81.25%{opacity:1.00}83.33%{opacity:1.00}85.42%{opacity:1.00}87.50%{opacity:1.00}89.58%{opacity:1.00}91.67%{opacity:1.00}93.75%{opacity:1.00}95.83%{opacity:0.98}97.92%{opacity:0.32}100.00%{opacity:0.00}}@media (prefers-reduced-motion:reduce){.gpanel{animation:none!important;opacity:1!important}}</style><rect class="gpanel gp0" x="1222" y="53" width="235" height="342" rx="12" fill="#05080f" fill-opacity=".55" stroke="#fff" stroke-opacity=".22" stroke-width="1"/>
-<title>Pakistan services exports: $2.72B in Q1 FY27, up 22.6%; IT and telecom $1.246B, up 17.7%</title>
-<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1350 210) scale(200 190)"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A card with the quarterly services exports figure and two bars comparing it with a year earlier">
+<title>Pakistan's services exports: $2.72 billion in Q1 FY27, up 22.6% from $2.22 billion a year earlier</title>
 <style>:root{--t:12s}
 text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
-.lab{fill:#fff;font-size:12px;font-weight:500;letter-spacing:2.6px}
-.sm{fill:#fff;fill-opacity:.92;font-size:13px;font-weight:400;letter-spacing:.4px}
+.lab{fill:#fff;font-size:26px;font-weight:500;letter-spacing:3.1px}
+.b{fill:#fff;font-size:30px;font-weight:500}
 .ac{fill:#c9b8ff}
-.big{fill:#fff;font-size:20px;font-weight:500;letter-spacing:.3px}
 .d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
 .f{opacity:0;animation-duration:var(--t);animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
 .tr{opacity:0;animation-duration:var(--t);animation-iteration-count:infinite}
-.w{stroke:#fff;stroke-opacity:.9}
-.c{stroke:#c9b8ff}
-#e1{animation-name:ke1}
-#e2{animation-name:ke2}
-#e3{animation-name:ke3}
-#e4{animation-name:ke4}
-#e5{animation-name:ke5}
-#e6{animation-name:ke6}
-#e7{animation-name:ke7}
-#e8{animation-name:ke8}
-#e9{animation-name:ke9}
-#e10{animation-name:ke10}
-#e11{animation-name:ke11}
-#e12{animation-name:ke12}
-#e13{animation-name:ke13}
-#e14{animation-name:ke14}
-#e15{animation-name:ke15}
-#e16{animation-name:ke16}
-#e17{animation-name:ke17}
-#e18{animation-name:ke18}
-#e19{animation-name:ke19}
-@keyframes ke1{0%{opacity:0}2%{opacity:0}8%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke2{0%{opacity:0}3%{opacity:0}8%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke3{0%{stroke-dashoffset:1}5%{stroke-dashoffset:1}11%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes ke4{0%{opacity:0}12%{opacity:0}16%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke5{0%{stroke-dashoffset:1}15%{stroke-dashoffset:1}27%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes ke6{0%{stroke-dashoffset:1}20%{stroke-dashoffset:1}34%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes ke7{0%{opacity:0}26%{opacity:0}31%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke8{0%{opacity:0}33%{opacity:0}38%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke9{0%{opacity:0}38%{opacity:0}44%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke10{0%{opacity:0}42%{opacity:0}46%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke11{0%{stroke-dashoffset:1}45%{stroke-dashoffset:1}57%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes ke12{0%{stroke-dashoffset:1}50%{stroke-dashoffset:1}64%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes ke13{0%{opacity:0}56%{opacity:0}61%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke14{0%{opacity:0}63%{opacity:0}68%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke15{0%{opacity:0}68%{opacity:0}74%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke16{0%{stroke-dashoffset:1}8%{stroke-dashoffset:1}14%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes ke17{0%{opacity:0}10%{opacity:0}15%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes ke18{0%{stroke-dashoffset:1}10%{stroke-dashoffset:1}16%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes ke19{0%{opacity:0}12%{opacity:0}17%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important;transform:none!important}.tr{opacity:0!important}}</style>
-<g>
-<rect id="e1" class="f" x="1150" y="20" width="400" height="380" fill="url(#sc)"/>
-<text id="e2" class="f lab" x="1244" y="86" style="font-size:11.5px">Q1 FY27 EXPORTS</text>
-<path id="e3" class="d w" pathLength="1" d="M1244 98H1452" style="stroke-width:1;stroke-opacity:0.35"/>
-<text id="e4" class="f lab" x="1244" y="126" style="font-size:11px;letter-spacing:2px;fill-opacity:.85">TOTAL SERVICES</text>
-<path id="e5" class="d w" pathLength="1" d="M1244 146h111" style="stroke-width:3;stroke-opacity:0.7"/>
-<path id="e6" class="d c" pathLength="1" d="M1244 166h136" style="stroke-width:3"/>
-<text id="e7" class="f sm" x="1365" y="151" style="font-size:12.5px;fill-opacity:.8">$2.22B</text>
-<text id="e8" class="f sm" x="1390" y="171" style="font-size:12.5px;font-weight:500">$2.72B</text>
-<text id="e9" class="f sm ac" x="1244" y="202" style="font-size:20px;font-weight:500">+22.6%</text>
-<text id="e10" class="f lab" x="1244" y="236" style="font-size:11px;letter-spacing:2px;fill-opacity:.85">IT AND TELECOM</text>
-<path id="e11" class="d w" pathLength="1" d="M1244 256h53" style="stroke-width:3;stroke-opacity:0.7"/>
-<path id="e12" class="d c" pathLength="1" d="M1244 276h62" style="stroke-width:3"/>
-<text id="e13" class="f sm" x="1307" y="261" style="font-size:12.5px;fill-opacity:.8">$1.059B</text>
-<text id="e14" class="f sm" x="1316" y="281" style="font-size:12.5px;font-weight:500">$1.246B</text>
-<text id="e15" class="f sm ac" x="1244" y="312" style="font-size:20px;font-weight:500">+17.7%</text>
-<path id="e16" class="d w" pathLength="1" d="M1244 346h14" style="stroke-width:3;stroke-opacity:0.7"/>
-<text id="e17" class="f sm" x="1268" y="350" style="font-size:11px;letter-spacing:1.6px">A YEAR EARLIER</text>
-<path id="e18" class="d c" pathLength="1" d="M1244 366h14" style="stroke-width:3"/>
-<text id="e19" class="f sm" x="1268" y="370" style="font-size:11px;letter-spacing:1.6px">Q1 FY27 (JUL-SEP 2026)</text>
-</g>
+@keyframes f10_93{0%{opacity:0}10%{opacity:0}14%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes f17_93{0%{opacity:0}17%{opacity:0}21%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes f24_93{0%{opacity:0}24%{opacity:0}28%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes d28_10_93{0%{stroke-dashoffset:1}28%{stroke-dashoffset:1}38%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes d32_12_93{0%{stroke-dashoffset:1}32%{stroke-dashoffset:1}44%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes f3_93{0%{opacity:0}3%{opacity:0}7%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}.tr{opacity:0!important}}</style>
+<g class="f" style="animation-name:f3_93"><rect x="80" y="636" width="580" height="244" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text x="104" y="682" class="lab" >Q1 FY27 SERVICES EXPORTS</text><text x="104" y="766" class="f " style="font-size:80px;font-weight:600;fill:#fff;animation-name:f10_93" >$2.72B</text><text x="402" y="766" class="f " style="font-size:48px;font-weight:600;fill:#c9b8ff;animation-name:f17_93" >+22.6%</text><text x="104" y="816" class="f b" style="animation-name:f24_93" >from $2.22B a year earlier</text><path d="M104 842H522" class="d" pathLength="1" style="animation-name:d28_10_93;stroke:#fff;stroke-opacity:0.8;stroke-width:3;"/><path d="M104 856H604" class="d" pathLength="1" style="animation-name:d32_12_93;stroke:#c9b8ff;stroke-opacity:1;stroke-width:3;"/></g>
 </svg>

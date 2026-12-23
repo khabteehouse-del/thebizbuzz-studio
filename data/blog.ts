@@ -17,6 +17,28 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "ai-agents-website-ai-crawler-ready-google-cloud-december-2026",
+    title: "AI Agents Are Reading Your Website: Google Cloud Told Sites to Get AI-Crawler Ready, Then Deleted the Post",
+    description:
+      "How do AI agents read your website? A Google Cloud post on making sites AI-crawler ready, with a plain Markdown copy for bots, was pulled after it said far fewer people click through. Here is what it said and what it means for GEO, AEO and your business.",
+    date: "2026-12-23",
+    updated: "2026-12-23",
+    readTime: "3 min read",
+    tags: ["AI Agents", "Agentic AI", "GEO", "AEO", "AI Tools", "Generative AI"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    body: [
+      "AI agents are now a type of visitor your website has to plan for, and a Google Cloud blog post shows how seriously the biggest platforms take that idea. Search Engine Roundtable reports that the post, titled \"Is your website AI-crawler ready? How to optimize content so bots can read it\", was written by Vinod Muralidhar and Mike Hansen of Google Cloud and was later removed.",
+      "What did the post recommend? PPC Land, which covered it on December 20, 2026, says the post was published on December 16 and told site owners to check how their key pages respond to known AI bots, publish a first llms.txt file, and compare the size of a page's HTML with a plain Markdown version. Its example was roughly 150 KB of HTML against roughly 2 KB of Markdown for a template-heavy product page, which PPC Land describes as an illustration rather than a measurement across sites. The post also said content meant for people should stay untouched, and that Googlebot and other traditional search crawlers should keep receiving normal HTML.",
+      "Why was it removed? Search Engine Roundtable says the same post contained the line \"Far fewer people click through to see the source.\" Google had previously said clicks are stable with AI Overviews. The site reports that a Google spokesperson told TechCrunch the post was written by the Cloud Networking team for customers focused on AI agent crawling and was framed too broadly, did not reflect Google Search's guidance, and was taken down to avoid confusion. We could not open the TechCrunch article ourselves, so that statement is as reported by Search Engine Roundtable. The post contains no click-through numbers, so it is not proof of how much traffic is changing.",
+      "How do AI agents and AI tools read a site differently? A person sees a finished page, while an AI agent or AI tool has to pull the text out of the code. That is why the post focused on serving a clean, small version of the page to bots. This is the practical side of generative AI search, and it is what people mean when they talk about GEO (generative engine optimization) and AEO (answer engine optimization). Neither source says the post was about GEO or AEO, so treat that link as our reading, not Google's claim.",
+      "What this means for businesses: if you want AI agents, agentic AI tools and generative AI search to describe your business correctly, make your site easy to read for them without hurting the human experience. Keep your key facts, services, prices and contact details in plain text on the page, keep your headings clear, and consider a simple llms.txt file as a low-cost first test. Do not assume traffic is stable or collapsing from this one story: Google's own answer was mixed, so track your own visits and enquiries. A fast, clear website helps both people and AI agents, and a site that is ready for AI crawlers is a sensible part of GEO and AEO work for any small business.",
+    ],
+    sources: [
+      { label: "Search Engine Roundtable: Google Confirms: Far Fewer People Click Through To See The Source", url: "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html" },
+      { label: "PPC Land: Google Cloud wants AI crawlers fed 2KB of Markdown, not 150KB of HTML", url: "https://ppc.land/google-cloud-wants-ai-crawlers-fed-2kb-of-markdown-not-150kb-of-html/" },
+    ],
+  },
+  {
     slug: "chatgpt-for-marketing-plugin-generative-ai-marketing-december-2026",
     title: "ChatGPT for Marketing: OpenAI's New Plugin Brings Generative AI Marketing Tools Into One Chat",
     description:

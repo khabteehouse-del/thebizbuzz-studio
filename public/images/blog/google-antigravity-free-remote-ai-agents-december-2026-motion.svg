@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Route from a Drive folder or GitHub repository to a cloud Remote Agent to a phone, plus 5 million weekly active users">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Route from a Drive folder or GitHub repository to a cloud Remote Agent to a phone, plus 5 million weekly active users"><style>.gpanel{animation:gp 12s cubic-bezier(.65,0,.35,1) infinite}@keyframes gp{0%{opacity:0}6%{opacity:1}92%{opacity:1}100%{opacity:0}}@media (prefers-reduced-motion:reduce){.gpanel{animation:none!important;opacity:1!important}}</style><rect class="gpanel" x="1124" y="59" width="377" height="284" rx="12" fill="#05080f" fill-opacity=".55" stroke="#fff" stroke-opacity=".22" stroke-width="1"/>
 <title>Animation: a Google Antigravity Remote Agent runs in the cloud, started from Drive or GitHub and steered from a phone</title>
-<defs><radialGradient id="s2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1300 190) scale(260 200)"><stop offset="0" stop-color="#05080f" stop-opacity="0.88"/><stop offset="1" stop-color="#05080f" stop-opacity="0.00"/></radialGradient></defs>
-<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.7;stroke-width:3.4px;stroke-linejoin:round}
+<defs><radialGradient id="s2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1300 190) scale(260 200)"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
+<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
 .lab{fill:#fff;font-size:12px;font-weight:500;letter-spacing:3px}
 .sm{fill:#fff;fill-opacity:.92;font-size:13px;font-weight:400;letter-spacing:.3px}
 .big{fill:#9fe8ff;font-size:20px;font-weight:500;letter-spacing:.5px}

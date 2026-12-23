@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Three thin bars for the Terminal-Bench 4.1 coding test: GPT-6.3 Astra 67.3%, Claude Fable 5.2 and Claude Opus 5.5 65.8%, Gemini 4 Neon 61.2%; estimated cost per task $4.40 against $49.98 for Fable">
 <title>GPT-6.3 Astra on Terminal-Bench 4.1: 67.3% against 65.8% and 61.2%, vendor figures</title>
-<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1080 185) scale(330 150)"><stop offset="0" stop-color="#05080f" stop-opacity="0.4"/><stop offset=".7" stop-color="#05080f" stop-opacity="0.34"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
-<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.5;stroke-width:3.5px;stroke-linejoin:round}
+<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1080 185) scale(330 150)"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset=".7" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
+<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
 .lab{fill:#fff;font-size:12.5px;font-weight:600;letter-spacing:3px}
 .sm{fill:#fff;fill-opacity:.95;font-size:13px;font-weight:500;letter-spacing:.4px}
 .acc{fill:#ffd28a;font-size:13px;font-weight:600;letter-spacing:2.4px}

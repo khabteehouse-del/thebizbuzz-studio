@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Layered stack of minimum paid-up capital tiers: 15 billion naira for foreign-currency issuers, 10 billion naira for naira-linked issuers, 1 billion naira for other service providers, with a bracket around the stablecoin hologram">
 <title>Nigeria's central bank: stablecoin issuers need a licence, with minimum capital of 1, 10 and 15 billion naira by tier</title>
-<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(380 690) scale(260 170)"><stop offset="0" stop-color="#05080f" stop-opacity="0.42"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient><radialGradient id="sc2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(840 780) scale(300 90)"><stop offset="0" stop-color="#05080f" stop-opacity="0.4"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
+<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(380 690) scale(260 170)"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient><radialGradient id="sc2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(840 780) scale(300 90)"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
 <style>:root{--t:12s}
-text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.5;stroke-width:3px;stroke-linejoin:round}
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
 .lab{fill:#fff;font-size:12px;font-weight:500;letter-spacing:2.6px}
 .sm{fill:#fff;fill-opacity:.92;font-size:13px;font-weight:400;letter-spacing:.4px}
 .ac{fill:#c9b8ff}

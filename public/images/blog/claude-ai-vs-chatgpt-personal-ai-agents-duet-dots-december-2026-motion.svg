@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A small comparison of Claude Duet and ChatGPT Dots: Duet is a waitlist for US Pro, Max and Ultra with over 6,000 connectors, Dots come to ChatGPT Plus at $20 a month and connect to email, calendar and Google Drive, and both ask before they act">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A small comparison of Claude Duet and ChatGPT Dots: Duet is a waitlist for US Pro, Max and Ultra with over 6,000 connectors, Dots come to ChatGPT Plus at $20 a month and connect to email, calendar and Google Drive, and both ask before they act"><style>.gpanel{animation:gp 12s cubic-bezier(.65,0,.35,1) infinite}@keyframes gp{0%{opacity:0}6%{opacity:1}92%{opacity:1}100%{opacity:0}}@media (prefers-reduced-motion:reduce){.gpanel{animation:none!important;opacity:1!important}}</style><rect class="gpanel" x="308" y="766" width="393" height="155" rx="12" fill="#05080f" fill-opacity=".55" stroke="#fff" stroke-opacity=".22" stroke-width="1"/><rect class="gpanel" x="748" y="799" width="430" height="122" rx="12" fill="#05080f" fill-opacity=".55" stroke="#fff" stroke-opacity=".22" stroke-width="1"/>
 <title>Claude Duet and ChatGPT Dots side by side: access, connections and what needs approval</title>
-<defs><linearGradient id="sc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05080f" stop-opacity="0.00"/><stop offset=".45" stop-color="#05080f" stop-opacity="0.80"/><stop offset="1" stop-color="#05080f" stop-opacity="0.88"/></linearGradient></defs>
+<defs><linearGradient id="sc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset=".45" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></linearGradient></defs>
 <style>
-text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.7;stroke-width:2.4px;stroke-linejoin:round}
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
 .lab{fill:#fff;font-size:12px;font-weight:500;letter-spacing:3px}
 .sm{fill:#fff;fill-opacity:.92;font-size:13px;font-weight:500;letter-spacing:.3px}
 .ac{fill:#b8f5c6}

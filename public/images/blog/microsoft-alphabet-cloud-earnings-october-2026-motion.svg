@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Two thin rings show Azure growing 48% and Google Cloud revenue growing 103%, with quarterly capital expenditure of $51.4 billion at Alphabet and $45.2 billion at Microsoft">
 <title>Cloud growth rings: Azure 48 percent, Google Cloud 103 percent</title>
-<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(440 440) scale(400 330)"><stop offset="0" stop-color="#05080f" stop-opacity="0.42"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
+<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(440 440) scale(400 330)"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
 <style>
 :root{--t:12s}
-text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.4;stroke-width:3px;stroke-linejoin:round}
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
 .lab{fill:#fff;font-size:13px;font-weight:500;letter-spacing:3.2px}
 .sm{fill:#fff;fill-opacity:.9;font-size:13px;letter-spacing:.4px}
 .big{fill:#fff;font-size:20px;font-weight:300;letter-spacing:.6px}

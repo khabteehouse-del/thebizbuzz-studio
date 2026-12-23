@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Studio panel with Deep Dive, Brief and Immersive audio formats; Immersive highlighted with up to 10 speakers, more than 80 languages, music and soundscapes">
 <title>Gemini Notebook Studio panel: three audio formats, Immersive adds up to 10 speakers and more than 80 languages</title>
-<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1100 830) scale(520 110)"><stop offset="0" stop-color="#05080f" stop-opacity="0.45"/><stop offset=".7" stop-color="#05080f" stop-opacity="0.38"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
-<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.5;stroke-width:3.5px;stroke-linejoin:round}
+<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1100 830) scale(520 110)"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset=".7" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
+<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
 .lab{fill:#fff;font-size:12.5px;font-weight:600;letter-spacing:3px}
 .sm{fill:#fff;fill-opacity:.95;font-size:13px;font-weight:500;letter-spacing:.4px}
 .acc{fill:#ffd28a;font-size:13px;font-weight:600;letter-spacing:2.4px}

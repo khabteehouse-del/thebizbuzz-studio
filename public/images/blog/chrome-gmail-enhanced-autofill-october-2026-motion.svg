@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Three Gmail detail types, order numbers, package tracking and flight reservations, flow through Gemini with Personal Intelligence into a Chrome form field; US only for now">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Three Gmail detail types, order numbers, package tracking and flight reservations, flow through Gemini with Personal Intelligence into a Chrome form field; US only for now"><style>.gpanel{animation:gp 12s cubic-bezier(.65,0,.35,1) infinite}@keyframes gp{0%{opacity:0}6%{opacity:1}92%{opacity:1}100%{opacity:0}}@media (prefers-reduced-motion:reduce){.gpanel{animation:none!important;opacity:1!important}}</style><rect class="gpanel" x="218" y="265" width="298" height="344" rx="12" fill="#05080f" fill-opacity=".55" stroke="#fff" stroke-opacity=".22" stroke-width="1"/><rect class="gpanel" x="618" y="445" width="261" height="60" rx="12" fill="#05080f" fill-opacity=".55" stroke="#fff" stroke-opacity=".22" stroke-width="1"/>
 <title>Chrome enhanced autofill: Gmail details suggested in forms</title>
-<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(420 440) scale(360 230)"><stop offset="0" stop-color="#05080f" stop-opacity="0.84"/><stop offset="1" stop-color="#05080f" stop-opacity="0.00"/></radialGradient></defs>
+<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(420 440) scale(360 230)"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
 <style>
 :root{--t:12s}
-text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.7;stroke-width:3px;stroke-linejoin:round}
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
 .lab{fill:#fff;font-size:13px;font-weight:500;letter-spacing:3.2px}
 .sm{fill:#fff;fill-opacity:.9;font-size:13px;letter-spacing:.4px}
 .big{fill:#fff;font-size:20px;font-weight:300;letter-spacing:.6px}

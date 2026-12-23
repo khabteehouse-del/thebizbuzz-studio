@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A thin checklist of ChatGPTforce features: four listed as live and voice in Slackbot coming in early 2027">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A thin checklist of ChatGPTforce features: four listed as live and voice in Slackbot coming in early 2027"><style>.gpanel{animation:gp 12s cubic-bezier(.65,0,.35,1) infinite}@keyframes gp{0%{opacity:0}6%{opacity:1}92%{opacity:1}100%{opacity:0}}@media (prefers-reduced-motion:reduce){.gpanel{animation:none!important;opacity:1!important}}</style><rect class="gpanel" x="558" y="46" width="402" height="195" rx="12" fill="#05080f" fill-opacity=".55" stroke="#fff" stroke-opacity=".22" stroke-width="1"/>
 <title>ChatGPTforce availability checklist: Salesforce plugin, Tableau plugin, MuleSoft bridge and advertiser features are live; voice in Slackbot is coming in early 2027</title>
-<defs><radialGradient id="g5" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(830 165) scale(330 125)"><stop offset="0" stop-color="#05080f" stop-opacity="0.88"/><stop offset=".65" stop-color="#05080f" stop-opacity="0.76"/><stop offset="1" stop-color="#05080f" stop-opacity="0.00"/></radialGradient></defs>
+<defs><radialGradient id="g5" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(830 165) scale(330 125)"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset=".65" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
 <style>
-text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.7;stroke-width:3.5px;stroke-linejoin:round}
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
 .lab{fill:#fff;font-size:12px;font-weight:500;letter-spacing:3px}
 .sm{fill:#fff;fill-opacity:.92;font-size:13px;font-weight:400;letter-spacing:.4px}
 .big{fill:#fff;font-size:20px;font-weight:500;letter-spacing:.5px}

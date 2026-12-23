@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Panel listing what Google says is not needed for AI search: llms.txt files, chopping content into chunks, rewriting pages for AI and special schema markup, because optimizing for generative AI search is still SEO">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Panel listing what Google says is not needed for AI search: llms.txt files, chopping content into chunks, rewriting pages for AI and special schema markup, because optimizing for generative AI search is still SEO"><style>.gpanel{animation:gp 12s cubic-bezier(.65,0,.35,1) infinite}@keyframes gp{0%{opacity:0}6%{opacity:1}92%{opacity:1}100%{opacity:0}}@media (prefers-reduced-motion:reduce){.gpanel{animation:none!important;opacity:1!important}}</style><rect class="gpanel" x="230" y="79" width="301" height="310" rx="12" fill="#05080f" fill-opacity=".55" stroke="#fff" stroke-opacity=".22" stroke-width="1"/>
 <title>Google's guide: GEO and AEO are still SEO, and llms.txt, chunking and special markup are not needed</title>
-<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(390 230) scale(360 260)"><stop offset="0" stop-color="#05080f" stop-opacity="0.84"/><stop offset="1" stop-color="#05080f" stop-opacity="0.00"/></radialGradient></defs>
+<defs><radialGradient id="sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(390 230) scale(360 260)"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
 <style>:root{--t:12s}
-text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.7;stroke-width:3px;stroke-linejoin:round}
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
 .lab{fill:#fff;font-size:12px;font-weight:500;letter-spacing:2.6px}
 .sm{fill:#fff;fill-opacity:.92;font-size:13px;font-weight:400;letter-spacing:.4px}
 .ac{fill:#c9b8ff}

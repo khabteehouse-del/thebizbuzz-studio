@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="A hairline fork shows a tiered approach: complex, judgment-heavy tasks go to a top-tier model and simple, high-volume tasks go to a lighter one, beside the names Claude Opus 5.5, GPT-6 Sol and Luna">
 <title>Anthropic and OpenAI cut flagship prices in the same week</title>
-<defs><radialGradient id="sc0" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(400 380) scale(330 300)"><stop offset="0" stop-color="#05080f" stop-opacity="0.42"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
-<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.4;stroke-width:3px;stroke-linejoin:round}
+<defs><radialGradient id="sc0" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(400 380) scale(330 300)"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
+<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
 .lab{fill:#fff;font-size:12px;font-weight:500;letter-spacing:3px}.sm{fill:#fff;fill-opacity:.92;font-size:13px;letter-spacing:.4px}.big{fill:#fff;font-size:20px;font-weight:500;letter-spacing:.3px}.ac{fill:#e6f2a0}
 .d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}
 .f{opacity:0;animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}

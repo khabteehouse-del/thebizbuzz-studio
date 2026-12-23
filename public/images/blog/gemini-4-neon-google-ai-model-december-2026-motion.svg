@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Two thin bars compare Gemini 4 Neon on the SWE-sweep coding test: 12.8 percent with a basic test setup, 39.0 percent inside Google Antigravity">
 <title>Gemini 4 Neon: the same model scores 12.8 percent with a basic test setup and 39.0 percent inside Google Antigravity</title>
-<defs><radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1150 755) scale(330 200)"><stop offset="0" stop-color="#05080f" stop-opacity="0.42"/><stop offset=".65" stop-color="#05080f" stop-opacity="0.36"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
+<defs><radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1150 755) scale(330 200)"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset=".65" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
 <style>
-text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.5;stroke-width:3.5px;stroke-linejoin:round}
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
 .lab{fill:#fff;font-size:12px;font-weight:500;letter-spacing:3px}
 .sm{fill:#fff;fill-opacity:.92;font-size:13px;font-weight:400;letter-spacing:.4px}
 .big{fill:#fff;font-size:20px;font-weight:500;letter-spacing:.5px}

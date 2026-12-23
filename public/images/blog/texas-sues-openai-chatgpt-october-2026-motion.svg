@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Two reports describe different remedies sought in the Texas suit against OpenAI and Sam Altman">
 <title>Texas v. OpenAI: the two remedies reported by KBTX and Texas Scorecard, noted as allegations not decided by a court</title>
-<defs><radialGradient id="scrim" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(430 420) scale(420 320)"><stop offset="0" stop-color="#05080f" stop-opacity=".42"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
+<defs><radialGradient id="scrim" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(430 420) scale(420 320)"><stop offset="0" stop-color="#05080f" stop-opacity="0"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient></defs>
 <style>
 :root{--t:12s}
-text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.4;stroke-width:3px;stroke-linejoin:round}
+text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
 .lab{fill:#fff;font-size:12.5px;font-weight:500;letter-spacing:3px}
 .acc{fill:#ffc1a1;font-size:12.5px;font-weight:500;letter-spacing:3px}
 .sm{fill:#fff;fill-opacity:.92;font-size:13.5px;font-weight:400;letter-spacing:.4px}

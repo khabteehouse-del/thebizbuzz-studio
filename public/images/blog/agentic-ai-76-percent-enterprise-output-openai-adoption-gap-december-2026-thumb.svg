@@ -6,8 +6,8 @@
 #a{animation-name:a}#c{animation-name:c}#n{animation-name:n}#r{animation-name:r}
 @keyframes r{0%{opacity:0}2%{opacity:0}6%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes a{0%{stroke-dashoffset:1}5%{stroke-dashoffset:1}20%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes c{0%{stroke-dashoffset:1}22%{stroke-dashoffset:1}42%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes n{0%{opacity:0}36%{opacity:0}44%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}}</style>
-<path id="r" class="f" d="M690 835H980" stroke="#fff" stroke-opacity=".35" stroke-width="5" fill="none" stroke-linecap="round"/>
-<path id="a" class="d" pathLength="1" d="M690 835H800.2" stroke="#fff" stroke-opacity=".95" stroke-width="7"/>
-<path id="c" class="d" pathLength="1" d="M800.2 835H910.4" stroke="#7ff0e0" stroke-width="8"/>
-<text id="n" class="f" x="835" y="790" text-anchor="middle" style="font-size:140px;font-weight:700;fill:#7ff0e0">76%</text>
+<path id="r" class="f" d="M690 845H980" stroke="#fff" stroke-opacity=".35" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path id="a" class="d" pathLength="1" d="M690 845H800.2" stroke="#fff" stroke-opacity=".95" stroke-width="7"/>
+<path id="c" class="d" pathLength="1" d="M800.2 845H910.4" stroke="#7ff0e0" stroke-width="8"/>
+<text id="n" class="f" x="835" y="800" text-anchor="middle" style="font-size:140px;font-weight:700;fill:#7ff0e0">76%</text>
 </svg>

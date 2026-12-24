@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Ring gauge filling to 76 percent">
+<title>Ring gauge filling from 38 percent to 76 percent: agentic AI share of enterprise output</title>
+<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;fill:#fff;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
+.f,.d{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}.f{opacity:0}
+.d{fill:none;stroke-linecap:round;stroke-dasharray:.38 1;stroke-dashoffset:.38}
+#a{animation-name:a}#c{animation-name:c}#n{animation-name:n}#r{animation-name:r}
+@keyframes r{0%{opacity:0}2%{opacity:0}6%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes a{0%{stroke-dashoffset:.38}5%{stroke-dashoffset:.38}20%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:.38}100%{stroke-dashoffset:.38}}@keyframes c{0%{stroke-dashoffset:.38}22%{stroke-dashoffset:.38}42%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:.38}100%{stroke-dashoffset:.38}}@keyframes n{0%{opacity:0}38%{opacity:0}46%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}}</style>
+<circle id="r" class="f" cx="836" cy="470" r="240" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="5"/>
+<circle id="a" class="d" pathLength="1" cx="836" cy="470" r="240" transform="rotate(-90 836 470)" stroke="#fff" stroke-opacity=".95" stroke-width="7"/>
+<circle id="c" class="d" pathLength="1" cx="836" cy="470" r="240" transform="rotate(46.8 836 470)" stroke="#7ff0e0" stroke-width="8"/>
+<text id="n" class="f" x="836" y="528" text-anchor="middle" style="font-size:170px;font-weight:700;fill:#7ff0e0">76%</text>
+</svg>

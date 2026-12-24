@@ -20,6 +20,32 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "agentic-ai-76-percent-enterprise-output-openai-adoption-gap-december-2026",
+    title: "Agentic AI Now Makes Up 76% of Enterprise AI Output, but OpenAI Says the Gap Between Companies Is Widening",
+    description:
+      "What is agentic AI doing to business? OpenAI says agentic AI products made up 76% of enterprise output tokens in November 2026, while the top firms pulled further ahead of typical ones. Here is what AI agents, generative AI and ChatGPT use mean for your business.",
+    date: "2026-12-24",
+    updated: "2026-12-24",
+    readTime: "3 min read",
+    tags: ["Agentic AI", "AI Agents", "Generative AI", "ChatGPT", "AI Tools", "Enterprise AI"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    heroMotion: "/images/blog/agentic-ai-76-percent-enterprise-output-openai-adoption-gap-december-2026-motion.svg",
+    heroThumb: "/images/blog/agentic-ai-76-percent-enterprise-output-openai-adoption-gap-december-2026-thumb.svg",
+    body: [
+      "Agentic AI is now the main way large companies use OpenAI's tools, according to a report OpenAI published on December 15, 2026. OpenAI says agentic products, which it lists as ChatGPT Work, Codex and Dots, generated 76% of enterprise output tokens by the end of November 2026. That is up from 38% six months earlier, and a year earlier the share was just 3%, all of it from Codex.",
+      "What are AI agents, and how are they different from generative AI chat? OpenAI splits usage into \"using agents\" and \"asking or chatting\". Chat is you asking generative AI a question and reading the answer. Agents do work for you, and the report gives examples such as AI agents that navigate websites and operate software. OpenAI says agentic products produced more than half of output tokens in every industry it studied in November 2026, from 62% in finance and insurance to 82% in manufacturing.",
+      "The bigger story is the gap. OpenAI says typical firms, those near the median, more than doubled their AI usage over the past year. Even so, the gap in output tokens per active user between typical firms and frontier firms, the top 10%, widened from 4.9 times in May to 8.1 times in November. Regular use of AI agents to navigate websites and operate software was 7 times as common at frontier firms. Compared with typical firms in September 2025, frontier firms now generate 20 times as many output tokens per person, against 2.5 times at typical firms.",
+      "What does that look like in practice? OpenAI says engineers at Asana used up to four Codex agents in parallel to replace an outdated testing system, a switch Asana expected to take roughly five years at its previous pace and finished in about two weeks. At BNY, the legal team uses an AI agent to check contract terms against the bank's policies, and OpenAI says this cut legal review time by 75% across more than 3,000 vendor agreements a year.",
+      "A fair note on the data: these are OpenAI's own figures from its own customers. Typical firms are defined as ChatGPT Enterprise organizations in the middle of the range, and OpenAI says it uses product type as a proxy for how people use AI. Treat the numbers as a strong signal about large companies using ChatGPT Enterprise, not as a measurement of every business.",
+      "What does OpenAI suggest? It says it believes 2027 will be \"the year of agentic enterprises\" and lists five steps: redesign a familiar workflow around agents, deploy persistent agents for ongoing jobs, equip agents with documented processes and the tools they need, help employees learn to work with agents, and build governance and security in from the start, including which actions need human approval. MarketingProfs, which covered the report in its weekly AI update, makes a similar point for marketers: redesign workflows and build skills instead of treating individual use of AI tools as enough.",
+      "What this means for businesses: agentic AI is moving from a test to normal work, and the main risk for a small or mid-sized business is falling behind on how AI agents are used, not on whether anyone has tried ChatGPT. You do not need an enterprise budget to start. Pick one repeat task, write down the steps and the information a new employee would need, give a generative AI tool or an AI agent clear instructions (good prompt engineering is mostly clear writing), and decide what a person must still approve. As our own example, not one from the report, a simple first agent for a small business could be an AI receptionist that answers common questions and books appointments. Start small, measure results such as time saved or enquiries answered, and add more AI tools only as each one proves reliable.",
+    ],
+    sources: [
+      { label: "OpenAI: AI use is accelerating. So is the gap between companies.", url: "https://openai.com/index/enterprise-ai-in-2027/" },
+      { label: "MarketingProfs: AI Update, December 18, 2026: AI News and Views From the Past Week", url: "https://www.marketingprofs.com/opinions/2026/56502/ai-update-december-18-2026-ai-news-and-views-from-the-past-week" },
+    ],
+  },
+  {
     slug: "ai-agents-website-ai-crawler-ready-google-cloud-december-2026",
     title: "AI Agents Are Reading Your Website: Google Cloud Told Sites to Get AI-Crawler Ready, Then Deleted the Post",
     description:

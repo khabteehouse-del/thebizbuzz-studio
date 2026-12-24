@@ -28,7 +28,7 @@ export const blogPosts: BlogPost[] = [
     updated: "2026-12-24",
     readTime: "3 min read",
     tags: ["Agentic AI", "AI Agents", "Generative AI", "ChatGPT", "AI Tools", "Enterprise AI"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/agentic-ai-76-percent-enterprise-output-openai-adoption-gap-december-2026.jpg",
     heroMotion: "/images/blog/agentic-ai-76-percent-enterprise-output-openai-adoption-gap-december-2026-motion.svg",
     heroThumb: "/images/blog/agentic-ai-76-percent-enterprise-output-openai-adoption-gap-december-2026-thumb.svg",
     body: [

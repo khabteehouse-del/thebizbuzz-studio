@@ -1,19 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Ring gauge: agentic products reached 76 percent of enterprise output tokens in November 2026, up from 38 percent six months earlier">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Agentic products reached 76 percent of enterprise output tokens in November 2026, up from 38 percent six months earlier">
 <title>OpenAI: agentic products made up 76% of enterprise output tokens in November 2026, up from 38% six months earlier</title>
 <style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;fill:#fff;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
 .f,.d{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}.f{opacity:0}
-.d{fill:none;stroke-linecap:round;stroke-dasharray:.38 1;stroke-dashoffset:.38}
-#g{animation-name:g}#a{animation-name:a}#b{animation-name:b}#c{animation-name:c}#d1{animation-name:d1}#d2{animation-name:d2}#w1{animation-name:w1}#w2{animation-name:w2}
-@keyframes g{0%{opacity:0}2%{opacity:0}6%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes a{0%{stroke-dashoffset:.38}8%{stroke-dashoffset:.38}22%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:.38}100%{stroke-dashoffset:.38}}@keyframes b{0%{opacity:0}20%{opacity:0}26%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes c{0%{stroke-dashoffset:.38}28%{stroke-dashoffset:.38}46%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:.38}100%{stroke-dashoffset:.38}}@keyframes d1{0%{opacity:0}40%{opacity:0}46%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes d2{0%{opacity:0}48%{opacity:0}54%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes w1{0%{opacity:0}48%{opacity:0}54%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes w2{0%{opacity:0}50%{opacity:0}56%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+.d{fill:none;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
+#g{animation-name:g}#a{animation-name:a}#c{animation-name:c}#n{animation-name:n}#l1{animation-name:l1}#l2{animation-name:l2}
+@keyframes g{0%{opacity:0}2%{opacity:0}6%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes n{0%{opacity:0}8%{opacity:0}15%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes l1{0%{opacity:0}14%{opacity:0}20%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes l2{0%{opacity:0}20%{opacity:0}26%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes a{0%{stroke-dashoffset:1}22%{stroke-dashoffset:1}32%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes c{0%{stroke-dashoffset:1}32%{stroke-dashoffset:1}46%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}}</style>
-<g id="g" class="f"><rect x="80" y="235" width="610" height="455" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/>
-<text x="104" y="287" style="font-size:26px;font-weight:600;letter-spacing:3.1px">AGENT SHARE OF TOKENS</text>
-<circle cx="200" cy="490" r="80" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
-<circle id="a" class="d" pathLength="1" cx="200" cy="490" r="80" transform="rotate(-90 200 490)" stroke="#fff" stroke-opacity=".95" stroke-width="3"/>
-<circle id="c" class="d" pathLength="1" cx="200" cy="490" r="80" transform="rotate(46.8 200 490)" stroke="#7ff0e0" stroke-width="3"/>
-<text id="b" class="f" x="200" y="500" text-anchor="middle" style="font-size:30px;font-weight:500">38%</text>
-<text id="d1" class="f" x="330" y="520" style="font-size:90px;font-weight:600;fill:#7ff0e0">76%</text>
-<text id="d2" class="f" x="330" y="575" style="font-size:30px;font-weight:500">Up from 38%</text>
-<text id="w1" class="f" x="330" y="621" style="font-size:30px;font-weight:500">Six months to Nov 2026</text>
-<text id="w2" class="f" x="330" y="667" style="font-size:30px;font-weight:500">OpenAI enterprise data</text></g>
+<g id="g" class="f"><rect x="60" y="590" width="410" height="290" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/>
+<text x="84" y="638" style="font-size:26px;font-weight:600;letter-spacing:3.1px">AGENT TOKEN SHARE</text>
+<text id="n" class="f" x="84" y="730" style="font-size:90px;font-weight:600;fill:#7ff0e0">76%</text>
+<text id="l1" class="f" x="84" y="776" style="font-size:30px;font-weight:500">Up from 38%</text>
+<text id="l2" class="f" x="84" y="818" style="font-size:30px;font-weight:500">Six months to Nov 2026</text>
+<path d="M84 852H446" stroke="#fff" stroke-opacity=".25" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path id="a" class="d" pathLength="1" d="M84 852H221.6" stroke="#fff" stroke-opacity=".95" stroke-width="3"/>
+<path id="c" class="d" pathLength="1" d="M221.6 852H359.1" stroke="#7ff0e0" stroke-width="3"/></g>
 </svg>

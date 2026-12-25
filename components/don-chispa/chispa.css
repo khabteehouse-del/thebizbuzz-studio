@@ -4,7 +4,6 @@ html:has(.dc-root) { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .dc-root {
   --ink: #1c0826; --red: #d90b1b; --yellow: #ffd200; --lime: #b5ee00; --pink: #e6006f;
   --teal: #00d3d6; --orange: #ff7a00; --violet: #6a16d9; --white: #fffdf4;
-  --stripes: repeating-linear-gradient(90deg, var(--lime) 0 34px, var(--yellow) 34px 68px);
   background: var(--red); color: var(--ink);
   font-family: var(--dc-sans), system-ui, sans-serif; font-size: 1.0625rem; line-height: 1.5;
   overflow-x: clip; -webkit-font-smoothing: antialiased;
@@ -57,9 +56,8 @@ html:has(.dc-root) { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .dc-head nav a:hover, .dc-foot-links a:hover { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 3px; }
 .dc-head-call { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
 .dc-awning {
-  height: 24px; background: var(--stripes); background-position-x: 0;
-  mask: radial-gradient(circle 17px at 17px 7px, #000 97%, #0000) 0 0 / 34px 24px repeat-x, linear-gradient(#000 0 0) 0 0 / 100% 7px no-repeat;
-  filter: drop-shadow(0 3px 3px rgba(28, 8, 38, 0.3));
+  height: 46px; margin-top: -1px; background: url("/images/don-chispa/awning.webp") 50% 0 / 352px 46px repeat-x;
+  filter: drop-shadow(0 4px 4px rgb(28 8 38 / 0.32));
 }
 
 /* Hero */
@@ -68,7 +66,7 @@ html:has(.dc-root) { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .dc-stage { container-type: size; }
 /* The scene is the full photo plus extra street on the left, sized so the whole height always shows */
 .dc-photo {
-  --h: calc(100cqh - 70px); --iw: calc(var(--h) * 2.574); --ow: calc(var(--h) * 1.777); --c: 0.25;
+  --h: calc(100cqh - 88px); --iw: calc(var(--h) * 2.574); --ow: calc(var(--h) * 1.777); --c: 0.25;
   position: absolute; bottom: 0; height: var(--h); width: var(--iw);
   left: max(100cqw - var(--iw), (100cqw - var(--ow)) * var(--c) - var(--iw) + var(--ow));
 }
@@ -234,6 +232,7 @@ html:has(.dc-root) { scroll-behavior: smooth; scroll-padding-top: 90px; }
   .dc-root { font-size: 1rem; }
   .dc-root :where(#menu, #don-dog, #street, #tonight, #book) { scroll-margin-top: 0; }
   .dc-head-in { height: 50px; }
+  .dc-awning { height: 34px; background-size: 260px 34px; }
   .dc-logo { width: 104px; }
 
   /* Phone hero: lettering on turquoise, photo below, her head breaks out of the frame */

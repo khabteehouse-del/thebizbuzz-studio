@@ -35,17 +35,6 @@ export const demos: Demo[] = [
     tags: ["3D layered hero", "Ketchup pour transition", "Order on WhatsApp", "Live party estimate", "Cart location schedule", "Call, chat and book bar"],
   },
   {
-    id: "blaze",
-    name: "Blaze Pressure Co.",
-    category: "Pressure washing, USA",
-    blurb:
-      "A scroll-driven pressure washing site: scroll and a jet wipes a dirty driveway clean in front of you, then a live price estimator, before and after slider, crew and instant quote form.",
-    image: "/images/demos/blaze.webp",
-    href: "/blaze",
-    raw: true,
-    tags: ["Scroll wash animation", "Instant price estimator", "Before and after slider", "Call and quote bar", "Chat helper"],
-  },
-  {
     id: "glossworks",
     name: "GLOSSWORKS Mobile Detailing",
     category: "Mobile car detailing, USA",
@@ -56,6 +45,17 @@ export const demos: Demo[] = [
     raw: true,
     featured: "Featured 3D web",
     tags: ["Scroll to polish animation", "Live shine meter", "Instant price estimator", "Flame before and after", "Meet the crew", "Monthly wash club", "ZIP coverage check"],
+  },
+  {
+    id: "blaze",
+    name: "Blaze Pressure Co.",
+    category: "Pressure washing, USA",
+    blurb:
+      "A scroll-driven pressure washing site: scroll and a jet wipes a dirty driveway clean in front of you, then a live price estimator, before and after slider, crew and instant quote form.",
+    image: "/images/demos/blaze.webp",
+    href: "/blaze",
+    raw: true,
+    tags: ["Scroll wash animation", "Instant price estimator", "Before and after slider", "Call and quote bar", "Chat helper"],
   },
   {
     id: "apx",

@@ -204,13 +204,38 @@ html:has(.dc-root) { scroll-behavior: smooth; scroll-padding-top: 90px; }
   position: absolute; left: 16px; bottom: 16px; font-family: var(--dc-brush), cursive; font-size: clamp(1.5rem, 2.300vw, 2.100rem); line-height: 1;
   background: var(--pink); color: #fff; padding: 9px 16px 8px; border-radius: 6px; transform: rotate(-2deg);
 }
-/* 3D emoji right beside the caption; its picture sheet is 8 x 6 angles */
-.dc-emoji {
-  position: absolute; left: calc(100% - 0.12em); bottom: -0.5em; width: 3.2em; aspect-ratio: 1; pointer-events: none;
-  background-size: 800% 600%; background-repeat: no-repeat; filter: drop-shadow(0 7px 7px rgb(28 8 38 / 0.42));
+/* 3D emoji right beside the caption. Each flies in from its own side and lands on its shadow */
+.dc-photos figcaption { z-index: 2; }
+.dc-emoji { --x: 0; --y: 0; --a: 0deg; --d: 0s; position: absolute; left: calc(100% + 0.08em); bottom: -0.02em; width: 2.2em; aspect-ratio: 1; pointer-events: none; }
+.dc-emoji img, .dc-photos .dc-emoji img { position: relative; width: 100%; height: 100%; border-radius: 0; object-fit: contain; opacity: 0; }
+.dc-emoji i {
+  position: absolute; left: 12%; top: 20%; width: 112%; height: 108%; border-radius: 50%; opacity: 0;
+  background: radial-gradient(closest-side, rgb(20 4 30 / 0.95) 45%, rgb(20 4 30 / 0.62) 72%, rgb(20 4 30 / 0));
+}
+.dc-emoji-yum { --x: -62vw; --y: 8vh; --a: -38deg; }
+.dc-emoji-laugh { --x: 48vw; --y: -34vh; --a: 34deg; --d: 0.16s; }
+.dc-emoji-zip { --x: -34vw; --y: 62vh; --a: -30deg; }
+.dc-emoji-love { --x: 60vw; --y: 26vh; --a: 36deg; --d: 0.16s; }
+.dc-emoji.is-in img { animation: dc-fly 1.05s var(--d) both; }
+.dc-emoji.is-in i { animation: dc-shade 1.05s var(--d) both; }
+@keyframes dc-fly {
+  0% { opacity: 0; transform: translate(var(--x), var(--y)) rotate(var(--a)) scale(3.1); animation-timing-function: cubic-bezier(0.3, 0.1, 0.35, 1); }
+  12% { opacity: 1; }
+  58% { opacity: 1; transform: translate(0, 0) rotate(0deg) scale(1); animation-timing-function: ease-out; }
+  66% { transform: translate(0, 3%) scale(1.13, 0.86); animation-timing-function: ease-out; }
+  79% { transform: translate(-3%, -17%) scale(0.96, 1.06); animation-timing-function: ease-in; }
+  91% { transform: translate(0, 1%) scale(1.04, 0.96); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes dc-shade {
+  0%, 22% { opacity: 0; transform: translate(26%, 34%) scale(1.9); }
+  58% { opacity: 1; transform: none; }
+  66% { opacity: 1; transform: scale(1.12); }
+  79% { opacity: 0.6; transform: translate(6%, 8%) scale(1.08); }
+  91%, 100% { opacity: 1; transform: none; }
 }
 /* the long caption fills its photo, so its emoji stands on top of it */
-.dc-photos figure:nth-child(2) .dc-emoji { left: auto; right: -0.55em; bottom: calc(100% - 0.36em); }
+.dc-photos figure:nth-child(2) .dc-emoji { left: auto; right: -0.2em; bottom: calc(100% - 0.12em); }
 .dc-photos figure:nth-child(2) figcaption { background: var(--lime); color: var(--ink); }
 .dc-photos figure:nth-child(3) figcaption { background: var(--red); }
 .dc-photos figure:nth-child(4) figcaption { background: var(--violet); }
@@ -312,9 +337,9 @@ html:has(.dc-root) { scroll-behavior: smooth; scroll-padding-top: 90px; }
 
   .dc-dog-row, .dc-tonight-row, .dc-book-row, .dc-faq-row, .dc-rev { grid-template-columns: 1fr; }
   .dc-photos { gap: 14px; }
-  .dc-photos .dc-emoji { width: 2.9em; }
+  .dc-photos .dc-emoji { width: 2.15em; }
   .dc-photos figcaption { font-size: min(1.5rem, 5.9vw); white-space: nowrap; }
-  .dc-photos figure:nth-child(n + 3) .dc-emoji { left: auto; right: -0.55em; bottom: calc(100% - 0.36em); }
+  .dc-photos figure:nth-child(n + 3) .dc-emoji { left: auto; right: -0.2em; bottom: calc(100% - 0.12em); }
   .dc-photos figure:nth-child(n) { grid-column: 1 / -1; }
   .dc-photos img { height: auto; aspect-ratio: 1.4; }
   .dc-tonight li { grid-template-columns: 1fr auto; gap: 2px 12px; padding-inline: 12px; }

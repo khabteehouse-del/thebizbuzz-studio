@@ -4,13 +4,11 @@ import { useEffect, useRef } from "react";
 import { img } from "./data";
 
 /*
-  A 3D emoji beside a photo caption. It makes one full turn as you scroll it from the bottom of the
-  screen to the top, and faces you in the middle. The turn is 48 pictures rendered from a real 3D model.
+  A 3D emoji beside a photo caption. Each one flies in from its own side of the screen when its
+  photo comes into view, lands with a small bounce, and its shadow gathers under it.
+  It plays again once the photo has left the screen and come back.
 */
 export type Mood = "yum" | "laugh" | "zip" | "love";
-const COLS = 8;
-const ROWS = 6;
-const TURN = COLS * ROWS;
 
 export function Emoji({ mood }: { mood: Mood }) {
   const ref = useRef<HTMLSpanElement>(null);
@@ -19,45 +17,20 @@ export function Emoji({ mood }: { mood: Mood }) {
     const el = ref.current;
     const photo = el?.closest("figure");
     if (!el || !photo) return;
-    let raf = 0;
-    let shown = -1;
-    const draw = () => {
-      raf = 0;
-      const r = el.getBoundingClientRect();
-      const mid = window.innerHeight * 0.52;
-      const p = Math.max(-1, Math.min(1, (r.top + r.height / 2 - mid) / (window.innerHeight * 0.42)));
-      /* turns a little slower around the middle, so the face stays readable */
-      const turn = -(0.72 * p + 0.28 * p * p * p) / 2;
-      const f = ((Math.round(turn * TURN) % TURN) + TURN) % TURN;
-      if (f === shown) return;
-      shown = f;
-      el.style.backgroundPosition = `${((f % COLS) / (COLS - 1)) * 100}% ${(Math.floor(f / COLS) / (ROWS - 1)) * 100}%`;
-    };
-    const ask = () => {
-      if (!raf) raf = requestAnimationFrame(draw);
-    };
-    const eye = new IntersectionObserver(
-      ([e]) => {
-        if (e.isIntersecting) {
-          el.style.backgroundImage = `url(${img(`emoji-${mood}`)})`;
-          window.addEventListener("scroll", ask, { passive: true });
-          window.addEventListener("resize", ask);
-          ask();
-        } else {
-          window.removeEventListener("scroll", ask);
-          window.removeEventListener("resize", ask);
-        }
-      },
-      { rootMargin: "400px 0px" },
-    );
-    eye.observe(photo);
+    const land = new IntersectionObserver(([e]) => e.isIntersecting && el.classList.add("is-in"), { rootMargin: "0px 0px -4% 0px", threshold: 0.6 });
+    const gone = new IntersectionObserver(([e]) => !e.isIntersecting && el.classList.remove("is-in"));
+    land.observe(el);
+    gone.observe(photo);
     return () => {
-      eye.disconnect();
-      cancelAnimationFrame(raf);
-      window.removeEventListener("scroll", ask);
-      window.removeEventListener("resize", ask);
+      land.disconnect();
+      gone.disconnect();
     };
-  }, [mood]);
+  }, []);
 
-  return <span ref={ref} className="dc-emoji" aria-hidden />;
+  return (
+    <span ref={ref} className={`dc-emoji dc-emoji-${mood}`} aria-hidden>
+      <i />
+      <img src={img(`emoji-${mood}`)} alt="" width={320} height={320} loading="lazy" decoding="async" />
+    </span>
+  );
 }

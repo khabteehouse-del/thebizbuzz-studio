@@ -106,6 +106,20 @@ html:has(.dc-root) { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .dc-blade-k { filter: drop-shadow(0 14px 16px rgb(28 8 38 / 0.45)); }
 .dc-blade-k b { background: var(--ink); }
 .dc-blade-y b { background: var(--yellow); }
+.dc-blade-r b { display: grid; place-items: center; perspective: 1200px; padding-bottom: calc(var(--slope) - 50px); background: radial-gradient(60% 70% at 50% 52%, #ee1a24, var(--red) 75%); }
+.dc-chop {
+  --t: min(16.5vw, 32vh); position: relative; display: block; font-family: var(--dc-sign), sans-serif; font-style: normal; font-weight: 400;
+  font-size: var(--t); line-height: 0.92; letter-spacing: -0.02em; white-space: nowrap; color: var(--yellow);
+  transform: rotate(-4.5deg) rotateX(calc(var(--lean, 1) * 58deg)) scale(calc(1 + var(--lean, 1) * 0.22)); transform-origin: 50% 100%;
+}
+.dc-chop > span { display: block; text-shadow:
+  0.008em 0.008em 0 #a30612, 0.016em 0.016em 0 #a30612, 0.024em 0.024em 0 #970510, 0.032em 0.032em 0 #970510, 0.040em 0.040em 0 #8a040e, 0.048em 0.048em 0 #8a040e,
+  0.056em 0.056em 0 #7c030c, 0.064em 0.064em 0 #7c030c, 0.072em 0.072em 0 var(--ink), 0.080em 0.080em 0 var(--ink), 0.12em 0.15em 0.12em rgb(28 8 38 / 0.45); }
+.dc-chop > span + span { padding-left: 1.25em; color: var(--white); }
+.dc-chop em {
+  position: absolute; left: 0.06em; bottom: 0.2em; font: 400 calc(var(--t) * 0.135) / 1.02 var(--dc-brush), cursive; letter-spacing: 0; white-space: normal; width: 7.4em;
+  background: var(--lime); color: var(--ink); padding: 0.4em 0.5em 0.32em; border-radius: 6px; transform: rotate(-3deg);
+}
 
 /* Menu: starts in the same red the blade ends with */
 .dc-menu { background: var(--red); padding: clamp(70px, 9vw, 120px) 0 clamp(80px, 9vw, 130px); position: relative; }
@@ -237,6 +251,9 @@ html:has(.dc-root) { scroll-behavior: smooth; scroll-padding-top: 90px; }
 
   /* Phone hero: lettering on turquoise, photo below, her head breaks out of the frame */
   .dc-hero { height: 200vh; }
+  .dc-chop { --t: 21vw; }
+  .dc-chop > span + span { padding-left: 0.5em; }
+  .dc-chop em { position: static; display: block; width: max-content; margin: 0.9em 0 0 auto; font-size: 1.45rem; }
   .dc-stage { background: var(--teal); }
   .dc-photo { --h: 52cqh; --c: 0.55; bottom: 58px; }
   .dc-photo-bg { overflow: hidden; transform: none; }

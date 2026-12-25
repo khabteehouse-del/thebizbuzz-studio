@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef } from "react";
 import { PHONE, TEL, WA_HELLO, img } from "./data";
 import { CallIcon, CartIcon, ChatIcon } from "./icons";
-import { Ketchup } from "./ketchup";
+import { Blade } from "./blade";
 
 const BITS = [
   { n: "p2", c: "b1", z: 46 },
@@ -14,7 +14,7 @@ const BITS = [
   { n: "p8", c: "b6", z: 34 },
 ];
 
-/* Layers from back to front: street, lettering, the woman, floating food, ketchup. */
+/* Layers from back to front: street, lettering, the woman, floating food, blade. */
 export function DcHero() {
   const root = useRef<HTMLElement>(null);
   const drawRef = useRef<(p: number) => void>(() => {});
@@ -126,7 +126,7 @@ export function DcHero() {
             <span>Book the cart</span>
           </a>
         </div>
-        <Ketchup bind={bind} />
+        <Blade bind={bind} />
       </div>
     </section>
   );

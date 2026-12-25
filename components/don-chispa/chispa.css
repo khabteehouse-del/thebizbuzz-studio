@@ -102,13 +102,14 @@ html:has(.dc-root) { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .dc-bit.b4 img { animation-duration: 8s; }
 .dc-bit.b5 { width: 4.8%; left: 70.0%; top: 8%; }
 .dc-bit.b6 { width: 3.1%; left: 68.6%; top: 80%; }
-.dc-ket { position: absolute; inset: 0; z-index: 10; overflow: hidden; pointer-events: none; visibility: hidden; }
-.dc-ket-l { position: absolute; left: 50%; bottom: 100%; width: max(100%, 1050px); transform: translate3d(-50%, 0, 0); will-change: transform; }
-.dc-ket-l i { display: block; height: 101vh; background: var(--red); }
-.dc-ket-l img { width: 100%; max-width: none; margin-top: -1px; transform-origin: 50% 0; }
-.dc-ket-back { filter: brightness(0.89); }
+.dc-blade { --slope: max(8vw, 58px); position: absolute; inset: 0; z-index: 10; overflow: hidden; pointer-events: none; visibility: hidden; }
+.dc-blade i { position: absolute; inset: auto 0 100%; height: calc(102% + var(--slope)); will-change: transform; }
+.dc-blade b { display: block; height: 100%; background: var(--red); clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--slope)), 0 100%); }
+.dc-blade-k { filter: drop-shadow(0 14px 16px rgb(28 8 38 / 0.45)); }
+.dc-blade-k b { background: var(--ink); }
+.dc-blade-y b { background: var(--yellow); }
 
-/* Menu: starts in the same red the ketchup ends with */
+/* Menu: starts in the same red the blade ends with */
 .dc-menu { background: var(--red); padding: clamp(70px, 9vw, 120px) 0 clamp(80px, 9vw, 130px); position: relative; }
 .dc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 142px 26px; margin-top: 156px; }
 .dc-card {

@@ -238,11 +238,11 @@ html:has(.dc-root) { scroll-behavior: smooth; scroll-padding-top: 90px; }
   /* Phone hero: lettering on turquoise, photo below, her head breaks out of the frame */
   .dc-hero { height: 200vh; }
   .dc-stage { background: var(--teal); }
-  .dc-photo { --h: 54cqh; --c: 0.55; bottom: 58px; }
+  .dc-photo { --h: 52cqh; --c: 0.55; bottom: 58px; }
   .dc-photo-bg { overflow: hidden; transform: none; }
   .dc-photo-bg img { transform: translate3d(calc(var(--mx) * 5px), 0, 0) scale(1.01); }
   .dc-photo-girl { transform: translate3d(calc(var(--mx) * -8px), 0, 0) scale(calc(1.08 + var(--s) * 0.08)); transform-origin: 57% 100%; }
-  .dc-big { left: 18px; top: 98px; font-size: min(20vw, 10.6svh); 
+  .dc-big { left: 18px; top: 84px; font-size: min(16.5vw, 9svh); 
     text-shadow: 1px 1px 0 #ff9d00, 2px 2px 0 var(--red), 3px 3px 0 var(--red), 4px 4px 0 var(--red), 5px 5px 0 var(--red), 6px 6px 0 var(--ink), 7px 7px 0 var(--ink); }
   .dc-hero-act { display: none; }
   .dc-photo.dc-bits { inset: 0; width: auto; height: auto; }

@@ -102,14 +102,14 @@ export function AcademyEnrollBand() {
         <div className="ac-eb">
           <span className="ac-eb-glow" aria-hidden="true" />
           <div className="ac-eb-main">
-            <div className="ac-eb-cal" role="img" aria-label="Last date to enrol, 31 December">
+            <div className="ac-eb-cal" role="img" aria-label="Last date to enrol, 30 December">
               <svg viewBox="0 0 96 112" aria-hidden="true">
                 <rect x="4" y="12" width="88" height="96" rx="8" fill="#fff" />
                 <path d="M4 20a8 8 0 0 1 8-8h72a8 8 0 0 1 8 8v26H4z" fill="#e5112b" />
                 <rect x="24" y="2" width="9" height="20" rx="4.5" fill="#0a1f44" />
                 <rect x="63" y="2" width="9" height="20" rx="4.5" fill="#0a1f44" />
                 <text x="48" y="38" textAnchor="middle" fontSize="19" fontWeight="800" fill="#fff" letterSpacing="3">DEC</text>
-                <text x="48" y="90" textAnchor="middle" fontSize="44" fontWeight="900" fill="#0a1f44">31</text>
+                <text x="48" y="90" textAnchor="middle" fontSize="44" fontWeight="900" fill="#0a1f44">30</text>
               </svg>
             </div>
             <div className="ac-eb-copy">
@@ -122,7 +122,7 @@ export function AcademyEnrollBand() {
                   <circle cx="12" cy="13" r="8" fill="none" stroke="currentColor" strokeWidth="2.2" />
                   <path d="M12 8.5V13l3 2M4 4l3-2M20 4l-3-2" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
-                Last date to enrol: 31 December
+                Last date to enrol: 30 December
               </p>
               <h2 className="ac-eb-title">Enrol in the AI Masterclass</h2>
               <p className="ac-eb-sub">
@@ -206,7 +206,7 @@ export function AcademyStickyEnroll() {
     <div className="ac-sticky-enroll">
       <a href="/academy/enroll" className="ac-sticky-btn">
         <span className="ac-eb-dot" aria-hidden="true" />
-        Last date 31 Dec. Enrol now
+        Last date 30 Dec. Enrol now
       </a>
     </div>
   );

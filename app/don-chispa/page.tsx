@@ -1,18 +1,16 @@
 import { DcBook } from "@/components/don-chispa/book";
 import { DcDog } from "@/components/don-chispa/dog";
-import { Emoji } from "@/components/don-chispa/emoji";
-import type { Mood } from "@/components/don-chispa/emoji";
 import { DcHero } from "@/components/don-chispa/hero";
 import { DcMenu } from "@/components/don-chispa/menu";
 import { DcTonight } from "@/components/don-chispa/tonight";
 import { PHONE, TEL, WA_HELLO, faqs, img, reviews } from "@/components/don-chispa/data";
 import { CallIcon, CartIcon, ChatIcon } from "@/components/don-chispa/icons";
 
-const street: { n: string; alt: string; cap: string; mood: Mood }[] = [
-  { n: "taco-girl", alt: "Woman biting into a crispy taco at a street food market", cap: "First bite face", mood: "yum" },
-  { n: "friends", alt: "Friends sharing a tray of loaded fries", cap: "Nobody shares the last fry", mood: "laugh" },
-  { n: "kids", alt: "Three kids eating hot dogs in the park", cap: "Quiet for two minutes", mood: "zip" },
-  { n: "aunts", alt: "Two stylish older women sharing a big burrito", cap: "Best friends since 1974", mood: "love" },
+const street = [
+  { n: "taco-girl", alt: "Woman biting into a crispy taco at a street food market", cap: "First bite face" },
+  { n: "friends", alt: "Friends sharing a tray of loaded fries", cap: "Nobody shares the last fry" },
+  { n: "kids", alt: "Three kids eating hot dogs in the park", cap: "Quiet for two minutes" },
+  { n: "aunts", alt: "Two stylish older women sharing a big burrito", cap: "Best friends since 1974" },
 ];
 
 export default function DonChispaPage() {
@@ -31,7 +29,6 @@ export default function DonChispaPage() {
                 <img src={img(s.n)} alt={s.alt} loading="lazy" decoding="async" />
                 <figcaption>
                   {s.cap}
-                  <Emoji mood={s.mood} />
                 </figcaption>
               </figure>
             ))}

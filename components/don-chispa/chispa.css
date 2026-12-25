@@ -204,6 +204,13 @@ html:has(.dc-root) { scroll-behavior: smooth; scroll-padding-top: 90px; }
   position: absolute; left: 16px; bottom: 16px; font-family: var(--dc-brush), cursive; font-size: clamp(1.5rem, 2.300vw, 2.100rem); line-height: 1;
   background: var(--pink); color: #fff; padding: 9px 16px 8px; border-radius: 6px; transform: rotate(-2deg);
 }
+/* 3D emoji right beside the caption; its picture sheet is 8 x 6 angles */
+.dc-emoji {
+  position: absolute; left: calc(100% - 0.12em); bottom: -0.5em; width: 3.2em; aspect-ratio: 1; pointer-events: none;
+  background-size: 800% 600%; background-repeat: no-repeat; filter: drop-shadow(0 7px 7px rgb(28 8 38 / 0.42));
+}
+/* the long caption fills its photo, so its emoji stands on top of it */
+.dc-photos figure:nth-child(2) .dc-emoji { left: auto; right: -0.55em; bottom: calc(100% - 0.36em); }
 .dc-photos figure:nth-child(2) figcaption { background: var(--lime); color: var(--ink); }
 .dc-photos figure:nth-child(3) figcaption { background: var(--red); }
 .dc-photos figure:nth-child(4) figcaption { background: var(--violet); }
@@ -305,6 +312,9 @@ html:has(.dc-root) { scroll-behavior: smooth; scroll-padding-top: 90px; }
 
   .dc-dog-row, .dc-tonight-row, .dc-book-row, .dc-faq-row, .dc-rev { grid-template-columns: 1fr; }
   .dc-photos { gap: 14px; }
+  .dc-photos .dc-emoji { width: 2.9em; }
+  .dc-photos figcaption { font-size: min(1.5rem, 5.9vw); white-space: nowrap; }
+  .dc-photos figure:nth-child(n + 3) .dc-emoji { left: auto; right: -0.55em; bottom: calc(100% - 0.36em); }
   .dc-photos figure:nth-child(n) { grid-column: 1 / -1; }
   .dc-photos img { height: auto; aspect-ratio: 1.4; }
   .dc-tonight li { grid-template-columns: 1fr auto; gap: 2px 12px; padding-inline: 12px; }

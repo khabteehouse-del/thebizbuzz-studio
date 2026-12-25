@@ -68,6 +68,16 @@ export const team: Member[] = [
     linkedin: "",
   },
   {
+    id: "maria",
+    tier: "specialist",
+    name: "Maria Memon",
+    role: "AI and Cybersecurity Specialist and Instructor",
+    focus:
+      "Certified Ethical Hacker (NAVTTC). Designs and teaches practical, jargon-free cybersecurity courses that show how hackers think and build strong everyday security habits.",
+    image: "/images/team/maria.jpg",
+    linkedin: "",
+  },
+  {
     id: "naseem",
     tier: "specialist",
     name: "Muhammad Naseem",

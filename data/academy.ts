@@ -230,4 +230,15 @@ export const academyTrainers = [
       "Hands-on, practical sessions built around real work",
     ],
   },
+  {
+    name: "Maria Memon",
+    role: "Cybersecurity Instructor at BizBuzz and Certified Ethical Hacker (NAVTTC)",
+    photo: "/images/academy/trainer-maria.jpg",
+    points: [
+      "Certified Ethical Hacker (NAVTTC)",
+      "Designs and teaches practical, jargon-free cybersecurity courses",
+      "Shows students and professionals how hackers think",
+      "Builds strong everyday security habits",
+    ],
+  },
 ];

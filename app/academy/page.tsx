@@ -14,6 +14,7 @@ import {
   AcademyStickyEnroll,
   AcademyFacts,
   AcademyInstructor,
+  AcademyCyberSoon,
   AcademyJourney,
   AcademyPlans,
   AcademySeoSoon,
@@ -100,6 +101,7 @@ export default function AcademyPage() {
       <AcademyFacts />
       <AcademySeoSoon />
       <AcademyVoiceSoon />
+      <AcademyCyberSoon />
       <AcademyGains />
       <AcademyPlans />
       <AcademyJourney />

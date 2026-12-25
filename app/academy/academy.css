@@ -982,6 +982,13 @@
   }
 }
 
+@media (min-width: 1180px) {
+  .ac-trainers {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+  }
+}
+
 /* ---------- Connect ---------- */
 
 .ac-connect {

@@ -396,6 +396,41 @@ export function AcademyVoiceSoon() {
   );
 }
 
+/*
+  Slim banner for the cybersecurity course, shown under the voice banner. Only
+  what has been confirmed is stated: it is coming, it is taught by Maria Memon
+  (Certified Ethical Hacker, NAVTTC), and details follow. No price, dates or
+  topic list yet.
+*/
+export function AcademyCyberSoon() {
+  return (
+    <section
+      className="ac-soon-wrap ac-soon-wrap--next"
+      id="cybersecurity-course"
+      aria-labelledby="ac-cyber-title"
+    >
+      <div className="shell">
+        <div className="ac-soon">
+          <div className="ac-soon-tags">
+            <span className="ac-soon-badge">Cybersecurity</span>
+            <span className="ac-soon-tag">Coming soon</span>
+          </div>
+          <div className="ac-soon-body">
+            <h2 id="ac-cyber-title" className="ac-soon-title">
+              Practical Cybersecurity, Without the Jargon
+            </h2>
+            <p className="ac-soon-text">
+              Learn how hackers think and build strong everyday security habits,
+              taught by Maria Memon, Certified Ethical Hacker (NAVTTC). Details
+              announced shortly.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export function AcademyJourney() {
   const steps = [
     { n: "1", title: "Use AI with confidence", plan: academyPlans[0].name },

@@ -4,6 +4,7 @@ import { useState } from "react";
 import type { PointerEvent } from "react";
 import { combo, img, menu, waLink } from "./data";
 import type { Item } from "./data";
+import { Cheese } from "./cheese";
 import { Drops } from "./drops";
 import { ChatIcon, Heat } from "./icons";
 
@@ -53,6 +54,7 @@ export function DcMenu() {
               <div className="dc-pic">
                 <img src={img(i.pic)} alt={i.name} loading="lazy" decoding="async" />
               </div>
+              {i.id === "burger" && <Cheese />}
               <div className="dc-card-b">
                 <h3>{i.name}</h3>
                 <p>{i.text}</p>

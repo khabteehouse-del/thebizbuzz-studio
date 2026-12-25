@@ -20,6 +20,33 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "gemini-ai-agent-free-personal-ai-agent-google-december-2026",
+    title: "Gemini AI Agent Is Now Free: Google's Personal AI Agent Can Shop, Call Businesses and Manage Your Inbox",
+    description:
+      "What is the Gemini AI agent? Google's free personal AI agent sits in a new Agent tab in the Gemini app and works across Gmail, Calendar and Drive. It launched on December 14, 2026 in 4 countries. Here is what these AI agents mean for your business.",
+    date: "2026-12-25",
+    updated: "2026-12-25",
+    readTime: "3 min read",
+    tags: ["Gemini AI Agent", "Gemini AI", "AI Agents", "Agentic AI", "Generative AI", "AI Tools"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    heroMotion: "/images/blog/gemini-ai-agent-free-personal-ai-agent-google-december-2026-motion.svg",
+    heroThumb: "/images/blog/gemini-ai-agent-free-personal-ai-agent-google-december-2026-thumb.svg",
+    body: [
+      "The Gemini AI agent is Google's new free personal AI agent, and it can now run errands for you inside the Gemini app. Google launched it on December 14, 2026 as a new Agent tab. According to Let's Data Science, it works across Gmail, Calendar, Drive and the web in one ongoing conversation, and it is available on Android, iOS, the web, macOS and Windows.",
+      "Where can you get it? At launch, the Gemini AI agent is open to eligible users in 4 countries: the United States, Canada, Australia and South Korea. AIChatDaily reports that Google plans to add more countries early next year, and that the agent is free for now. Crypto Briefing adds that Anthropic and OpenAI currently keep their personal agents on paid plans, while Google and Meta offer theirs for free.",
+      "What can it actually do? The reports describe agentic AI that works in the background rather than just answering questions. It can pull deadlines onto your calendar, stage draft Gmail replies, compare products and prices, and watch products for deals. It can also check out with Google Pay, which AIChatDaily says is US-only at launch. It can call businesses to ask about quotes, stock or appointments, and it gives you a morning rundown that flags unpaid invoices, double-bookings and urgent emails. To sign in to sites it uses Google Password Manager, with your permission.",
+      "What about control? Let's Data Science says sending messages or completing purchases needs your approval, by voice or one tap, and that background web work runs in isolated virtual machines on Google Cloud. AIChatDaily reports that Josh Woodward, who oversees the Gemini app at Google, said users will set a spending budget for the agent, \"just like you might give a budget to a teenager or something\".",
+      "How does this compare with generative AI chat and the rest of the AI tools market? Generative AI chat answers a question. An AI agent does the task for you. This is the third consumer agent Google has launched in seven months, according to AIChatDaily, and Crypto Briefing places it against Meta's Muse, Anthropic's Claude Duet and OpenAI's Dots. Those reports list Muse reaching the EU on December 7, the Claude AI waitlist for Duet ending on December 10 across more than 150 countries, and Dots reaching ChatGPT Plus worldwide on December 2. Google's pitch is that the Gemini app has 1 billion users, a figure AIChatDaily attributes to Sundar Pichai.",
+      "A fair note: these are launch reports based on Google's announcement, and the details can differ by country. The reports do not give accuracy or task completion figures, so treat the agent as new and check its work, especially anything involving money.",
+      "What this means for businesses: AI agents are becoming something your customers use, not only something you buy. If a free Gemini AI agent can call a business to ask about a quote or an appointment, that call may soon reach your phone, so make sure your opening hours, prices and booking steps are clear and consistent online. As our own view, not something the reports say, an AI receptionist that answers calls and bookings reliably will matter more as agent calls grow, and clear, well-structured pages help AI search tools find you, which is the idea behind GEO and AEO. Start small with your own use of generative AI and AI tools: pick one repeat task, write clear instructions (good prompt engineering is mostly clear writing), and keep a person in charge of approvals, as Google has done with this agent.",
+    ],
+    sources: [
+      { label: "Let's Data Science: Google launches Gemini agent for personal use in four countries", url: "https://letsdatascience.com/news/google-launches-gemini-agent-for-personal-use-in-four-countr-809d1086" },
+      { label: "Crypto Briefing: Google takes on Meta's Muse, Claude Duet and OpenAI's Dots with new Gemini agent", url: "https://cryptobriefing.com/google-gemini-ai-agent-launch/" },
+      { label: "AIChatDaily: Google rolls out free Gemini agent that shops and calls", url: "https://www.aichatdaily.com/ai-tools/google-rolls-out-free-gemini-agent-shops-calls" },
+    ],
+  },
+  {
     slug: "agentic-ai-76-percent-enterprise-output-openai-adoption-gap-december-2026",
     title: "Agentic AI Now Makes Up 76% of Enterprise AI Output, but OpenAI Says the Gap Between Companies Is Widening",
     description:

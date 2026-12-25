@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Gemini agent launch countries: United States, Canada, Australia, South Korea">
+<title>Google's free Gemini agent launched in 4 countries: United States, Canada, Australia and South Korea</title>
+<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;fill:#fff;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
+.f,.d{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}.f{opacity:0}
+.d{fill:none;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
+#g{animation-name:g}#i1{animation-name:i1}#i2{animation-name:i2}#i3{animation-name:i3}#i4{animation-name:i4}#v{animation-name:v}
+@keyframes g{0%{opacity:0}2%{opacity:0}6%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes i1{0%{opacity:0}10%{opacity:0}16%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes i2{0%{opacity:0}22%{opacity:0}28%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes i3{0%{opacity:0}34%{opacity:0}40%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes i4{0%{opacity:0}46%{opacity:0}52%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes v{0%{stroke-dashoffset:1}8%{stroke-dashoffset:1}56%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}}</style>
+<g id="g" class="f"><rect x="1172" y="560" width="420" height="320" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/>
+<text x="1196" y="610" style="font-size:26px;font-weight:600;letter-spacing:3.1px">LAUNCH COUNTRIES</text>
+<path id="v" class="d" pathLength="1" d="M1212 650V812" stroke="#ffd166" stroke-width="2.5"/>
+<g id="i1" class="f"><circle cx="1212" cy="662" r="7" fill="none" stroke="#ffd166" stroke-width="2.5"/><text x="1242" y="672" style="font-size:30px;font-weight:500">United States</text></g>
+<g id="i2" class="f"><circle cx="1212" cy="710" r="7" fill="none" stroke="#ffd166" stroke-width="2.5"/><text x="1242" y="720" style="font-size:30px;font-weight:500">Canada</text></g>
+<g id="i3" class="f"><circle cx="1212" cy="758" r="7" fill="none" stroke="#ffd166" stroke-width="2.5"/><text x="1242" y="768" style="font-size:30px;font-weight:500">Australia</text></g>
+<g id="i4" class="f"><circle cx="1212" cy="806" r="7" fill="none" stroke="#ffd166" stroke-width="2.5"/><text x="1242" y="816" style="font-size:30px;font-weight:500">South Korea</text></g></g>
+</svg>

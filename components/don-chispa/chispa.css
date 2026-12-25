@@ -31,16 +31,16 @@ html:has(.dc-root) { scroll-behavior: smooth; scroll-padding-top: 90px; }
   --n: 7px;
   display: inline-flex; align-items: stretch; border: 0; cursor: pointer; background: none; padding: 0;
   min-height: 52px; font-weight: 700; font-size: 1rem; line-height: 1.1; white-space: nowrap;
-  filter: drop-shadow(0 4px 0 rgba(28, 8, 38, 0.9)); transition: filter 0.15s, transform 0.15s;
+  transition: transform 0.15s;
 }
-.dc-tk i, .dc-tk span { display: flex; align-items: center; background: var(--c); color: var(--t); }
+.dc-tk i, .dc-tk span { display: flex; align-items: center; background: var(--c); color: var(--t); box-shadow: inset 0 -4px 0 rgba(28, 8, 38, 0.32); }
 .dc-tk i {
   padding: 0 13px 0 17px; border-right: 2px dashed rgba(28, 8, 38, 0.45);
   mask: radial-gradient(circle var(--n) at 0 50%, #0000 97%, #000);
 }
 .dc-tk span { flex: 1; padding: 0 22px 0 15px; mask: radial-gradient(circle var(--n) at 100% 50%, #0000 97%, #000); }
-.dc-tk:hover { transform: translateY(2px); filter: drop-shadow(0 2px 0 rgba(28, 8, 38, 0.9)); }
-.dc-tk:active { transform: translateY(4px); filter: none; }
+.dc-tk:hover i, .dc-tk:hover span { background: color-mix(in srgb, var(--c) 86%, #fff); }
+.dc-tk:active { transform: translateY(3px); }
 .dc-tk-red { --c: var(--red); --t: #fff; }
 .dc-tk-pink { --c: var(--pink); --t: #fff; }
 .dc-tk-lime { --c: var(--lime); --t: var(--ink); }
@@ -64,11 +64,11 @@ html:has(.dc-root) { scroll-behavior: smooth; scroll-padding-top: 90px; }
 
 /* Hero */
 .dc-hero { height: 215vh; position: relative; --mx: 0; --my: 0; --s: 0; }
-.dc-stage { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; background: #cfeef5; perspective: 1100px; }
+.dc-stage { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; background: var(--teal); perspective: 1100px; }
 .dc-stage { container-type: size; }
 /* The scene is the full photo plus extra street on the left, sized so the whole height always shows */
 .dc-photo {
-  --h: max(100cqh - 70px, 100cqw / 2.574); --iw: calc(var(--h) * 2.574); --ow: calc(var(--h) * 1.777); --c: 0.25;
+  --h: calc(100cqh - 70px); --iw: calc(var(--h) * 2.574); --ow: calc(var(--h) * 1.777); --c: 0.25;
   position: absolute; bottom: 0; height: var(--h); width: var(--iw);
   left: max(100cqw - var(--iw), (100cqw - var(--ow)) * var(--c) - var(--iw) + var(--ow));
 }
@@ -76,9 +76,9 @@ html:has(.dc-root) { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .dc-photo-bg { transform: translate3d(calc(var(--mx) * 8px), calc(var(--my) * 4px), 0) scale(1.014); }
 .dc-photo-girl { transform: translate3d(calc(var(--mx) * -12px), calc(var(--my) * -3px), 0) scale(calc(1.012 + var(--s) * 0.08)); transform-origin: 56% 100%; pointer-events: none; }
 .dc-big {
-  position: absolute; left: clamp(20px, 3.2vw, 64px); top: clamp(100px, 14.5vh, 180px);
+  position: absolute; left: clamp(20px, 3.2vw, 64px); top: clamp(98px, 13.5vh, 170px);
   font-family: var(--dc-sign), sans-serif; font-weight: 400; line-height: 0.93; letter-spacing: -0.02em;
-  font-size: min(7.6vw, 14vh); color: var(--yellow);
+  font-size: min(8.4vw, 16.2vh); color: var(--yellow);
   transform: rotateY(calc(9deg + var(--mx) * 7deg)) rotateX(calc(var(--my) * -5deg)) translateY(calc(var(--s) * -60px));
   transform-origin: 0 50%;
   text-shadow: 1px 1px 0 #ff9d00, 2px 2px 0 #ff9d00, 3px 3px 0 var(--red), 4px 4px 0 var(--red), 5px 5px 0 var(--red), 6px 6px 0 var(--red), 7px 7px 0 var(--red), 8px 8px 0 #a30012, 9px 9px 0 #a30012, 10px 10px 0 #a30012, 11px 11px 0 var(--ink), 12px 12px 0 var(--ink), 13px 13px 0 var(--ink), 18px 24px 24px rgba(28, 8, 38, 0.45);
@@ -235,15 +235,15 @@ html:has(.dc-root) { scroll-behavior: smooth; scroll-padding-top: 90px; }
   /* Phone hero: lettering on turquoise, photo below, her head breaks out of the frame */
   .dc-hero { height: 200vh; }
   .dc-stage { background: var(--teal); }
-  .dc-photo { --h: 57cqh; --c: 0.55; bottom: 58px; }
+  .dc-photo { --h: 54cqh; --c: 0.55; bottom: 58px; }
   .dc-photo-bg { overflow: hidden; transform: none; }
   .dc-photo-bg img { transform: translate3d(calc(var(--mx) * 5px), 0, 0) scale(1.01); }
   .dc-photo-girl { transform: translate3d(calc(var(--mx) * -8px), 0, 0) scale(calc(1.08 + var(--s) * 0.08)); transform-origin: 57% 100%; }
-  .dc-big { left: 18px; top: 98px; font-size: min(17.5vw, 9.8svh); 
+  .dc-big { left: 18px; top: 98px; font-size: min(20vw, 10.6svh); 
     text-shadow: 1px 1px 0 #ff9d00, 2px 2px 0 var(--red), 3px 3px 0 var(--red), 4px 4px 0 var(--red), 5px 5px 0 var(--red), 6px 6px 0 var(--ink), 7px 7px 0 var(--ink); }
   .dc-hero-act { display: none; }
   .dc-photo.dc-bits { inset: 0; width: auto; height: auto; }
-  .dc-bit.b1 { width: 19vw; left: 78vw; top: 13svh; } .dc-bit.b2 { width: 22vw; left: 77vw; top: 27svh; }
+  .dc-bit.b1 { width: 13vw; left: 53vw; top: 22.6svh; } .dc-bit.b2 { width: 20vw; left: 76vw; top: 21svh; }
   .dc-bit.b3 { width: 9vw; left: 4vw; top: 45svh; } .dc-bit.b4 { width: 26vw; left: 82vw; top: auto; bottom: 48px; }
   .dc-bit.b5 { width: 22vw; left: -6vw; top: 56svh; } .dc-bit.b6 { width: 12vw; left: 5vw; top: auto; bottom: 84px; }
 
@@ -274,3 +274,19 @@ html:has(.dc-root) { scroll-behavior: smooth; scroll-padding-top: 90px; }
   .dc-dock a:nth-child(3) { background: var(--pink); }
   .dc-back { bottom: auto; top: 62px; right: 8px; font-size: 0.75rem; padding: 4px 8px; }
 }
+
+/* Ultra-wide screens: the photo keeps its full height, the free side becomes a bright turquoise burst with bigger lettering */
+@media (min-width: 821px) and (min-aspect-ratio: 22/10) {
+  .dc-photo-bg::after {
+    content: ""; position: absolute; top: -20px; bottom: -20px; left: -200%; right: 57%;
+    background: repeating-conic-gradient(from 0deg at 100% 62%, rgba(255, 255, 255, 0.17) 0 5deg, rgba(255, 255, 255, 0) 5deg 10deg), var(--teal);
+    mask: linear-gradient(90deg, #000 87%, #0000 100%);
+  }
+  .dc-big { font-size: min(25.5vh, (100vw - 128vh) / 4.3); top: 11.5vh; }
+  .dc-hero-act { width: auto; grid-template-columns: repeat(3, auto); gap: 14px; bottom: 4vh; }
+  .dc-hero-act p { grid-column: 1 / -1; justify-self: start; font-size: 1.3rem; padding: 13px 18px; }
+}
+
+/* Large monitors: scale the sections up so they fill the screen */
+@media (min-width: 1700px) { .dc-wrap { zoom: 1.16; } }
+@media (min-width: 2200px) { .dc-wrap { zoom: 1.42; } }

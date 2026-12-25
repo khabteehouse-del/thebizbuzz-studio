@@ -20,6 +20,31 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "ai-medical-assistant-for-astronauts-nasa-cmo-da-december-2026",
+    title: "AI Medical Assistant for Astronauts: How NASA's CMO-DA Could Diagnose Illness Without Calling Earth",
+    description:
+      "What is the AI medical assistant for astronauts? NASA's CMO-DA is an artificial intelligence tool that helps diagnose and treat symptoms on deep-space missions, even with no link to Earth. Here is how it works and what it means for business.",
+    date: "2026-12-25",
+    updated: "2026-12-25",
+    readTime: "3 min read",
+    tags: ["AI Medical Assistant", "AI News", "Space Tech", "Artificial Intelligence", "Generative AI", "Healthcare AI"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    body: [
+      "An AI medical assistant for astronauts is now being tested by NASA, and it is built for one hard problem: what happens when a crew member gets sick and nobody can call a doctor. The tool is called CMO-DA, short for Crew Medical Officer Digital Assistant. It is a clinical decision support system, which means it helps the crew work out what is wrong and what to do next. It does not replace a doctor.",
+      "How did it start? Google Cloud describes a proof of concept built with NASA, designed to help astronauts diagnose and treat symptoms when they are not in direct contact with Earth. TechCrunch reports that it takes speech, text and images, and ran inside Google Cloud's Vertex AI. Google says it was trained on spaceflight literature and scored with the Objective Structured Clinical Examination framework, a method normally used to assess medical students and healthcare professionals. Early results showed promise for reliable diagnoses from reported symptoms, but Google gives no accuracy numbers. American Bazaar adds that the first tests used three scenarios: an ankle injury, flank pain and ear pain.",
+      "What changed in 2026? The Register reports that Red Hat says it built CMO-DA on RamaLama, its open source tool for running and serving AI models, and that the system moved from a cloud-dependent prototype to a fully disconnected setup that runs locally. It combines language models for medical reasoning with vision-language models that read images of symptoms. This is generative AI used as a careful assistant, not a chatbot answering anything. It runs on a ground-based twin of the HPE Spaceborne Computer, which is already aboard the International Space Station.",
+      "Where does it stand today? The Register says it has not left Earth. Testing on the twin system comes first, then Red Hat plans a demonstration for NASA leadership, and the next version is to use Red Hat Enterprise Linux AI. The reason for the work is plain: the same report notes that NASA brought Crew-11 home early in 2026 over a medical concern, and longer missions will make early returns impractical. No performance figures have been published, so treat this as a promising test, not a proven product.",
+      "What this means for businesses: the lesson is bigger than space. This is artificial intelligence designed to keep working when the internet does not, and to support a person who makes the final call. As our own view, not something the reports say, the same idea fits the places small businesses actually work: a clinic with a weak connection, a shop floor, or an AI receptionist that must keep answering customers and booking appointments if the cloud goes down. Whether you use AI agents, ChatGPT, Gemini AI or Claude AI, ask the same questions NASA is asking: what happens when it is offline, who checks the answer, and what is the safe fallback?",
+    ],
+    sources: [
+      { label: "Google Cloud: How Google and NASA are testing AI for medical care in space", url: "https://cloud.google.com/blog/topics/public-sector/how-google-and-nasa-are-testing-ai-for-medical-care-in-space" },
+      { label: "TechCrunch: NASA and Google are building an AI medical assistant to keep Mars-bound astronauts healthy", url: "https://www.techcrunch.com/2025/08/08/nasa-and-google-are-building-an-ai-medical-assistant-to-keep-mars-bound-astronauts-healthy/" },
+      { label: "American Bazaar: NASA and Google test AI medical assistant for astronaut missions", url: "https://americanbazaaronline.com/2025/08/18/nasa-and-google-test-ai-medical-assistant-for-astronaut-missions-466354/" },
+      { label: "The Register: NASA tests AI medic for astronauts too far from Earth to call a doctor", url: "https://theregister.com/ai-and-ml/2026/06/27/nasa-tests-ai-medic-for-astronauts-too-far-from-earth-to-call-a-doctor/5262828" },
+      { label: "TechRadar: NASA and Red Hat are building an open source medical system to diagnose sick astronauts", url: "https://www.techradar.com/pro/nasa-and-red-hat-are-building-an-open-source-medical-system-to-diagnose-sick-astronauts-on-the-iss-could-a-star-trek-tricorder-be-next" },
+    ],
+  },
+  {
     slug: "gemini-helium-vs-hydrogen-google-fast-ai-model-december-2026",
     title: "Gemini Helium Is Google's New Fast AI Model: Same Price as Hydrogen, Higher Score, Quicker Coding",
     description:

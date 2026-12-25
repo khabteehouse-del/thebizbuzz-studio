@@ -23,6 +23,18 @@ export type Demo = {
 
 export const demos: Demo[] = [
   {
+    id: "don-chispa",
+    name: "DON CHISPA Street Food",
+    category: "Street food cart, USA",
+    blurb:
+      "A mouth-watering food cart site: glossy salsa pours down the screen as you scroll and turns into the menu, food pops out of its cards in 3D, and orders and party bookings go straight to WhatsApp.",
+    image: "/images/demos/don-chispa.webp",
+    href: "/don-chispa",
+    raw: true,
+    featured: "Featured 3D web",
+    tags: ["3D layered hero", "Salsa pour transition", "Order on WhatsApp", "Live party estimate", "Cart location schedule", "Call, chat and book bar"],
+  },
+  {
     id: "blaze",
     name: "Blaze Pressure Co.",
     category: "Pressure washing, USA",
@@ -31,7 +43,6 @@ export const demos: Demo[] = [
     image: "/images/demos/blaze.webp",
     href: "/blaze",
     raw: true,
-    featured: "Featured 3D web",
     tags: ["Scroll wash animation", "Instant price estimator", "Before and after slider", "Call and quote bar", "Chat helper"],
   },
   {

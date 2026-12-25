@@ -6,10 +6,10 @@ import { Button } from "@/components/shared/button";
 import { demos } from "@/data/demos";
 
 /*
-  Home page strip: four of the strongest demo sites, one tap from the visitor,
+  Home page strip: one large featured demo, then four more, one tap from the visitor,
   so they do not have to find the Demos tab inside Work first.
 */
-const PICKS = ["blaze", "glossworks", "apx", "regent-motors"];
+const PICKS = ["don-chispa", "blaze", "glossworks", "apx", "regent-motors"];
 
 export function DemoStrip() {
   const picks = PICKS.map((id) => demos.find((d) => d.id === id)).filter(
@@ -26,23 +26,23 @@ export function DemoStrip() {
             <LineReveal text="See what your website could look like" />
           </h2>
           <p className="mt-6 max-w-xl text-base leading-relaxed text-muted">
-            Full working sites we designed for a pressure washing company, a car detailer, a gym and a car dealership. Open one on your phone and scroll it.
+            Full working sites we designed for a street food cart, a pressure washing company, a car detailer, a gym and a car dealership. Open one on your phone and scroll it.
             Every design here is ready to be built for your business, with your name, photos and services.
           </p>
         </Reveal>
 
         <div className="mt-12 grid gap-x-6 gap-y-12 md:mt-16 md:grid-cols-2">
           {picks.map((d, i) => (
-            <div key={d.id} className="h-full">
+            <div key={d.id} className={`h-full ${i === 0 ? "md:col-span-2" : ""}`}>
               <a href={d.href} target="_blank" rel="noopener noreferrer" className="group flex h-full flex-col">
-                <div className="relative aspect-[16/11] overflow-hidden rounded-xl border border-line bg-paper/[0.03] transition-[border-color,box-shadow,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] [@media(hover:hover)]:group-hover:-translate-y-1 [@media(hover:hover)]:group-hover:border-paper/25 [@media(hover:hover)]:group-hover:shadow-[0_24px_60px_-24px_rgba(0,0,0,0.85)]">
+                <div className={`relative aspect-[16/11] ${i === 0 ? "md:aspect-[2.2/1]" : ""} overflow-hidden rounded-xl border border-line bg-paper/[0.03] transition-[border-color,box-shadow,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] [@media(hover:hover)]:group-hover:-translate-y-1 [@media(hover:hover)]:group-hover:border-paper/25 [@media(hover:hover)]:group-hover:shadow-[0_24px_60px_-24px_rgba(0,0,0,0.85)]`}>
                   <Image
                     src={d.image}
                     unoptimized={d.raw}
                     alt={`${d.name} demo website`}
                     fill
                     sizes="(min-width: 768px) 46vw, 92vw"
-                    className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] [@media(hover:hover)]:group-hover:scale-[1.05]"
+                    className={`object-cover ${i === 0 ? "object-[50%_20%]" : ""} transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] [@media(hover:hover)]:group-hover:scale-[1.05]`}
                   />
                   {d.featured ? (
                     <Badge3D label={d.featured} className="left-3 top-3" />

@@ -184,7 +184,7 @@ export default function RootLayout({
         </SiteChrome>
         <DemoCredit
           brand="BizBuzz"
-          paths={["/apx", "/blaze", "/glossworks", "/lymphatic-sculpt", "/marias-wax-bar", "/regent-motors", "/socal-sparkle", "/solara", "/veridane", "/demo/"]}
+          paths={["/apx", "/blaze", "/don-chispa", "/glossworks", "/lymphatic-sculpt", "/marias-wax-bar", "/regent-motors", "/socal-sparkle", "/solara", "/veridane", "/demo/"]}
         />
       </body>
     </html>

@@ -134,10 +134,23 @@ html:has(.dc-root) { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .dc-pic { height: 210px; margin: -76px -14px 6px; display: flex; align-items: flex-end; justify-content: center; transform: translateZ(46px); }
 .dc-pic img { max-height: 262px; max-width: 100%; width: auto; flex: none; filter: drop-shadow(0 22px 16px rgba(28, 8, 38, 0.38)); }
 .dc-is-fries .dc-pic img, .dc-is-tacos .dc-pic img { max-height: 244px; }
+.dc-pic-in { position: relative; display: block; flex: none; max-width: 100%; }
+.dc-pic .dc-steam-t { position: absolute; left: -5%; bottom: 43%; width: 110%; height: 105.6%; max-width: none; max-height: none; filter: none; pointer-events: none; }
+/* fades out before it reaches the card above */
+.dc-pic .dc-steam-tacos { mask: linear-gradient(#0000 24%, #000 50%); }
+/* the hot dog lies on a slope, so its steam starts along that slope and still rises straight up */
+.dc-pic .dc-steam-dog { left: 6%; bottom: 42%; width: 84%; height: 92%; opacity: 0.62; transform: skewY(-24deg); }
+/* a glint: hot core with two thin light streaks */
+.dc-glints i {
+  position: absolute; aspect-ratio: 1; translate: -50% -50%; scale: 0; pointer-events: none; animation: dc-glint 4s linear infinite;
+  background: radial-gradient(closest-side, #fff 0 9%, rgb(255 248 222 / 0.85) 15%, rgb(255 238 186 / 0.32) 34%, #0000 66%),
+    radial-gradient(50% 3.4% at 50% 50%, #fff 35%, #0000), radial-gradient(3.4% 50% at 50% 50%, #fff 35%, #0000);
+}
+@keyframes dc-glint { 0%, 62% { scale: 0; rotate: -18deg; } 80% { scale: 1; rotate: 0deg; } 100% { scale: 0; rotate: 20deg; } }
 /* Melted cheese lies over the bun and the card, under the words. The words float over it at their normal size (1054 / 1100). */
-.dc-cheese { position: absolute; left: 0; top: 0; width: 100%; pointer-events: none; transform: translateZ(46.5px); }
-.dc-is-burger { position: relative; }
-.dc-is-burger .dc-card-b { transform: translateZ(48px) scale(0.95636); }
+.dc-cheese, .dc-over { position: absolute; left: 0; top: 0; width: 100%; pointer-events: none; transform: translateZ(46.5px); }
+.dc-card { position: relative; }
+:is(.dc-is-burger, .dc-is-fries, .dc-is-burrito) .dc-card-b { transform: translateZ(48px) scale(0.95636); }
 .dc-card-b { flex: 1; display: flex; flex-direction: column; align-items: flex-start; }
 .dc-card h3, .dc-combo h3 { font-family: var(--dc-sign), sans-serif; font-weight: 400; font-size: 1.65rem; line-height: 1.05; }
 .dc-card p { margin: 8px 0 12px; font-weight: 500; line-height: 1.35; }

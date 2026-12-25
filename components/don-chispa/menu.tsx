@@ -5,7 +5,9 @@ import type { PointerEvent } from "react";
 import { combo, img, menu, waLink } from "./data";
 import type { Item } from "./data";
 import { Cheese } from "./cheese";
+import { Crumbs } from "./crumbs";
 import { Drops } from "./drops";
+import { FoodSteam, SugarGlints } from "./extras";
 import { ChatIcon, Heat } from "./icons";
 
 const all = [...menu, combo];
@@ -52,9 +54,15 @@ export function DcMenu() {
           {menu.map((i) => (
             <article key={i.id} className={`dc-card dc-${i.tone} dc-is-${i.id}`} onPointerMove={tilt} onPointerLeave={rest}>
               <div className="dc-pic">
-                <img src={img(i.pic)} alt={i.name} loading="lazy" decoding="async" />
+                <span className="dc-pic-in">
+                  <img src={img(i.pic)} alt={i.name} loading="lazy" decoding="async" />
+                  {(i.id === "tacos" || i.id === "dog") && <FoodSteam of={i.id} />}
+                  {i.id === "churros" && <SugarGlints />}
+                </span>
               </div>
-              {i.id === "burger" && <Cheese />}
+              {(i.id === "burger" || i.id === "fries") && <Cheese of={i.id} />}
+              {i.id === "burrito" && <Crumbs kind="filling" />}
+              {i.id === "dog" && <Crumbs kind="sizzle" />}
               <div className="dc-card-b">
                 <h3>{i.name}</h3>
                 <p>{i.text}</p>

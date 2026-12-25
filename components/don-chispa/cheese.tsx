@@ -1,10 +1,11 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { lift, spot } from "./spot";
 
 /*
-  Double Smash: a few slim drips leave the cheese slice in the photo, run over the bun and part of
-  the way down the card. They rest, dim away, and start again. Colours are measured from the slice.
+  Melted cheese for the Double Smash and the queso fries: slim drips leave the cheese in the photo and run part of
+  the way down the card. They rest, dim away, and start again. Colours are measured from each photo.
   The cheese is a height map worked out for every screen pixel, so its edge is sharp at any size.
   Lengths in the shader are CSS pixels.
 */
@@ -18,7 +19,7 @@ const VERT = "attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}";
 const FRAG = `
 precision highp float;
 uniform vec2 size; uniform float px, flow, show, unit, zoom;
-uniform vec4 a[${RUNS}]; uniform vec4 b[${RUNS}];
+uniform vec3 lit, dim; uniform vec4 a[${RUNS}]; uniform vec4 b[${RUNS}];
 float hash(vec2 p){ p=fract(p*vec2(123.34,456.21)); p+=dot(p,p+45.32); return fract(p.x*p.y); }
 float noise(vec2 p){ vec2 i=floor(p),f=fract(p); f=f*f*f*(f*(f*6.-15.)+10.);
   return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x),f.y); }
@@ -73,7 +74,7 @@ void main(){
     vec3 l=normalize(vec3(-.42,-.62,.66));
     float dif=dot(n,l);
     float t=clamp(d/(6.5*unit),0.,1.);
-    vec3 base=mix(vec3(.985,.625,.01),vec3(1.,.735,.05),smoothstep(0.,.75,t));
+    vec3 base=mix(dim,lit,smoothstep(0.,.75,t));
     col=base*(.70+.42*max(dif*.8+.2,0.));
     col+=vec3(.05,.015,0.)*pow(1.-n.z,1.5);
     col=mix(col,col*vec3(.93,.76,.45),smoothstep(.2,.9,n.y)*.8);
@@ -90,14 +91,25 @@ void main(){
   gl_FragColor=vec4(col*in_+vec3(.16,.09,0.)*shade*(1.-in_),al)*smoothstep(0.,.7,show)*born(q);
 }`;
 
-/* Traced from the lower slice in the burger photo (997 x 974): middle and half width of the cheese at y,
+/* Traced from the photos, in photo pixels. x, w0: middle and half width of the cheese at y,
    lean: how fast its two edges close in, drift: how its middle moves sideways.
-   w: half width of the drop, to: where it stops (0 = bun, 1 = card bottom), at/dur: seconds */
-const SLICE = [
-  { x: 261.5, y: 750, w0: 40, lean: 0.72, drift: 0.05, w: 33, to: 0.47, at: 0, dur: 5.2 },
-  { x: 769, y: 742, w0: 40.5, lean: 0.72, drift: 0.16, w: 28, to: 0.24, at: 0.7, dur: 4.6 },
-  { x: 937.5, y: 694, w0: 10.5, lean: 0.06, drift: -0.03, w: 13, to: 0.06, at: 1.5, dur: 3.8 },
-];
+   w: half width of the drop, to: where it stops (0 = food, 1 = card bottom), at/dur: seconds.
+   lit, dim: the colour of the cheese in that photo, middle and edge (0 to 1) */
+type Run = { x: number; y: number; w0: number; lean: number; drift: number; w: number; to: number; at: number; dur: number };
+const MELT: Record<"burger" | "fries", { wide: number; lit: number[]; dim: number[]; runs: Run[] }> = {
+  burger: {
+    wide: 997, lit: [1, 0.735, 0.05], dim: [0.985, 0.625, 0.01],
+    runs: [
+      { x: 261.5, y: 750, w0: 40, lean: 0.72, drift: 0.05, w: 33, to: 0.47, at: 0, dur: 5.2 },
+      { x: 769, y: 742, w0: 40.5, lean: 0.72, drift: 0.16, w: 28, to: 0.24, at: 0.7, dur: 4.6 },
+      { x: 937.5, y: 694, w0: 10.5, lean: 0.06, drift: -0.03, w: 13, to: 0.06, at: 1.5, dur: 3.8 },
+    ],
+  },
+  fries: {
+    wide: 1200, lit: [1, 0.79, 0.25], dim: [0.955, 0.645, 0.11],
+    runs: [{ x: 340, y: 906, w0: 69, lean: 0.36, drift: 0.02, w: 50, to: 0.42, at: 0.2, dur: 5.4 }],
+  },
+};
 const clamp = (v: number) => Math.min(1, Math.max(0, v));
 /* thick liquid: hangs, gives way, then slows down */
 const ooze = (u: number) => {
@@ -105,11 +117,12 @@ const ooze = (u: number) => {
   return 0.55 * k * k * (3 - 2 * k) + 0.45 * (1 - Math.pow(1 - k, 2.4));
 };
 
-export function Cheese() {
+export function Cheese({ of }: { of: "burger" | "fries" }) {
   const ref = useRef<HTMLCanvasElement>(null);
 
   useEffect(() => {
     const cv = ref.current;
+    const melt = MELT[of];
     const card = cv?.parentElement;
     const pic = card?.querySelector<HTMLImageElement>(".dc-pic img");
     const words = card?.querySelector<HTMLElement>(".dc-card-b");
@@ -136,6 +149,9 @@ export function Cheese() {
     const u = (n: string) => gl.getUniformLocation(pg, n);
     const at = { size: u("size"), px: u("px"), flow: u("flow"), show: u("show"), unit: u("unit"), zoom: u("zoom"), a: u("a[0]"), b: u("b[0]") };
 
+    gl.uniform3fv(u("lit"), melt.lit);
+    gl.uniform3fv(u("dim"), melt.dim);
+
     let raf = 0;
     let last = 0;
     let t = 0;
@@ -147,9 +163,7 @@ export function Cheese() {
       const w = card.clientWidth;
       const h = card.clientHeight;
       if (!w || !pic.offsetWidth) return;
-      const box = pic.offsetParent === card ? { x: 0, y: 0 } : { x: (pic.offsetParent as HTMLElement).offsetLeft, y: (pic.offsetParent as HTMLElement).offsetTop };
-      const ix = pic.offsetLeft + box.x;
-      const iy = pic.offsetTop + box.y;
+      const { x: ix, y: iy } = spot(card, pic);
       const up = Math.max(0, -(iy + pic.offsetHeight * 0.55));
       const below = 60;
       const dpr = Math.min(2.5, Math.max(2, window.devicePixelRatio || 1));
@@ -158,19 +172,18 @@ export function Cheese() {
       cv.width = Math.round(w * dpr);
       cv.height = Math.round((h + up + below) * dpr);
       gl.viewport(0, 0, cv.width, cv.height);
-      /* the words float just above the cheese but keep their size and place */
-      words.style.transformOrigin = `50% ${h / 2 - words.offsetTop}px`;
+      lift(card, words);
       g = { w, h, ix, iy: iy + up, iw: pic.offsetWidth, ih: pic.offsetHeight, up, foot: h / 2 + h / 2 / 1.0436 + up };
     };
 
     const paint = () => {
       const { w } = g;
       const unit = g.iw / 268;
-      const k = g.iw / 997;
+      const k = g.iw / melt.wide;
       const bun = g.iy + g.ih * 0.985;
       const a: number[] = [];
       const b: number[] = [];
-      SLICE.forEach((s, i) => {
+      melt.runs.forEach((s, i) => {
         const y = g.iy + s.y * k;
         a.push(g.ix + s.x * k, y, s.w0 * k, i * 2.1 + 0.6);
         b.push(s.w * k, y + (bun + (g.foot - bun) * s.to - y) * ooze((t - s.at) / s.dur), s.lean, s.drift);
@@ -184,6 +197,10 @@ export function Cheese() {
       gl.uniform1f(at.show, show * show * (3 - 2 * show));
       gl.uniform1f(at.unit, unit);
       gl.uniform1f(at.zoom, k);
+      while (a.length < RUNS * 4) {
+        a.push(0, 0, 0, 0);
+        b.push(0, 0, 0, 0);
+      }
       gl.uniform4fv(at.a, a);
       gl.uniform4fv(at.b, b);
       gl.drawArrays(gl.TRIANGLES, 0, 3);
@@ -222,7 +239,7 @@ export function Cheese() {
       ruler.disconnect();
       pic.removeEventListener("load", fit);
     };
-  }, []);
+  }, [of]);
 
   return <canvas ref={ref} className="dc-cheese" aria-hidden />;
 }

@@ -28,7 +28,7 @@ export const blogPosts: BlogPost[] = [
     updated: "2026-12-25",
     readTime: "3 min read",
     tags: ["Gemini AI Agent", "Gemini AI", "AI Agents", "Agentic AI", "Generative AI", "AI Tools"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/gemini-ai-agent-free-personal-ai-agent-google-december-2026.jpg",
     heroMotion: "/images/blog/gemini-ai-agent-free-personal-ai-agent-google-december-2026-motion.svg",
     heroThumb: "/images/blog/gemini-ai-agent-free-personal-ai-agent-google-december-2026-thumb.svg",
     body: [

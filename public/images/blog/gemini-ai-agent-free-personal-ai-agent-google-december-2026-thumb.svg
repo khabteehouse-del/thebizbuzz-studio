@@ -1,29 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Hub connecting to four nodes">
 <title>One agent hub linking out to 4 launch countries</title>
-<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;fill:#fff;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
+<style>svg>path,svg>circle,svg>text{filter:drop-shadow(0 0 2px rgba(5,8,15,.95)) drop-shadow(0 0 2px rgba(5,8,15,.8))}text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;fill:#fff;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
 .f,.d{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}.f{opacity:0}
 .d{fill:none;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
-#h{animation-name:h}#l1{animation-name:l1}#l2{animation-name:l2}#l3{animation-name:l3}#l4{animation-name:l4}#n{animation-name:n}
-#n1{animation-name:n1}#n2{animation-name:n2}#n3{animation-name:n3}#n4{animation-name:n4}
+#h{animation-name:h}#ln{animation-name:ln}#n{animation-name:n}#n1{animation-name:n1}#n2{animation-name:n2}#n3{animation-name:n3}#n4{animation-name:n4}
 @keyframes h{0%{stroke-dashoffset:1}3%{stroke-dashoffset:1}16%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes l1{0%{stroke-dashoffset:1}12%{stroke-dashoffset:1}28%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes n1{0%{opacity:0}26%{opacity:0}32%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes l2{0%{stroke-dashoffset:1}16%{stroke-dashoffset:1}32%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes n2{0%{opacity:0}30%{opacity:0}36%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes l3{0%{stroke-dashoffset:1}20%{stroke-dashoffset:1}36%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes n3{0%{opacity:0}34%{opacity:0}40%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
-@keyframes l4{0%{stroke-dashoffset:1}24%{stroke-dashoffset:1}40%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
-@keyframes n4{0%{opacity:0}38%{opacity:0}44%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes ln{0%{stroke-dashoffset:1}14%{stroke-dashoffset:1}50%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
 @keyframes n{0%{opacity:0}4%{opacity:0}12%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes n1{0%{opacity:0}20%{opacity:0}26%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes n2{0%{opacity:0}29%{opacity:0}35%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes n3{0%{opacity:0}38%{opacity:0}44%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes n4{0%{opacity:0}47%{opacity:0}53%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}}</style>
-<path id="l1" class="d" pathLength="1" d="M1088 401L959 278" stroke="#fff" stroke-opacity=".9" stroke-width="5"/>
-<path id="l2" class="d" pathLength="1" d="M1232 401L1361 278" stroke="#fff" stroke-opacity=".9" stroke-width="5"/>
-<path id="l3" class="d" pathLength="1" d="M1088 539L959 662" stroke="#fff" stroke-opacity=".9" stroke-width="5"/>
-<path id="l4" class="d" pathLength="1" d="M1232 539L1361 662" stroke="#fff" stroke-opacity=".9" stroke-width="5"/>
-<circle id="n1" class="f" cx="940" cy="260" r="26" fill="none" stroke="#ffd166" stroke-width="7"/>
-<circle id="n2" class="f" cx="1380" cy="260" r="26" fill="none" stroke="#ffd166" stroke-width="7"/>
-<circle id="n3" class="f" cx="940" cy="680" r="26" fill="none" stroke="#ffd166" stroke-width="7"/>
-<circle id="n4" class="f" cx="1380" cy="680" r="26" fill="none" stroke="#ffd166" stroke-width="7"/>
-<circle id="h" class="d" pathLength="1" cx="1160" cy="475" r="100" stroke="#ffd166" stroke-width="7" transform="rotate(-90 1160 475)"/>
-<text id="n" class="f" x="1160" y="520" text-anchor="middle" style="font-size:140px;font-weight:700;fill:#ffd166">4</text>
+<path id="ln" class="d" pathLength="1" d="M460 770H1390" stroke="#fff" stroke-opacity="1" stroke-width="8"/>
+<circle id="n1" class="f" cx="680" cy="770" r="26" fill="none" stroke="#ffd166" stroke-width="8"/>
+<circle id="n2" class="f" cx="900" cy="770" r="26" fill="none" stroke="#ffd166" stroke-width="8"/>
+<circle id="n3" class="f" cx="1120" cy="770" r="26" fill="none" stroke="#ffd166" stroke-width="8"/>
+<circle id="n4" class="f" cx="1340" cy="770" r="26" fill="none" stroke="#ffd166" stroke-width="8"/>
+<circle id="h" class="d" pathLength="1" cx="350" cy="770" r="95" stroke="#ffd166" stroke-width="9" transform="rotate(-90 350 770)"/>
+<text id="n" class="f" x="350" y="820" text-anchor="middle" style="font-size:140px;font-weight:700;fill:#ffd166">4</text>
 </svg>

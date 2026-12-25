@@ -27,12 +27,12 @@ export const demos: Demo[] = [
     name: "DON CHISPA Street Food",
     category: "Street food cart, USA",
     blurb:
-      "A mouth-watering food cart site: glossy salsa pours down the screen as you scroll and turns into the menu, food pops out of its cards in 3D, and orders and party bookings go straight to WhatsApp.",
+      "A mouth-watering food cart site: glossy ketchup pours down the screen as you scroll and turns into the menu, food pops out of its cards in 3D, and orders and party bookings go straight to WhatsApp.",
     image: "/images/demos/don-chispa.webp",
     href: "/don-chispa",
     raw: true,
     featured: "Featured 3D web",
-    tags: ["3D layered hero", "Salsa pour transition", "Order on WhatsApp", "Live party estimate", "Cart location schedule", "Call, chat and book bar"],
+    tags: ["3D layered hero", "Ketchup pour transition", "Order on WhatsApp", "Live party estimate", "Cart location schedule", "Call, chat and book bar"],
   },
   {
     id: "blaze",

@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef } from "react";
 import { PHONE, TEL, WA_HELLO, img } from "./data";
 import { CallIcon, CartIcon, ChatIcon } from "./icons";
-import { Salsa } from "./salsa";
+import { Ketchup } from "./ketchup";
 
 const BITS = [
   { n: "p2", c: "b1", z: 46 },
@@ -14,7 +14,7 @@ const BITS = [
   { n: "p8", c: "b6", z: 34 },
 ];
 
-/* Layers from back to front: street, lettering, the woman, floating food, salsa. */
+/* Layers from back to front: street, lettering, the woman, floating food, ketchup. */
 export function DcHero() {
   const root = useRef<HTMLElement>(null);
   const drawRef = useRef<(p: number) => void>(() => {});
@@ -82,9 +82,9 @@ export function DcHero() {
       <div className="dc-stage">
         <div className="dc-photo dc-photo-bg">
           <img
-            src={img("hero-bg")}
-            srcSet={`${img("hero-bg-m")} 1672w, ${img("hero-bg")} 3344w`}
-            sizes="(max-width: 820px) 220vw, 100vw"
+            src={img("hero-bg-x")}
+            srcSet={`${img("hero-bg-xm")} 2422w, ${img("hero-bg-x")} 4844w`}
+            sizes="(max-width: 820px) 300vw, 135vw"
             alt="Don Chispa smiling behind his red street cart, stacked with burritos, loaded fries and hot dogs"
             fetchPriority="high"
           />
@@ -94,14 +94,14 @@ export function DcHero() {
         </h1>
         <div className="dc-photo dc-photo-girl">
           <img
-            src={img("hero-girl")}
-            srcSet={`${img("hero-girl-m")} 1672w, ${img("hero-girl")} 3344w`}
-            sizes="(max-width: 820px) 220vw, 100vw"
+            src={img("hero-girl-x")}
+            srcSet={`${img("hero-girl-xm")} 2422w, ${img("hero-girl-x")} 4844w`}
+            sizes="(max-width: 820px) 300vw, 135vw"
             alt="A laughing woman holding out a loaded hot dog"
             fetchPriority="high"
           />
         </div>
-        <div className="dc-bits" aria-hidden>
+        <div className="dc-photo dc-bits" aria-hidden>
           {BITS.map((b) => (
             <span key={b.n} className={`dc-bit ${b.c}`} style={{ "--z": b.z } as React.CSSProperties}>
               <img src={img(b.n)} alt="" />
@@ -123,7 +123,7 @@ export function DcHero() {
             <span>Book the cart</span>
           </a>
         </div>
-        <Salsa bind={bind} />
+        <Ketchup bind={bind} />
       </div>
     </section>
   );

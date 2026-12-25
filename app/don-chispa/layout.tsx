@@ -5,7 +5,7 @@ import { PHONE, TEL, WA_HELLO, img, nav } from "@/components/don-chispa/data";
 import { CallIcon, CartIcon, ChatIcon } from "@/components/don-chispa/icons";
 
 const sign = localFont({ src: "./fonts/chango-latin-400-normal.woff2", variable: "--dc-sign", display: "swap" });
-const brush = localFont({ src: "./fonts/yellowtail-latin-400-normal.woff2", variable: "--dc-brush", display: "swap" });
+const brush = localFont({ src: "./fonts/knewave-latin-400-normal.woff2", variable: "--dc-brush", display: "swap" });
 const sans = localFont({ src: "./fonts/rubik-latin-wght-normal.woff2", weight: "300 900", variable: "--dc-sans", display: "swap" });
 
 export const metadata: Metadata = {

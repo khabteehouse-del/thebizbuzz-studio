@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Two bars, the longer one reaching 55">
+<title>Gemini Helium 55 against Hydrogen 50 on the AI index</title>
+<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;fill:#fff;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
+.f,.d{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}.f{opacity:0}
+.d{fill:none;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
+#b1{animation-name:b1}#b2{animation-name:b2}#n{animation-name:n}
+@keyframes b1{0%{stroke-dashoffset:1}1%{stroke-dashoffset:1}16%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes b2{0%{stroke-dashoffset:1}12%{stroke-dashoffset:1}40%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes n{0%{opacity:0}30%{opacity:0}42%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}}</style>
+<style>svg>path,svg>text{filter:drop-shadow(0 0 2px rgba(5,8,15,.95))}</style>
+<path id="b1" class="d" pathLength="1" d="M640 770H1331" stroke="#fff" stroke-width="8"/>
+<path id="b2" class="d" pathLength="1" d="M640 836H1400" stroke="#c9b8ff" stroke-width="9"/>
+<text id="n" class="f" x="260" y="850" style="font-size:150px;font-weight:700;fill:#c9b8ff">55</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Artificial Analysis index score: Hydrogen 50, Helium 55, Google's figures">
+<title>Gemini Helium scores 55 against 50 for Gemini 4 Hydrogen on the Artificial Analysis index, Google's figures</title>
+<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;fill:#fff;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
+.f,.d{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite}.f{opacity:0}
+.d{fill:none;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
+#g{animation-name:g}#r1{animation-name:r1}#r2{animation-name:r2}#c{animation-name:c}#b1{animation-name:b1}#b2{animation-name:b2}
+@keyframes g{0%{opacity:0}2%{opacity:0}6%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes r1{0%{opacity:0}10%{opacity:0}16%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes r2{0%{opacity:0}30%{opacity:0}36%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes c{0%{opacity:0}48%{opacity:0}54%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@keyframes b1{0%{stroke-dashoffset:1}12%{stroke-dashoffset:1}30%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes b2{0%{stroke-dashoffset:1}32%{stroke-dashoffset:1}52%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}}</style>
+<g id="g" class="f"><rect x="60" y="540" width="470" height="340" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/>
+<text x="84" y="592" style="font-size:26px;font-weight:600;letter-spacing:3.1px">AI INDEX SCORE</text>
+<g id="r1" class="f"><text x="84" y="650" style="font-size:30px;font-weight:500">Hydrogen 50</text></g>
+<path id="b1" class="d" pathLength="1" d="M84 672H399" stroke="#fff" stroke-opacity=".95" stroke-width="3"/>
+<g id="r2" class="f"><text x="84" y="736" style="font-size:30px;font-weight:600;fill:#c9b8ff">Helium 55</text></g>
+<path id="b2" class="d" pathLength="1" d="M84 758H430" stroke="#c9b8ff" stroke-width="3"/>
+<g id="c" class="f"><text x="84" y="826" style="font-size:30px;font-weight:500">Google's own figures</text></g></g>
+</svg>

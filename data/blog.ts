@@ -28,7 +28,9 @@ export const blogPosts: BlogPost[] = [
     updated: "2026-12-25",
     readTime: "3 min read",
     tags: ["AI Medical Assistant", "AI News", "Space Tech", "Artificial Intelligence", "Generative AI", "Healthcare AI"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/ai-medical-assistant-for-astronauts-nasa-cmo-da-december-2026.jpg",
+    heroMotion: "/images/blog/ai-medical-assistant-for-astronauts-nasa-cmo-da-december-2026-motion.svg",
+    heroThumb: "/images/blog/ai-medical-assistant-for-astronauts-nasa-cmo-da-december-2026-thumb.svg",
     body: [
       "An AI medical assistant for astronauts is now being tested by NASA, and it is built for one hard problem: what happens when a crew member gets sick and nobody can call a doctor. The tool is called CMO-DA, short for Crew Medical Officer Digital Assistant. It is a clinical decision support system, which means it helps the crew work out what is wrong and what to do next. It does not replace a doctor.",
       "How did it start? Google Cloud describes a proof of concept built with NASA, designed to help astronauts diagnose and treat symptoms when they are not in direct contact with Earth. TechCrunch reports that it takes speech, text and images, and ran inside Google Cloud's Vertex AI. Google says it was trained on spaceflight literature and scored with the Objective Structured Clinical Examination framework, a method normally used to assess medical students and healthcare professionals. Early results showed promise for reliable diagnoses from reported symptoms, but Google gives no accuracy numbers. American Bazaar adds that the first tests used three scenarios: an ankle injury, flank pain and ear pain.",

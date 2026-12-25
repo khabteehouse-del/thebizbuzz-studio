@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="CMO-DA status: cloud prototype, fully offline now, still on Earth">
+<title>NASA CMO-DA status: a cloud prototype, now fully offline, still on Earth</title>
+<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;fill:#fff;paint-order:stroke;stroke:#05080f;stroke-opacity:.6;stroke-width:3px;stroke-linejoin:round}
+.a{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite;opacity:0}
+.d{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite;fill:none;stroke:#5ee1d4;stroke-width:3;stroke-linecap:butt;stroke-dasharray:1;stroke-dashoffset:1}
+#c{animation-name:c}#i1{animation-name:i1}#i2{animation-name:i2}#i3{animation-name:i3}#l{animation-name:l}
+@keyframes c{0%{opacity:0}5%{opacity:0}9%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes i1{0%{opacity:0}7%{opacity:0}11%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes i2{0%{opacity:0}15%{opacity:0}19%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes i3{0%{opacity:0}23%{opacity:0}27%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes l{0%{stroke-dashoffset:1}9%{stroke-dashoffset:1}25%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}</style>
+<g id="c" class="a"><rect x="1236" y="570" width="356" height="302" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text x="1268" y="626" font-size="26" font-weight="700" letter-spacing="2" style="fill:#5ee1d4">CMO-DA STATUS</text></g>
+<path id="l" class="d" pathLength="1" d="M1276 714V836"/>
+<g id="i1" class="a"><circle cx="1276" cy="704" r="10" fill="none" stroke="#5ee1d4" stroke-width="3"/><text x="1310" y="714" font-size="30" font-weight="600">Cloud prototype</text></g>
+<g id="i2" class="a"><circle cx="1276" cy="770" r="10" fill="none" stroke="#5ee1d4" stroke-width="3"/><text x="1310" y="780" font-size="30" font-weight="600">Fully offline now</text></g>
+<g id="i3" class="a"><circle cx="1276" cy="846" r="10" fill="#5ee1d4" stroke="#5ee1d4" stroke-width="3"/><text x="1310" y="856" font-size="30" font-weight="600">Still on Earth</text></g>
+</svg>

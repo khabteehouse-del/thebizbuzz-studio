@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-label="Three step path from cloud prototype to offline system">
+<title>A path from a cloud prototype to an offline system, still on Earth</title>
+<style>.a{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite;opacity:0}
+.d{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite;fill:none;stroke:#5ee1d4;stroke-width:6;stroke-linecap:butt;stroke-dasharray:1;stroke-dashoffset:1}
+#l{animation-name:l}#l2{animation-name:l2}#n1{animation-name:n1}#n2{animation-name:n2}#n3{animation-name:n3}
+@keyframes l{0%{stroke-dashoffset:1}8%{stroke-dashoffset:1}50%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes n1{0%{opacity:0}6%{opacity:0}12%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes n2{0%{opacity:0}26%{opacity:0}32%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes n3{0%{opacity:0}44%{opacity:0}50%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes l2{0%{stroke-dashoffset:1}28%{stroke-dashoffset:1}46%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}</style>
+<path id="l" class="d" pathLength="1" d="M590 800H806"/><path id="l2" class="d" pathLength="1" d="M866 800H1082"/>
+<g id="n1" class="a"><circle cx="560" cy="800" r="30" fill="none" stroke="#5ee1d4" stroke-width="6"/></g>
+<g id="n2" class="a"><circle cx="836" cy="800" r="30" fill="none" stroke="#5ee1d4" stroke-width="6"/></g>
+<g id="n3" class="a"><circle cx="1112" cy="800" r="30" fill="#5ee1d4" stroke="#5ee1d4" stroke-width="6"/></g>
+</svg>

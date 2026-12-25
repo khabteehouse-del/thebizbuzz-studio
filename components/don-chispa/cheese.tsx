@@ -3,12 +3,12 @@
 import { useEffect, useRef } from "react";
 
 /*
-  Double Smash: melted cheese runs from the slices in the photo, over the bun, spreads on the card and
-  drips down past its bottom edge. It rests, dims away, and starts again.
+  Double Smash: a few slim drips leave the cheese slice in the photo, run over the bun and part of
+  the way down the card. They rest, dim away, and start again. Colours are measured from the slice.
   The cheese is a height map worked out for every screen pixel, so its edge is sharp at any size.
   Lengths in the shader are CSS pixels.
 */
-const RUNS = 9;
+const RUNS = 3;
 const FLOW = 6.2;
 const REST = 8.2;
 const DIM = 9.9;
@@ -17,7 +17,7 @@ const LOOP = 10.7;
 const VERT = "attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}";
 const FRAG = `
 precision highp float;
-uniform vec2 size; uniform float px, flow, show, unit; uniform vec4 pool;
+uniform vec2 size; uniform float px, flow, show, unit, zoom;
 uniform vec4 a[${RUNS}]; uniform vec2 b[${RUNS}];
 float hash(vec2 p){ p=fract(p*vec2(123.34,456.21)); p+=dot(p,p+45.32); return fract(p.x*p.y); }
 float noise(vec2 p){ vec2 i=floor(p),f=fract(p); f=f*f*f*(f*(f*6.-15.)+10.);
@@ -26,42 +26,41 @@ float join(float x,float y,float k){ float h=max(k-abs(x-y),0.)/k; return max(x,
 /* how far inside the cheese a point is; negative is outside */
 float body(vec2 q){
   float d=-1e3;
-  if(pool.z>1.){
-    vec2 c=vec2(pool.x,pool.y);
-    float sag=6.*unit*sin(q.x*.045/unit+1.)+4.*unit*sin(q.x*.083/unit);
-    vec2 e=abs(q-c-vec2(0.,sag*.6))-vec2(pool.z,pool.w)+pool.w;
-    d=pool.w-length(max(e,0.))-min(max(e.x,e.y),0.);
-  }
   for(int i=0;i<${RUNS};i++){
     vec4 r=a[i]; float w1=b[i].x, tip=b[i].y;
     if(tip<=r.y) continue;
     float gone=tip-q.y;
-    float w=mix(r.z,w1,smoothstep(0.,90.*unit,q.y-r.y))*(.72+.28*smoothstep(0.,150.*unit,gone));
-    float head=w1*(1.05+.12*sin(r.w));
-    w=mix(w,head,exp(-pow(max(gone-head,0.)/(26.*unit),2.)));
+    float w=mix(r.z,w1*.74,smoothstep(0.,64.*unit,q.y-r.y));
+    float head=w1*(1.12+.08*sin(r.w));
+    w=mix(w,head,exp(-pow(max(gone-head,0.)/(15.*unit),2.)));
     w*=smoothstep(0.,46.*unit,tip-r.y)*.62+.38;
-    w*=1.+.13*sin(q.y*.034/unit+r.w*3.)*smoothstep(20.*unit,120.*unit,q.y-r.y);
+    w*=1.+.09*sin(q.y*.05/unit+r.w*3.)*smoothstep(20.*unit,120.*unit,q.y-r.y);
     float end=max(tip-w,r.y);
-    float x=r.x+(sin(q.y*.021/unit+r.w)*3.2+sin(q.y*.009/unit+r.w*2.)*4.)*unit*smoothstep(0.,60.*unit,q.y-r.y);
+    float x=r.x+(sin(q.y*.021/unit+r.w)*1.1+sin(q.y*.009/unit+r.w*2.)*1.7)*unit*smoothstep(0.,60.*unit,q.y-r.y);
     float v=max(q.y-end,0.)+min(q.y-r.y,0.);
-    d=join(d,w-length(vec2(q.x-x,v)),20.*unit);
+    d=join(d,w-length(vec2(q.x-x,v)),6.*unit);
   }
   return d;
 }
 float high(float d,vec2 q){
-  float r=15.*unit; float t=clamp(d/r,0.,1.);
-  float h=sqrt(max(1.-(1.-t)*(1.-t),0.))*9.*unit;
-  h+=smoothstep(8.*unit,34.*unit,d)*3.*unit;
-  vec2 s=vec2(q.x/(30.*unit),(q.y-flow)/(74.*unit));
-  h+=t*unit*(5.6*noise(s)+2.2*noise(s*2.3+7.)-2.);
+  float r=8.*unit; float t=clamp(d/r,0.,1.);
+  float h=sqrt(max(1.-(1.-t)*(1.-t),0.))*5.4*unit;
+  vec2 s=vec2(q.x/(15.*unit),(q.y-flow)/(40.*unit));
+  h+=t*unit*(2.1*noise(s)+.7*noise(s*2.3+7.)-1.);
   return h;
 }
 float top(vec2 q){ return high(body(q),q); }
+/* melts out of the slice instead of starting with an edge */
+float born(vec2 q){
+  float g=1.;
+  for(int i=0;i<${RUNS};i++) if(abs(q.x-a[i].x)<75.*zoom) g=smoothstep(2.*zoom,34.*zoom,q.y-a[i].y);
+  return g;
+}
 void main(){
   vec2 q=vec2(gl_FragCoord.x,size.y-gl_FragCoord.y)/px;
   float d=body(q);
-  float s=body(q-vec2(3.,8.)*unit);
-  float shade=smoothstep(-13.*unit,7.*unit,s)*.36;
+  float s=body(q-vec2(2.,4.5)*unit);
+  float shade=smoothstep(-7.*unit,4.*unit,s)*.32;
   float in_=clamp(d*px+.5,0.,1.);
   vec3 col=vec3(0.);
   if(in_>0.){
@@ -70,38 +69,30 @@ void main(){
     n=normalize(vec3(n.xy,n.z*1.05));
     vec3 l=normalize(vec3(-.42,-.62,.66));
     float dif=dot(n,l);
-    float t=clamp(d/(18.*unit),0.,1.);
-    vec3 base=mix(vec3(.97,.56,.02),vec3(1.,.745,.13),smoothstep(0.,.8,t));
+    float t=clamp(d/(6.5*unit),0.,1.);
+    vec3 base=mix(vec3(.985,.625,.01),vec3(1.,.735,.05),smoothstep(0.,.75,t));
     col=base*(.70+.42*max(dif*.8+.2,0.));
-    col+=vec3(.20,.07,0.)*pow(1.-n.z,1.5);
-    col=mix(col,col*vec3(.90,.70,.42),smoothstep(.2,.9,n.y)*.8);
+    col+=vec3(.05,.015,0.)*pow(1.-n.z,1.5);
+    col=mix(col,col*vec3(.93,.76,.45),smoothstep(.2,.9,n.y)*.8);
     vec3 r=reflect(vec3(0.,0.,-1.),n);
     float win=pow(max(dot(r,normalize(vec3(-.40,-.66,.64))),0.),26.);
     float key=pow(max(dot(r,normalize(vec3(-.30,-.80,.52))),0.),150.);
-    float wet=smoothstep(.55,.95,noise(vec2(q.x/(16.*unit),(q.y-flow)/(58.*unit))+3.)*clamp(-n.y*3.+.55,0.,1.)*1.7)*t;
+    float wet=smoothstep(.55,.95,noise(vec2(q.x/(10.*unit),(q.y-flow)/(34.*unit))+3.)*clamp(-n.y*3.+.55,0.,1.)*1.7)*t;
     float rim=pow(max(dot(r,normalize(vec3(.75,-.25,.6))),0.),40.);
-    col+=vec3(1.,.90,.62)*(win*.60+rim*.16+wet*.20)+vec3(1.,.98,.90)*key*.95;
+    col+=vec3(.35,.62,.62)*(win*.60+rim*.10+wet*.22)+vec3(.6,.8,.85)*key*.8;
     col*=.985+.03*noise(q*2.2/unit);
   }
   float al=in_+shade*(1.-in_);
   col*=mix(.62,1.,show);
-  gl_FragColor=vec4(col*in_+vec3(.16,.09,0.)*shade*(1.-in_),al)*smoothstep(0.,.7,show);
+  gl_FragColor=vec4(col*in_+vec3(.16,.09,0.)*shade*(1.-in_),al)*smoothstep(0.,.7,show)*born(q);
 }`;
 
-/* Starts are in the burger photo (997 x 974); the rest spring from the pool under the bun.
-   x: photo px or share of the card, w: start and end half width, to: where it stops (1 = card bottom), at/for: seconds */
+/* Starts are in the burger photo (997 x 974), at the tips of the lower slice.
+   w: half width in photo px at the start and further down, to: where it stops (0 = bun, 1 = card bottom), at/dur: seconds */
 const SLICE = [
-  { x: 272, y: 758, w0: 20, w: 58, at: 0, dur: 1.5 },
-  { x: 776, y: 748, w0: 20, w: 52, at: 0.25, dur: 1.6 },
-  { x: 505, y: 634, w0: 12, w: 34, at: 0.5, dur: 1.9 },
-];
-const DRIP = [
-  { x: 0.085, w: 16, to: 0.74, at: 2.7, dur: 3.4 },
-  { x: 0.24, w: 29, to: 1.07, at: 1.35, dur: 4.6 },
-  { x: 0.43, w: 19, to: 0.8, at: 1.9, dur: 3.9 },
-  { x: 0.585, w: 24, to: 1.03, at: 1.6, dur: 4.5 },
-  { x: 0.765, w: 31, to: 1.09, at: 1.5, dur: 4.3 },
-  { x: 0.925, w: 16, to: 0.87, at: 2.6, dur: 3.5 },
+  { x: 271, y: 757, w0: 27, w: 33, to: 0.47, at: 0, dur: 5.2 },
+  { x: 777, y: 747, w0: 27, w: 28, to: 0.24, at: 0.7, dur: 4.6 },
+  { x: 929, y: 690, w0: 11, w: 15, to: 0.06, at: 1.5, dur: 3.8 },
 ];
 const clamp = (v: number) => Math.min(1, Math.max(0, v));
 /* thick liquid: hangs, gives way, then slows down */
@@ -139,14 +130,14 @@ export function Cheese() {
     gl.bindAttribLocation(pg, 0, "p");
     gl.vertexAttribPointer(gl.getAttribLocation(pg, "p"), 2, gl.FLOAT, false, 0, 0);
     const u = (n: string) => gl.getUniformLocation(pg, n);
-    const at = { size: u("size"), px: u("px"), flow: u("flow"), show: u("show"), unit: u("unit"), pool: u("pool"), a: u("a[0]"), b: u("b[0]") };
+    const at = { size: u("size"), px: u("px"), flow: u("flow"), show: u("show"), unit: u("unit"), zoom: u("zoom"), a: u("a[0]"), b: u("b[0]") };
 
     let raf = 0;
     let last = 0;
     let t = 0;
     let flow = 0;
     let seen = false;
-    let g = { w: 0, h: 0, ix: 0, iy: 0, iw: 0, ih: 0, up: 0, unit: 1, foot: 0 };
+    let g = { w: 0, h: 0, ix: 0, iy: 0, iw: 0, ih: 0, up: 0, foot: 0 };
 
     const fit = () => {
       const w = card.clientWidth;
@@ -165,11 +156,12 @@ export function Cheese() {
       gl.viewport(0, 0, cv.width, cv.height);
       /* the words float just above the cheese but keep their size and place */
       words.style.transformOrigin = `50% ${h / 2 - words.offsetTop}px`;
-      g = { w, h, ix, iy: iy + up, iw: pic.offsetWidth, ih: pic.offsetHeight, up, unit: Math.min(1.35, Math.max(0.55, w / 369)), foot: h / 2 + h / 2 / 1.0436 + up };
+      g = { w, h, ix, iy: iy + up, iw: pic.offsetWidth, ih: pic.offsetHeight, up, foot: h / 2 + h / 2 / 1.0436 + up };
     };
 
     const paint = () => {
-      const { w, unit } = g;
+      const { w } = g;
+      const unit = g.iw / 268;
       const k = g.iw / 997;
       const bun = g.iy + g.ih * 0.985;
       const a: number[] = [];
@@ -177,24 +169,17 @@ export function Cheese() {
       SLICE.forEach((s, i) => {
         const y = g.iy + s.y * k;
         a.push(g.ix + s.x * k, y, s.w0 * k, i * 2.1 + 0.6);
-        b.push(s.w * k, y + (bun + 14 * unit - y) * ooze((t - s.at) / s.dur));
-      });
-      const spread = ooze((t - 1.05) / 2.7);
-      DRIP.forEach((s, i) => {
-        a.push(s.x * w, bun + 6 * unit, s.w * 1.15 * unit, i * 1.7 + 2.2);
-        /* a run only starts once the pool has reached it */
-        const go = ooze((t - s.at) / s.dur);
-        b.push(s.w * unit, go > 0 ? bun + 6 * unit + (g.foot - bun) * s.to * go : 0);
+        b.push(s.w * k, y + (bun + (g.foot - bun) * s.to - y) * ooze((t - s.at) / s.dur));
       });
       const speed = t < FLOW ? 1 - Math.pow(t / FLOW, 2) * 0.86 : 0.14 * clamp((REST - t) / (REST - FLOW));
-      flow += speed * 46 * unit * dtNow;
+      flow += speed * 24 * unit * dtNow;
       const show = t < REST ? 1 : 1 - clamp((t - REST) / (DIM - REST));
       gl.uniform2f(at.size, cv.width, cv.height);
       gl.uniform1f(at.px, cv.width / w);
       gl.uniform1f(at.flow, flow);
       gl.uniform1f(at.show, show * show * (3 - 2 * show));
       gl.uniform1f(at.unit, unit);
-      gl.uniform4f(at.pool, g.ix + g.iw * (0.46 + 0.04 * spread), bun + (6 + 22 * spread) * unit, spread > 0 ? w * 0.47 * spread : 0, (8 + 24 * spread) * unit);
+      gl.uniform1f(at.zoom, k);
       gl.uniform4fv(at.a, a);
       gl.uniform2fv(at.b, b);
       gl.drawArrays(gl.TRIANGLES, 0, 3);

@@ -4,6 +4,7 @@ import { useState } from "react";
 import type { PointerEvent } from "react";
 import { combo, img, menu, waLink } from "./data";
 import type { Item } from "./data";
+import { Drops } from "./drops";
 import { ChatIcon, Heat } from "./icons";
 
 const all = [...menu, combo];
@@ -66,7 +67,7 @@ export function DcMenu() {
         </div>
         <article className="dc-combo dc-yellow">
           <div className="dc-combo-pic">
-            <img src={img(combo.pic)} alt="Grilled street corn, churros and an icy lime cooler" loading="lazy" decoding="async" />
+            <Drops src={img(combo.pic)} alt="Grilled street corn, churros and an icy lime cooler" />
           </div>
           <div className="dc-combo-b">
             <h3>{combo.name}</h3>

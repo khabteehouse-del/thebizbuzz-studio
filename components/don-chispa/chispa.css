@@ -147,7 +147,10 @@ html:has(.dc-root) { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .dc-qty button { width: 44px; height: 46px; background: none; border: 0; border-radius: 8px; font-size: 1.4rem; cursor: pointer; color: #fff; }
 .dc-qty b { min-width: 22px; text-align: center; }
 .dc-combo { margin-top: 104px; border-radius: 22px; display: grid; grid-template-columns: 1.15fr 1fr; align-items: center; gap: 20px; padding-right: clamp(22px, 4vw, 56px); }
-.dc-combo-pic img { margin: -62px 0 -20px -14px; filter: drop-shadow(0 24px 18px rgba(28, 8, 38, 0.35)); }
+.dc-cold { position: relative; margin: -62px 14px -20px -14px; }
+/* the cup inside the 1700 x 1117 picture */
+.dc-cold canvas { position: absolute; left: 65.882%; top: 17.905%; width: 27.941%; height: 59.535%; pointer-events: none; }
+.dc-cold img { width: 100%; filter: drop-shadow(0 24px 18px rgba(28, 8, 38, 0.35)); }
 .dc-combo-b { padding: 34px 0; }
 .dc-combo h3 { font-size: clamp(2rem, 3.600vw, 3.100rem); }
 .dc-combo p { margin: 14px 0; font-size: 1.15rem; font-weight: 500; max-width: 40ch; }
@@ -277,7 +280,7 @@ html:has(.dc-root) { scroll-behavior: smooth; scroll-padding-top: 90px; }
   .dc-add { padding: 0 17px; min-height: 44px; }
   .dc-qty button { width: 34px; }
   .dc-combo { grid-template-columns: 1fr; padding: 0 18px; margin-top: 70px; }
-  .dc-combo-pic img { margin: -46px 0 0; }
+  .dc-cold { margin: -46px 0 0; }
   .dc-combo-b { padding: 0 0 22px; }
   .dc-order { left: 10px; right: 10px; bottom: 70px; transform: none; justify-content: space-between; gap: 8px; }
 

@@ -7,9 +7,9 @@ import { PHONE, TEL, WA_HELLO, faqs, img, reviews } from "@/components/don-chisp
 import { CallIcon, CartIcon, ChatIcon } from "@/components/don-chispa/icons";
 
 const street = [
-  { n: "taco-girl", alt: "Woman biting into a crispy taco at a night market", cap: "First bite face" },
+  { n: "taco-girl", alt: "Woman biting into a crispy taco at a street food market", cap: "First bite face" },
   { n: "friends", alt: "Friends sharing a tray of loaded fries", cap: "Nobody shares the last fry" },
-  { n: "kids", alt: "Three kids eating hot dogs in the park", cap: "Ketchup is a face paint" },
+  { n: "kids", alt: "Three kids eating hot dogs in the park", cap: "Quiet for two minutes" },
   { n: "aunts", alt: "Two stylish older women sharing a big burrito", cap: "Best friends since 1974" },
 ];
 

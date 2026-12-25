@@ -264,3 +264,8 @@ html:has(.dc-root) { scroll-behavior: smooth; scroll-padding-top: 90px; }
   .dc-dock a:nth-child(3) { background: var(--pink); }
   .dc-back { bottom: auto; top: 62px; right: 8px; font-size: 0.75rem; padding: 4px 8px; }
 }
+
+/* Squarer screens: keep the floating chili off her face */
+@media (min-width: 821px) and (max-aspect-ratio: 3/2) {
+  .dc-bit.b5 { left: 67vw; }
+}

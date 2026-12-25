@@ -44,8 +44,8 @@ export function DemoStrip() {
                     sizes="(min-width: 768px) 46vw, 92vw"
                     className={`object-cover ${i === 0 ? "object-[50%_20%]" : ""} transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] [@media(hover:hover)]:group-hover:scale-[1.05]`}
                   />
-                  {d.featured ? (
-                    <Badge3D label={d.featured} className="left-3 top-3" />
+                  {d.featured || d.badge ? (
+                    <Badge3D label={d.featured ?? d.badge ?? ""} className="left-3 top-3" />
                   ) : null}
                   <span className="absolute bottom-3 left-3 inline-flex items-center gap-2 rounded-full bg-paper px-4 py-2 text-[0.6875rem] font-medium uppercase tracking-[0.14em] text-ink transition-transform duration-500 [@media(hover:hover)]:group-hover:translate-x-1">
                     Open demo

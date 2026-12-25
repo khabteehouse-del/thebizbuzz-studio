@@ -19,6 +19,8 @@ export type Demo = {
   raw?: boolean;
   /* Badge text for a demo we want to push, e.g. "Featured 3D web". Featured demos are listed first. */
   featured?: string;
+  /* Same badge on a normal size tile, without moving the demo up or making it large. */
+  badge?: string;
 };
 
 export const demos: Demo[] = [
@@ -27,12 +29,12 @@ export const demos: Demo[] = [
     name: "DON CHISPA Street Food",
     category: "Street food cart, USA",
     blurb:
-      "A mouth-watering food cart site: glossy ketchup pours down the screen as you scroll and turns into the menu, food pops out of its cards in 3D, and orders and party bookings go straight to WhatsApp.",
+      "A mouth-watering food cart site: a slanted blade drops down the screen as you scroll and lands on the menu, food pops out of its cards in 3D, and orders and party bookings go straight to WhatsApp.",
     image: "/images/demos/don-chispa.webp",
     href: "/don-chispa",
     raw: true,
     featured: "Featured 3D web",
-    tags: ["3D layered hero", "Ketchup pour transition", "Order on WhatsApp", "Live party estimate", "Cart location schedule", "Call, chat and book bar"],
+    tags: ["3D layered hero", "Blade drop transition", "Order on WhatsApp", "Live party estimate", "Cart location schedule", "Call, chat and book bar"],
   },
   {
     id: "glossworks",
@@ -55,6 +57,7 @@ export const demos: Demo[] = [
     image: "/images/demos/blaze.webp",
     href: "/blaze",
     raw: true,
+    badge: "Featured 3D web",
     tags: ["Scroll wash animation", "Instant price estimator", "Before and after slider", "Call and quote bar", "Chat helper"],
   },
   {

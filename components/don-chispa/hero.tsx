@@ -100,6 +100,9 @@ export function DcHero() {
             alt="A laughing woman holding out a loaded hot dog"
             fetchPriority="high"
           />
+          <span className="dc-steam" aria-hidden>
+            <img src={img("steam")} alt="" fetchPriority="low" decoding="async" />
+          </span>
         </div>
         <div className="dc-photo dc-bits" aria-hidden>
           {BITS.map((b) => (

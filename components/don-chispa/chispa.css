@@ -75,6 +75,9 @@ html:has(.dc-root) { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .dc-photo > img { width: 100%; height: 100%; max-width: none; }
 .dc-photo-bg { transform: translate3d(calc(var(--mx) * 8px), calc(var(--my) * 4px), 0) scale(1.014); }
 .dc-photo-girl { transform: translate3d(calc(var(--mx) * -12px), calc(var(--my) * -3px), 0) scale(calc(1.012 + var(--s) * 0.08)); transform-origin: 56% 100%; pointer-events: none; }
+/* Simulated steam rising off the hot dog, in the same frame as the woman so it follows her hand */
+.dc-steam { position: absolute; left: 48%; top: 0; width: 24%; height: 44%; pointer-events: none; }
+.dc-steam img { width: 100%; height: 100%; max-width: none; }
 .dc-big {
   position: absolute; left: clamp(20px, 3.2vw, 64px); top: clamp(98px, 13.5vh, 170px);
   font-family: var(--dc-sign), sans-serif; font-weight: 400; line-height: 0.93; letter-spacing: -0.02em;

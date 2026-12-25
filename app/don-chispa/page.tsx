@@ -1,4 +1,5 @@
 import { DcBook } from "@/components/don-chispa/book";
+import { DcCaption } from "@/components/don-chispa/caption";
 import { DcDog } from "@/components/don-chispa/dog";
 import { DcHero } from "@/components/don-chispa/hero";
 import { DcMenu } from "@/components/don-chispa/menu";
@@ -27,9 +28,7 @@ export default function DonChispaPage() {
             {street.map((s) => (
               <figure key={s.n} className={`dc-ph-${s.n}`}>
                 <img src={img(s.n)} alt={s.alt} loading="lazy" decoding="async" />
-                <figcaption>
-                  {s.cap}
-                </figcaption>
+                <DcCaption>{s.cap}</DcCaption>
               </figure>
             ))}
           </div>

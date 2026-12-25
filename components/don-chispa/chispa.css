@@ -200,13 +200,26 @@ html:has(.dc-root) { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .dc-photos figure { position: relative; grid-column: span 5; }
 .dc-photos figure:nth-child(1), .dc-photos figure:nth-child(4) { grid-column: span 7; }
 .dc-photos img { width: 100%; height: clamp(260px, 32vw, 430px); object-fit: cover; object-position: 50% 30%; border-radius: 20px; }
-.dc-photos figcaption {
-  position: absolute; left: 16px; bottom: 16px; font-family: var(--dc-brush), cursive; font-size: clamp(1.5rem, 2.300vw, 2.100rem); line-height: 1;
-  background: var(--pink); color: #fff; padding: 9px 16px 8px; border-radius: 6px; transform: rotate(-2deg);
+/* captions pop up out of the photo: solid block shadow under the label, hard shadow on the letters */
+.dc-photos figcaption { position: absolute; left: 16px; bottom: 16px; font-family: var(--dc-brush), cursive; font-size: clamp(1.5rem, 2.300vw, 2.100rem); line-height: 1; }
+.dc-photos figcaption b {
+  --fs: var(--ink); --bs: var(--ink);
+  display: block; font-weight: inherit; background: var(--pink); color: #fff; padding: 9px 16px 8px; border-radius: 6px;
+  text-shadow: 0.03em 0.03em 0 var(--fs), 0.06em 0.06em 0 var(--fs), 0.09em 0.09em 0 var(--fs), 0.12em 0.12em 0 var(--fs);
+  box-shadow: 2px 2px 0 var(--bs), 4px 4px 0 var(--bs), 6px 6px 0 var(--bs);
+  transform-origin: 12% 100%; transform: rotate(-2.5deg) scale(0);
 }
-.dc-photos figure:nth-child(2) figcaption { background: var(--lime); color: var(--ink); }
-.dc-photos figure:nth-child(3) figcaption { background: var(--red); }
-.dc-photos figure:nth-child(4) figcaption { background: var(--violet); }
+.dc-photos figcaption.is-up b { animation: dc-pop 0.72s both; }
+@keyframes dc-pop {
+  0% { transform: translateY(40%) rotate(-16deg) scale(0); animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1); }
+  46% { transform: translateY(-16%) rotate(3deg) scale(var(--up, 1.2)); animation-timing-function: ease-in-out; }
+  68% { transform: translateY(3%) rotate(-4.5deg) scale(0.94); animation-timing-function: ease-in-out; }
+  86% { transform: translateY(-2%) rotate(-1.8deg) scale(1.03); animation-timing-function: ease-in-out; }
+  100% { transform: rotate(-2.5deg) scale(1); }
+}
+.dc-photos figure:nth-child(2) figcaption b { --fs: #fff; background: var(--lime); color: var(--ink); }
+.dc-photos figure:nth-child(3) figcaption b { background: var(--red); }
+.dc-photos figure:nth-child(4) figcaption b { background: var(--violet); }
 
 /* Where the cart is */
 .dc-tonight { background: var(--lime); padding: clamp(80px, 9vw, 130px) 0; }
@@ -306,6 +319,7 @@ html:has(.dc-root) { scroll-behavior: smooth; scroll-padding-top: 90px; }
   .dc-dog-row, .dc-tonight-row, .dc-book-row, .dc-faq-row, .dc-rev { grid-template-columns: 1fr; }
   .dc-photos { gap: 14px; }
   .dc-photos figcaption { font-size: min(1.5rem, 5.9vw); white-space: nowrap; }
+  .dc-photos figcaption b { --up: 1.09; }
   .dc-photos figure:nth-child(n) { grid-column: 1 / -1; }
   .dc-photos img { height: auto; aspect-ratio: 1.4; }
   .dc-tonight li { grid-template-columns: 1fr auto; gap: 2px 12px; padding-inline: 12px; }

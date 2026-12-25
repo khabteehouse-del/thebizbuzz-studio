@@ -34,11 +34,11 @@ export function Ketchup({ bind }: { bind: (draw: (p: number) => void) => void })
     <div className="dc-ket" ref={box} aria-hidden>
       <div className="dc-ket-l dc-ket-back">
         <i />
-        <img src={img("ketchup-back")} alt="" />
+        <img src={img("ketchup-back").replace(".webp", ".avif")} alt="" />
       </div>
       <div className="dc-ket-l">
         <i />
-        <img src={img("ketchup-front")} alt="" />
+        <img src={img("ketchup-front").replace(".webp", ".avif")} alt="" />
       </div>
     </div>
   );

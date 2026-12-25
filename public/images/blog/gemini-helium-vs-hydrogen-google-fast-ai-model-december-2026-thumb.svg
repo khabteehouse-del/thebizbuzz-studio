@@ -9,7 +9,7 @@
 @keyframes n{0%{opacity:0}30%{opacity:0}42%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}}</style>
 <style>svg>path,svg>text{filter:drop-shadow(0 0 2px rgba(5,8,15,.95))}</style>
-<path id="b1" class="d" pathLength="1" d="M640 770H1331" stroke="#fff" stroke-width="8"/>
-<path id="b2" class="d" pathLength="1" d="M640 836H1400" stroke="#c9b8ff" stroke-width="9"/>
-<text id="n" class="f" x="260" y="850" style="font-size:150px;font-weight:700;fill:#c9b8ff">55</text>
+<path id="b1" class="d" pathLength="1" d="M1270 826H1432" stroke="#fff" stroke-width="8"/>
+<path id="b2" class="d" pathLength="1" d="M1270 866H1450" stroke="#c9b8ff" stroke-width="9"/>
+<text id="n" class="f" x="1452" y="790" text-anchor="end" style="font-size:150px;font-weight:700;fill:#c9b8ff">55</text>
 </svg>

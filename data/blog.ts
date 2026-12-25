@@ -29,7 +29,7 @@ export const blogPosts: BlogPost[] = [
     featuredUntil: "2026-12-31",
     readTime: "3 min read",
     tags: ["Gemini Helium", "Gemini AI", "Gemini 4 Hydrogen", "AI Agents", "Generative AI", "AI Tools"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/gemini-helium-vs-hydrogen-google-fast-ai-model-december-2026.jpg",
     heroMotion: "/images/blog/gemini-helium-vs-hydrogen-google-fast-ai-model-december-2026-motion.svg",
     heroThumb: "/images/blog/gemini-helium-vs-hydrogen-google-fast-ai-model-december-2026-thumb.svg",
     body: [

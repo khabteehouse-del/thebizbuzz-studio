@@ -11,11 +11,11 @@
 @keyframes b1{0%{stroke-dashoffset:1}12%{stroke-dashoffset:1}30%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
 @keyframes b2{0%{stroke-dashoffset:1}32%{stroke-dashoffset:1}52%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.d{stroke-dashoffset:0!important}.f{opacity:1!important}}</style>
-<g id="g" class="f"><rect x="60" y="540" width="470" height="340" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/>
-<text x="84" y="592" style="font-size:26px;font-weight:600;letter-spacing:3.1px">AI INDEX SCORE</text>
-<g id="r1" class="f"><text x="84" y="650" style="font-size:30px;font-weight:500">Hydrogen 50</text></g>
-<path id="b1" class="d" pathLength="1" d="M84 672H399" stroke="#fff" stroke-opacity=".95" stroke-width="3"/>
-<g id="r2" class="f"><text x="84" y="736" style="font-size:30px;font-weight:600;fill:#c9b8ff">Helium 55</text></g>
-<path id="b2" class="d" pathLength="1" d="M84 758H430" stroke="#c9b8ff" stroke-width="3"/>
-<g id="c" class="f"><text x="84" y="826" style="font-size:30px;font-weight:500">Google's own figures</text></g></g>
+<g id="g" class="f"><rect x="1282" y="540" width="320" height="340" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/>
+<text x="1306" y="592" style="font-size:26px;font-weight:600;letter-spacing:3.1px">AI INDEX SCORE</text>
+<g id="r1" class="f"><text x="1306" y="650" style="font-size:30px;font-weight:500">Hydrogen 50</text></g>
+<path id="b1" class="d" pathLength="1" d="M1306 672H1546" stroke="#fff" stroke-opacity=".95" stroke-width="3"/>
+<g id="r2" class="f"><text x="1306" y="736" style="font-size:30px;font-weight:600;fill:#c9b8ff">Helium 55</text></g>
+<path id="b2" class="d" pathLength="1" d="M1306 758H1566" stroke="#c9b8ff" stroke-width="3"/>
+<g id="c" class="f"><text x="1306" y="826" style="font-size:30px;font-weight:500">Google's figures</text></g></g>
 </svg>

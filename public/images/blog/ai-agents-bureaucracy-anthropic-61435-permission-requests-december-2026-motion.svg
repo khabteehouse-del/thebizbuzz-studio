@@ -4,13 +4,15 @@
 .a{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite;opacity:0}
 .d{animation-duration:12s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite;fill:none;stroke:#c9b8ff;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
 @media (prefers-reduced-motion:reduce){.a{animation:none!important;opacity:1!important}.d{animation:none!important;stroke-dashoffset:0!important}}
-#r{animation-name:r;stroke-width:3}#t{animation-name:t;stroke-width:2}#n1{animation-name:n1}#n2{animation-name:n2}#n3{animation-name:n3}#c{animation-name:c}#h{animation-name:h}#s1{animation-name:s1}#s2{animation-name:s2}
+#r{animation-name:r;stroke-width:4}#ru{animation-name:r;stroke:#05080f;stroke-opacity:.35;stroke-width:8}#tu{animation-name:t;stroke:#05080f;stroke-opacity:.35;stroke-width:6}#t{animation-name:t;stroke-width:3}#n1{animation-name:n1}#n2{animation-name:n2}#n3{animation-name:n3}#c{animation-name:c}#h{animation-name:h}#s1{animation-name:s1}#s2{animation-name:s2}
 @keyframes r{0%{stroke-dashoffset:1}2%{stroke-dashoffset:1}24%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes t{0%{stroke-dashoffset:1}14%{stroke-dashoffset:1}34%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes n1{0%{opacity:0}10%{opacity:0}16%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes n2{0%{opacity:0}16%{opacity:0}22%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes n3{0%{opacity:0}22%{opacity:0}28%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes c{0%{opacity:0}28%{opacity:0}34%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes h{0%{opacity:0}36%{opacity:0}42%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes s1{0%{opacity:0}44%{opacity:0}50%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes s2{0%{opacity:0}52%{opacity:0}58%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}</style>
+<path id="ru" class="d" pathLength="1" d="M1374 280A100 100 0 1 1 1373.9 280"/>
+<path id="tu" class="d" pathLength="1" d="M1374 280L1460.6 430L1287.4 430Z"/>
 <path id="r" class="d" pathLength="1" d="M1374 280A100 100 0 1 1 1373.9 280"/>
 <path id="t" class="d" pathLength="1" d="M1374 280L1460.6 430L1287.4 430Z"/>
-<g id="n1" class="a"><circle cx="1374" cy="280" r="12" fill="#c9b8ff"/></g>
-<g id="n2" class="a"><circle cx="1460.6" cy="430" r="12" fill="#c9b8ff"/></g>
-<g id="n3" class="a"><circle cx="1287.4" cy="430" r="12" fill="#c9b8ff"/></g>
+<g id="n1" class="a"><circle cx="1374" cy="280" r="12" fill="#c9b8ff" stroke="#05080f" stroke-opacity=".4" stroke-width="3"/></g>
+<g id="n2" class="a"><circle cx="1460.6" cy="430" r="12" fill="#c9b8ff" stroke="#05080f" stroke-opacity=".4" stroke-width="3"/></g>
+<g id="n3" class="a"><circle cx="1287.4" cy="430" r="12" fill="#c9b8ff" stroke="#05080f" stroke-opacity=".4" stroke-width="3"/></g>
 <g id="c" class="a"><rect x="1156" y="512" width="436" height="300" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text x="1188" y="568" font-size="26" font-weight="700" letter-spacing="1" style="fill:#c9b8ff">PERMISSION REQUESTS</text></g>
 <g id="h" class="a"><text x="1188" y="662" font-size="84" font-weight="800">61,435</text></g>
 <g id="s1" class="a"><text x="1188" y="716" font-size="30" font-weight="600">in one day</text></g>

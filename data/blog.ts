@@ -28,7 +28,7 @@ export const blogPosts: BlogPost[] = [
     updated: "2026-12-26",
     readTime: "3 min read",
     tags: ["AI Agents", "Agentic AI", "Autonomous AI Agents", "Claude AI", "AI Agents Bureaucracy", "Best AI Agents"],
-    image: "/images/blog/ai-integrated-websites.jpg",
+    image: "/images/blog/ai-agents-bureaucracy-anthropic-61435-permission-requests-december-2026.jpg",
     heroMotion: "/images/blog/ai-agents-bureaucracy-anthropic-61435-permission-requests-december-2026-motion.svg",
     heroThumb: "/images/blog/ai-agents-bureaucracy-anthropic-61435-permission-requests-december-2026-thumb.svg",
     body: [

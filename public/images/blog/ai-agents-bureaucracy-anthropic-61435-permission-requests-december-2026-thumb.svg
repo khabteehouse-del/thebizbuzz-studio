@@ -6,10 +6,10 @@
 @media (prefers-reduced-motion:reduce){.a{animation:none!important;opacity:1!important}.d{animation:none!important;stroke-dashoffset:0!important}}
 #r{animation-name:r;stroke-width:7}#t{animation-name:t;stroke-width:5}#n1{animation-name:n1}#n2{animation-name:n2}#n3{animation-name:n3}#c{animation-name:c}
 @keyframes r{0%{stroke-dashoffset:1}2%{stroke-dashoffset:1}26%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes t{0%{stroke-dashoffset:1}14%{stroke-dashoffset:1}38%{stroke-dashoffset:0}93%{stroke-dashoffset:0}98%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}@keyframes n1{0%{opacity:0}10%{opacity:0}16%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes n2{0%{opacity:0}16%{opacity:0}22%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes n3{0%{opacity:0}22%{opacity:0}28%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes c{0%{opacity:0}38%{opacity:0}46%{opacity:1}93%{opacity:1}98%{opacity:0}100%{opacity:0}}</style>
-<path id="r" class="d" pathLength="1" d="M836 140A330 330 0 1 1 835.9 140"/>
-<path id="t" class="d" pathLength="1" d="M836 140L1121.8 635L550.2 635Z"/>
-<g id="n1" class="a"><circle cx="836" cy="140" r="22" fill="#c9b8ff"/></g>
-<g id="n2" class="a"><circle cx="1121.8" cy="635" r="22" fill="#c9b8ff"/></g>
-<g id="n3" class="a"><circle cx="550.2" cy="635" r="22" fill="#c9b8ff"/></g>
-<g id="c" class="a"><rect x="571" y="385" width="530" height="190" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text x="836" y="525" font-size="132" font-weight="800" text-anchor="middle">61,435</text></g>
+<path id="r" class="d" pathLength="1" d="M1230 230A150 150 0 1 1 1229.9 230"/>
+<path id="t" class="d" pathLength="1" d="M1230 230L1359.9 455L1100.1 455Z"/>
+<g id="n1" class="a"><circle cx="1230" cy="230" r="22" fill="#c9b8ff"/></g>
+<g id="n2" class="a"><circle cx="1360" cy="455" r="22" fill="#c9b8ff"/></g>
+<g id="n3" class="a"><circle cx="1100" cy="455" r="22" fill="#c9b8ff"/></g>
+<g id="c" class="a"><rect x="840" y="715" width="560" height="155" rx="14" fill="#05080f" fill-opacity=".6" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><text x="1120" y="838" font-size="120" font-weight="800" text-anchor="middle">61,435</text></g>
 </svg>

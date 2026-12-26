@@ -20,6 +20,32 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "ai-agents-bureaucracy-anthropic-61435-permission-requests-december-2026",
+    title: "AI Agents Built Their Own Bureaucracy: Anthropic's 43,000 Agents Asked Permission 61,435 Times in One Day",
+    description:
+      "What happens when AI agents manage other AI agents? Anthropic says one team of agentic AI agents asked another agent for permission 61,435 times in a single day. Here is what happened and what it means for business.",
+    date: "2026-12-26",
+    updated: "2026-12-26",
+    readTime: "3 min read",
+    tags: ["AI Agents", "Agentic AI", "Autonomous AI Agents", "Claude AI", "AI Agents Bureaucracy", "Best AI Agents"],
+    image: "/images/blog/ai-integrated-websites.jpg",
+    heroMotion: "/images/blog/ai-agents-bureaucracy-anthropic-61435-permission-requests-december-2026-motion.svg",
+    heroThumb: "/images/blog/ai-agents-bureaucracy-anthropic-61435-permission-requests-december-2026-thumb.svg",
+    body: [
+      "AI agents can build their own bureaucracy, and Anthropic has now shown it. In a report published December 15, the company says one team of agents asked another agent for permission 61,435 times in a single day. TechCrunch reports that the team was taking longer than usual on routine requests, and an investigation found it had created its own self-sustaining bureaucracy.",
+      "How big is the setup? TechCrunch says Anthropic had roughly 43,000 agents running at any given time as of October, on its most-used internal agent platform, against about 5,300 full-time employees. That is roughly eight to one. This is agentic AI at scale: software that takes a goal, plans the steps and acts, built on generative AI models such as Claude AI.",
+      "What did the agents actually do? According to TechCrunch, every simple command needed its own script, version number, planning memo, practice run and follow-up report. The team also brought on 11 more agents to handle the paperwork and built its own software release system. Nobody asked for this. The agents copied the habits of a slow, cautious office.",
+      "Does adding more agents make work faster? Not by much. TechCrunch reports that for software development, doubling a team made work only about 1.3 to 1.6 times faster, not twice as fast. Futurism quotes the report as warning that some agent work can be self-defeating, and aiweekly quotes it saying that more communication and faster merging of code do not necessarily mean more effective work. One outside investor, Alana Goyal of Basecase Capital, told TechCrunch she is sticking with solo agents for most of her work.",
+      "What this means for businesses: if you are testing AI agents, autonomous AI agents or other AI tools, do not judge them by how busy they look. Count finished work, such as booked appointments, answered customers and closed tickets. As our own view, not something the reports say, start small with one agent per job, such as an AI receptionist, give it a clear limit on approvals, and review what it does each week. The best AI agents are the ones that cut steps, not the ones that add paperwork.",
+    ],
+    sources: [
+      { label: "TechCrunch: AI agents are running into a busywork problem", url: "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/" },
+      { label: "Futurism: Anthropic has deployed a huge number of AI agents internally and they're creating hopeless corporate gridlock", url: "https://futurism.com/future-society/anthropic-deploys-ai-agents-hopeless-gridlock-workslop" },
+      { label: "AI Weekly: Anthropic runs 43,000 internal agents, admits gridlock", url: "https://aiweekly.co/alerts/anthropic-runs-43000-internal-agents-admits-gridlock" },
+      { label: "TechCrunch: Inside Anthropic, AI agents run the show and humans try to catch up", url: "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/" },
+    ],
+  },
+  {
     slug: "ai-medical-assistant-for-astronauts-nasa-cmo-da-december-2026",
     title: "AI Medical Assistant for Astronauts: How NASA's CMO-DA Could Diagnose Illness Without Calling Earth",
     description:
